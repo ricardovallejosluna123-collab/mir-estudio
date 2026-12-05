@@ -32,6 +32,7 @@
 8. **Lunes 7 dic 9:25**: ajuste de Anki (tarea ya convertida, ver `tareas_programadas.md`).
 9. **Convertir el resto de tareas con fecha** (11, 13, 14, 18, 20, 23, 28 dic; 2, 3, 8, 31 ene) a chat nuevo antes de que se ejecuten (ver `tareas_programadas.md`).
 10. **Habilidad bloque-mir**: si Ricardo la guardó, la versión actualizada (con 💡/🎯) está en `habilidad/bloque-mir`; si cambia, reempaquetarla y enviársela.
+11. **Anki Viaje (iPhone sin internet)**: complemento instalado en su PC (copia en `addons/anki_viaje`), app en `viaje/repo`. Falta publicarla: Ricardo debe crear un repo PÚBLICO «anki-viaje» (solo la app, sin tarjetas) y dar acceso a la app de Claude; luego add_repo + push de `viaje/repo`, él activa Settings → Pages (main) y la instala en Safari → Añadir a pantalla de inicio.
 
 ## Datos de Anki
 - Anki 26.09.4 (Windows), perfil «Usuario 1», FSRS 85 %. Carpeta de importación: `C:\Users\ricar\AppData\Roaming\Anki2\importar\` (imágenes en `importar\media\`). Él importa con Herramientas → «Importar archivos de Claude» (complemento en `addons/importador_claude`).
