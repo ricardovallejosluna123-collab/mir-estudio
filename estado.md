@@ -29,7 +29,9 @@
 5. **Control de retención** en el control del viernes (retención 4 dic: 66 % el 3 dic, 78 % a 7 días; FSRS optimizado el 4 dic, retención deseada 85 %).
 6. **Imágenes de internet que faltan** en tarjetas de Otorrino: angiofibroma, Ramsay Hunt, OMA, Rx de adenoides.
 7. **Galería de esquemas** (https://claude.ai/artifact/QDPJ4dXsR2UCfx5gNrpeU1): añadir las imágenes nuevas (fuente local: `galeria/galeria4.html`).
-8. **Lunes 7 dic 9:25**: ajuste de Anki (ver `tareas_programadas.md`).
+8. **Lunes 7 dic 9:25**: ajuste de Anki (tarea ya convertida, ver `tareas_programadas.md`).
+9. **Convertir el resto de tareas con fecha** (11, 13, 14, 18, 20, 23, 28 dic; 2, 3, 8, 31 ene) a chat nuevo antes de que se ejecuten (ver `tareas_programadas.md`).
+10. **Habilidad bloque-mir**: si Ricardo la guardó, la versión actualizada (con 💡/🎯) está en `habilidad/bloque-mir`; si cambia, reempaquetarla y enviársela.
 
 ## Datos de Anki
 - Anki 26.09.4 (Windows), perfil «Usuario 1», FSRS 85 %. Carpeta de importación: `C:\Users\ricar\AppData\Roaming\Anki2\importar\` (imágenes en `importar\media\`). Él importa con Herramientas → «Importar archivos de Claude» (complemento en `addons/importador_claude`).
