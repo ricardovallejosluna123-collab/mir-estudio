@@ -1,0 +1,69 @@
+# Método y preferencias de Ricardo (copia de seguridad de su memoria, 5 dic 2026)
+Si la memoria de Claude no cargara, seguir esto. Si ambos existen y difieren, manda la memoria (es la más reciente).
+
+## Explicaciones y bloques
+- Lenguaje lo más sencillo posible, pero contenido completo: el 💡 porqué de lo clave, 🎯 «cómo lo pregunta el MIR», profundidad según el Top; sin alargar los bloques (los largos le marean). Luego preguntar para comprobar que lo entendió.
+- Grupos de fármacos que no conoce: explicar qué son, cómo funcionan y dónde actúan, comprobar que lo entendió y solo entonces casos.
+- Manual AMIR en orden, por patología sin mezclar; completar solo con fuentes fiables (SEC o similares); repaso en conjunto al final.
+- Entidades que se confunden: de una en una, cada una con explicación y preguntas.
+- Si conecta con algo ya visto: recuadro breve de repaso.
+- Mnemotecnias para listas difíciles (en bloques y tarjetas); destacar SIEMPRE las del manual AMIR.
+- Si un bloque es denso: a Anki por secciones (un subdeck por sección).
+- Título: «Tema · Bloque X/N (Top NN) · Hoy: X/N».
+- Bloques de uno en uno; preparar el siguiente mientras responde y enviarlo con la corrección.
+- Empezar a preparar el material hacia las 3:30 pm para empezar a las 4-4:30 pm.
+- Al cierre de cada bloque: «📊 Recuerda mirar Ajustes > Uso».
+- Esquemas visuales claros cuando hagan falta, sin llenar de dibujos. Flujogramas cuando no entienda algo o en lo de suma importancia, también como tarjeta; mantener la «detección rápida».
+- No preguntar nada que no se haya explicado. Definir TODA sigla antes de usarla.
+- Valores normales siempre a mano, en grupos pequeños (sobre todo en Otorrino); también en Anki.
+- No usar «estirpe»: «tipo de cáncer» o «tipo histológico».
+- Clases AMIR (transcripción + PPT, ~3 días después): fuente igual de importante que el manual; se integran en los bloques del tema; si llegan después, «bloque de clase» con sus tarjetas en los mazos normales.
+
+## Imágenes
+- Autorizado usar imágenes y tablas de los manuales en todo.
+- TODAS las figuras, esquemas y tablas del manual se ven y se explican en su bloque; al final del día revisar cuáles útiles se saltaron.
+- Una sola «lámina» por bloque con las figuras numeradas (📷 [n] en el texto), y cada imagen también por separado para Anki.
+- Preguntas con imagen siempre que la requieran (cuaderno de imágenes del Libro Gordo o internet); al corregir y en la tarjeta, enseñar a identificar lo que hay en la imagen. Imágenes típicas descritas (Rx, ECG…) también en la lámina.
+- Dermatología: el máximo de imágenes. Le encantan los cuadros resumen comparativos al final del tema (también en Anki).
+- Las tarjetas importadas SIEMPRE con sus imágenes.
+- Toda imagen nueva se añade a la galería de esquemas (https://claude.ai/artifact/QDPJ4dXsR2UCfx5gNrpeU1), en el mismo enlace.
+
+## Preguntas del bloque
+- 10-14, cortas y centradas en lo preguntable.
+- Primero TODAS las teóricas (abiertas), luego TODOS los casos A-D; nunca mezcladas; evitar «relaciona cada…».
+- Numerar «1) 2) 3)». Cada sigla con su significado entre paréntesis.
+- Opciones una por línea.
+- Origen SIEMPRE: «MIR 2022 #148, reescrita» o «propia».
+- Libro Gordo como base: teóricas cortas + casos reescritos; propias derivadas del patrón del Libro Gordo. Las del Libro Gordo que no caben van a Anki como «sorpresa».
+- Preguntas en el chat, sin artefactos de preguntas.
+
+## Correcciones
+- Explicar por qué fallan las otras opciones; en los fallos, paso a paso de cómo llegar al diagnóstico (chat y tarjeta).
+- En las de opción múltiple falladas: SIEMPRE enunciado completo, opción marcada y correcta con explicación. Acertadas: solo ✅ o un aporte breve.
+
+## Tarjetas de Anki
+- Detalladas como el chat; toda la info en la respuesta. 70-80 por tema grande, menos en pequeños; un par de casos por bloque.
+- Subdecks por bloque; tema con su Top: «(Top 01) …».
+- Tratamiento: fármaco de elección + cómo actúa; ficha del grupo de fármacos.
+- Lo que dice no saber → tarjetas.
+- Al final: conceptos raros y significado de siglas.
+- 1-2 de «detección rápida» por patología + dato llave; «🔑 Pista del examen».
+- Pregunta autosuficiente (nunca «mismo paciente» sin contexto; que diga qué hay que responder).
+- Todo dato extra oficial (manual, Libro Gordo, profesor) siempre.
+- Formato nuevo: respuesta corta en negrita arriba y el detalle debajo, puntos uno debajo de otro; casos con opciones en vertical; valores normales de los parámetros del caso; recordatorio breve si cita un concepto de otro tema. Nunca quitar imágenes, valores ni «detección rápida».
+- Cuadros de Claude también a Anki (listas largas partidas en tarjetas de 2-3; flujogramas enteros).
+- Tras corregir cada bloque se generan sus tarjetas; un archivo del día que se importa por la noche; ningún bloque está terminado hasta que sus tarjetas están en Anki. Cierre del día: bloques hechos, tarjetas generadas, tarjetas importadas (+ repositorio actualizado).
+- Calidad sobre volumen; todas las vencidas, 70 nuevas.
+- Revisar 2-3 veces antes de enviar (imágenes, siglas, conceptos).
+- Banco mixto: no duplicar; nuevas en su asignatura con etiqueta banco::mixtoNN.
+
+## Plan y seguimiento
+- Al empezar: mostrar el Plan de Estudio (https://claude.ai/artifact/T1YxNUdqvTBVxxgUnTEPEz) y lo que toca hoy.
+- Bloques por tema y por día exactos (contados en el manual, revisados 2-3 veces). 5 al día lo normal, 6 máximo; sábados 3-4; domingos 2-3 (4 si aprieta).
+- Dentro de cada asignatura, temas por Top (más preguntados primero). Top altos como bloques; pocos preguntados en «express»; 0 preguntas directo a Anki con día y hora fijos.
+- Sugerir mejoras del plan y avisar si algo perjudica. Saber siempre los colchones disponibles. Comprimir asignaturas poco preguntadas a favor de las importantes.
+- Domingo: análisis de Anki (vencidas, retención, más falladas). Viernes: control semanal + auditoría Plan vs mazos reales.
+- En Anki estudia por especialidad, una tras otra.
+- Cuadros de planificación por Top y cronológicos, con promedio de bloques/día y 🔥 ✅ ⚠️.
+- Al mover tareas, quitarlas del día de origen (nada de «opcional»).
+- Si se comprime la conversación, decirle qué se resumió o cambió.

@@ -1,0 +1,339 @@
+Tema 3
+
+Fármacos en Cardiología
+Autores: Eduardo Franco Díez (5), Mikel Maeztu Rada (27), Javier Ramos Jiménez (9), Cristina García Sebastián (5).
+
+Ejemplos
+
+ENFOQUE MIR
+
+Captopril, enalapril, lisinopril, ramipril, etc.
+
+Es muy importante conocerlos, no sólo por las preguntas directas
+que aparecen, sino porque sabiendo su mecanismo de acción es
+fácil deducir sus efectos secundarios, e incluso la clínica y fisiopatología de la enfermedad para la que se usan. Debes estudiar las
+indicaciones, contraindicaciones y efectos adversos principales.
+
+ARA-II
+Ejemplos
+Losartán, candesartán, valsartán, etc.
+
+3.1. Inhibidores del eje
+renina-angiotensina-aldosterona
+
+Mecanismo de acción
+Son antagonistas de los receptores de la angiotensina II.
+
+IECA
+
+Su efecto e indicaciones son similares a los IECA y tienen la
+ventaja de que no producen tos ni angioedema.
+
+Mecanismo de acción
+
+Inhibidores de la neprilisina y del
+receptor de angiotensina (INRA)
+
+Inhiben a la enzima conversora o convertasa de angiotensina, bloqueando la formación de angiotensina II, que es
+un potente vasoconstrictor, estimulante de la producción
+de aldosterona e inductor de la proliferación miocárdica.
+Por tanto, los IECA son vasodilatadores e inhibidores de la
+producción de aldosterona.
+
+El único exponente de este grupo es sacubitril-valsartan,
+una molécula que combina sacubitril (inhibidor de la neprilisina) y valsartan (un ARA-II) unidos por enlaces covalentes.
+
+Indicación
+
+Mecanismo de acción
+
+y Disfunción sistólica del VI, con o sin insuficiencia cardiaca
+clínica: han demostrado reducir la mortalidad (MIR 12, 51).
+
+Combina los efectos de un ARA-II con la inhibición de la
+neprilisina, enzima que degrada el BNP. El BNP es un
+péptido sintetizado por el corazón en cualquier situación
+con incremento de presiones en sus cavidades, siendo
+la más frecuente la insuficiencia cardiaca (ver tema 5.
+Insuficiencia cardiaca), y que tiene efectos beneficiosos en
+dicho contexto: es diurético y vasodilatador. Al inhibir su
+degradación, sacubitril consigue que el BNP endógeno que
+sintetiza el corazón haga su efecto durante más tiempo.
+Inicialmente, al comenzar el tratamiento con sacubitrilvalsartan, los niveles de BNP de los pacientes aumentan,
+pero el efecto de ese BNP “adicional” reduce rápidamente
+las presiones intracavitarias del corazón; así, tras unos
+meses se comienza a sintetizar menos BNP endógeno y
+los niveles de BNP vuelven a su punto basal.
+
+y HTA (MIR): los IECA están especialmente indicados
+en la HTA vasculorrenal, excepto en los pacientes con
+estenosis bilateral de la arteria renal (MIR 13, 82) y en la
+estenosis unilateral en paciente monorreno, en los que
+están contraindicados. Igualmente están especialmente
+indicados en el tratamiento de la hipertensión arterial
+del paciente diabético (MIR 20, 152).
+y IAM: los IECA aumentan la supervivencia en los pacientes
+que han sufrido un IAM, ya que inhiben el remodelado
+miocárdico tras el insulto isquémico. Producen un mayor
+beneficio en los casos en los que existe disfunción del
+ventrículo izquierdo.
+y Nefropatía diabética: los IECA ejercen un efecto nefroprotector al reducir la hiperfiltración glomerular.
+
+Indicación
+
+Tos irritativa y rebelde (MIR 14, 42), hiperpotasemia (MIR 13, 123;
+MIR), angioedema (MIR 21, 38), empeoramiento de la función renal, glomerulonefritis membranosa.
+
+Ha demostrado aumentar la supervivencia global en
+pacientes con insuficiencia cardiaca y FEVI reducida
+(≤40%). Todo paciente con dicha entidad debe tomar un
+IECA, ARA-II o INRA, pero los INRA son de elección sobre
+los otros dos grupos.
+
+Contraindicaciones
+
+Contraindicaciones
+
+Insuficiencia renal aguda, hiperpotasemia, estenosis bilateral de la arteria renal o unilateral en paciente monorreno,
+embarazo.
+
+Las mismas que los ARA-II (por el valsartan). Además, tampoco puede usarse en insuficiencia renal con aclaramiento
+de creatinina <30 ml/min.
+
+Efectos secundarios
+
+29
+
+Cardiología y Cirugía Cardiovascular
+
+Manual AMIR
+
+y Diuréticos osmóticos (manitol): son sustancias que se
+filtran y no se reabsorben, provocando la pérdida de
+agua y electrolitos.
+
+Inhibidores directos de la renina
+Familia de fármacos, con un único miembro (aliskiren),
+que se une a la renina impidiendo que catalice el paso de
+angiotensinógeno hacia angiotensina I.
+
+Indicaciones
+
+Sus efectos son los mismos que los de IECA y ARA-II (aunque
+es más caro), pero sólo está indicado como antihipertensivo.
+
+y Insuficiencia cardiaca (IC): como tratamiento sintomático de la congestión se prefieren los diuréticos de asa
+porque son más potentes, y a diferencia de las tiazidas,
+siguen siendo eficaces cuando el filtrado glomerular es
+inferior a 25 ml/min. Se pueden combinar diuréticos de
+asa y tiacídicos para aumentar su eficacia. Espironolactona/eplerenona aumentan la supervivencia en pacientes
+con IC y FEVI reducida. Los iSGLT2 mejoran el pronóstico
+tanto en IC con FEVI reducida como con FEVI preservada.
+
+Al inhibir directamente la renina, no produce, a diferencia
+de los IECA y ARA-II, un aumento en la actividad de renina
+plasmática (ARP), que es considerada un factor de riesgo
+cardiovascular.
+Dado que los IECA/ARA-II y el aliskiren actúan sobre el
+mismo proceso, se debe evitar su combinación por el alto
+riesgo de hiperpotasemia.
+
+y HTA: los tiacídicos son los más usados y suelen ser eficaces en 3-4 días. Su efecto precoz se debe a la natriuresis
+y a la disminución de la volemia; y a más largo plazo su
+efecto se ve reforzado por un importante efecto vasodilatador. Los diuréticos ahorradores de potasio se utilizan
+en casos de hipercorticismo.
+
+Antagonistas de la aldosterona
+Son los diuréticos ahorradores de potasio (ver tema 3.2.
+Diuréticos).
+
+y Estados edematosos con hiperaldosteronismo secundario: están especialmente indicados los diuréticos
+ahorradores de potasio.
+
+3.2. Diuréticos
+Mecanismos de acción
+
+y Hipercalciuria y litiasis cálcica recidivante: está indicado el empleo de diuréticos tiazídicos, ya que bloquean
+la eliminación tubular de calcio.
+
+y Diuréticos tiacídicos (clorotiacida, hidroclorotiacida, clortalidona, indapamida): inhiben la reabsorción de sodio
+en el túbulo distal, al bloquear el transportador de éste y
+cloro (MIR). No son eficaces cuando el filtrado glomerular
+es inferior a 40 ml/min. Las tiazidas además aumentan la
+reabsorción tubular de calcio.
+
+y Síndrome de Liddle: el amiloride y el triamtirene son los
+fármacos de primera elección.
+
+Efectos secundarios (MIR)
+
+y Diuréticos de asa (furosemida, ácido etacrínico, bumetanida, torasemida): actúan en el segmento ascendente del
+asa de Henle inhibiendo la reabsorción de sodio, potasio
+y cloro (MIR). Son los más potentes y se pueden usar a
+pesar de la disminución del filtrado glomerular.
+
+y Todos pueden producir depleción de volumen con hipotensión arterial.
+y Hiponatremia (sobre todo las tiazidas y más raramente
+la furosemida (MIR)).
+
+y Diuréticos ahorradores de potasio (espironolactona,
+eplerenona, amiloride, triamterene): actúan a nivel del
+túbulo distal y colector. La espironolactona y la eplerenona antagonizan los efectos de la aldosterona, mientras
+que el amiloride y el triamterene impiden el intercambio
+Na+/K+ directamente sin antagonizar a la aldosterona.
+Como efecto adverso típico, la espironolactona provoca
+ginecomastia (mientras que la eplerenona no la produce;
+en pacientes con ginecomastia por espironolactona, el
+cambio de fármaco por eplerenona revierte el trastorno).
+
+y Hipopotasemia (sobre todo los diuréticos de asa y no los
+ahorradores de K+).
+y Hipocalcemia (excepto los tiacídicos que producen hipercalcemia).
+y Hiperuricemia (MIR 13, 221).
+y Hiperlipemia.
+y Hiperglucemia (excepto los iSGLT2).
+
+y Inhibidores del cotransportador sodio/glucosa 2 (iSGLT2)
+(empagliflozina y dapagliflozina son los utilizados en
+Cardiología; otros: canagliflozina, ertugliflozina). Actúan
+a nivel del túbulo contorneado proximal inhibiendo la
+reabsorción de sodio y glucosa. Tienen por ello efecto
+antidiabético (por ser glucosúricos). El efecto antidiabético es directamente proporcional al filtrado glomerular
+(a mayor filtrado, mayor efecto), pero el efecto cardioprotector se mantiene hasta filtrados muy bajos.
+
+y Alcalosis metabólica (excepto los inhibidores de la anhidrasa carbónica que producen acidosis metabólica).
+
+y Inhibidores de la anhidrasa carbónica (acetazolamida):
+inhiben la anhidrasa carbónica a nivel del túbulo proximal, lo que lleva a una inhibición de la reabsorción de
+HCO3. Tienen poco uso como diurético.
+
+Recordad que los diuréticos disminuyen muchos
+parámetros, y solo aumentan 3 cosas:
+Glucemia
+Lípidos
+Uricemia
+
+y Ototoxicidad: sobre todo la furosemida.
+y Ginecomastia: espironolactona.
+
+Regla mnemotécnica
+Los diuréticos bajan todo, y suben la GLUcemia
+
+30
+
+Fármacos en Cardiología
+
+Tema 3
+
+Contraindicaciones
+
+Indicaciones
+
+y Estados de depleción de volumen.
+
+y FEVI ≤40%, con o sin insuficiencia cardiaca clínica.
+Los betabloqueantes inhiben el estado hipercatecolaminérgico, que produce remodelado miocárdico.
+Aumentan la supervivencia en esta indicación (MIR).
+El momento óptimo para su introducción es cuando
+el paciente se encuentra estabilizado y euvolémico,
+comenzando con pequeñas dosis y realizando una titulación rápida de dosis hasta la máxima tolerada por
+el paciente. Los betabloqueantes que han demostrado
+aumentar la supervivencia en pacientes con FEVI ≤40%
+son: carvedilol, metoprolol, bisoprolol y nebivolol.
+
+y Preeclampsia.
+y Los diuréticos ahorradores de potasio están contraindicados en la insuficiencia renal, por el peligro de hiperpotasemia, así como emplearse con precaución en paciente
+en tratamiento con IECA (MIR 20, 179) y/o betabloqueantes y en los diabéticos.
+y En los pacientes con EPOC se debe tener especial precaución con los diuréticos, sobre todo con los de asa, puesto
+que inducen una alcalosis metabólica que el organismo
+trata de compensar reteniendo CO2.
+
+y Algunas causas específicas de insuficiencia cardiaca con
+FEVI conservada, como la miocardiopatía hipertrófica, donde son el tratamiento sintomático de elección
+
+3.3. Betabloqueantes
+
+y Cardiopatía isquémica: están indicados en la angina de
+pecho, al reducir la frecuencia y contractilidad cardiaca.
+Tras un síndrome coronario agudo, clásicamente se
+indicaba betabloqueante en todos los pacientes; sin embargo, en pacientes con FEVI preservada (≥50%) parecen
+no presentar beneficio; en pacientes con FEVI levemente
+reducida (41-49%) sí aportan algún beneficio, mientras
+que en FEVI ≤40% aumentan la supervivencia y están
+claramente indicados.
+
+Mecanismo de acción
+Son fármacos que bloquean los receptores adrenérgicos
+beta:
+y Beta-1: son receptores cardiacos cuyo bloqueo produce
+un efecto inotrópico y cronotrópico negativo.
+y Beta-2: predominan en vasos y bronquios y su bloqueo
+produce vasoconstricción y broncoconstricción.
+
+y HTA: como fármacos de segunda línea.
+y Otras indicaciones: hipertiroidismo, temblor esencial,
+disección aórtica, profilaxis de migraña, etc.
+
+Clasificación y aspectos farmacinéticos
+
+CONTRAINDICACIONES
+
+y Cardioselectivos (bloqueo beta-1): metoprolol, atenolol.
+
+y Broncoespasmo (MIR).
+y Vasoespasmo (Raynaud,
+angina vasoespástica).
+y IC aguda grave.
+y Bloqueo AV, bradicardia.
+y Relativa: claudicación
+intermitente.
+
+y No cardioselectivos (bloqueo beta-1 y beta-2): propranolol, nadolol.
+y Betabloqueantes que asocian efecto vasodilatador.
+- Bloqueo beta (no cardioselectivo) + bloqueo alfa-1:
+carvedilol, labetalol.
+- Bloqueo beta (cardioselectivo) + agonista beta-2: bisoprolol.
+
+EFECTOS SECUNDARIOS
+y Vasoconstricción periférica
+(no los cardioselectivos).
+y Impotencia.
+y Disminución de la tolerancia
+al ejercicio.
+y Hipertrigliceridemia.
+y Fenómeno de Raynaud.
+
+Tabla 1. Contraindicaciones y efectos adversos de los betabloqueantes.
+
+y Betabloqueantes que asocian actividad simpaticomimética intrínseca (ASI): pindolol, alprenolol, acebutolol,
+oxprenolol. Estos betabloqueantes poseen una actividad
+agonista parcial beta, de manera que disminuyen poco la
+frecuencia cardiaca en reposo pero impiden el aumento
+de ésta con el ejercicio.
+
+Recuerda...
+Los betabloqueantes que han demostrado aumentar la
+supervivencia en la ICC son carvedilol, bisoprolol, metoprolol
+y nebivolol. Estos fármacos disminuyen tanto la muerte
+súbita como la producida por la progresión de la ICC.
+
+y Betabloqueante con efecto antiarrítmico tipo III; alarga
+el QT: sotalol.
+y Betabloqueante con menor vida media (uso en perfusión
+i.v. continua): esmolol.
+
+Los betabloqueantes están claramente indicados en
+diabéticos con FEVI ≤40%, aunque empeoran el control
+glucémico y favorecen las hipoglucemias inadvertidas.
+
+Regla mnemotécnica
+Para recordar los betabloqueantes que tienen actividad
+simpaticomimética intrínseca (ASI), recuerda la palabra
+PACO
+Pindolol
+Alprenolol
+ACebutolol
+Oxprenolol
+31
+
+

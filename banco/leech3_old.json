@@ -1,0 +1,173 @@
+[
+ {
+  "cid": 1791174766810,
+  "nid": 1791174766810,
+  "deck": "MIR::Cardiologia",
+  "lapses": 7,
+  "tags": "Cardiologia::Arritmias::BloqueosAV",
+  "front": "ECG: ondas P regulares, QRS regulares y lentos (~50 lpm), PR variable y P sin relación con los QRS. ¿Diagnóstico?",
+  "back": "<b>Bloqueo AV de tercer grado (completo)</b>: disociación auriculoventricular.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Siglas:</b> <b>QRS</b> = complejo QRS del ECG; <b>ECG</b> = electrocardiograma; <b>PR</b> = intervalo PR del ECG</li></ul>"
+ },
+ {
+  "cid": 1791174766811,
+  "nid": 1791174766811,
+  "deck": "MIR::Cardiologia",
+  "lapses": 7,
+  "tags": "Cardiologia::Arritmias::BloqueosAV sanguijuela_rehecha",
+  "front": "⚡ Síncope brusco, SIN pródromos, en varón de 62 años con FC de 50 lpm. ¿Diagnóstico y tratamiento?",
+  "back": "<b>Síncope de Stokes-Adams por bloqueo AV completo.</b><ol><li><b>Síncope súbito sin pródromos</b> = causa arrítmica (el vasovagal avisa con sudor y náuseas).</li><li><b>FC 50 lpm + edad avanzada</b> = bradicardia por bloqueo AV: los ventrículos laten a su ritmo de escape y hay pausas que dejan sin riego el cerebro.</li><li><b>Tratamiento: marcapasos definitivo.</b></li></ol>Si está inestable: <b>atropina</b> o <b>marcapasos transcutáneo</b> como puente hasta el definitivo. ⚡ <b>Síncope sin aviso + FC baja + edad avanzada = bloqueo AV completo → marcapasos.</b><br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Pródromos:</b> síntomas de aviso antes de un síncope (sudor frío, náuseas, visión borrosa, calor).</li><li><b>Síncope de Stokes-Adams:</b> pérdida de conciencia brusca por una pausa o bradicardia extrema que deja sin riego al cerebro unos segundos.</li><li><b>Bloqueo AV completo:</b> ninguna señal de las aurículas pasa a los ventrículos; estos laten por su cuenta, lentos (30-50 lpm).</li><li><b>Siglas:</b> <b>FC</b> = frecuencia cardiaca</li></ul>"
+ },
+ {
+  "cid": 1791174766813,
+  "nid": 1791174766813,
+  "deck": "MIR::Cardiologia",
+  "lapses": 6,
+  "tags": "Cardiologia::Miocardiopatias sanguijuela_rehecha",
+  "front": "⚡ Joven asintomático con soplo mesosistólico que AUMENTA con Valsalva, HVI en el ECG y T negativas profundas en V3-V6. ¿Diagnóstico?",
+  "back": "<b>Miocardiopatía hipertrófica (MCH) obstructiva.</b><ol><li><b>Joven asintomático</b> con soplo que <b>aumenta con Valsalva</b> = obstrucción dinámica del tracto de salida del VI.</li><li><b>HVI + T negativas profundas V3-V6</b> = hipertrofia (aquí tipo apical) con repolarización alterada.</li><li>Ninguna otra enfermedad da a la vez HVI, T profundas y soplo que cambia con la precarga → <b>MCH</b>.</li></ol>Es la causa genética más frecuente de <b>muerte súbita en jóvenes deportistas</b>; se evita el esfuerzo intenso y se tratan los síntomas con <b>betabloqueantes</b>.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Miocardiopatía hipertrófica (MCH):</b> engrosamiento del ventrículo, sobre todo del tabique, de causa genética; riesgo de muerte súbita en jóvenes.</li><li><b>Siglas:</b> <b>ECG</b> = electrocardiograma</li></ul>"
+ },
+ {
+  "cid": 1791174766847,
+  "nid": 1791174766847,
+  "deck": "MIR::Cardiologia",
+  "lapses": 7,
+  "tags": "Cardiologia::IC::Ivabradina sanguijuela_rehecha",
+  "front": "¿Qué fármaco que frena la FC puedo dar en la IC con FEVI reducida: ivabradina o verapamilo? ¿Por qué?",
+  "back": "<b>Ivabradina: sí</b> (si hay ritmo sinusal): actúa solo en el nodo sinusal y no es inotropo negativo.<br><b>Verapamilo: contraindicado:</b> es un calcioantagonista <b>no dihidropiridínico</b> que bloquea el Ca²⁺ en nodo sinusal, nodo AV y miocardio → <b>reduce la contractilidad</b> y empeora la IC.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Ritmo sinusal:</b> el latido nace en el nodo sinusal: hay una onda P delante de cada QRS (lo contrario de la fibrilación auricular).</li><li><b>Siglas:</b> <b>FEVI</b> = fracción de eyección del ventrículo izquierdo; <b>FC</b> = frecuencia cardiaca; <b>IC</b> = insuficiencia cardiaca</li></ul>"
+ },
+ {
+  "cid": 1791174766862,
+  "nid": 1791174766862,
+  "deck": "MIR::Cardiologia",
+  "lapses": 9,
+  "tags": "Cardiologia::Arritmias::FA leech sanguijuela_rehecha",
+  "front": "CASO: Mujer de 78 años con IC con FEVI reducida y FA con FC de 110-120 lpm, sin congestión. ¿Tratamiento más adecuado?<br>A) Verapamilo + AAS · B) Atenolol + AAS · C) Carvedilol + acenocumarol · D) Digoxina sola",
+  "back": "<b>Respuesta: C.</b><ol><li><b>IC-FEr</b> → se evita el verapamilo (inotropo negativo): falla A.</li><li><b>FA + IC + 78 años</b> = alto riesgo embolígeno → hay que <b>anticoagular</b>; el AAS no previene el ictus de la FA: fallan A y B.</li><li>Para <b>frenar la FC</b> se elige un betabloqueante que <b>mejore la supervivencia en IC-FEr</b>: <b>carvedilol</b>; el atenolol no es de los demostrados.</li><li>La digoxina sola (D) es tercer escalón y no anticoagula.</li></ol><i>Hoy se puede usar un anticoagulante oral directo en lugar del acenocumarol si la FA no es valvular.</i><br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>FEVI:</b> fracción de eyección del ventrículo izquierdo: % de la sangre del VI que se expulsa en cada latido (normal ≥50 %).</li><li><b>Riesgo embolígeno:</b> riesgo de que se forme un coágulo en el corazón y viaje (ictus, embolia); en la FA se mide con CHA₂DS₂-VASc.</li><li><b>Siglas:</b> <b>FEVI</b> = fracción de eyección del ventrículo izquierdo; <b>AAS</b> = ácido acetilsalicílico; <b>FA</b> = fibrilación auricular; <b>FC</b> = frecuencia cardiaca; <b>IC</b> = insuficiencia cardiaca</li></ul>"
+ },
+ {
+  "cid": 1791174766870,
+  "nid": 1791174766870,
+  "deck": "MIR::Cardiologia",
+  "lapses": 8,
+  "tags": "Cardiologia::TEP leech sanguijuela_rehecha",
+  "front": "TEP con hipotensión mantenida (TA &lt;90 mmHg): ¿tratamiento inicial?",
+  "back": "<b>Heparina no fraccionada IV + fibrinólisis sistémica</b> (alteplasa 100 mg en 2 h).<ul><li><b>Por qué:</b> la hipotensión indica fallo del ventrículo derecho → hay que disolver el trombo cuanto antes.</li><li>Si la fibrinólisis está contraindicada: <b>embolectomía</b> (quirúrgica o por catéter).</li></ul><br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Fibrinólisis:</b> fármacos (alteplasa) que disuelven el coágulo; su riesgo principal es el sangrado.</li><li><b>HNF:</b> heparina no fraccionada IV: de vida media corta y reversible con protamina.</li><li><b>Siglas:</b> <b>TEP</b> = tromboembolismo pulmonar; <b>TA</b> = tensión arterial</li></ul>"
+ },
+ {
+  "cid": 1791395117433,
+  "nid": 1791395117432,
+  "deck": "MIR::Cardiologia::(Top 01) T4 Cardiopatia isquemica",
+  "lapses": 9,
+  "tags": "CardiopatiaIsquemica::B04_ANOCA leech sanguijuela_rehecha",
+  "front": "⚡ Angina típica + pruebas de isquemia positivas + coronariografía SIN estenosis, en paciente con factores de riesgo = ¿?",
+  "back": "<b>Angina microvascular.</b> Hay obstrucción de la microcirculación coronaria (vasos pequeños), que la coronariografía no ve (solo ve los grandes).<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Angina sin coronarias obstruidas (ANOCA):</b> dolor anginoso con isquemia demostrada pero arterias coronarias grandes sin estenosis: la causa es microvascular o vasoespástica.</li></ul>"
+ },
+ {
+  "cid": 1791395117436,
+  "nid": 1791395117435,
+  "deck": "MIR::Cardiologia::(Top 01) T4 Cardiopatia isquemica",
+  "lapses": 6,
+  "tags": "CardiopatiaIsquemica::B04_ANOCA sanguijuela_rehecha",
+  "front": "⚡ Angina vasoespástica: ¿cómo se reconoce y cómo se confirma?",
+  "back": "Angina con <b>coronariografía sin estenosis severas</b> (clínica + angiografía normal) y <b>test de provocación intracoronario con ergonovina o acetilcolina</b> que reproduce el espasmo. <i>(Ampliación: suele ser en reposo, de madrugada y con ST elevado transitorio.)</i><br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Espasmo coronario:</b> contracción brusca de la pared de la arteria que corta el flujo; puede dar ST elevado transitorio (angina de Prinzmetal).</li><li><b>Siglas:</b> <b>ST</b> = segmento ST del ECG</li></ul>"
+ },
+ {
+  "cid": 1791395117461,
+  "nid": 1791395117460,
+  "deck": "MIR::Cardiologia::(Top 01) T4 Cardiopatia isquemica",
+  "lapses": 7,
+  "tags": "CardiopatiaIsquemica::B07_SCA_Diagnostico sanguijuela_rehecha",
+  "front": "Clasificación de Killip en el infarto",
+  "back": "🧠 <b>I</b> sin IC · <b>II</b> IC leve (<b>crepitantes</b>, 3R) · <b>III</b> <b>edema agudo de pulmón</b> · <b>IV</b> <b>shock cardiogénico</b>.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Killip:</b> clasificación clínica de la gravedad de un infarto según los signos de insuficiencia cardiaca.</li><li><b>Siglas:</b> <b>IC</b> = insuficiencia cardiaca</li></ul>"
+ },
+ {
+  "cid": 1791395117463,
+  "nid": 1791395117462,
+  "deck": "MIR::Cardiologia::(Top 01) T4 Cardiopatia isquemica",
+  "lapses": 6,
+  "tags": "CardiopatiaIsquemica::B07_SCA_Diagnostico sanguijuela_rehecha",
+  "front": "Evolución del ECG en el IAMCEST NO revascularizado: orden de los cambios",
+  "back": "<b>T hiperaguda</b> → <b>elevación del ST</b> (lesión subepicárdica) → <b>negativización de la T</b> + <b>onda Q de necrosis</b> + normalización progresiva del ST.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>SCACEST / SCASEST:</b> síndrome coronario agudo con elevación del ST (arteria ocluida) / sin elevación del ST.</li><li><b>Siglas:</b> <b>ECG</b> = electrocardiograma; <b>ST</b> = segmento ST del ECG</li></ul>"
+ },
+ {
+  "cid": 1791395117465,
+  "nid": 1791395117464,
+  "deck": "MIR::Cardiologia::(Top 01) T4 Cardiopatia isquemica",
+  "lapses": 10,
+  "tags": "CardiopatiaIsquemica::B07_SCA_Diagnostico leech sanguijuela_rehecha",
+  "front": "IAM inferior: derivaciones y qué se pide siempre",
+  "back": "<ul><li><b>Derivaciones:</b> <b>II, III y aVF</b>.</li><li><b>Se piden V3R y V4R en TODO infarto inferior</b> para descartar infarto del ventrículo derecho.</li><li><i>(Ampliación)</i> Arteria responsable más frecuente: coronaria derecha.</li></ul><br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Siglas:</b> <b>IAM</b> = infarto agudo de miocardio</li></ul>"
+ },
+ {
+  "cid": 1791395117471,
+  "nid": 1791395117470,
+  "deck": "MIR::Cardiologia::(Top 01) T4 Cardiopatia isquemica",
+  "lapses": 7,
+  "tags": "CardiopatiaIsquemica::B07_SCASEST sanguijuela_rehecha",
+  "front": "SCASEST de bajo riesgo: ¿cuándo se da el alta (rule-out)?",
+  "back": "<b>Bajo riesgo + 2 hs-Tn negativas</b> → se descarta SCA y se da el <b>alta</b> (valor predictivo negativo 99 %, sin más pruebas).<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>hs-Tn:</b> troponina de alta sensibilidad: detecta daño de células del corazón; se repite a las 1-3 h.</li><li><b>SCACEST / SCASEST:</b> síndrome coronario agudo con elevación del ST (arteria ocluida) / sin elevación del ST.</li><li><b>Siglas:</b> <b>SCA</b> = síndrome coronario agudo</li></ul>"
+ },
+ {
+  "cid": 1791395117492,
+  "nid": 1791395117491,
+  "deck": "MIR::Cardiologia::(Top 01) T4 Cardiopatia isquemica",
+  "lapses": 6,
+  "tags": "CardiopatiaIsquemica::B09_Mantenimiento sanguijuela_rehecha",
+  "front": "Tras un SCA con FEVI reducida (&lt;50 %): ¿qué tratamiento se inicia? (guías 2026)",
+  "back": "El de la <b>IC con FEVI reducida (TMF)</b>: <b>INRA</b> (o IECA/ARA-II) + <b>betabloqueante</b> + <b>ARM</b> (eplerenona si FEVI ≤40 % post-IAM) + <b>iSGLT2</b>.<ul><li>Si a los ~3 meses de tratamiento óptimo la FEVI sigue ≤35 % → valorar <b>DAI</b>.</li><li>Además: <b>rehabilitación cardiaca</b> (ejercicio moderado y progresivo) y <b>abandono total del tabaco</b>.</li></ul><br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>FEVI:</b> fracción de eyección del ventrículo izquierdo: % de la sangre del VI que se expulsa en cada latido (normal ≥50 %).</li><li><b>Tratamiento médico fundacional (TMF):</b> los 4 fármacos base de la IC con FEVI reducida: INRA (o IECA/ARA-II), betabloqueante, ARM e iSGLT2.</li><li><b>INRA (ARNI):</b> sacubitrilo-valsartán: bloquea el receptor de angiotensina II y la neprilisina (así suben los péptidos natriuréticos).</li><li><b>DAI:</b> desfibrilador automático implantable: detecta arritmias ventriculares graves y da una descarga.</li><li><b>Siglas:</b> <b>ARA-II</b> = antagonistas de los receptores de la angiotensina II; <b>iSGLT2</b> = inhibidores del SGLT2; <b>FEVI</b> = fracción de eyección del ventrículo izquierdo; <b>IECA</b> = inhibidores de la enzima convertidora de angiotensina; <b>DAI</b> = desfibrilador automático implantable; <b>IAM</b> = infarto agudo de miocardio; <b>SCA</b> = síndrome coronario agudo; <b>IC</b> = insuficiencia cardiaca</li></ul>"
+ },
+ {
+  "cid": 1791395117504,
+  "nid": 1791395117503,
+  "deck": "MIR::Cardiologia::(Top 01) T4 Cardiopatia isquemica",
+  "lapses": 6,
+  "tags": "CardiopatiaIsquemica::B11_Arritmias sanguijuela_rehecha",
+  "front": "FA en el IAM: ¿cómo se maneja?",
+  "back": "<ul><li>Puede precipitar <b>IC aguda</b>.</li><li>Fármaco frenador más usado: <b>digoxina</b>.</li><li>Si hay <b>inestabilidad hemodinámica</b>: <b>cardioversión eléctrica</b>.</li></ul><br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Siglas:</b> <b>IAM</b> = infarto agudo de miocardio; <b>FA</b> = fibrilación auricular; <b>IC</b> = insuficiencia cardiaca</li></ul>"
+ },
+ {
+  "cid": 1791907153054,
+  "nid": 1791907153053,
+  "deck": "MIR::Cardiologia::(Top 03) T10 Enfermedades de la aorta y patologia arterial",
+  "lapses": 6,
+  "tags": "Aorta::B02_Aneurismas_toracicos sanguijuela_rehecha",
+  "front": "Aneurismas torácicos: ¿cómo se manifiestan?",
+  "back": "La mayoría son <b>asintomáticos</b> (con aterosclerosis generalizada). Sintomáticos por: <b>rotura</b>, <b>crecimiento rápido</b> o <b>compresión</b> (dolor profundo pulsátil, <b>síndrome de vena cava superior, disfagia, disfonía, disnea</b>; más frecuente que en el abdominal por la caja torácica).<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Síndrome de vena cava superior:</b> hinchazón de cara y cuello con venas dilatadas por compresión de la vena cava superior.</li><li><b>Disfonía:</b> cambio de la voz (ronquera), aquí por compresión del nervio laríngeo recurrente.</li></ul>"
+ },
+ {
+  "cid": 1791907153081,
+  "nid": 1791907153080,
+  "deck": "MIR::Cardiologia::(Top 03) T10 Enfermedades de la aorta y patologia arterial",
+  "lapses": 6,
+  "tags": "Aorta::B07_Diseccion_tratamiento sanguijuela_rehecha",
+  "front": "Síndrome aórtico agudo: ¿qué entidades incluye?",
+  "back": "Proceso agudo de la pared aórtica que afecta a la <b>media</b>, con riesgo de rotura: <b>disección</b> (la más grave), <b>hematoma intramural</b> (MIR 19) y <b>úlcera aterosclerótica penetrante</b>.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Media de la aorta:</b> capa muscular y elástica intermedia de la pared de la aorta.</li><li><b>Hematoma intramural / úlcera penetrante:</b> sangre dentro de la pared aórtica sin desgarro de la íntima / úlcera de placa que perfora la pared.</li></ul>"
+ },
+ {
+  "cid": 1791907153096,
+  "nid": 1791907153095,
+  "deck": "MIR::Cardiologia::(Top 03) T10 Enfermedades de la aorta y patologia arterial",
+  "lapses": 7,
+  "tags": "Aorta::B10_Tratamiento_arteriopatia sanguijuela_rehecha",
+  "front": "Arteriopatía periférica: ¿cuándo se revasculariza?",
+  "back": "1) <b>CLTI</b> (isquemia que amenaza la extremidad); 2) <b>síntomas que afectan a la calidad de vida y son refractarios al tratamiento médico</b>.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>CLTI:</b> isquemia crónica que amenaza la extremidad: dolor en reposo, úlceras o gangrena.</li><li><b>Siglas:</b> <b>CLTI</b> = isquemia crónica que amenaza la extremidad</li></ul>"
+ },
+ {
+  "cid": 1791907153108,
+  "nid": 1791907153107,
+  "deck": "MIR::Cardiologia::(Top 03) T10 Enfermedades de la aorta y patologia arterial",
+  "lapses": 6,
+  "tags": "Aorta::B12_Otras_enfermedades",
+  "front": "Compresión del paquete neurovascular braquial (síndrome del desfiladero torácico)",
+  "back": "Compresión del <b>plexo braquial, arteria y vena subclavia</b> por <b>costilla cervical</b> o anomalías del <b>escaleno</b> o del <b>pectoral menor</b>; intermitente con el ejercicio; el territorio <b>cubital</b> es el más afectado (isquemia, edema venoso, síntomas neurológicos).<br><b>Maniobras:</b> <b>Adson</b> (escaleno anterior): rotar la cabeza y subir el mentón hacia el lado de la compresión e inspirar. <b>Costoclavicular:</b> hombros hacia atrás y abajo → síntomas y <b>desaparece el pulso radial</b> (MIR). Son positivas en sanos → <b>Rx óseas</b> (costilla cervical, espina bífida).<br><b>Tratamiento:</b> medidas posturales y fortalecer la musculatura; cirugía rara (exéresis de la costilla cervical o <b>resección de la primera costilla</b> en el costoclavicular).<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Siglas:</b> <b>Rx</b> = radiografía</li></ul>"
+ },
+ {
+  "cid": 1791907153134,
+  "nid": 1791907153133,
+  "deck": "MIR::Cardiologia::(Top 03) T10 Enfermedades de la aorta y patologia arterial",
+  "lapses": 6,
+  "tags": "Aorta::B13_Casos_clinicos sanguijuela_rehecha",
+  "front": "CASO: Varón con AIT hace 5 días y estenosis carotídea ipsilateral del 70 %. ¿Actitud?<br>A) Solo antiagregar y observar · B) Anticoagular de por vida · C) Revascularizar en los próximos 14 días · D) Esperar 6 meses y repetir el eco",
+  "back": "<b>Respuesta: C.</b><ol><li><b>AIT reciente + estenosis ipsilateral 50-99 %</b> = estenosis <b>sintomática</b>.</li><li>El riesgo de ictus es más alto en las primeras semanas → <b>revascularizar</b> (endarterectomía o stent) idealmente <b>dentro de los 14 días</b> del evento.</li><li>Se asocia tratamiento médico (antiagregante y estatina), que solo no basta.</li></ol>Fallan: A (insuficiente), B (no hay fuente cardioembólica), D (esperar pierde la ventana).<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Estenosis carotídea sintomática:</b> estrechez de la carótida que ya produjo AIT o ictus en el mismo lado.</li></ul>"
+ }
+]

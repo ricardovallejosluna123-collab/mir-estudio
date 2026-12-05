@@ -1,0 +1,43 @@
+# Estado del estudio MIR (actualizar al cerrar cada día)
+
+Última actualización: **viernes 4 dic 2026, noche** (desde el chat grande; el 5 dic empieza el sistema de chat diario).
+
+## Chat del día
+- Chat del día iniciado: **no** (el chat que empiece el día pone aquí la fecha y su enlace).
+
+## Registro de cierres
+| Día | Bloques | Tarjetas generadas | Importadas en Anki | Carpeta/GitHub actualizada |
+|---|---|---|---|---|
+| 4 dic | 5/5 (OR T6 B3, OR T2 express, OR T3 express, OR T5 express, CD T3 B1) | 229 (NM T1 82, CD T8 aórtica 36, CD T9 39, bloques 72) | ✅ 229/229, 55 imágenes (verificado) + 140 opciones en vertical | ✅ |
+
+## Asignaturas
+- **Otorrino: TERMINADO** (4 dic). T1, T4, T6 completos; T2, T3, T5 express.
+- **Cardio**: T3 Fármacos en curso (B1 hecho; B2-B4 el sáb 5 según el Plan).
+- Resto: ver Plan de Estudio (https://claude.ai/artifact/T1YxNUdqvTBVxxgUnTEPEz).
+
+## Pendientes (en orden de prioridad)
+1. **Revisión de tarjetas marcadas** (* y bandera roja): 26 tarjetas con comentarios de Ricardo → `revision/pendientes_revision_4dic.json` (incluye guid, mazo, frente, reverso, chips y su texto). Reescribirlas actualizando la MISMA nota (CSV con #guid column:1 para conservar el progreso). Peticiones generales que salen de ahí y que se aplican SIEMPRE: casos con enunciado completo (nunca «mismo paciente» sin contexto) y que digan qué hay que responder; siglas explicadas (PEEP, AC, E-C5…); opciones en vertical. Previsto: dom 6 dic (o sáb 5 si sobra tiempo).
+2. **Mnemotecnias de nombres de fármacos de Psiquiatría** (le cuesta mucho) + ofrecida una hoja de nombres de fármacos psiquiátricos el domingo.
+3. **Deudas de tarjetas** (según el Plan):
+   - Sáb 5: TEP B1-B2 + Cardio T13 B1-B3 + Gine T31/T29.
+   - Dom 6: Gine T19/T10 + Derma «directo» + Psiq T1, T5, T12, T14 «directo» + reescritura de sanguijuelas (40) + revisión de marcadas.
+   - Lun 7: Gine T5/T30/T28/CIR + extras de las clases de Cardio.
+   - Mar 8: Gine T2/T12/T23/T32 (+ TEP B3-B4 tras estudiarlos).
+   - Mié 9: Gine express + directo + repaso de espirometría con los extras de NM clase 1 (`pdfs/clases/NM_clase1_transcripcion.txt`).
+   - Figuras de Gine ya recortadas en `gine/`.
+4. **Sanguijuelas**: reescribir 40 cada domingo (241 tarjetas con ≥ 4 fallos causan el 19 % de los fallos).
+5. **Control de retención** en el control del viernes (retención 4 dic: 66 % el 3 dic, 78 % a 7 días; FSRS optimizado el 4 dic, retención deseada 85 %).
+6. **Imágenes de internet que faltan** en tarjetas de Otorrino: angiofibroma, Ramsay Hunt, OMA, Rx de adenoides.
+7. **Galería de esquemas** (https://claude.ai/artifact/QDPJ4dXsR2UCfx5gNrpeU1): añadir las imágenes nuevas (fuente local: `galeria/galeria4.html`).
+8. **Lunes 7 dic 9:25**: ajuste de Anki (ver `tareas_programadas.md`).
+
+## Datos de Anki
+- Anki 26.09.4 (Windows), perfil «Usuario 1», FSRS 85 %. Carpeta de importación: `C:\Users\ricar\AppData\Roaming\Anki2\importar\` (imágenes en `importar\media\`). Él importa con Herramientas → «Importar archivos de Claude» (complemento en `addons/importador_claude`).
+- Preajuste «Predeterminado» compartido por ~1.464 mazos: los límites por mazo van SIEMPRE en la pestaña «Este mazo».
+- Los mazos se escriben como `MIR::Cardiologia::(Top NN) Tn …` y el importador los pasa a `MIR::03 Cardiologia::…` (numeración por especialidad).
+- Tope actual del mazo MIR: 450 repasos y 70 nuevas hasta el lun 7 (luego 9999 repasos, reparto 2; ver tareas).
+
+## Decisiones recientes
+- 4 dic: chat nuevo cada día (este chat queda como archivo); material en este repositorio; habilidad «bloque-mir».
+- 4 dic: explicación con lenguaje sencillo pero contenido completo (💡 porqué, 🎯 cómo lo pregunta el MIR, profundidad según el Top).
+- 4 dic: opciones de los casos siempre una por línea.

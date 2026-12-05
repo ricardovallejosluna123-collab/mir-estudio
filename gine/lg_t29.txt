@@ -1,0 +1,325 @@
+Tema 29. Patología uterina
+
+metrial/cáncer de endometrio. En el caso 4, dado que
+un mioma tipo 2 de la FIGO se trata de un mioma
+submucoso, se podría diagnosticar y tratar mediante
+histeroscopia.
+
+MIR 2025
+63.
+
+¿Cuál de las siguientes es una de las características que condiciona de modo crucial e independiente la elección del tratamiento adyuvante del
+cáncer de endometrio?:
+
+Respuesta: A
+
+1. Tamaño tumoral.
+2. Perfil molecular del tumor.
+3. Presencia de células tumorales aisladas en los
+ganglios linfáticos.
+4. Presencia de metrorragia.
+
+MIR 2024
+66.
+
+Pregunta sobre un tema novedoso, la clasificación
+molecular del cáncer de endometrio. El tratamiento adyuvante va a depender de los factores de mal
+pronóstico, entre los que se encuentran la edad >60
+años, el estadio ≥IB, histología tipo 2, G3, invasión
+miometrial, invasión linfovascular positiva y subtipo
+molecular p53 mutado. El objetivo de la clasificación
+molecular es, entre otros, definir no solo el pronóstico, sino también la necesidad de tratamietno
+adyuvante.
+
+A una de sus pacientes, primigesta, se le ha practicado una ecografía de rutina a las 20 semanas
+de gestación que ha detectado un mioma en su
+útero que parece haber crecido bastante respecto a las previas. Está muy preocupada por las
+posibles secuelas que este tumor pueda tener en
+el resultado de su embarazo. Usted le informa de
+que todas las siguientes complicaciones pueden
+ocurrir en el embarazo como consecuencia de los
+miomas uterinos, EXCEPTO:
+1. Necrosis y degeneración de los miomas.
+2. Malposición fetal.
+3. Progresión a leiomiosarcoma.
+4. Parto pretérmino.
+
+Durante el embarazo, los miomas pueden aumentar
+de tamaño, sufrir necrosis y torsión. De cara al embarazo aumenta el riesgo de abortos (en el caso de los
+miomas submucosos) por dificultar la implantación.
+Aumenta el riesgo de parto pretérmino, de desprendimiento de placenta y de anomalías en la presentación fetal. Cuando el mioma es previo contraindica el
+parto vaginal. Los miomas no progresan a leiomiosarcomas (opción 3 correcta). Un leiomiosarcoma
+puede confundirse con un mioma en las pruebas de
+imagen y es esto lo que puede llevar a error, pero un
+mioma de largo tiempo de evolución no tiene riesgo
+de evolucionar a un leiomiosarcoma o es un riesgo
+ínfimo como para informar a una gestante de ello por
+el hecho de estar embarazada.
+
+MIR 2024
+64.
+
+¿En cuál de las siguientes pacientes NO estaría
+indicada la realización de una histeroscopia diagnóstica como primera línea de estudio?:
+1. Mujer de 32 años con estudio ecográfico normal, episodios de dismenorrea grave y esterilidad primaria.
+2. Mujer de 70 años con metrorragia postmenopáusica de 1 mes de evolución.
+3. Mujer de 45 años con hemorragia uterina anormal
+cíclica de 6 meses de evolución.
+4. Mujer de 43 años con hemorragia uterina anormal
+acíclica y sospecha ecográfica de mioma tipo 2 de
+la FIGO.
+
+Respuesta: 3
+
+MIR 2024
+
+Anulada por la forma de plantear la pregunta, ya que
+en ninguna de las pacientes que describen en las
+opciones precisa de una histeroscopia como "primera
+línea de estudio". En todas ellas la "primera prueba
+diagnóstica" sería la ecografía. No obstante, de las
+pacientes que nos proponen, en la que no tendría
+sentido realizar una histeroscopia entre las pruebas
+diagnósticas sería la 1, en la cual dada la dismenorrea, ecografía normal y esterilidad sospechamos
+una endometriosis, donde la histeroscopia no tiene
+un papel diagnóstico. En las pacientes 2 y 3, sangrado
+postmenopáusico y sangrado menstrual anormal,
+tendría cabida la realización de una histeroscopia con
+biopsia endometrial para descartar hiperplasia endo-
+
+67.
+
+235
+
+Mujer de 35 años sin antecedentes de interés,
+nuligesta, que acude a urgencias por sangrado
+entre reglas en cantidad moderada que afecta
+a su calidad de vida. Además refiere que últimamente tiene reglas mucho más abundantes. El
+hemograma y la coagulación son normales. En la
+ecografía ginecológica se observa útero en ante,
+regular, de 58x35 mm, con endometrio en fase
+proliferativa, nódulo hipoecoico en cara anterior
+uterina con Doppler periférico de alta resistencia (sin Doppler central) de 28x29 mm compatible con un leiomioma tipo 1 (clasificación de la
+FIGO 2011), anejos normales, no líquido libre en
+Douglas. Señale la actitud más correcta:
+
+GC
+
+Respuesta: 2
+
+Preguntas MIR 2017-2026 y sus comentarios
+
+Libro Gordo AMIR
+
+1. Le explica los hallazgos y descarta que el leiomioma, dada la localización, sea la causa de sus
+sangrados.
+2. Le explica que el leiomioma es probablemente la
+causa de los sangrados y la deriva a la consulta de
+histeroscopias.
+3. Le explica que el leiomioma es probablemente la
+causa de los sangrados y la deriva a la consulta
+de ginecología para programar una miomectomía
+por laparoscopia.
+4. Dados los hallazgos ecográficos, solicita resonancia magnética preferente, pauta un análogo de la
+GnRH y revisión en consulta.
+
+MIR 2021
+64.
+
+De los siguientes elementos, ¿cuál actuaría como
+factor protector frente al cáncer de endometrio?:
+1. Menopausia tardía.
+2. Implante de etonorgestrel.
+3. Síndrome de ovario poliquístico.
+4. Endometriosis ovárica.
+
+Pregunta teórica sobre los factores de riesgo y protectores del cáncer de endometrio. Tanto la menopausia
+tardía como la menarquia precoz y la nuliparidad
+implican una mayor cantidad de estrógenos en sangre, por lo que aumentan el riesgo de cáncer de
+endometrio. Dado que una de las características del
+síndrome de ovario poliquístico es la anovulación,
+estas pacientes pasan la mayor parte del tiempo en
+primera fase del ciclo, en la que la hormona predominante son los estrógenos (y no los gestágenos, que
+son predominantes en segunda fase del ciclo, tras
+la ovulación), por lo que tambien es factor de riesgo
+para cáncer de endometrio. La endometriosis no
+influye en el riesgo, ya que ni lo aumenta ni lo disminuye. Por último, cualquier tratamiento que incluya
+gestágenos en su composición reducen el riesgo de
+cáncer de endometrio, ya sean los anticonceptivos
+orales combinados o aquellos de sólo gestágenos:
+minipíldora, DIU de levonorgestrel o implante de etonogestrel (respuesta 2 correcta)
+
+Describen el caso clínico de una paciente con sangrado menstrual abundante junto a una imagen compatible con un mioma tipo I de la FIGO. La dificultad de
+la pregunta viene porque hay que conocer esta clasificación para interpretar que se trata de un mioma
+submucoso (miomas tipo 1, 2 y 3 de la clasificación
+de la FIGO tienen componente submucoso). Una vez
+llegada a esta conclusión es fácil valorar que se trata
+de los miomas que mayor clínica de sangrado presentan y que el diagnóstico definitivo y el tratamiento
+se realiza mediante histeroscopia (opción 2 correcta).
+Respuesta: 2
+
+Respuesta: 2
+
+MIR 2022
+73.
+
+Mujer de 51 años, menopaúsica desde hace un
+año y medio, que consulta por manchado vaginal
+de 2 semanas de evolución. Refiere que el manchado es menor que una regla. En la ecografía
+se objetiva un endometrio de 7 mm. Señale la
+opción correcta:
+
+MIR 2019
+166. En una mujer obesa de 67 años de edad que
+presenta un episodio de metrorragia, ¿cuál es la
+prueba más eficiente y precisa para diagnosticar
+su proceso ginecológico?:
+
+1. El endometrio está engrosado y ante la clínica de
+la paciente, toma una biopsia endometrial con cánula de Cornier.
+2. El endometrio no está engrosado por lo que le pauta
+ácido tranexámico y seguimiento ambulatorio.
+3. Tiene indicación de histeroscopia diagnóstica sin
+necesidad de toma de biopsia endometrial.
+4. El endometrio no está engrosado, pero como
+tiene clínica de metrorragia está indicada la realización de una biopsia endometrial.
+
+1. Ecografía transvaginal y toma de endometrio.
+2. Ecografía de abdomen completo.
+3. Histeroscopia bajo sedación y biopsia según
+hallazgos.
+4. Especuloscopia y citología cervical.
+
+Ante una paciente con metrorragia postmenopáusica debemos descartar un cáncer de endometrio. La
+primera prueba a realizar es una ecografía y, si bien
+el gold estándar para la toma de biopsia es la realización de una biopsia endometrial guiada por histeroscopia, dado que nos piden la prueba más “eficiente”
+nos decantamos por la toma de endometrio, que es
+sinónimo de realizar una biopsia endometrial con
+cánula de Cornier o Pipelle (microlegrado). Por otra
+parte, el hecho de que en la respuesta de histeroscopia añadan que será bajo sedación nos decanta más
+
+Pregunta fácil. De nuevo nos presentan un caso
+clínico sobre el cáncer de endometrio. Debéis sospecharlo ante una metrorragia postmenopáusica que se
+acompaña de engrosamiento endometrial (superior
+o igual a 3 mm), y la actitud correcta es tomar una
+biopsia (de elección mediante histeroscopia).
+Respuesta: 1
+
+236
+
+Ginecología y Obstetricia
+
+Asignatura
+
+aún por la opción 1 porque por un lado esto la hará
+aún menos eficiente, y porque en la clínica habitual la
+histeroscopia se realiza sin sedación en consulta. Sólo
+se recurrirá a la histeroscopia con sedación ante una
+sospecha alta de cáncer de endometrio, si la paciente
+no tolera la prueba y además no podemos obtener
+biopsia endometrial de otra forma. En los últimos
+años han hecho mucho hincapié en no realizar histeroscopia de inicio y en no sedar a la paciente para
+realizarla, por lo que hay que tenerlo en cuenta de
+cara a futuras preguntas sobre el tema. La ecografía
+abdominal completa no aporta nada al diagnóstico y
+la especuloscopia con citología cervical (y biopsia cervical) nos ayudaría en caso de que la sospecha fuera
+de cáncer de cérvix.
+
+cer de endometrio en pacientes con endometrio no
+engrosado es excepcional, estas pacientes pueden
+ser candidatas a seguimiento y no a biopsia endometrial directa. Si la clínica persistiera o apareciera un
+engrosamiento endometrial durante el seguimiento
+se realizaría la biopsia.
+Respuesta: 1
+
+MIR 2017
+162. A una mujer de 43 años se le ha diagnosticado
+por ecografía un mioma uterino intramural de 4
+cm. Tiene dos hijos. Sus menstruaciones son de
+tipo 4-5/28-30, de cantidad algo abundante, sin
+coágulos y sin dolor. No tiene otros síntomas.
+¿Qué le recomendaría?:
+
+Respuesta: 1
+
+1. Repetir la ecografía al cabo de 6 meses.
+2. Miomectomía.
+3. Histerectomía conservando los ovarios.
+4. Tratamiento con análogos de Gn-RH durante 6
+meses.
+
+MIR 2018
+Mujer de 64 años. Menopausia a los 54 años. Dos
+embarazos y partos eutócicos. No toma ninguna
+medicación. Acude al servicio de urgencias referiendo sangrado vaginal de dos días de duración
+con molestias en hipogastrio. La exploración
+clínica realizada por el ginecólogo no objetiva
+lesiones en genitales externos, vagina ni cérvix.
+El tacto vaginal no es concluyente. ¿Cuál de las
+siguientes conductas le parece más adecuada
+como primera aproximación diagnóstica?:
+
+Presentan el caso de un mioma intramural asintomático, por lo cual sólo debe controlarse mediante
+ecografia, no precisa tratamiento.
+Respuesta: 1
+
+1. Ecografía transvaginal y medición del espesor endometrial. En función de éste tomar biopsia endometrial o no.
+2. Biopsia endometrial por aspiración en consulta.
+Con ella puedo obtener el diagnóstico muy fiablemente y es económica.
+3. Histeroscopia con sedación y biopsia dirigida si se
+ve alguna lesión.
+4. Realizaría un microlegrado, ya que es la prueba
+que me proporcionaría el diagnóstico definitivo.
+
+MIR 2017
+163. Mujer de 31 años que acude a la consulta por
+reglas abundantes de 5 días de duración desde
+hace 2 años. Su última regla fue hace 8 días. En la
+valoración inicial y al realizar ecografía vaginal,
+se evidencia en la cavidad endometrial una formación redondeada, de bordes bien definidos,
+homogénea e hipoecogénica de 25 mm. ¿Cuál
+sería la pauta a seguir?:
+
+Nos presentan una paciente con un sangrado postmenopáusico. La causa más frecuente de esta clínica es
+la falta de estímulo hormonal sobre el endometrio
+en la menopausia; sin embargo, el diagnóstico más
+importante a descartar es el cáncer de endometrio. Dado que nos preguntan cuál sería la primera
+aproximación diagnóstica en este caso, la respuesta
+correcta es hacer una ecografía y en caso de engrosamiento endometrial (≥3 mm) realizar una biopsia.
+Si el endometrio fuera normal (<3 mm) descartaría
+razonablemente el origen oncológico de la clínica
+y podríamos mantener una actitud expectante con
+revisiones. Clásicamente en el MIR una paciente con
+sangrado postmenopáusico era candidata a biopsia
+endometrial; sin embargo, la tendencia actual es a
+ser menos invasivo, y dado que la incidencia de cán-
+
+1. Realizar aspirado endometrial.
+2. Solicitar una histeroscopia.
+3. Instaurar tratamiento con estrógenogestágenos
+orales y seguimiento clínico.
+4. Instaurar tratamiento con ácido tranexámico en
+las menstruaciones y seguimiento clínico.
+
+Presentan el caso de una formación que ocupa la
+cavidad endometrial, pudiendo ser un pólipo o un
+mioma. En cualquier de los casos, la patologia endometrial se diagnostica mediante histeroscopia antes
+de iniciar tratamiento.
+Respuesta: 2
+
+237
+
+GC
+
+96.
+
+Preguntas MIR 2017-2026 y sus comentarios
+
+Libro Gordo AMIR
+
+1. Absceso pélvico secundario a apendicitis.
+2. Litiasis ureteral derecha con formación de urinoma.
+3. Tumor desmoide mesentérico.
+4. Teratoma ovárico maduro.
+
+Tema 30. Cáncer de ovario

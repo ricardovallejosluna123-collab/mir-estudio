@@ -1,0 +1,305 @@
+Asignatura
+MIR 2020
+48.   En una mujer de 40 años, no embarazada y sin
+      antecedentes patológicos de interés, diagnos-
+      ticada de rinitis alérgica leve-moderada inter-
+      mitente por sensibilización a pólenes de gra-
+      míneas, ¿cuál de los siguientes tratamientos
+      sintomáticos es de elección?:
+      1. Hidroxicina oral y bromuro de ipratropio (aerosol
+         nasal).
+      2. Bilastina oral y mometasona (aerosol nasal).
+      3. Dexclorfeniramina oral y cromoglicato tópico
+         nasal.
+      4. Ketotifeno oral y oximetazolina tópica nasal.
+  Pregunta sencilla sobre rinitis. El tratamiento de la
+  rinitis alérgica simple, además de evitar el alérgeno,
+  se realiza con antihistamínicos y corticoides en spray.
+  En esta pregunta, la opción acertada es por tanto la
+  combinación de bilastina y mometasona.
+                                           Respuesta: 2
+MIR 2020
+75.   Señale el método de exploración más sensi-
+      ble para establecer el diagnóstico de sinusitis,
+      estudiar la anatomía del complejo osteomeatal
+      e identificar posibles complicaciones por exten-
+      sión local de la infección:
+      1. Resonancia magnética con gadolinio.
+      2. Rinoscopia.
+      3. Tomografía computarizada coronal.
+      4. Radiografía simple de senos paranasales.
+  Aunque el diagnóstico de la rinosinusitis es funda-
+  mentalmente clínico, en alguna ocasión se requiere
+  completar el estudio con pruebas de imagen, sobre
+  todo cuando la sinusitis es crónica. En estos casos,
+  debemos descartar patología que afecte al complejo
+  osteomeatal, para lo cual es necesario solicitar una
+  TC. También es útil para conocer el alcance de la
+  patología, sobre todo si se planifica un tratamiento
+  quirúrgico. Recordemos que para visualizar estructu-
+  ras óseas, el mejor método de imagen es la TC.
+                                           Respuesta: 3
+                                                             525
+=====COL2
+                                        Otorrinolaringología
+  Tema 3. Laringe
+ MIR 2024
+ 24.   Pregunta asociada a la imagen 24.
+       Paciente que consulta porque se ha notado "bul-
+       tos" cervicales bilaterales y molestias faríngeas
+       de meses de evolución, incluso con leve dificul-
+       tad para tragar. No refiere disnea ni disfonía,
+       pero observamos una voz engolada. Ha perdido
+       3Kg de peso recientemente. No es fumador
+       pero sí ha sido bebedor importante. Después de
+       explorar la cavidad oral y orofaringe sin hallar
+       alteraciones, se realiza la videofibroscopia de vía
+       aerodigestiva superior, una de cuyas imágenes
+       se muestra. ¿Cuál de las siguientes descripciones
+       es correcta?:
+       1. Lesión que respeta las cuerdas vocales sugestiva
+          de carcinoma de supraglotis.
+       2. Lesión transglótica sugestiva de carcinoma de la-
+          ringe T2.
+       3. Lesión en seno piriforme sugestiva de carcinoma
+          de hipofaringe.
+       4. Lesión en amígdala palatina derecha sugestiva de
+          carcinoma de orofaringe T2.
+                                                               OR
+  La pregunta habla de una alta sospecha de un tumor
+  maligno de vía aerodigestiva superior: paciente con
+  “bultos cervicales” que corresponden a adenopatías
+  cervicales bilaterales, voz engolada, disfagia y pérdida
+  de peso, con una exploración de cavidad oral y oro-
+  faringe sin alteraciones. Sin ver la imagen podemos
+  descartar algunas respuestas: - Un tumor T2 de cuer-
+  das vocales no genera adenopatías por la ausencia
+  de vasos linfáticos en esta estructura anatómica, al
+  igual que el principal síntoma del cáncer de cuerda
+  vocal es la disfonía, por lo que la respuesta 2 no es
+  correcta. - Podemos establecer que la respuesta 4
+  también es incorrecta ya que en la exploración de la
+  orofaringe no se evidencian lesiones malignas. Por
+  tanto, estamos ante la 1 o la 3, un tumor supragló-
+  tico o un tumor de seno piriforme: clínicamente los
+  síntomas que nos presentan pueden darse en ambas
+  patologías, por lo que nos tenemos que fijar en la foto
+  donde se evidencian senos piriformes sin lesiones
+  (respuesta 3 incorrecta), cuerdas vocales sin lesiones
+  (confirmamos que la respuesta 2 es incorrecta) y evi-
+  denciamos una lesión irregular en la cara laríngea de
+  la epiglotis, por lo que la respuesta 1 es la correcta.
+                                            Respuesta: 1
+#####PAGE 535
+Libro Gordo AMIR
+MIR 2024
+63.   Hombre de 48 años, profesor universitario, que
+      refiere sufrir problemas con la voz desde hace
+      varios años, que han empeorado progresivamen-
+      te y que consisten en voz áspera y forzada, con
+      posibles cambios de tono, cansancio y fatiga al
+      hablar. En la exploración fibrovideoendoscópica
+      faringolaríngea no se observan lesiones orgáni-
+      cas en las cuerdas vocales, pero sí una disminu-
+      ción del diámetro anteroposterior del vestíbulo
+      laríngeo durante la fonación. El diagnóstico más
+      probable del trastorno vocal que padece este
+      paciente es:
+      1. Parálisis abductora laríngea.
+      2. Disfonía espasmódica.
+      3. Distonía de la musculatura extrínseca laríngea.
+      4. Disfonía por tensión muscular.
+  Nos hablan de un paciente de edad media, varón
+  y profesor de profesión con alteraciones de la voz.
+  Aunque nos sugiera nódulos vocales el que sea profe-
+  sor, aunque no por ser hombre, no se objetivan lesio-
+  nes en las cuerdas. Nos tiene que llamar la atención
+  que el empeoramiento es progresivo con voz aérea
+  y forzada, fluctuaciones de tono, cansancio y fatiga,
+  todo esto nos sugiere una alteración de origen mus-
+  cular o neuronal. En cuanto a las opciones, la opción
+  1 (parálisis abductora) significa que las cuerdas no
+  medializan bien con la fonación, dándonos una voz
+  aérea. La opción 3 también la podemos descartar ya
+  que la musculatura extrínseca laríngea se encarga
+  principalmente de la movilización de la laringe en
+  bloque provocando su ascenso y descenso para la
+  deglución. La disfonía espasmódica se trata de un
+  trastorno del habla en el que se produce una contrac-
+  ción muscular involuntaria durante la fonación: la voz
+  será entrecortada y el paciente sentirá sensación de
+  ahogo mientras habla; la laringoscopia es normal y
+  en la estroboscopia veremos contracciones de ambos
+  lados de la glotis que provocan una interrupción
+  intermitente de la fonación. Por otro lado, la disfonía
+  por tensión muscular es una alteración funcional
+  de la voz que provoca una tensión excesiva de los
+  músculos extrínsecos e intrínsecos de la laringe pro-
+  vocando movimientos laríngeos excesivos, atípicos
+  o anómalos, desencadenando en un trastorno de la
+  voz por alteración de la tensión de las cuerdas voca-
+  les (voz áspera, forzada). Existen varios tipos, pero la
+  disfonía por tensión muscular por contracción ante-
+  roposterior, muestra una imagen en la fibroscopia
+  de disminución el diámetro anteroposterior durante
+  la fonación. Con todo esto podemos concluir que la
+  opción correcta es la 4.
+                                            Respuesta: 4
+                                                             526
+=====COL2
+                        Preguntas MIR 2017-2026 y sus comentarios
+ MIR 2021
+ 2.      Pregunta vinculada a la imagen n.º 2.
+         Profesora de educación infantil que consulta por
+         disfonía y fonastenia de 6 meses de evolución
+         relacionada con el esfuerzo vocal. Durante la
+         semana la voz empeora y en el fin de semana
+         mejora parcialmente. De los siguientes, ¿cuál es
+         el diagnóstico de sospecha más probable con la
+         imagen de la laringoscopia que se aporta?:
+         1. Pólipos vocales.
+         2. Carcinoma de cuerdas vocales.
+         3. Nódulos vocales.
+         4. Quistes vocales.
+      Concepto recalcado tanto en el manual como en las
+      clases. Los nódulos vocales son la lesión más frecuen-
+      te de la laringe, sobre todo en mujeres. Como nos
+      refieren en esta pregunta, se asocia a profesiones
+      con mucho uso de la voz, como profesoras y profe-
+      sores, aunque también es frecuente en la infancia.
+      Producen disfonía que mejora con el reposo vocal.
+      Tal y como se aprecia en la imagen de laringoscopia,
+      suelen ser bilaterales, localizándose sobre el tercio
+      medio o anterior.
+                                                 Respuesta: 3
+ MIR 2021
+ 63.     Mujer de 56 años que consulta por presentar,
+         desde hace 6 meses, habla entrecortada, con
+         altibajos, como estrangulada, y temblor en la
+         voz. Después de la exploración endoscópica
+         laríngea, del análisis acústico de la voz y del
+         habla, la sospecha diagnóstica es una disto-
+         nía laríngea o disfonía espasmódica adductora.
+         ¿Cuál de las siguientes propuestas de trata-
+         miento está indicada?:
+         1. Sección del nervio laríngeo inferior o recurrente.
+         2. Extirpación del músculo tiroaritenoideo.
+         3. Tratamiento logopédico y administración de rela-
+            jantes musculares.
+         4. Inyección de toxina botulínica en el músculo de la
+            cuerda vocal.
+      Ante una paciente con voz entrecortada y temblorosa
+      debemos sospechar una disfonía espasmódica. Sus
+      causas aún son desconocidas, aunque se cree que
+      pueda tratarse de una alteración de los ganglios basa-
+      les, infecciones de la vía aérea superior o uso excesivo
+      de la voz. El tratamiento de elección es la inyección
+      de toxina botulínica en el músculo vocal (respuesta
+      4 correcta). El tratamiento logopédico es un trata-
+      miento coadyuvante, y los relajantes musculares son
+      meramente paliativos (respuesta 3 incorrecta). La
+#####PAGE 536
+Asignatura
+  sección del nervio laríngeo recurrente o del músculo
+  tiroaritenoideo no aportan ningún beneficio a esta
+  patología (respuestas 1 y 2 incorrectas).
+                                             Respuesta: 4
+MIR 2019
+113. Le llaman a las 2 de la madrugada porque hay
+     un paciente en urgencias que se está asfixiando.
+     La enfermera le tiene preparado un gotero con
+     teofilina y un bisturí para realizar una traqueo-
+     tomía. Sin dudarlo, usted elige el bisturí porque:
+      1. El paciente presenta estridor espiratorio y signos
+         evidentes de edema pulmonar.
+      2. El paciente está muy cianótico.
+      3. El paciente está taquicárdico y sudoroso.
+      4. El paciente presenta estridor inspiratorio y tiraje.
+  El autor de esta pregunta pretende hacernos saber
+  si seríamos capaces de distinguir un compromiso de
+  la vía aérea superior. Por este motivo, nos plantea la
+  opción de un goteo de teofilina (broncodilatador) o
+  un bisturí (usado para una afectación laríngea emer-
+  gente). Los signos de una afectación laríngea son
+  estridor inspiratorio y tiraje, mientras que el edema
+  de pulmón indica afectación pulmonar. La cianosis
+  es algo inespecífica, pues puede ser el desenlace de
+  cualquiera de las dos opciones, y la taquicardia y la
+  sudoración indican igualmente patología sistémica o
+  pulmonar.
+                                             Respuesta: 4
+MIR 2017
+115. Hombre de 55 años, fumador de 1 paquete diario
+     desde la juventud. Presenta disfonía de 3 meses
+     de evolución y desde hace un mes una masa late-
+     rocervical pétrea y cierta dificultad respiratoria
+     con esfuerzos moderados. Señale el diagnóstico
+     más probable:
+      1. Carcinoma indiferenciado nasofaríngeo.
+      2. Adenocarcinoma de base de lengua.
+      3. Carcinoma mucoepidermoide de hipofaringe.
+      4. Carcinoma epidermoide de laringe.
+  Caso clínico típico de paciente fumador imporante
+  con disfonía de 3 meses de evolución y masa latero-
+  cervical, compatible con carcinoma epidermoide de
+  laringe (respuesta 4 correcta), que es el cáncer más
+  frecuente de cabeza y cuello (tras el cáncer de piel).
+                                             Respuesta: 4
+                                                                52
+=====COL2
+                                               Otorrinolaringología
+     Tema 4. Faringe
+    MIR 2026
+    111. Acude David, paciente de 21 años sin cita, a tu
+         consulta. En su anamnesis refiere tos y odinofa-
+         gia de 48 horas de evolución. En la exploración
+         presenta exudado amigdalar, eritema en pilares
+         posteriores faríngeos, temperatura de 38,3º C y
+         adenopatía laterocervical derecha dolorosa. No
+         es alérgico a ninguna medicación. Está preocupa-
+         do por el tratamiento que le vas a recetar porque
+         le cuesta mucho ‘tragar las pastillas’, señale la
+         respuesta correcta:
+            1. Ante la presencia de cuatro criterios de Centor,
+               realizar test rápido de Estreptococo e iniciar tra-
+               tamiento con Amoxicilina.
+            2. Ante la presencia de tres criterios de Centor, rea-
+               lizar test rápido de Estreptococo y si es positivo
+               iniciar tratamiento con Amoxicilina.
+            3. Presenta un cuadro típico de faringitis, no es ne-
+               cesario test rápido de Estreptococo y se debería
+               iniciar tratamiento con Amoxicilina.
+            4. Ante la presencia de dos criterios de Centor rea-
+               lizar test rápido de Estreptococo y si es positivo
+               iniciar tratamiento con Azitromicina 500 mg/24 h
+               durante tres días.
+                                                                      OR
+         Paciente joven con faringitis aguda y 3 criterios Centor
+         (fiebre, exudado amigdalar y adenopatías dolorosas,
+         pero con tos). En este contexto NO se trata de forma
+         empírica: lo correcto es realizar test rápido de estrep-
+         tococo y tratar solo si es positivo. La penicilina es
+         el antibiótico de primera elección y la amoxicilina
+         puede usarse en pacientes no alérgicos. 0-1 Centor
+         → no test, no antibiótico; 2-3 Centor → test rápido, ≥4
+         Centor → tratamiento empírico (según guías).
+                                                   Respuesta: 2
+    MIR 2025
+    3.      Hombre de 70 años exfumador de un paquete al
+            día y bebedor de 2 copas de vino al día consulta
+            por una molestia faringea de 1 mes de evolución.
+            Se observa exudado amigdalar por lo que se ini-
+            cia tratamiento antibiótico. El resultado del test
+            de estreptococo es negativo. La clínica persiste
+            y se añade odinofagia con otalgia refleja y leve
+            cambio en el timbre de la voz. Nota un bulto
+            duro de unos 2 cm a nivel II cervical ipsilateral
+            no doloroso. La orofaringoscopia se refleja en
+            la imagen asociada (imagen aumentada en el
+            recuadro resaltado en rojo). ¿Cuál es la sospecha
+            diagnóstica y su manejo?:
+            1. Resistencia bacteriana a antibioterapia recibida,
+               precisa cultivo de exudado faringeo con antibio-
+               grama para indicación adecuada.
+7
+#####PAGE 537

@@ -1,0 +1,75 @@
+<div class="band">
+<h1>Calendario MIR <b>dic 2026 – may 2027</b></h1>
+<p class="lede">Versión final (2 dic). Incluye diciembre tal como está en el Plan (con los fines de semana corregidos). Cada día muestra sus bloques exactos (tema, Top del tema dentro de su asignatura y qué bloques tocan), los eventos de AMIR en hora de Lima y los días de Banco MIR mixto. Los temas Top 01-05 de cada asignatura van en <b>negrita</b>.</p>
+<div class="figs" id="figs"></div>
+<div class="two">
+<div><h2>Por Top</h2><div class="scroll"><table id="ttop"></table></div></div>
+<div><h2>Por fechas</h2><div class="scroll"><table id="tcro"></table></div></div>
+</div>
+<p class="note">🔥 asignatura Top 1-10 · ✅ media de 5 bloques al día o menos · ⚠️ margen de 2 días o menos (margen = días entre el último bloque y el test POST de AMIR). Días con test POST: 3 bloques (2 si es sábado). Sábados 4. Domingos 2. Simulacros de todo el MIR cada 2 semanas, en domingo (máx. 2 bloques ese día); la corrección (VTS grabado + falladas) va el lunes siguiente. Ni el domingo de simulacro ni el lunes de corrección llevan banco mixto.</p>
+<h2>Colchones</h2>
+<div id="colch" class="note" style="font-size:14px;color:var(--ink)"></div>
+<h2>Leyenda</h2>
+<div class="legend" id="leg"></div>
+<div id="cal"></div>
+<p class="note" style="margin-top:24px">Del 2 de diciembre al 8 de enero son las tareas del Plan de Estudio, con los fines de semana corregidos (6, 13 y 19 dic). Los bloques de clase se cuentan cuando llega cada degrabada y van al colchón más cercano. Banco MIR mixto: martes, jueves y domingo; si cae en día de test POST pasa al día siguiente.</p>
+</div>
+<script>
+{
+const DATA=__DATA__;
+const COL={CD:'#ffb3b3',NM:'#b3d9ff',GC:'#f9c6e8',OR:'#c8e6c9',HM:'#dcd6ef',IF:'#9ff28a',UR:'#cfcfcf',MC:'#c9f7b0',IM:'#ffd2a6',ED:'#ffe94d',NR:'#e0b3cc',OF:'#8fd6f5',TM:'#f7a8cf',PD:'#ffbe73',RM:'#f2cdef',ET:'#ddd0ff',DG:'#b5d39c',PQ:'#e4e4e4'};
+const NAME={CD:'Cardiología',NM:'Neumología',GC:'Ginecología',OR:'Otorrino',HM:'Hematología',IF:'Infecciosas',UR:'Urología',MC:'Miscelánea',IM:'Inmunología',ED:'Endocrino',NR:'Neurología',OF:'Oftalmología',TM:'Traumatología',PD:'Pediatría',RM:'Reumatología',ET:'Estadística y Epidemiología',DG:'Digestivo',PQ:'Psiquiatría'};
+const MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];const WD=['L','M','X','J','V','S','D'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dd=s=>{const [y,m,d]=s.split('-').map(Number);return {y,m,d}};
+const fmt=s=>{const x=dd(s);return x.d+' '+['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'][x.m-1]};
+const S=DATA.summary;const keys=Object.keys(S);
+const row=k=>{const v=S[k];const avg=v.blocks/v.days;return `<tr><td><span class="sw" style="background:${COL[k]}"></span>${k} ${esc(v.name)}${v.top<=10?' 🔥':''}</td><td class="num">${v.top}</td><td class="num">${v.blocks}</td><td class="num">${fmt(v.first)}–${fmt(v.last)}</td><td class="num">${avg.toFixed(1).replace('.',',')} ${avg<=5?'✅':''}</td><td class="num">${fmt(v.test)} · ${v.margin} d ${v.margin<=2?'⚠️':''}</td></tr>`};
+const hd='<tr><th>Asignatura</th><th>Top</th><th>Bloques</th><th>Días de estudio</th><th>Bloques/día</th><th>Test POST · margen</th></tr>';
+document.getElementById('ttop').innerHTML=hd+[...keys].sort((a,b)=>S[a].top-S[b].top).map(row).join('');
+document.getElementById('tcro').innerHTML=hd+keys.map(row).join('')+`<tr><td><b>Total</b></td><td></td><td class="num"><b>${keys.reduce((a,k)=>a+S[k].blocks,0)}</b></td><td colspan="3"></td></tr>`;
+const days=DATA.days;
+const free=days.filter(x=>x.d>='2027-01-08'&&x.d<='2027-05-28'&&x.cap>0&&x.used===0&&!x.vac);
+const fcap=free.reduce((a,x)=>a+x.cap,0);
+const tot=keys.reduce((a,k)=>a+S[k].blocks,0);
+const maxd=Math.max(...days.filter(x=>x.d>='2027-01-08').map(x=>x.used));
+document.getElementById('figs').innerHTML=[[tot,'bloques de estudio, contados tema por tema'],[maxd,'bloques como máximo en un día'],[free.length,'días colchón libres (hasta '+fcap+' bloques)'],['4','bloques/día en Endocrino y en Estadística, para ir con más calma'],[Math.min(...keys.map(k=>S[k].margin)),'días de margen mínimo antes de cada test POST']].map(f=>`<div class="fig"><div class="n">${esc(f[0])}</div><div class="l">${esc(f[1])}</div></div>`).join('');
+document.getElementById('colch').innerHTML=free.map(x=>`<span style="white-space:nowrap">${WD[x.wd]} ${fmt(x.d)} (${x.cap})</span>`).join(' · ')+'<br>Semana Santa: 22-26 y 29-31 mar Neurología a 2 bloques/día; 27-28 mar y 2 abr descanso; 1 abr colchón (Anki al día). 8, 9, 13 y 14 abr: colchón con repaso de Top altos (DG; CD + NM; IF + MC; ED) si no hay emergencia. 15 abr: colchón libre. Además, los domingos pueden subir de 2 a 3-4 bloques si algo se atrasa.';
+document.getElementById('leg').innerHTML=['OR','CD','NM','GC','DG','PQ'].concat(keys).map(k=>`<span><span class="sw" style="background:${COL[k]}"></span>${k} ${NAME[k]}</span>`).join('')+'<span><span class="ev testpost">Test POST</span></span><span><span class="ev test">Test PRE</span></span><span><span class="ev clase">Clase</span></span><span><span class="ev sm">Simulacro SM (domingo)</span></span><span><span class="ev vts">Corrección SM</span></span><span><span class="ev degr">📼 Degrabada</span></span><span><span class="ev banco">Banco mixto</span></span><span><span class="ev anki">Anki directo</span></span><span><span class="ev deuda">Claude: tarjetas pendientes</span></span><span><span class="day avac" style="display:inline-block;min-height:0;padding:0 6px">Vacaciones AMIR</span></span><span><span class="day free" style="display:inline-block;min-height:0;padding:0 6px">Colchón</span></span>';
+const item=it=>{
+ if(it.plan) return `<div class="it" style="background:${COL[it.s]}"><div class="s">${esc(it.label)}</div><div class="m">${it.n} bl</div></div>`;
+ const hi=it.top<=5;const top='Top '+String(it.top).padStart(2,'0');
+ const part=it.n===1?'1 bloque':(it.a===it.b?`B${it.a} de ${it.n}`:`B${it.a}–${it.b} de ${it.n}`);
+ return `<div class="it${hi?' hi':''}" style="background:${COL[it.s]}"><div class="s">${it.s} ${esc(it.t)} · ${esc(it.name)}</div><div class="m"><b>${top}</b> · ${it.kind==='exp'?'express · ':''}<span style="white-space:nowrap">${part}</span> · <span style="white-space:nowrap">${it.q} preg.</span></div></div>`};
+const evs=x=>{let h=x.ev.map(e=>`<div class="ev ${e[0]}">${esc(e[1])}</div>`).join('');
+ h+=x.anki.map(a=>`<div class="ev anki">21:30 · Anki directo ${esc(a)} (Claude)</div>`).join('');
+ if(x.d>='2027-01-08'){if(x.wd===4)h+='<div class="ev ctl">Control semanal + revisión de mazos</div>';if(x.wd===6)h+='<div class="ev ctl">Análisis semanal de Anki</div>'}
+ return h};
+const cell=x=>{
+ if(!x) return '<div class="day out"></div>';
+ const isfree=x.d>='2027-01-08'&&x.d<='2027-05-28'&&x.cap>0&&x.used===0&&!x.vac;
+ const cls='day'+(x.vac?' vac':'')+(x.avac?' avac':'')+(isfree?' free':'');
+ const n=x.used;
+ let h=`<div class="${cls}"><div class="dh"><span>${WD[x.wd]} ${dd(x.d).d}</span>${n?`<span class="pill">${n} bl</span>`:'<span class="pill z">0</span>'}</div>`;
+ h+=evs(x);
+ h+=x.items.map(item).join('');
+ if(x.vac&&!x.items.length&&x.d==='2027-04-01') h+='<div class="freebox">Semana Santa · colchón (si hay emergencia, se usa para recuperar)</div>'; else if(x.vac&&x.items.length) h+='<div class="freebox">Semana Santa · ritmo suave</div>';
+ else if(isfree) h+=`<div class="freebox">Colchón${x.d==='2027-04-15'?' (si hay emergencia, se usa para recuperar)':' libre'} · caben ${x.cap}</div>`;
+ return h+'</div>'};
+let html='';const bym={};days.forEach(x=>{const m=dd(x.d).m;(bym[m]=bym[m]||[]).push(x)});
+for(const m of [12,1,2,3,4,5]){
+ const list=bym[m];if(!list)continue;
+ const tot=list.reduce((a,x)=>a+x.used,0);
+ html+=`<section class="month"><h3>${MES[m-1][0].toUpperCase()+MES[m-1].slice(1)} <span>${tot} bloques</span></h3>`;
+ let i=0;
+ while(i<list.length){
+  const wk=Array(7).fill(null);let first=list[i];
+  while(i<list.length){const x=list[i];wk[x.wd]=x;i++;if(x.wd===6)break}
+  const real=wk.filter(Boolean);const wt=real.reduce((a,x)=>a+x.used,0);
+  html+=`<div class="wk"><div class="wl">${dd(real[0].d).d}–${dd(real[real.length-1].d).d} ${MES[m-1].slice(0,3)} <small>${wt} bl</small></div>${wk.map(cell).join('')}</div>`;
+ }
+ html+='</section>';
+}
+document.getElementById('cal').innerHTML=html;
+}
+</script>

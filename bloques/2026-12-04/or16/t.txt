@@ -1,0 +1,695 @@
+Tema 2
+
+Nariz y senos paranasales
+Autores: Jonathan Esteban-Sánchez (15), Isabel Cardoso-López (14), Marta Chaure-Cordero (15), Iván Muerte-Moreno (8), William Aragonés-Sanzen-Baker (8).
+
+2.1. Recuerdo anatómico
+
+Vascularización
+
+La nariz es una estructura formada por una parte ósea –
+huesos propios y apófisis ascendente del maxilar– y otra
+cartilaginosa –un cartílago superior o triangular y dos inferiores o alares–.
+
+A partir de dos sistemas: sistema de la carótida externa:
+da la arteria esfenopalatina, es la principal, es rama de la
+maxilar interna. Sistema de la carótida interna: arterias
+etmoidales anterior y posterior ramas de la arteria oftálmica. Ambos sistemas establecen numerosas anastomosis
+entre sí, como el área de Kiesselbach en el tercio anterior
+del septum nasal.
+
+El tabique nasal también tiene una parte cartilaginosa y
+otra ósea, formada esta última por vómer, lámina perpendicular del etmoides, premaxilar y espina nasal anterior.
+En la pared lateral de las fosas están los cornetes superior,
+medio e inferior, así como los de Santorini y Zuckerkandl,
+que no son constantes. Entre ellos aparecen los meatos,
+por donde drenan las secreciones de los senos:
+
+Inervación
+Inervación neurosensorial olfativa a cargo del nervio olfatorio. Sensitiva nasal, nervio trigémino (1.ª y 2.ª ramas).
+Inervación neurovegetativa o vasomotora simpática
+(vasoconstricción) a cargo del ganglio simpático cervical,
+mientras que la parasimpática (vasodilatación) la realiza el
+nervio intermediario del facial que llega mediante el nervio
+petroso superficial mayor y el nervio vidiano.
+
+y Meato superior: entre cornete superior y medio. Drenan
+las celdillas etmoidales posteriores y el seno esfenoidal.
+y Meato medio: entre cornete medio e inferior. Drenan
+los senos frontal, celdillas etmoidales anteriores y seno
+maxilar
+y Meato inferior: entre cornete inferior y suelo nasal.
+Drena el conducto lacrimonasal.
+
+Seno fontal
+Bulbo olfatorio
+Tracto olfatorio
+
+Nn. olfatorios
+
+Silla turca
+Seno esfenoidal
+Cornete nasal
+medio e inferior
+Amígdala faríngea
+
+Límite de la nariz
+
+Rodete tubárico
+Vestíbulo nasal
+
+Orificio faríngeo de
+la trompa auditiva
+Receso faríngeo
+
+Figura 1. Anatomía de las fosas nasales. ©Netter medical illustration used with permission of Elsevier. All rights reserved.
+37
+
+Otorrinolaringología
+
+Manual AMIR
+
+Además del tratamiento local, es importante valorar la
+necesidad de reposición de volumen o hemoderivados si
+el sangrado es extenso.
+
+2.2. Epistaxis
+ENFOQUE MIR
+Ten claras las pautas a seguir ante una epistaxis.
+
+2.3. Cuerpos extraños intranasales
+Cursan con obstrucción nasal unilateral junto con secreción purulenta y maloliente e inflamación del vestíbulo nasal, típicamente en un niño (MIR). La exploración
+mediante rinoscopia anterior y/o endoscopia nos permite
+visualizar y localizar el cuerpo extraño (vestíbulo nasal). Si
+el cuerpo extraño es de larga evolución puede presentarse
+calcificado (rinolito).
+
+Etiología
+Lo más frecuente es no encontrar ninguna causa.
+y Causas locales: traumatismos (el dedo es una causa
+frecuente), inflamación o infección local, tumores intranasales, malformaciones vasculares, etc.
+
+Para extraerlos, si el paciente es colaborador se pedirá que
+se suene la nariz. Si no es así o la maniobra fracasa, se
+extraerán introduciendo un “ganchito” que los sobrepase
+y arrastrándolos cuidadosamente hacia fuera. El uso de
+pinzas puede empujar el cuerpo extraño hacia la coana o
+la vía aérea por lo que se desaconseja.
+
+y Causas sistémicas: aterosclerosis, coagulopatías, alcoholismo, fármacos antiagregantes y anticoagulantes, AINE,
+enfermedad de Rendu-Osler-Weber, etc.
+
+Origen del sangrado
+
+2.4. Alteraciones septales
+
+Más del 90% de los casos se originan en la región anterior
+del septum (área de Little o plexo de Kiesselbach), ya que
+en ella existen múltiples anastomosis entre los sistemas
+arteriales que irrigan la nariz: ramas de la carótida interna
+(arterias etmoidales) y de la carótida externa (arteria palatina mayor, esfenopalatina y labial superior).
+
+Desviaciones septales
+Son en su mayoría consecuencia de traumatismos (en el
+niño al pasar por el canal del parto y en el adulto por agresiones). La actitud a seguir es la corrección de la desviación
+y el drenaje, si lo hubiese, de un hematoma septal. Normalmente van asociadas a una hipertrofia compensadora de
+los cornetes contralaterales, constituyendo así una verdadera obstrucción mecánica. Son la causa más frecuente en
+el adulto de insuficiencia respiratoria nasal persistente. La
+actitud a seguir es la corrección de la desviación (inmediata
+en las traumáticas recientes y quirúrgico –septoplastia– en
+las de larga evolución). Si se acompañan de hematoma o
+absceso septal, se drenará y añadiremos antibiótico (riesgo
+de deformidad en silla de montar).
+
+Tratamiento
+Inicialmente se aplicará un vasoconstrictor tópico y se
+aspirarán los coágulos. Posteriormente se examina la fosa
+nasal (rinoscopia anterior) para localizar el punto sangrante y tratarlo, para lo cual se siguen estos pasos (si no
+funciona uno, se pasa al siguiente):
+1. Compresión digital.
+Si se localiza el punto sangrante:
+2. Cauterización con nitrato de plata (útil sobre todo en la
+región anterior del septum).
+3. Electrocoagulación.
+Si no se localiza el punto pasar al punto 4:
+4. Taponamiento nasal anterior (con gasas orilladas,
+esponjas, materiales hemostáticos, o neumotaponamiento con balón).
+Se debe realizar cobertura antibiótica.
+5. Taponamiento posterior (con gasas que se introducen
+hacia la nasofaringe desde la boca). Requiere ingreso y
+cobertura antibiótica.
+6. Tratamientos intervencionistas. Se elegirán en función
+de cada caso y de su disponibilidad.
+- Cirugía endoscópica nasosinusal.
+- Embolización arterial (si se dispone de radiología
+intervencionista).
+- Ligadura arterial: si la epistaxis es inferior suele ligarse la maxilar interna, y si es superior la etmoidal.
+
+Figura 2. Desviación septal derecha.
+38
+
+Nariz y senos paranasales
+
+Tema 2
+
+Perforaciones septales
+
+Rinitis agudas
+
+Las causas principales son los traumatismos nasales
+(manipulación nasal, hematoma, absceso), iatrogénica
+(septoplastia, cauterización agresiva), enfermedades
+granulomatosas (Wegener, sarcoidosis…), consumo de
+cocaína y neoplasias.
+
+Rinitis aguda inespecífica
+También llamada coriza o catarro común. Es el tipo de rinitis aguda más frecuente. La causa infecciosa más frecuente
+son los virus (rinovirus). La clínica es la típica de un cuadro
+gripal (insuficiencia respiratoria nasal, rinorrea acuosa que
+puede convertirse en verdosa por sobreinfección bacteriana y disminución del olfato, normalmente transitoria).
+La exploración rinoscópica demostrará una mucosa roja
+y edematosa.
+
+La mayoría suelen ser asintomáticas, pudiendo presentar
+como síntomas silbido nasal durante la respiración, epistaxis, costras nasales e insuficiencia respiratoria nasal.
+El tratamiento de los pacientes sintomáticos consiste en
+lavados y pomadas nasales. En caso de fracaso del tratamiento médico, se pueden emplear obturadores de silicona
+o diferentes técnicas quirúrgicas en casos seleccionados.
+
+El tratamiento será sintomático (antitérmicos y descongestionantes), sin abusar de estos últimos por peligro de rinitis
+medicamentosa. Se podrán asociar antibióticos (amoxicilina), ante la sospecha de sobreinfección bacteriana.
+
+Rinitis alérgica
+La rinitis alérgica se asocia a una respuesta mediada por
+IgE (hipersensibilidad tipo I y en menor medida tipo III)
+frente a la exposición de alérgenos inhalados (polen, polvo,
+alimentos, parásitos…), con antecedente atópico.
+Clínicamente, los pacientes manifiestan insuficiencia
+respiratoria nasal estacional o perenne (dependiendo del
+alérgeno), estornudos en salvas, rinorrea acuosa y prurito
+oculonasal.
+La exploración muestra palidez de mucosa característica.
+Las pruebas cutáneas y de provocación nasal serán positivas al desencadenante. Se observa un incremento de eosinófilos en sangre y exudado nasal, así como un aumento
+de IgE total y específica.
+El tratamiento se basa en evitar el alérgeno, tratamiento
+sintomático (antihistamínicos v.o. y corticoides intranasales;
+corticoides intranasales de primera línea en casos moderados-graves (MIR 26, 201)), terapia inmunomoduladora no
+etiológica dirigida a IgE (omalizumab), y terapia etiológica
+(inmunoterapia específica), que implica la administración
+sublingual o subcutánea de los alérgenos relevantes, con el
+fin de inducir una tolerancia inmunitaria (MIR 20, 48).
+
+Figura 3. Perforación septal.
+
+2.5. Malformaciones congénitas nasosinusales
+
+Respecto a la inmunoterapia específica, e independientemente de la vía de administración, se siguen dos fases de
+tratamiento: una primera incrementando la dosis hasta la
+dosis óptima, y una segunda fase de mantenimiento. La
+administración se repite durante un período de tiempo
+prolongado, que puede llegar hasta 5 años (MIR 22, 40).
+
+Atresia de coanas
+Se trata de la falta de comunicación entre rinofaringe y
+fosas nasales por la existencia de un tabique óseo o membranoso. Puede ser unilateral (se diagnostica fuera de la
+edad infantil como un cuadro de afectación nasosinusal
+recidivante) o bilateral (aparece en el recién nacido; se
+manifiesta por no poder introducir sondas para aspirar secreciones o por crisis de asfixia con la toma del alimento).
+Es la malformación congénita nasosinusal más frecuente.
+
+Rinitis eosinofílica no alérgica
+La causa es desconocida. Clínicamente es idéntica a la
+alérgica, pero sin afectación ocular y sin antecedentes atópicos. El único hallazgo de laboratorio es la eosinofilia en
+la citología nasal. La determinación de IgE es normal y las
+pruebas cutáneas son negativas.
+
+2.6. Rinitis
+
+Su tratamiento es sintomático (corticoides inhalados,
+antihistamínicos).
+
+ENFOQUE MIR
+Tener claras las diferencias entre las diversas rinitis, sobre todo
+fijarse en los métodos complementarios.
+
+Rinitis vasomotora
+Se produce por una alteración en la regulación vegetativa
+(sistema simpático/parasimpático) de la vascularización
+nasal, por lo que la mucosa se vuelve hipersecretora y
+edematosa. Todo aquello que produzca una hiperfunción
+parasimpática la desencadenará (cambios bruscos de
+
+La rinitis es la inflamación de la mucosa nasal. La duración
+de esta inflamación nos permite clasificarlas en rinitis agudas o crónicas.
+39
+
+Otorrinolaringología
+
+Manual AMIR
+
+temperatura, irritantes, alteraciones hormonales, medicamentos como la reserpina y anticonceptivos orales, abuso
+de vasoconstrictores nasales...).
+
+(lavados nasales), y en casos incontrolados de ocena puede
+precisar cirugía de reducción del vestíbulo nasal (operación
+de Eyre).
+
+Clínicamente es similar a la rinitis alérgica perenne, con
+predominio matutino y paroxístico. Las pruebas de laboratorio serán negativas.
+
+2.7. Poliposis
+
+El tratamiento es preferentemente sintomático (antihistamínicos y corticoides). En casos resistentes se emplea
+la cirugía (turbinectomía, neurectomía del nervio vidiano),
+para eliminar así la hiperactividad parasimpática sobre la
+mucosa nasal.
+
+ENFOQUE MIR
+Son los tumores nasosinusales más frecuentes, el diagnóstico
+se realiza mediante rinoscopia, siendo característica la imagen
+de granos de uva. El estudio de extensión se realiza mediante
+TC. El índice de recidivas tras el tratamiento es alto.
+
+Rinitis crónicas
+Rinitis medicamentosa
+
+Son los tumores más frecuentes de la cavidad nasal y
+senos paranasales. Se trata de formaciones benignas que
+crecen a partir de la mucosa que rodea etmoides y cornete
+medio, como consecuencia de mecanismos inflamatorios
+y, en muchas ocasiones, asociados a fenómenos alérgicos. En niños siempre hay que descartar mucoviscidosis
+(fibrosis quística). El 25% se asocian a asma y en un 10% a
+intolerancia a la aspirina. La asociación de poliposis-asmaintolerancia a la aspirina, constituyen la llamada enfermedad de Widal o tríada ASA. También existen asociaciones
+con el síndrome de Kartagener, de Young y Churg-Strauss.
+
+Los agentes principales son los vasoconstrictores, anticonceptivos, aspirina y β-bloqueantes. Mediante un efecto
+rebote alteran el ciclo nasal, produciendo vasodilatación de
+ambas fosas nasales.
+Clínicamente producen obstrucción nasal y sequedad. El
+tratamiento ideal es evitar este tipo de fármacos asociando
+corticoides inhalados.
+
+Rinitis crónica hipertrófica
+
+Clínicamente es similar a las rinitis alérgicas (obstrucción
+nasal, epífora, rinorrea, voz hiponasal, anosmia). Pueden
+producir sinusitis crónica (por obstrucción del ostium) (MIR).
+
+Se produce una hipertrofia de la mucosa nasal por rinitis
+agudas de repetición.
+Clínicamente predomina la obstrucción nasal por hipertrofia turbinal, hiposmia y rinolalia cerrada.
+Mediante la rinoscopia, observamos una hipertrofia mucosa de una coloración rojo-vinosa, especialmente de los
+cornetes inferiores. Si no mejora con tratamiento médico,
+se realizará cirugía sobre los cornetes (turbinectomía, cauterización, radiofrecuencia).
+
+Rinitis crónica atrófica. Ocena. (MIR 16, 211)
+La etiología es idiopática. Es el estadio final de otras rinitis,
+sobre todo de la seca anterior. También está relacionada
+con determinadas cirugías. Un germen aislado con frecuencia es la Klebsiella ozaenae. Se da con mayor frecuencia
+en mujeres adolescen­tes (MIR) y tiene predilección por la
+raza amarilla. Clínicamente se observa una importante sequedad, atrofia de la mucosa que llega a afectar al hueso
+asociada a rinorrea viscosa. Si forma costras de olor fétido
+y se acompaña de cacosmia (sensación de mal olor) recibe
+el nombre de Ocena. El tratamiento es el de la sequedad
+
+Figura 4. Poliposis nasosinusal.
+
+CORIZA
+
+ALÉRGICA
+
+EOSINOFÍLICA
+
+VASOMOTORA
+
+CONJUNTIVITIS
+
+Sí
+
+Sí
+
+No
+
+No
+
+EOSINOFILIA NASAL
+
+No
+
+Sí
+
+Sí
+
+No
+
+IGE SANGRE
+
+Normal
+
+↑
+
+Normal
+
+Normal
+
+PRUEBAS ALÉRGICAS
+
+Negativas
+
+Positivas
+
+Negativas
+
+Negativas
+
+Tabla 1. Diferencias entre las rinitis agudas.
+40
+
+Nariz y senos paranasales
+
+Tema 2
+
+El diagnóstico se basa principalmente en:
+
+Complicaciones
+
+y Rinoscopia o endoscopia nasal: se ven proliferaciones
+redondas, lisas y semitranslúcidas en “granos de uva”.
+Generalmente son bilaterales y múltiples. Si se encuentra un pólipo solitario hay que biopsiarlo para descartar
+un papiloma invertido o un tumor maligno. El pólipo
+antrocoanal o de Killian es un pólipo único típico de jóvenes, que se origina en el seno maxilar y se proyecta a
+nasofaringe.
+
+y Celulitis orbitaria: su causa más frecuente en el niño es la
+sinusitis etmoidal (MIR 15, 144). La infección a nivel etmoidal atraviesa fácilmente la lámina papirácea produciendo
+exoftalmos, edema palpebral, quemosis, diplopía, dolor
+ocular, fiebre y oftalmoplejía. La celulitis orbitaria es la
+causa más frecuente de exoftalmos en el niño.
+y Meningitis: es la complicación intracraneal más frecuente
+de las sinusitis. Frecuencia por orden: esfenoides, etmoides post y frontal. Drenaje del seno lo antes posible.
+
+y TC: para poder valorar la extensión nasosinusal. La radiología convencional está obsoleta.
+
+y Otras: osteomielitis, absceso cerebral...
+El tratamiento (MIR) inicialmente es médico (corticoides
+tópicos y sistémicos, lavados nasales, antihistamínicos), a
+excepción del pólipo antrocoanal o de Killian que desde el
+primer momento es quirúrgico. El tratamiento quirúrgico
+se reserva para aquellos casos resistentes (CENS: cirugía
+endoscópica nasosinusal, polipectomía intranasal, etmoidectomía...). El índice de recidivas tras el tratamiento quirúrgico es alto. El uso de corticoides nasales tras la cirugía
+disminuye el número de recidivas.
+
+Diagnóstico
+y Anamnesis.
+y Rinoscopia, endoscopia nasal: veremos rinorrea en los
+meatos en función del seno afecto.
+y Radiología convencional: mostrará niveles hidroaéreos
+(sinusitis agudas) o hiperplasia mucosa (sinusitis crónicas). Tiene la desventaja de que genera muchos falsos
+negativos. Hay diferentes proyecciones en función del
+seno a valorar:
+
+2.8. Sinusitis
+
+- Waters: seno maxilar.
+
+ENFOQUE MIR
+
+- Caldwell: seno frontal y etmoidal.
+
+Estudiar los microorganismos más frecuentemente implicados,
+así como las complicaciones. Recordar que la celulitis orbitaria
+por sinusitis etmoidal es la causa más frecuente de exoftalmos
+en el niño.
+
+- Hirtz: seno etmoidal y esfenoidal.
+
+A
+
+Etiología
+
+37°
+CR
+
+La causa más frecuentemente relacionada con la sinusitis
+es la infección viral de vías respiratorias superiores por
+agentes obstructivos del ostium de drenaje (desviaciones
+septales, pólipos, cuerpos extraños…) o afecciones odontógenas; pueden ser la causa o favorecerla. Los agentes
+infecciosos bacterianos más frecuentemente implicados
+son el Streptococcus pneumoniae, Haemophilus influenzae,
+Streptococcus β hemolítico y Staphylococcus sp (MIR).
+
+B
+CR
+15°-20°
+
+Localización
+En el adulto y niños mayores la afectación por orden de
+frecuencia es: maxilar, etmoidal, frontal y esfenoidal. En el
+niño el seno más frecuentemente afectado es el etmoidal,
+ya que es el primero en desarrollarse.
+
+C
+
+Clínica
+CR
+
+Agudas <4 semanas; subagudas 4-12 semanas; crónica
+>12 semanas. Las sinusitis crónicas muestran una clínica
+más silente, predominando la insuficiencia nasal, hiposmia
+y rinorrea purulenta. Las formas agudas, además de lo
+anterior, cursan con cefalea intensa, sobre todo matutina
+(aumenta con la presión digital sobre el seno afecto y al
+descender la cabeza), dolor facial y fiebre.
+
+Figura 5. Proyecciones radiológicas utilizadas en el estudio de los senos paranasales. A. Proyección de Waters (seno maxilar). B. Proyección de Caldwell
+(seno frontal y celdillas etmoidales anteriores). C. Proyección de Hirtz (seno
+esfenoidal y celdillas etmoidales posteriores). ©SciePro / stock.adobe.com.
+41
+
+Otorrinolaringología
+
+Manual AMIR
+
+y TC: dado que la radiología convencional está en desuso,
+el diagnóstico de rinosinusitis es eminentemente clínico.
+En caso de que exista una sinusitis crónica, debemos
+descartar patología que afecte al complejo osteomeatal,
+para lo cual es necesario solicitar un TC (MIR 20, 75). También es útil para conocer el alcance de la patología, sobre
+todo si se planifica un tratamiento quirúrgico.
+
+Complicaciones
+y Trombosis del seno cavernoso: se trata de una tromboflebitis del seno cavernoso (por donde pasan los pares
+craneales III, IV, VI y la rama oftálmica y maxilar superior
+del V) a partir de un forúnculo en el labio superior o vestíbulo nasal (“triángulo de la muerte”). La vía de propagación es a través de la vena facial, angular u oftálmica.
+Clínicamente aparece fiebre elevada, dolor ocular, quemosis, oftalmoplejía, pérdida de agudeza visual y edema
+de papila, pudiendo llegar incluso a la muerte. Como tratamiento se emplean antibióticos, anticoagulantes y la
+ligadura de la vena angular.
+y Meningitis: aparece como complicación de los forúnculos localizados en la cara.
+
+Figura 6. TC sinusitis etmoidomaxilar derecha.
+
+y Resonancia magnética: es más sensible que la TC para la
+detección y análisis de las complicaciones intracraneales
+y el posible edema cerebral asociado (MIR 22, 68).
+
+Tratamiento
+Se basa en antiinflamatorios, antibioticoterapia (amoxicilina-clavulánico durante 10-15 días en las agudas y 4
+semanas en las crónicas) y tratamiento tópico (corticoides
+y vasoconstrictores inhalados). Será quirúrgico (CENS) en
+sinusitis crónicas al fracasar el tratamiento médico, sinusitis agudas complicadas o repetitivas.
+Figura 7. Absceso nasal.
+
+2.9. Otras patologías infecciosas
+Rinoscleroma
+ENFOQUE MIR
+Los temas más preguntados son las complicaciones del forúnculo
+nasal y la mucormicosis rinocerebral, esta última presentada
+como caso clínico en paciente diabético con clínica sinusal.
+
+Es una enfermedad granulomatosa crónica, causada por
+Klebsiella rhinoschleromatis. Se da en Asia, América del Sur
+y Este de Europa. Su tratamiento consiste en antibioterapia
+(estreptomicina o cotrimoxazol) y corticoides para el tratamiento cicatricial.
+
+Forúnculo del vestíbulo nasal
+
+Rinofima
+
+Etiología
+
+Realmente no es un proceso infeccioso. Se trata de una
+hipertrofia de las glándulas sebáceas que puede llegar
+a producir verdaderas deformaciones. La etiología es
+desconocida. Predomina en adultos varones, teniendo
+una importante relación con el alcohol. Su tratamiento
+es quirúrgico, siendo el láser la técnica de elección en el
+momento actual.
+
+El Staphylococcus aureus es el agente causal más frecuente.
+
+Tratamiento
+En la fase flemonosa (foliculitis), el tratamiento es tópico
+(pomadas antibióticas); en la fase de colección (forúnculo),
+el tratamiento antibiótico es por vía parenteral con drenaje
+de las lesiones.
+42
+
+Nariz y senos paranasales
+
+Tema 2
+
+carse con parálisis de pares craneales, trombosis del seno
+cavernoso y disminución del nivel de consciencia. La TC y
+RM muestran opacificación sinusal, necrosis ósea e invasión de estructuras próximas (órbita, intracraneal). Se debe
+realizar biopsia siempre que se sospeche esta entidad, con
+estudio anatomopatológico y cultivo fúngico. El germen
+causante suele ser Aspergillus fumigatus, Aspergillus flavus
+y Mucor. Este último causa la mucormicosis (ver manual de
+Infecciosas y Microbiología).
+
+2.10. Anosmia
+Es la pérdida completa de la olfación. Existen dos tipos:
+y Transitoria: la etiología más frecuente son las infecciones del tracto respiratorio superior.
+y Permanente: en niños y adultos jóvenes, la etiología
+más frecuente son los traumatismo craneoencefálicos,
+mientras que en el adulto son las infecciones virales.
+La causa más frecuente de anosmia congénita es el síndrome de Kallman (hipogonadismo hipogonadotropo
+con agenesia de los bulbos olfatorios). Otras causas
+que cursan con alteración de la olfación son tumores (el
+meningioma es el más frecuente), cuerpos extraños y,
+en general, aquellas que provoquen una obstrucción al
+paso de las partículas olfativas.
+
+Figura 8. Rinofima.
+
+Rinosinusitis fúngica
+El hongo típicamente es de tipo filamentoso y puede actuar
+como un alérgeno o como un agente infeccioso, ya sea
+invasivo o no. Los hongos suelen tener escasa capacidad
+infecciosa siendo organismos oportunistas que causan
+enfermedad en inmunocomprometidos.
+
+2.11. Tumores nasosinusales benignos
+
+Rinosinusitis fúngica alérgica
+
+ENFOQUE MIR
+
+La patogenicidad del hongo se debe a un mecanismo tanto
+infeccioso como alérgico (tipo I mediado por IgE y tipo 3
+mediado por inmunocomplejos). Clínicamente destaca la
+poliposis recurrente, asma y la detección de moco de características inflamatorias con cristales de Charcot Leyden
+e hifas. El tratamiento consiste en resección quirúrgica de
+las lesiones y corticoides sistémicos postoperatoriamente.
+
+En general son mucho más preguntados que los malignos.
+Recordar los factores predisponentes y las pruebas de imagen.
+Es importante destacar la alta recidiva del papiloma invertido.
+
+Osteoma y mucocele
+
+Bola fúngica o micetoma (MIR 13, 142)
+
+El osteoma es el segundo tumor más frecuente después
+de los pólipos. Tanto el osteoma como el mucocele se
+localizan más frecuentemente en el seno frontal y luego
+en el etmoidal. Clínicamente pueden ir desde la ausencia
+de sintomatología a una intensa cefalea. En las pruebas de
+imagen, el osteoma muestra densidad ósea, mientras que
+el mucocele muestra densidad de partes blandas.
+
+Suele darse en pacientes adultos, mujeres y, sobre todo, inmunocomprometidos. No invaden la mucosa y suelen ser
+unilaterales y localizadas en el seno maxilar. Clínicamente
+se presentan como una rinosinusitis crónica que no responde al tratamiento antibiótico, con rinorrea, obstrucción,
+edema de mucosa y cacosmia.
+
+Existe cierta predisposición familiar en el caso del osteoma,
+así como una estrecha relación con microtraumatismos de
+repetición, mientras que el factor predisponente en el mucocele es la cirugía previa. El tratamiento en ambos casos
+es quirúrgico.
+
+Puelen ser hallazgos incidentales de la TC, presentándose
+como una opacificación heterogénea unilateral con micro
+y macrocalcificaciones. Las paredes de hueso suelen estar
+engrosadas y ocasionalmente con lisis (formas pseudotumorales, precisarán RM). El germen implicado suele ser
+Aspergillus fumigatus. El tratamiento es quirúrgico mediante
+la apertura del seno y eliminación de la bola fúngica cuyo
+aspecto permite realizar el diagnóstico: material sólido
+pero friable, marrón con secreciones densas cremosas.
+Tratamientos antifúngicos no suelen ser necesarios.
+
+Rinosinusitis fúngica invasiva (MIR)
+Definida por la invasión fúngica de los tejidos en el estudio
+anatomopatológico. Común en inmunocomprometidos y
+diabéticos. Clínicamente se presenta como tumefacción
+dolorosa nasal y orbitaria, fiebre y mal estado general. A la
+exploración se aprecian ulceraciones y placas de necrosis
+en fosas nasales, cara y paladar blando. Pueden compli-
+
+Figura 9. TC osteomas frontal y etmoidal.
+43
+
+Otorrinolaringología
+
+Manual AMIR
+
+Papiloma invertido
+
+Anatomía patológica
+
+Se trata de un tumor premaligno, ya que hasta un 10%
+puede degenerar en un carcinoma epidermoide (MIR 26,
+102). Se ha relacionado con la infección por VPH, especialmente serotipos 6, 11 y 18.
+
+En el adulto los más frecuentes son los carcinomas epidermoides, los segundos más frecuentes son adenocarcinomas. La localización por orden de frecuencia es: seno
+maxilar, fosas nasales y seno etmoidal (MIR). En el niño,
+los más frecuentes son el rabdomiosarcoma y el linfoma.
+
+Hay que sospecharlo ante un varón de edad intermedia (5.ª6.ª década) con obstrucción nasal y epistaxis unilateral. La
+exploración radiológica muestra una veladura originada en
+cornete y meato medio que se extiende hacia uno o varios
+senos con discreta destrucción ósea. El diagnóstico definitivo nos lo dará la anatomía patológica de la pieza.
+
+Clínica
+La presentación típica es la rinorrea purulenta o serosanguinolenta unilateral en un adulto (MIR). El resto de
+síntomas dependerá de la localización del tumor y de las
+estructuras que afecte en su crecimiento (algias faciales,
+alteraciones oculares y dentales). Aunque la afectación
+ganglionar es poco frecuente (10%), es un signo de muy
+mal pronóstico.
+
+El tratamiento es quirúrgico, con amplios márgenes de
+resección. Tiene un porcentaje de recidivas elevado.
+
+2.12. Tumores nasosinusales malignos
+
+Métodos complementarios
+ENFOQUE MIR
+
+La radiología convencional nos mostrará una veladura difusa que destruye irregularmente el hueso (MIR). La técnica
+de elección es la TC; es fundamental para ver el grado de
+extensión. La biopsia nos dará la anatomía patológica del
+tumor.
+
+Es importante la relación serrín-adenocarcinoma. Ante una
+rinorrea purulenta o serosanguinolenta en un adulto y alteración
+en las pruebas de imagen (destrucción, irregularidad ósea)
+debemos descartar un tumor maligno.
+
+Tratamiento
+Es quirúrgico, asociado o no a radioterapia. El estesioneuroblastoma (tumor del nervio olfatorio) es muy radiosensible, aun así el tratamiento seguirá siendo la combinación
+de cirugía y radioterapia. La supervivencia es del 30-40% a
+los 5 años.
+
+Epidemiología
+Son tumores poco frecuentes, aunque en otras zonas
+como Kenia, los tumores de seno maxilar son endémicos.
+No se ha demostrado relación alguna con tabaco, alcohol
+u otros agentes, salvo la exposición a polvo de serrín con el
+adenocarcinoma de etmoides (MIR).
+
+Figura 10. Adenocarcinoma de etmoides derecho.
+
+44
+
+

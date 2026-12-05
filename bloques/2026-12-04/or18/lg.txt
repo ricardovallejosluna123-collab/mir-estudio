@@ -1,0 +1,202 @@
+Libro Gordo AMIR
+  Al ser una pregunta sobre la oncología de cabeza y
+  cuello, esta se contesta desde diversos puntos del
+  manual. La opción 1 es correcta ya que la glándula
+  parótida es la glándula con mayor prevalencia de
+  patología oncológica y suele ser benigna, mientras
+  que las glándulas de pequeño tamaño desarrollan
+  tumores malignos con mayor proporción: cuanto
+  más pequeña, mayor tasa de malignidad. La opción
+  2 es correcta pues el VPH se relaciona con algunos
+  tumores de cabeza y cuello, principalmente el de
+  faringe. Las publicaciones le dan un mejor pronóstico
+  por varios motivos, y uno es el que esta población no
+  suele ser fumadora ni bebedora. La opción 4 también
+  es correcta, ya que aunque en líneas generales suele
+  haber metástasis ganglionares en el momento del
+  diagnóstico, no suele haber metástasis sanguíneas a
+  distancia. Por último, la falsa es la opción número 3
+  ya que las publicaciones describen una mayor efica-
+  cia de la terapia combinada QT-RT que cualquiera de
+  ellas en solitario en tumores avanzados.
+                                           Respuesta: 3
+MIR 2019
+114. Un hombre de 45 años, sin antecedentes perso-
+     nales de interés acude a consulta por presentar
+     una adenopatía cervical derecha de localización
+     alta (nivel II), de consistencia dura y adherida.
+     Además refiere dificultad respiratoria nasal
+     por fosa nasal derecha, rinorrea sanguinolen-
+     ta y sensación de taponamiento ótico. De las
+     siguientes entidades, ¿cuál es su primera sospe-
+     cha diagnóstica?:
+     1. Granulomatosis con poliangeitis.
+     2. Carcinoma de nasofaringe.
+     3. Linfoma de Hodgkin.
+     4. Tuberculosis.
+  Pregunta muy repetida en el MIR y por tanto de
+  conocimiento básico. Ante un paciente adulto con
+  obstrucción nasal unilateral y taponamiento ótico u
+  otitis seromucosa ipsilateral, hay que descartar siem-
+  pre un tumor de cavum (opción 2 correcta). Para más
+  datos, nos indican que tiene adenopatías infiltradas
+  cervicales y epistaxis, lo cual nos hace sospechar la
+  malignidad del cuadro.
+                                           Respuesta: 2
+MIR 2017
+111. La angina de Ludwig es:
+     1. Una infección del suelo de la boca y espacios sub-
+        mandibulares potencialmente grave por el posible
+        compromiso de la vía aérea.
+     2. Una infección del suelo de la boca y espacios sub-
+        mandibulares potencialmente grave por su exten-
+        sión al seno cavernoso.
+                                                             530
+=====COL2
+                     Preguntas MIR 2017-2026 y sus comentarios
+       3. Una forma de amigdalitis por anaerobios.
+       4. Su origen habitual es un absceso retrofaríngeo.
+  La angina de Ludwig es una infección del suelo de la
+  boca y de los espacios submandibulares, de carácter
+  severo, donde lo prioritario es asegurar la vía aérea
+  por su posible compromiso (opción 1 correcta, opción
+  2 falsa). No es una forma de amigdalitis por anaero-
+  bios, como dice la opción 3, ni se origina a partir de
+  un absceso retrofaringeo como la opción 4, ya que la
+  angina de Ludwig suele producirse en el contexto de
+  una boca séptica.
+                                              Respuesta: 1
+  Tema 5. Glándulas salivales y masas cervicales
+ MIR 2024
+ 55.   El carcinoma adenoide quístico:
+       1. Es el tumor maligno más frecuente de las glándu-
+          las salivares.
+       2. Nunca afecta las glándulas salivares menores a
+          nivel del paladar.
+       3. Puede asociarse con parálisis facial debido a su
+          neurotropismo.
+       4. Se debe tratar con radioterapia como primera op-
+          ción terapéutica.
+  El carcinoma adenoide quístico es el segundo tumor
+  maligno más frecuente de las glándulas salivales
+  (respuesta 1 falsa), siendo el tumor más frecuente
+  el carcinoma mucoepidermoide. Aunque el carcino-
+  ma adenoide quístico donde más frecuentemente
+  asienta es en la glándula parótida, es el tumor más
+  frecuente en la glándula submaxilar y resto de glán-
+  dulas menores (respuesta 2 falsa). El tratamiento de
+  elección es quirúrgico, asociado en ocasiones a radio-
+  terapia (respuesta 4 falsa). Una de las características
+  más importantes del carcinoma adenoide quístico es
+  la asociación con parálisis facial (signo clínico que nos
+  orienta a tumor maligno en los tumores de glándulas
+  salivales), por su alto neurotropismo o invasión peri-
+  neurial (respuesta 3 verdadera).
+                                              Respuesta: 3
+ MIR 2022
+ 157. ¿Cuál es la mejor combinación de tratamientos
+      oncológicos en un paciente con el diagnóstico
+      de carcinoma adenoide quístico de paladar duro
+      T4N0M0?:
+       1. Radioquimioterapia concomitante como primera
+          opción terapéutica.
+       2. Cirugía de la lesión seguida de radioterapia adyu-
+          vante sobre el lecho quirúrgico.
+#####PAGE 540
+Asignatura
+      3. Radioterapia y posterior cirugía en ausencia de
+         respuesta completa.
+      4. Es un tumor benigno y por tanto no precisa de
+         tratamientos oncológicos complementarios.
+  Nos presentan un caso sobre el tratamiento de un
+  carcinoma adenoide quístico de paladar duro cata-
+  logado como T4N0M0. En estos casos la opción con
+  mayor rentabilidad terapéutica es la cirugía con
+  radioterapia adyuvante (opción 2 correcta).
+                                             Respuesta: 2
+MIR 2020
+54.   Respecto a los tumores de las glándulas salivales:
+      1. El carcinoma adenoide quístico es el tumor más
+         frecuente de las glándulas salivales y asienta típi-
+         camente en la glándula parótida.
+      2. El carcinoma adenoide quístico es el tumor más
+         frecuente de las glándulas salivales y asienta típi-
+         camente en la glándula submaxilar.
+      3. El adenoma pleomorfo es el tumor más frecuente
+         de las glándulas salivales y asienta típicamente en
+         la glándula parótida.
+      4. El adenoma pleomorfo es el tumor más frecuente
+         de las glándulas salivales y asienta típicamente en
+         la glándula submaxilar.
+  Pregunta muy sencilla sobre las glándulas salivares.
+  De hecho se contesta literalmente con la primera
+  frase del adenoma pleomorfo. Es el tumor más fre-
+  cuente y la glándula más afectada es la parótida.
+                                             Respuesta: 3
+MIR 2018
+126. Hombre de 47 años, con antecedente de un
+     adenoma pleomorfo parotídeo derecho, tratado
+     con cirugía (parotidectomía extrafacial) hace 6
+     meses, que acude a nuestra consulta por presen-
+     tar durante la masticación dolor con sudoración
+     y enrojecimiento de la piel de la región preauri-
+     cular. ¿Qué tratamiento sería el de elección?:
+      1. Parotidectomía total ampliada ante la sospecha
+         de recidiva tumoral.
+      2. Pregabalina.
+      3. Inyección de toxina botulínica intradérmica.
+      4. Antibioterapia de amplio espectro.
+  Una de las complicaciones más características tras
+  una parotidectomía es ésta, el síndrome de Frey. Se
+                                                                53
+=====COL2
+                                            Otorrinolaringología
+     caracteriza por la sudoración de la zona intervenida
+     en aquellas situaciones en las que se debería produ-
+     cir salivación. Este fenómeno se debe a que tras una
+     parotidectomía, puede existir reinervación errónea
+     que en lugar de dirigirse a la glándula parótida rese-
+     cada, se puede dirigir a las glándulas sudoríparas. El
+     tratamiento de este síndrome es la inyección de toxi-
+     na botulínica en los casos más severos.
+                                                Respuesta: 3
+     Tema 6. Patología maxilofacial
+    MIR 2026
+    81.   El caRcinoma adenoide quístico:
+          1. Es el tumor maligno más frecuente de las glándu-
+             las salivares.
+          2. Nunca afecta a las glándulas salivares menores a
+             nivel del paladar.
+          3. Puede asociarse con parálisis facial debido a su
+             neurotropismo.
+          4. Se debe tratar con radioterapia como primera op-
+             ción terapéutica.
+                                                                   OR
+     Pregunta directa sobre la patología tumoral de glán-
+     dulas salivales. Los tumores adenoides quísticos son
+     los segundos tumores malignos en frecuencia en
+     glándulas salivales (el mucoepidermoide es el más
+     frecuente). El tumor presenta invasión perineural, lo
+     cual puede explicar una parálisis facial. Afecta con
+     frecuencia a glándulas salivales menores (presentes
+     en paladar). Como todos los tumores malignos de
+     glándulas, el tratamiento de elección es la cirugía con
+     radioterapia posterior adyuvante.
+                                                Respuesta: 3
+    MIR 2025
+    49.   Señale la actitud correcta ante un paciente en
+          edad infantil que refiere antecedente de trau-
+          matismo facial no tratado hace 3 años y que pre-
+          senta limitación progresiva de la apertura oral y
+          desviación del mentón hacia un lado:
+          1. Debe descartarse la existencia de una fractura an-
+             tigua tipo Lefort-1.
+          2. Debe realizarse un estudio mediante tomogra-
+             fía computarizada para descartar una displasia
+             fibrosa.
+          3. Debe descartarse el diagnóstico de osteocon-
+             droma del cóndilo mandibular.
+          4. Debe descartarse el diagnóstico de anquilosis
+             témporo-mandibular.
+1
+#####PAGE 541

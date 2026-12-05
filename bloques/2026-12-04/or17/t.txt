@@ -1,0 +1,817 @@
+Tema 3
+
+Laringe
+Autores: Iván Muerte-Moreno (8), Jonathan Esteban-Sánchez (15), Isabel Cardoso-López (14), Marta Chaure-Cordero (15).
+
+3.1. Anatomía
+
+Musculatura intrínseca
+
+Zonas
+
+y Tensores de la glotis: tiroaritenoideo medial y cricotiroideo anterior (anticus).
+
+Supraglotis o vestíbulo laríngeo
+
+y Cierran la glotis: cricoaritenoideo lateral, tiroaritenoideo
+lateral e interaritenoideo.
+
+Está formada por la epiglotis, repliegues aritenoepiglóticos,
+bandas ventriculares o cuerdas vocales falsas y ventrículos
+de Morgagni.
+
+y Dilatan la glotis: cricoaritenoideo posterior (posticus).
+
+Vascularización
+Glotis
+Está formada por las cuerdas vocales verdaderas y los aritenoides. Su parte anterior es membranosa y está formada
+por el ligamento vocal o tiroaritenoideo inferior, mientras
+que su parte posterior es cartilaginosa, formada por la
+apófisis vocal del aritenoides.
+
+y Arteria carótida externa: irrigación a través de la arteria
+tiroidea superior (arterias laríngea superior y laríngea anteroinferior) para la glotis y supraglotis.
+
+Subglotis
+
+Drenaje linfático
+
+y Subclavia: a través de la arteria tiroidea inferior (arteria
+laríngea posteroinferior) para la subglotis.
+
+Desde la cara inferior de las cuerdas vocales hasta el borde
+inferior del cricoides.
+
+La glotis carece de drenaje linfático. La supraglotis drena a
+la cadena yugular profunda superior y media, y la subglotis
+a las cadenas traqueal, mediastínica y yugular profunda
+inferior. Las cadenas ganglionares recurrenciales se encargan principalmente del drenaje linfático de los senos
+piriformes (MIR).
+
+Cartílagos
+Forman el esqueleto laríngeo: tiroides, cricoides, dos aritenoides (cartílagos hialinos) y epiglotis (cartílago elástico).
+Existen otros cartílagos accesorios que no siempre están
+presentes: Santorini o corniculado, Wrisberg o cuneiforme,
+sesamoideos anteriores o tritíceos, sesamoideos posteriores y el interaritenoideo.
+
+Subglotis
+Glotis
+Supraglotis
+
+Figura 1. Laringe normal abierta.
+
+Figura 2. Laringe normal en fonación.
+45
+
+Otorrinolaringología
+
+Manual AMIR
+
+Plano superficial
+
+Plano profundo
+
+Nervio laríngeo superior
+Ramo interno del nervio
+laríngeo superior
+
+Ramo externo del nervio
+laríngeo superior
+
+Ramo comunicante
+con el nervio
+laríngeo recurrente
+
+Músculo tiroaritenoideo
+Músculo
+cricoaritenoideo
+posterior
+Cartílago tiroides
+
+Músculo constrictor
+inferior de la faringe
+
+Músculo cricotiroideo
+
+Ramos esofágicos del
+nervio laríngeo recurrente
+
+Nervio laríngeo
+recurrente derecho
+
+Membrana cricotiroidea
+Músculo
+cricoaritenoideo
+lateral
+Cartílago cricoides
+
+Ramos traqueales
+del nervio laríngeo
+recurrente
+
+Figura 3. Inervación de la laringe. ©Netter medical illustration used with permission of Elsevier. All rights reserved.
+
+una dirección ascendente dando la vuelta en torno a
+la arteria subclavia en el lado derecho y al cayado de
+la aorta en el lado izquierdo. Al seguir un trayecto más
+largo en el lado izquierdo es más susceptible de lesionarse. El nervio laríngeo inferior es un nervio motor.
+Su lesión producirá una parálisis de la cuerda vocal en
+una posición variable.
+
+3.2. Inervación laríngea
+y alteraciones de la motilidad
+La faringe y la laringe están inervadas por las ramas del X
+par craneal en el siguiente orden:
+1. Nervio faríngeo: es el responsable del tono de la musculatura constrictora de la faringe, encargándose de la
+deglución. Su lesión produce disfagia.
+
+Parálisis laríngeas
+
+2. Nervio laríngeo superior: se divide en una rama interna, la sensitiva, que protege de las aspiraciones,
+y una rama externa, motora, que inerva al músculo
+cricotiroideo (MIR), que tensa la cuerda vocal, permitiendo la producción de tonos agudos. Cuando se
+lesiona el nervio laríngeo superior se producirán aspiraciones por anestesia laríngea y disfonía, con voz
+débil y dificultad para emitir sonidos agudos.
+
+Etiología
+La causa más frecuente de parálisis vocal es la periférica
+(90%), especialmente el antecedente de cirugía de tiroides
+(MIR 16, 3; MIR 13, 141), masas mediastínicas, etc. En algunos
+casos no se encuentra causa orgánica, como en la neuritis
+vírica, que suele producir un trastorno transitorio.
+La lesión central puede ser de origen supranuclear (por
+lesión de las fibras corticobulbares, con lesión espástica
+por alteración de primera motoneurona) o nuclear (por
+
+3. Nervio laríngeo inferior o recurrente: llamado recurrente porque sigue un trayecto descendente intratorácico lateral a la tráquea, para a continuación adquirir
+46
+
+Laringe
+
+Tema 3
+
+lesión del núcleo motor ambiguo y fibras sensitivas del
+tracto solitario, con parálisis flácida por lesión de la segunda motoneurona).
+
+Córtex
+
+Tratamiento
+El tratamiento de las parálisis vocales depende del déficit
+que produzcan:
+y En caso de parálisis paramediana bilateral con dificultad
+respiratoria el tratamiento será asegurar la vía aérea,
+mediante la realización de una traqueotomía de manera
+urgente, o mediante la resección parcial de una o ambas
+cuerdas vocales (cordoaritenoidectomía,…).
+
+Parálisis espástica
+
+Núcleo ambiguo
+
+Parális flácida
+
+y En caso de parálisis intermedia con riesgo de aspiraciones
+el objetivo será medializar la cuerda paralizada. Esto se
+puede lograr mediante rehabilitación fonatoria intentando
+que la cuerda móvil consiga contactar con la paralizada,
+en caso de parálisis unilateral en posición paramediana en
+la que el defecto glótico es pequeño, o cuando el defecto
+es mayor, con la infiltración de diversas sustancias en la
+cuerda (ácido hialurónico, grasa autóloga…), que al engrosar ésta producen el cierre del defecto glótico. También se
+puede conseguir mediante tiroplastias en las que desde
+una incisión cervical se introduce a través de una ventana
+en el cartílago tiroides una prótesis de silicona que empuja
+medialmente la cuerda vocal.
+
+Nervios faríngeos Disfagia + aspiración
+Anestesia laríngea:
+aspiraciones
+
+Rama interna
+
+S
+
+Rama externa
+
+Voz débil, imposible
+M hacer agudos
+
+Nervio laríngeo
+superior
+
+Nervio recurrente Unilateral: disfonía ± aspiraciones
+Bilateral: disnea
+
+(Ver tabla 1)
+
+X par
+
+Disfonía espástica
+
+Figura 4. Lesión del nervio vago según su localización.
+
+Se trata de una patología de etiología desconocida, que
+puede deberse a una alteración los ganglios basales, infecciones de la vía aérea superior o uso excesivo de la voz. La
+sintomatología que produce es una voz entrecortada, con
+espasmos habitualmente tanto aductores como abductores,
+que impiden el mantenimiento de un tono vocal estable.
+
+Clínica
+Cuando una cuerda se paraliza en posición paramediana,
+es decir, junto a la línea media, la disfonía será limitada pudiendo resultar voz bitonal. Si la parálisis paramediana es
+bilateral el paciente presentará disnea, pudiendo suponer
+una emergencia.
+
+El tratamiento de elección es la inyección de toxina botulínica en el músculo vocal (MIR 21, 63), necesitando inyecciones periódicas, además de rehabilitación logopédica.
+
+Cuando una cuerda se lesiona en posición intermedia (más
+alejada de la línea media) la disfonía será más llamativa,
+produciendo una voz aérea. Además, el defecto de cierre
+glótico en la deglución facilitará la aparición de aspiraciones. En caso de parálisis intermedia bilateral la disfonía y
+las aspiraciones serán mayores.
+
+3.3. Disfonías funcionales
+La disfonía funcional es aquella que no presenta una causa
+orgánica (macroscópica, microscópica) y que se debe a una
+mala utilización de los recursos vocales. Dentro de este espectro de disfonías nos encontramos las disfonías por tensión muscular, la disfonía por hipofunción, la disfonía por
+tono inadecuado o la afonía por conversión o psicógena.
+
+Cuando la lesión del nervio es superior a la salida de las
+ramas el déficit funcional resultante será una combinación
+de los síntomas anteriores, con disfonía, disnea si la luz glótica está disminuida y aspiraciones graves resultantes de la
+suma de la anestesia laríngea con la dificultad deglutoria.
+
+POSICIÓN
+
+Paramediana unilateral
+
+Paramediana bilateral
+
+Intermedia unilateral
+
+CLÍNICA
+
+Voz bitonal
+
+Disnea
+
+Voz aérea
+
+TRATAMIENTO
+
+Foniatría o inyección intracordal
+
+Traqueotomía o cordectomía
+
+Medialización de cuerda vocal
+
+Tabla 1. Parálisis laríngeas, clínica y tratamiento.
+47
+
+Otorrinolaringología
+
+Manual AMIR
+
+Disfonía por tensión muscular (MIR 24, 63)
+
+3.5. Patología infecciosa
+
+Típica de individuos de mediana edad con uso profesional
+e intensivo de la voz en situaciones de estrés. Se produce
+por una excesiva contracción de la musculatura extrínseca
+e intrínseca de la laringe provocando una movilidad laríngea excesiva y atípica durante la fonación.
+
+ENFOQUE MIR
+Diferenciar los diferentes cuadros de laringitis agudas en el niño.
+
+Los síntomas que produce es una voz forzada, grave y áspera, fatiga vocal, cambios de tono y dificultad para emitir
+tonos agudos. En la exploración con fibroscopia se puede
+observar un acortamiento del diámetro anteroposterior de la laringe durante la fonación y una morfología
+normal durante la respiración sin lesiones orgánicas en las
+cuerdas vocales.
+
+Laringitis agudas
+El estudio de este tema se divide en grupos de edad con base
+en las diferencias de presentación clínica. Debido al menor
+calibre de la vía aérea, en niños tendremos como síntoma
+principal la disnea, mientras que en adultos es la disfonía.
+
+El tratamiento consiste en higiene vocal y foniatría.
+
+Laringitis agudas en el niño
+(Ver manual de Pediatría)
+
+3.4. Patología congénita
+
+Laringitis agudas en el adulto
+
+Laringomalacia
+
+y Laringitis aguda: la causa más frecuente son las infecciones víricas. Clínicamente aparece disfonía, tos irritativa y leve odinofagia. A la exploración laringoscópica
+vemos una laringe engrosada y eritematosa. El tratamiento son antiinflamatorios y reposo vocal.
+
+(Ver manual de Pediatría)
+
+Laringocele
+
+y Epiglotitis: el germen más frecuente es el Haemophilus
+influenzae tipo B (MIR). Cursa con fiebre, disfagia/afagia
+y odinofagia intensas, pudiendo asociar disfonía y raramente disnea (MIR). Se debe explorar la laringe, a diferencia de en el niño, ya que tendremos que descartar
+otro tipo de patologías. El tratamiento son corticoides
+y cefalosporinas de tercera generación (MIR 10, 144;
+MIR).
+
+Se trata de una herniación o dilatación del ventrículo de
+Morgagni. Puede ser interno (rellenando la banda ventricular), externo (herniación a través de la membrana
+tirohioidea) o mixto (el más frecuente). El origen puede
+ser congénito o adquirido (más frecuente), asociado este
+último a factores externos, como son maniobras de Valsalva repetitivas (músicos, sopladores de vidrio, pacientes
+con tos intensa y repetitiva...).
+
+Recuerda...
+
+Clínicamente se manifiesta por disfagia, disfonía y tos,
+siendo la disnea y hemoptisis infrecuentes (MIR). El hallazgo más llamativo es una tumoración cervical blanda y
+depresible que aumenta con las maniobras de Valsalva (laringocele externo y mixto), mientras que el interno sólo se
+observará mediante laringoscopia o técnicas exploratorias
+de imagen. El tratamiento es quirúrgico, ya que en un 10%
+se asocia a un carcinoma laríngeo.
+
+La etiología más frecuente de la epiglotitis tanto en el niño
+como en el adulto es el Haemophilus influenzae tipo B.
+La laringitis glotosubglótica es la causa más frecuente de
+disnea de causa laríngea en la infancia. La clínica es progresiva
+con disnea y estridor tanto inspiratorio como espiratorio.
+La causa más frecuente de laringitis aguda
+en el adulto es la infección viral.
+
+Otras
+Laringitis crónicas
+
+Parálisis de cuerda vocal, membranas y atresias laríngeas,
+estenosis subglóticas, hemangiomas subglóticos…
+
+Las laringitis crónicas inespecíficas son las más frecuentes;
+se producen por agentes irritantes (tabaco, alcohol, abuso
+vocal, polución, ERGE, etc.). Predomina en el varón. En general las laringitis crónicas cursan con disfonía y tos seca.
+El clínico ante cualquier cronicidad debe discernir entre
+laringitis crónica o carcinoma y no descartarlos hasta que
+tengamos el diagnóstico de certeza.
+
+Recuerda...
+La laringomalacia es la causa más frecuente de estridor
+inspiratorio en el recién nacido. Es la anomalía congénita
+más frecuente de la laringe.
+El laringocele más frecuente es el adquirido y mixto. Aparece
+como una tumoración blanda cervical con las maniobras
+de Valsalva. El 10% se asocia a carcinoma laríngeo.
+
+De acuerdo con la imagen laringoscópica se describen dos
+formas clínicas:
+1. Atróficas o secas.
+2. Hipertróficas, con dos subtipos: hipertrófica roja e hipertrófica blanca (aparece queratinización del epitelio).
+
+48
+
+Laringe
+
+Tema 3
+
+Figura 5. Edema de Reinke.
+
+Figura 8. Papilomatosis laríngea.
+
+Figura 6. Nódulos de cuerdas vocales.
+
+Figura 9. Paquidermia de contacto. Úlcera de Jackson. Cuerdas vocales
+en fonación.
+
+Figura 7. Pólipo de cuerda vocal izquierda.
+
+Figura 10. Quiste intracordal derecho.
+49
+
+Otorrinolaringología
+
+Manual AMIR
+
+El tratamiento será evitar agentes irritantes, reposo vocal
+e incluso la extirpación de la mucosa de las cuerdas (decorticación) mediante microcirugía especialmente en los
+cuadros con capacidad degenerativa (laringitis crónica
+hipertrófica roja y blanca).
+
+Granuloma postintubación
+Se trata de una lesión a nivel de la porción posterior de
+las cuerdas vocales y aritenoides, por compresión tras intubaciones prolongadas. En la mayoría de los casos, si no
+involuciona, está indicada la extirpación quirúrgica (láser).
+
+Dentro de las laringitis crónicas específicas, las más frecuentes son:
+y Laringitis crónica tuberculosa: producida por el Mycobacterium tuberculosis, es muy contagiosa y suele asociarse a tuberculosis pulmonar. Cada vez se ve con más
+frecuencia asociada a infección por VIH. Se caracteriza por
+el enrojecimiento de una sola cuerda (monocorditis) y lesiones nodulares exofíticas o ulceradas que puede llegar
+incluso a afectar al esqueleto cartilaginoso de la laringe.
+Se diagnostica mediante muestras de esputo positivas,
+placas de tórax características y biopsias positivas de
+bacilos acido-alcohol resistente que también sirve para
+hacer el diagnóstico diferencial con un tumor. Se asocia a
+cáncer de laringe en un 7-10%. El tratamiento es médico
+mediante terapia antituberculosa, requiriendo en raras
+ocasiones recalibración de la luz laríngea o traqueotomía en caso de obstrucción de la vía aérea por la lesión.
+
+Edema de Reinke
+Aparece en habladores, bebedores y fumadores. Se localiza
+entre el epitelio y el músculo y ligamento de la cuerda (MIR).
+Mediante la laringoscopia, vemos un edema de ambas
+cuerdas que puede organizarse hasta convertirse en polipoideo. Su tratamiento consiste en eliminar tóxicos, medidas de higiene vocal y la decorticación o “stripping” (MIR).
+
+Nódulos vocales (MIR 21, 2; MIR)
+Se trata de una lesión funcional y es la más frecuente de la
+laringe, sobre todo en mujeres (MIR). Es el tumor benigno
+más frecuente en mujeres. Aparece sobre todo en mujeres
+muy habladoras (profesoras…) y niños. En la laringoscopia
+vemos que se localizan en el tercio anterior y suelen ser bilaterales. El tratamiento es el reposo vocal y la rehabilitación
+foniátrica; si no se resuelven emplearemos la microcirugía.
+
+y Sarcoide laríngeo: es una forma extrapulmonar de la
+sarcoidosis. En la biopsia observamos granulomas no
+caseificantes.
+y Escleroma laríngeo: aparecen costras, cicatrices y
+edema laríngeo que producen tos, disfonía y estridor
+progresivo.
+y Sífilis laríngea: aparecen placas mucosas. Se trata del
+estadio II de la sífilis.
+
+Pólipo de cuerda vocal
+
+y Otras: amiloidosis, micosis, lepra…
+
+Aparecen por consumo de tabaco, alcohol y mal uso
+vocal. Predominan en el sexo masculino. En la laringoscopia vemos una excrecencia unilateral, lisa y uniforme
+en el borde libre de la cuerda, localizándose en tercios
+anteriores. El tratamiento será la extirpación (microcirugía, láser), con su análisis anatomopatológico (MIR).
+
+3.6. Patología tumoral benigna
+ENFOQUE MIR
+Es uno de los temas más preguntados, sobre todo los nódulos
+vocales. Observar que hay ciertos patrones de persona que se
+relacionan con las diferentes patologías.
+
+Papilomas laríngeos
+Son tumoraciones más frecuentes en la infancia, pero en
+general, poco frecuente en nuestro medio. Se produce por
+la infección por el virus del papiloma humano (VPH) serotipos 6 y 11, normalmente por una infección en el canal del
+parto. Si aparecen en adultos, suele deberse a infección por
+
+En general, el síntoma predominante será la disfonía, y
+el tratamiento, si falla la rehabilitación foniátrica, será la
+microcirugía.
+
+CAUSA
+
+MORFOLOGÍA
+
+FACTORES DE RIESGO
+
+TRATAMIENTO
+
+NÓDULOS
+
+Mal uso de la voz
+(MIR 12, 163)
+
+Bilaterales, de
+base amplia
+En la unión de tercio
+medio y anterior
+
+Mujeres y niños
+Trabajos que exigen
+mucho trabajo de voz
+
+Terapia vocal
+Si no mejoran,
+microcirugía
+
+PÓLIPOS
+
+Mal uso vocal con
+esfuerzos puntuales,
+exposición al tabaco
+
+Unilateral, base amplia
+o pediculado
+
+Hombres, abuso vocal,
+ambientes ruidosos,
+exposición al tabaco
+
+Microcirugía
+
+EDEMA DE REINKE
+
+Irritación crónica
+Tabaco, hipotiroidismo,
+mal uso vocal
+
+Uni o bilateral,
+acumulación de
+material gelatinoso
+
+Fumadores, malos
+hábitos al hablar
+
+Evitar irritantes,
+microcirugía, terapia vocal
+
+Tabla 2. Lesiones glóticas benignas.
+50
+
+Laringe
+
+Tema 3
+
+contacto sexual. En la laringoscopia vemos lesiones con aspecto de “coliflor”. Tiene alta probabilidad de recidiva y no
+suelen malignizar. El tratamiento es la exéresis cuidadosa
+con láser, asociado a antivirales y la vacunación para el VPH.
+
+3.8. Patología tumoral maligna: cáncer laríngeo
+ENFOQUE MIR
+Estudiad sobre todo las diferencias entre las distintas
+localizaciones laríngeas. No suelen preguntar la clasificación
+TNM, salvo el estadio 4.
+
+Úlcera de contacto (paquidermia de contacto,
+úlcera de Jackson o de Holinger-Johnston)
+Se produce por un aumento en el tono muscular como
+consecuencia de un mal hábito fonatorio. En la fonación
+se produce un exceso de contacto entre las apófisis vocales de los cartílagos aritenoides apareciendo una lesión
+ulcerada en el tercio posterior de las cuerdas vocales.
+Presentan disfonía y habla dolorosa. Su tratamiento es la
+foniatría. En ocasiones se desarrolla un granuloma que
+precisará extirpación quirúrgica.
+
+Epidemiología
+Es el cáncer más frecuente de los tumores de cabeza y
+cuello (MIR 17, 115; MIR 11, 137). La incidencia varón/mujer
+es de 10/1, aunque en los últimos años ha aumentado
+la incidencia en el sexo femenino debido a los cambios
+en el hábito tabáquico. Existe una cierta predisposición
+geográfica, siendo la localización glótica la más frecuente
+en los países anglosajones y la supraglótica en latinos y
+mediterráneos. Los tumores subglóticos son los menos
+frecuentes (MIR).
+
+Quistes intracordales
+Lesión redondeada cubierta de una mucosa normal. Se
+trata con microcirugía.
+
+3.7. Patología tumoral premaligna
+
+T
+
+TUMOR PRIMARIO
+
+TX
+
+No se puede evaluar el tumor primario.
+
+En general, en todas las lesiones que se describen a continuación se debe realizar una biopsia diagnóstica (MIR).
+
+TO
+
+No existen signos de tumor primario.
+
+Leucoplasia
+
+TIS
+
+Carcinoma in situ.
+
+Observamos a la exploración lesiones blanquecinas. El
+análisis anatomopatológico muestra una hiperqueratosis
+localizada.
+
+T1
+
+y Supraglotis: limitado a una región de la supraglotis.
+y Glotis: limitado a una o ambas cuerdas con movilidad
+conservada.
+y Subglotis: limitado a subglotis.
+
+Laringocele
+
+T2
+
+Invade más de una localización,
+sin fijación laríngea.
+
+T3
+
+Limitado a la laringe,
+con fijación de cuerda vocal.
+
+T4
+
+Invade cartílago tiroides o
+se extiende a tejidos blandos del cuello.
+
+N
+
+ADENOPATÍAS GANGLIONARES METASTÁSICAS
+
+N1
+
+Adenopatía única ipsilateral ≤3 cm.
+
+N2
+
+A. Adenopatía única ipsilateral >3 cm y <6 cm.
+B. Adenopatías múltiples ipsilaterales <6 cm.
+C. Adenopatías bilaterales o contralaterales <6 cm.
+
+N3
+
+Cualquier adenopatía >6 cm.
+
+(Ver tema 3.3. Patología congénita)
+
+Papiloma queratógeno
+A diferencia del papiloma simple, el queratógeno es más
+frecuente en adultos. Se trata de un papiloma, pero con
+una capa córnea gruesa. Su tratamiento es la exéresis por
+el peligro de malignización (MIR).
+
+Displasia
+Su clasificación es anatomopatológica:
+y Leve y moderada: degeneración en el 20% de los casos.
+Observamos células inmaduras en el 50% del epitelio.
+y Severa: degeneración en el 50%. Células inmaduras en el
+100% del epitelio.
+
+M
+
+METÁSTASIS A DISTANCIA
+
+M0
+
+Sin metástasis a distancia.
+
+y Carcinoma in situ: carcinoma que no sobrepasa la membrana basal.
+
+M1
+
+Con metástasis a distancia.
+
+Su tratamiento será la microcirugía (decorticación).
+
+Tabla 3. Clasificación TNM para los tumores de laringe.
+
+51
+
+Otorrinolaringología
+
+Manual AMIR
+
+Figura 11. Carcinoma supraglótico.
+
+Figura 13. Carcinoma epidermoide glótico izquierdo.
+
+Figura 12. Carcinoma epidermoide de supraglotis.
+
+Figura 14. Carcinoma epidermoide glótico izquierdo.
+
+Etiología
+
+Supraglóticos (MIR 24, 24)
+Producen una clínica silente como picor faríngeo (síntoma
+más frecuente) (MIR), parestesias faríngeas y, en estadios
+más avanzados, odinodisfagia, otalgia refleja y disfonía
+(MIR). Es el tumor que da más metástasis ganglionares.
+Tiene mal pronóstico.
+
+El agente causal por excelencia es la fracción sólida del
+tabaco, siendo directamente proporcional al grado de exposición a éste; el riesgo es similar para los fumadores de
+cigarrillos, pipa o puros. Otro agente también relacionado
+es el consumo de alcohol, sobre todo en los de localización
+supraglótica. Otros factores asociados son radiaciones
+ionizantes, virus del papiloma humano, mostazas nitrogenadas, asbesto y carencias vitamínicas.
+
+Glóticos (MIR)
+El síntoma principal y más precoz es la disfonía (MIR).
+Esta precocidad en el diagnóstico, junto a la ausencia de
+ganglios linfáticos en esta localización, marca un mejor
+pronóstico en los cánceres de esta localización (MIR).
+
+Anatomía patológica
+El tipo más frecuente es el carcinoma epidermoide (MIR).
+Se diferencian tres regiones con diferentes comportamientos: supraglótica, glótica y subglótica. Se clasifican según el
+estadiaje TNM (MIR).
+
+Subglóticos
+Los síntomas principales son disnea y estridor; aparecen
+de manera tardía. Pronóstico muy malo.
+
+Tratamiento
+
+Clínica
+
+y Cirugía local: en los tumores T1-T2 se recomienda cirugías parciales (cordectomía; hemilaringuectomía; laringuectomía horizontal supraglótica; láser) o radioterapia.
+En T3-T4 (MIR) se aconseja cirugía parcial si es posible
+(laringuectomía casi total o con reconstrucción epigló-
+
+El síntoma más frecuente es la disfonía, por lo tanto ante
+una disfonía de más de 15 días de evolución, debemos
+descartar un carcinoma laríngeo (MIR). En función de la
+localización tumoral predomina un síntoma u otro.
+52
+
+Laringe
+
+Tema 3
+
+tica de Tucker; laringuectomía supraglótica), pero en la
+mayoría de los casos es nece­sario la realización de una
+laringuectomía total.
+
+3.9. Estenosis laringotraqueales adquiridas
+Pueden ser por intubación prolongada (MIR) y por traqueotomías realizadas en primer anillo traqueal o por
+cricotirotomías. El diagnóstico se realiza por fibroscopia y
+TC cervical. Dos tipos:
+
+y Cirugía regional (ganglionar): en tumores N0 se aconseja la realización de vaciamientos cervicales funcionales
+en todas las lesiones, salvo en T1 y T2 glóticos (ya que
+la invasión ganglionar es muy poco frecuente en los
+tumores glóticos). En tumores N+ se deben realizar vaciamientos cervicales funcionales o radicales en función
+de las características de la adenopatía. La presencia de
+afectación ganglionar es el factor pronóstico más importante tanto en el cáncer de laringe como en el resto de
+tumores de cabeza y cuello (MIR).
+
+y Glóticas: por aparición de tejido de granulación en la
+comisura posterior y aritenoides. El tratamiento es la
+exéresis láser.
+y Subglototraqueales: su tratamiento es la resección con
+anastomosis termino-terminal o la utilización de técnicas
+de expansión del marco laríngeo.
+
+y Radioterapia: se asocia a la cirugía en casos de bordes
+de resección afectos o afectación ganglionar positiva.
+
+3.10. Traqueotomía
+
+y Quimioterapia: se emplea como tratamiento complementario o en tumores inoperables.
+
+La traqueotomía es una intervención para tratar compromisos de la vía aérea de carácter emergente cuando
+ocurren por encima de las cuerdas vocales. Se debe
+sospechar ante un paciente que presenta disnea, estridor
+inspiratorio y tiraje (MIR 19, 113).
+
+y Protocolo conservación de órgano: en algunos candidatos a cirugía radical se puede intentar conservar la laringe mediante el empleo combinado de quimioterapia
+y radioterapia. Si fracasa se realizará cirugía radical de
+rescate.
+
+La tráquea se localiza ventral al esófago y dorsal al istmo tiroideo. La traqueotomía se debe hacer en el 2.º o 3.er anillo y
+nunca en el 1.º, para evitar estenosis laringotraqueales (MIR).
+La conitotomía o cricotirotomía no es una traqueotomía de
+urgencia, ya que se abre la membrana cricotiroidea y no la
+tráquea. Sólo se debe realizar en casos de extrema urgencia fuera de un medio hospitalario, debido a la alta incidencia de estenosis laríngeas que genera.
+
+Recuerda...
+El cáncer de laringe es el más frecuente de los tumores
+de cabeza y cuello (a excepción del cáncer de piel).
+La localización más frecuente en países mediterráneos es la
+supraglótica, mientras que en los países
+anglosajones es la glótica.
+El síntoma principal en los tumores glóticos es la
+disfonía. Ante una disfonía de más de 2 semanas de
+duración, debemos realizar una laringoscopia (MIR).
+La clínica más frecuente del cáncer supraglótico es el picor
+faríngeo y otras manifestaciones inespecíficas.
+Es el que más metástasis ganglionares da.
+El pronóstico lo da la afectación ganglionar metastásica: glótico,
+mejor pronóstico. Supraglótico, peor pronóstico. Las recidivas
+aparecen en los dos primeros años postratamiento.
+
+Pronóstico
+
+Figura 15. Traqueotomía en el 2.º anillo traqueal.
+
+El principal factor pronóstico en el cáncer laríngeo es la
+existencia de adenopatías, siendo más frecuente la existencia de éstas en la localización supraglótica y subglótica,
+y menos frecuente en la glótica (de ahí que los tumores
+glóticos tengan un mejor pronóstico). Las metástasis a
+distancia son muy raras en el momento del diagnóstico.
+El 80% de recidivas suelen aparecer antes de los dos años
+del tratamiento. Existe un riesgo del 20-25% de aparición
+de segundas neoplasias primarias, sobre todo en el área
+faringolaríngea, pulmón y esófago, ya que están expuestos
+al mismo tipo de agentes cancerígenos.
+
+53
+
+Otorrinolaringología
+
+Manual AMIR
+
+54
+
+

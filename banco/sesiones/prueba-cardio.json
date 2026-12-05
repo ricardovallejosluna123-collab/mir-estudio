@@ -1,0 +1,51 @@
+{
+  "asignaturas": "Cardiología: cardiopatía isquémica (Top 01)",
+  "fecha": "Dom 22 nov",
+  "minutos": 4.5,
+  "orden": 1,
+  "preguntas": [
+    {
+      "correcta": "C",
+      "enunciado": "Varón de 57 años, fumador, que acude a urgencias por dolor torácico opresivo de 4 horas. ECG: elevación del ST de 2 mm en II, III y aVF. En la exploración: TA 80/40 mmHg, FC 42 lpm, ingurgitación yugular, auscultación pulmonar limpia, sin soplos. SatO2 95 %. ¿Cuál es el diagnóstico más probable?",
+      "explicacion": "Infarto inferior (II, III, aVF) + hipotensión + ingurgitación yugular + pulmones limpios = infarto del ventrículo derecho (la coronaria derecha riega la cara inferior y el VD). La bradicardia encaja porque la misma arteria riega el nodo sinusal y el AV. La rotura del papilar daría soplo y edema pulmonar; la del septo, soplo pansistólico nuevo. Clave: tríada hipotensión + IY + pulmón limpio → VD → volumen y evitar nitratos.",
+      "id": "q1",
+      "opciones": [
+        "IAM con elevación del ST inferior, sin más complicaciones",
+        "IAM con elevación del ST inferior con rotura del músculo papilar posteromedial",
+        "IAM con elevación del ST inferior con extensión al ventrículo derecho",
+        "IAM con elevación del ST inferior con rotura del septo interventricular"
+      ],
+      "origen": "MIR 2026 #121, reescrita",
+      "tema": "Cardiología T4 · Cardiopatía isquémica"
+    },
+    {
+      "correcta": "D",
+      "enunciado": "Varón de 56 años que tuvo un síndrome coronario agudo hace un año. Está asintomático. En la revisión: TA 136/84 mmHg y colesterol LDL 98 mg/dL. Respecto a la prevención secundaria, ¿qué ajuste es necesario?",
+      "explicacion": "En prevención secundaria los objetivos son LDL <55 mg/dL (y bajar al menos un 50 % del basal) y TA <130/80 mmHg si se tolera. Con 136/84 y LDL 98 falla en las dos cosas, así que hay que optimizar ambas. Recuerda la escalera del LDL: estatina de alta potencia → + ezetimiba → + ácido bempedoico o iPCSK9.",
+      "id": "q2",
+      "opciones": [
+        "Solo optimizar el tratamiento antihipertensivo",
+        "Solo optimizar el tratamiento hipolipemiante",
+        "Ninguno: la TA y el LDL están en objetivo",
+        "Optimizar tanto el tratamiento antihipertensivo como el hipolipemiante"
+      ],
+      "origen": "MIR 2026 #140, reescrita",
+      "tema": "Cardiología T4 · Cardiopatía isquémica"
+    },
+    {
+      "correcta": "B",
+      "enunciado": "Varón de 81 años con HTA, diabetes y un AIT hace 2 años, ingresado por un IAM sin elevación del ST. La coronariografía muestra enfermedad multivaso no revascularizable. Función renal normal, sin anemia. ¿Qué antiagregación recomienda como primera opción?",
+      "explicacion": "Tras un SCA: AAS indefinido + un inhibidor de P2Y12 durante 12 meses. El prasugrel está contraindicado con ictus o AIT previo. El ticagrelor sería el preferido, pero la dosis es de 90 mg cada 12 horas, no cada 24: esa opción tiene un error escondido. Queda el clopidogrel, el único sin fallos. Pregunta trampa: lee siempre la dosis.",
+      "id": "q3",
+      "opciones": [
+        "AAS 100 mg/día indefinido",
+        "AAS 100 mg/día indefinido + clopidogrel 75 mg/día durante 1 año",
+        "AAS 100 mg/día indefinido + ticagrelor 90 mg/día durante 1 año",
+        "AAS 100 mg/día indefinido + prasugrel 5 mg/día durante 1 año"
+      ],
+      "origen": "MIR 2025 #208, reescrita",
+      "tema": "Cardiología T4 · Cardiopatía isquémica"
+    }
+  ],
+  "titulo": "Prueba · Cardiología (3 preguntas)"
+}

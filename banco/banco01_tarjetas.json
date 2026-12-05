@@ -1,0 +1,170 @@
+[
+ {
+  "qid": "q02",
+  "tipo": "fallada",
+  "tema": "Neumología · Fisiología (T1)",
+  "clave": "Hipoxemia que NO corrige con O₂ al 100 % → SHUNT.",
+  "front": "<b>Neumología · Fisiología (T1)</b><br><br>Varón de 50 años con neumonía bilateral extensa. PaO2 de 55 mmHg que apenas mejora con oxígeno al 100 %. ¿Cuál es el mecanismo de la hipoxemia?<br><br>A. Hipoventilación alveolar<br>B. Cortocircuito (shunt)<br>C. Alteración de la difusión<br>D. Disminución de la FiO2",
+  "back": "<b>B. Cortocircuito (shunt)</b><br><br><i>En el banco marqué la C.</i><br><br><b>Paso a paso:</b><ol><li>La neumonía llena los alvéolos de exudado: esos alvéolos no ventilan.</li><li>La sangre que pasa por ellos sale sin oxigenar, dé lo que dé de O₂ (el O₂ no llega a ese alvéolo).</li><li>La difusión, el V/Q y la hipoventilación SÍ mejoran con O₂ → el que no mejora es el shunt.</li></ol>La hipoxemia que NO se corrige con O2 al 100 % es la del SHUNT: la sangre pasa por alvéolos llenos de exudado y no ventilados, así que más oxígeno no llega a ella. El desequilibrio V/Q, la difusión y la hipoventilación sí mejoran con O2.<br><br>🔑 <b>Hipoxemia que NO corrige con O₂ al 100 % → SHUNT.</b><br><br><small><b>Conceptos de esta tarjeta:</b> FiO2: fracción inspirada de O₂ · V/Q: ventilación/perfusión</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q06",
+  "tipo": "fallada",
+  "tema": "Neumología · Fisiología (T1)",
+  "clave": "Hipercapnia + gradiente A-a NORMAL → HIPOVENTILACIÓN (falla el centro o la «bomba», no el pulmón).",
+  "front": "<b>Neumología · Fisiología (T1)</b><br><br>Mujer de 25 años encontrada somnolienta tras tomar opioides. Gasometría arterial basal: PaO2 55 mmHg, PaCO2 70 mmHg y gradiente alveoloarterial de O2 normal. ¿Cuál es el mecanismo?<br><br>A. Shunt<br>B. Desequilibrio ventilación/perfusión<br>C. Alteración de la difusión<br>D. Hipoventilación alveolar",
+  "back": "<b>D. Hipoventilación alveolar</b><br><br><i>En el banco marqué la B.</i><br><br><b>Paso a paso:</b><ol><li>¿Hay hipercapnia? Sí (PaCO₂ 70) → algo ventila poco.</li><li>¿El gradiente A-a es normal? Sí → el pulmón intercambia bien.</li><li>Pulmón sano + ventila poco = hipoventilación (opioides, sedantes, neuromuscular).</li><li>V/Q, shunt y difusión tienen el gradiente AUMENTADO.</li></ol>HIPERCAPNIA + gradiente A-a NORMAL = HIPOVENTILACIÓN: el pulmón está sano y lo que falla es el centro respiratorio (opioides). En el shunt, el V/Q y la difusión el gradiente A-a está AUMENTADO.<br><br>🔑 <b>Hipercapnia + gradiente A-a NORMAL → HIPOVENTILACIÓN (falla el centro o la «bomba», no el pulmón).</b><br><br><small><b>Conceptos de esta tarjeta:</b> A-a: gradiente alveoloarterial de O₂ · PaCO₂: presión arterial de CO₂</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q07",
+  "tipo": "fallada",
+  "tema": "Nefrología · Glomerulonefritis",
+  "clave": "Nefrótico en NIÑO sin datos atípicos → cambios mínimos → CORTICOIDES SIN biopsia.",
+  "front": "<b>Nefrología · Glomerulonefritis</b><br><br>Niño de 4 años con edemas palpebrales, proteinuria de 5 g/día y albúmina de 1,8 g/dL. Función renal y complemento normales, sin hematuria. ¿Cuál es la actitud?<br><br>A. Biopsia renal antes de tratar<br>B. Corticoides sin biopsia previa<br>C. Ciclofosfamida<br>D. Solo IECA",
+  "back": "<b>B. Corticoides sin biopsia previa</b><br><br><i>En el banco marqué la A.</i><br><br><b>Paso a paso:</b><ol><li>Niño de 2-6 años + nefrótico puro (sin hematuria, HTA, insuficiencia renal ni C3 bajo) = cambios mínimos casi seguro.</li><li>Por eso se trata de entrada con corticoides, sin biopsiar.</li><li>Biopsia solo si es corticorresistente o tiene datos atípicos.</li></ol>Síndrome nefrótico en un NIÑO sin datos atípicos (sin hematuria, ni HTA, ni insuficiencia renal, con complemento normal) = enfermedad de CAMBIOS MÍNIMOS → corticoides de entrada, SIN biopsia. Solo se biopsia si es corticorresistente o tiene datos atípicos.<br><br>🔑 <b>Nefrótico en NIÑO sin datos atípicos → cambios mínimos → CORTICOIDES SIN biopsia.</b><br><br><small><b>Conceptos de esta tarjeta:</b> C3: fracción 3 del complemento</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q08",
+  "tipo": "fallada",
+  "tema": "Cardiología · Valvulopatías",
+  "clave": "Estenosis aórtica SEVERA + SÍNTOMAS → cambiar la válvula; anciano/frágil/alto riesgo → TAVI.",
+  "front": "<b>Cardiología · Valvulopatías</b><br><br>Mujer de 86 años, frágil, con síncopes de esfuerzo. Soplo sistólico eyectivo en foco aórtico irradiado a carótidas y segundo ruido muy débil. Ecocardiograma: área valvular 0,7 cm², gradiente medio 50 mmHg y FEVI conservada. ¿Cuál es la actitud?<br><br>A. Seguimiento con ecocardiograma anual, porque la FEVI está conservada<br>B. Valvuloplastia aórtica con balón como tratamiento definitivo<br>C. Recambio valvular quirúrgico<br>D. Implante percutáneo de prótesis aórtica (TAVI)",
+  "back": "<b>D. Implante percutáneo de prótesis aórtica (TAVI)</b><br><br><i>En el banco marqué la A.</i><br><br><b>Paso a paso:</b><ol><li>¿Severa? Área 0,7 cm² (<1) y gradiente medio 50 (>40) → sí.</li><li>¿Síntomas? Síncope de esfuerzo → sí. Severa + síntomas = indicación de recambio, aunque la FEVI sea normal (por eso no vale «seguimiento»).</li><li>¿Cirugía o percutánea? 86 años y frágil → TAVI.</li><li>La valvuloplastia con balón solo es puente: la válvula se vuelve a estrechar.</li></ol>Estenosis aórtica SEVERA (área <1 cm², gradiente medio >40) y SINTOMÁTICA (síncope) → hay que cambiar la válvula, aunque la FEVI sea normal. En una anciana frágil o de alto riesgo quirúrgico → TAVI. La valvuloplastia con balón solo sirve como puente, porque la válvula se reestenosa.<br><br>🔑 <b>Estenosis aórtica SEVERA + SÍNTOMAS → cambiar la válvula; anciano/frágil/alto riesgo → TAVI.</b><br><br><small><b>Conceptos de esta tarjeta:</b> TAVI: implante percutáneo de válvula aórtica · FEVI: fracción de eyección del VI</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q09",
+  "tipo": "fallada",
+  "tema": "Neumología · Pleura",
+  "clave": "Criterios de Light: basta UNO → EXUDADO (prot. líq/suero >0,5 · LDH líq/suero >0,6 · LDH líq >2/3 del límite normal).",
+  "front": "<b>Neumología · Pleura</b><br><br>Derrame pleural con cociente de proteínas líquido/suero de 0,7 y cociente de LDH líquido/suero de 0,8. ¿Cómo se clasifica?<br><br>A. Trasudado por insuficiencia cardiaca<br>B. Trasudado por cirrosis<br>C. Exudado<br>D. No se puede clasificar sin la glucosa del líquido",
+  "back": "<b>C. Exudado</b><br><br><i>En el banco marqué la A.</i><br><br><b>Paso a paso:</b><ol><li>Proteínas 0,7 → >0,5 → criterio cumplido.</li><li>LDH 0,8 → >0,6 → criterio cumplido.</li><li>Con uno basta → exudado. La glucosa no hace falta para clasificar.</li><li>IC y cirrosis dan TRASUDADOS (ningún criterio).</li></ol>Criterios de Light: es EXUDADO si cumple al menos uno: proteínas líquido/suero >0,5; LDH líquido/suero >0,6; o LDH del líquido >2/3 del límite superior normal en suero. Aquí cumple dos. La IC y la cirrosis dan trasudados.<br><br>🔑 <b>Criterios de Light: basta UNO → EXUDADO (prot. líq/suero >0,5 · LDH líq/suero >0,6 · LDH líq >2/3 del límite normal).</b><br><br><small><b>Conceptos de esta tarjeta:</b> LDH: lactato deshidrogenasa · IC: insuficiencia cardiaca</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q10",
+  "tipo": "fallada",
+  "tema": "Dermatología · Ampollosas",
+  "clave": "Ampollas FLÁCIDAS + empieza en BOCA + Nikolsky + → PÉNFIGO VULGAR (antidesmogleína 3).",
+  "front": "<b>Dermatología · Ampollosas</b><br><br>Mujer de 50 años con erosiones orales dolorosas desde hace 2 meses y después ampollas flácidas en el tronco que se rompen con facilidad. Signo de Nikolsky positivo. ¿Cuál es el diagnóstico y su anticuerpo?<br><br>A. Penfigoide ampolloso; anti-BP180<br>B. Dermatitis herpetiforme; antitransglutaminasa<br>C. Epidermólisis ampollosa adquirida; anticolágeno VII<br>D. Pénfigo vulgar; antidesmogleína 3",
+  "back": "<b>D. Pénfigo vulgar; antidesmogleína 3</b><br><br><i>En el banco marqué la A.</i><br><br><b>Paso a paso:</b><ol><li>¿Flácidas o tensas? Flácidas → la ampolla es intraepidérmica (frágil) → pénfigo.</li><li>¿Mucosas? Empezó en la boca → típico del pénfigo vulgar.</li><li>Nikolsky + (la piel se despega al frotar) → pénfigo.</li><li>Penfigoide = anciano, ampollas TENSAS, sin mucosas, Nikolsky −, anti-BP180.</li></ol>Ampollas FLÁCIDAS (intraepidérmicas) + empieza en la BOCA + Nikolsky positivo = PÉNFIGO VULGAR, con anticuerpos contra la desmogleína 3. El penfigoide da ampollas TENSAS en ancianos, sin mucosas y con Nikolsky negativo.<br><br>🔑 <b>Ampollas FLÁCIDAS + empieza en BOCA + Nikolsky + → PÉNFIGO VULGAR (antidesmogleína 3).</b><br><br><small><b>Conceptos de esta tarjeta:</b> BP180: antígeno del penfigoide ampolloso</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q12",
+  "tipo": "fallada",
+  "tema": "Neumología · TEP (T6)",
+  "clave": "Estable con sospecha ALTA de TEP → HBPM YA + angioTC, SIN dímero D.",
+  "front": "<b>Neumología · TEP (T6)</b><br><br>Varón de 60 años, hemodinámicamente estable, con sospecha clínica ALTA de TEP (escala de Wells alta). ¿Qué haces?<br><br>A. Pedir dímero D y, si es negativo, descartar el TEP<br>B. Administrar HBPM y hacer una angioTC, sin pedir dímero D<br>C. Gammagrafía de ventilación/perfusión como primera prueba<br>D. Angiografía pulmonar directamente",
+  "back": "<b>B. Administrar HBPM y hacer una angioTC, sin pedir dímero D</b><br><br><i>En el banco marqué la A.</i><br><br><b>Paso a paso:</b><ol><li>¿Estable o inestable? Estable → probabilidad clínica.</li><li>¿Sospecha alta? Sí → el dímero D no sirve (un negativo no descarta con sospecha alta).</li><li>Así que: dosis de HBPM ya + angioTC directa.</li><li>Dímero D = solo sospecha baja-media. Gammagrafía = solo si la angioTC está contraindicada.</li></ol>Lo de hoy: paciente ESTABLE con sospecha ALTA → HBPM ya + angioTC, SIN dímero D (con sospecha alta un dímero D negativo no descarta). El dímero D es para la sospecha baja-media. La gammagrafía, solo si la angioTC está contraindicada; la angiografía casi no se usa.<br><br>🔑 <b>Estable con sospecha ALTA de TEP → HBPM YA + angioTC, SIN dímero D.</b><br><br><small><b>Conceptos de esta tarjeta:</b> HBPM: heparina de bajo peso molecular · TEP: tromboembolismo pulmonar</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q21",
+  "tipo": "fallada",
+  "tema": "Cardiología · Taquiarritmias",
+  "clave": "Taquicardia regular QRS estrecho ESTABLE → vagales → ADENOSINA. Inestable → cardioversión.",
+  "front": "<b>Cardiología · Taquiarritmias</b><br><br>Mujer de 30 años con palpitaciones de inicio y fin bruscos. TA 120/75 mmHg. ECG: taquicardia regular de QRS estrecho a 180 lpm sin ondas P visibles. Las maniobras vagales no funcionan. ¿Cuál es el siguiente paso?<br><br>A. Cardioversión eléctrica<br>B. Amiodarona intravenosa<br>C. Adenosina intravenosa en bolo rápido<br>D. Digoxina intravenosa",
+  "back": "<b>C. Adenosina intravenosa en bolo rápido</b><br><br><i>En el banco marqué la D.</i><br><br><b>Paso a paso:</b><ol><li>¿Estable? TA 120/75 → sí.</li><li>Regular, QRS estrecho, sin P, inicio y fin bruscos = reentrada intranodal (TPSV).</li><li>1.º maniobras vagales; si fallan → adenosina en bolo rápido (o verapamilo).</li><li>La cardioversión eléctrica es solo para el paciente inestable.</li></ol>Taquicardia regular de QRS estrecho en paciente ESTABLE = probable taquicardia por reentrada intranodal → 1.º maniobras vagales, 2.º ADENOSINA en bolo rápido (o verapamilo). La cardioversión eléctrica se reserva para el paciente inestable.<br><br>🔑 <b>Taquicardia regular QRS estrecho ESTABLE → vagales → ADENOSINA. Inestable → cardioversión.</b><br><br><small><b>Conceptos de esta tarjeta:</b> TPSV: taquicardia paroxística supraventricular · QRS: complejo ventricular del ECG</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q22",
+  "tipo": "fallada",
+  "tema": "Neumología · Fisiología / intersticiales",
+  "clave": "Fibrosis pulmonar → RESTRICTIVO: FVC ↓, FEV1/FVC normal o ↑, DLCO ↓.",
+  "front": "<b>Neumología · Fisiología / intersticiales</b><br><br>Varón de 66 años con disnea progresiva, crepitantes «en velcro» en las bases y acropaquias. ¿Qué espirometría y DLCO esperas?<br><br>A. FEV1/FVC <0,7 con DLCO normal<br>B. FEV1/FVC <0,7 con DLCO baja<br>C. FVC baja, FEV1/FVC normal o alto y DLCO baja<br>D. FVC normal y DLCO alta",
+  "back": "<b>C. FVC baja, FEV1/FVC normal o alto y DLCO baja</b><br><br><i>En el banco marqué la B.</i><br><br><b>Paso a paso:</b><ol><li>Crepitantes «en velcro» + acropaquias → fibrosis pulmonar.</li><li>El pulmón rígido tiene poco volumen → FVC baja. Vacía rápido → FEV1/FVC normal o alto.</li><li>La membrana engrosada difunde mal → DLCO baja.</li><li>FEV1/FVC <0,7 = obstrucción (EPOC, asma): no encaja.</li></ol>Clínica de fibrosis pulmonar → patrón RESTRICTIVO: la FVC baja y el cociente FEV1/FVC es normal o alto (el pulmón rígido vacía rápido) + DLCO BAJA por el engrosamiento de la membrana. El FEV1/FVC <0,7 es la obstrucción (EPOC, asma). Con enfisema la DLCO baja; con asma es normal.<br><br>🔑 <b>Fibrosis pulmonar → RESTRICTIVO: FVC ↓, FEV1/FVC normal o ↑, DLCO ↓.</b><br><br><small><b>Conceptos de esta tarjeta:</b> FVC: capacidad vital forzada · FEV1: volumen espirado en el 1.er segundo · DLCO: capacidad de difusión del CO</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q03",
+  "tipo": "dudosa",
+  "tema": "Dermatología · Melanoma",
+  "clave": "Melanoma localizado: factor pronóstico más importante → ESPESOR DE BRESLOW.",
+  "front": "<b>Dermatología · Melanoma</b><br><br>Melanoma de extensión superficial en la espalda, extirpado y sin metástasis. ¿Cuál es el factor pronóstico más importante?<br><br>A. Nivel de Clark<br>B. Espesor de Breslow<br>C. Diámetro de la lesión<br>D. Color de la lesión",
+  "back": "<b>B. Espesor de Breslow</b><br><br>En el melanoma localizado, el factor pronóstico más importante es el ESPESOR DE BRESLOW (en milímetros, desde la granulosa hasta la célula tumoral más profunda). También decide los márgenes de la cirugía y si se hace biopsia del ganglio centinela. El nivel de Clark ya no se usa.<br><br>🔑 <b>Melanoma localizado: factor pronóstico más importante → ESPESOR DE BRESLOW.</b><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q05",
+  "tipo": "dudosa",
+  "tema": "Cardiología · Pericardio",
+  "clave": "Taponamiento: tríada de Beck + PULSO PARADÓJICO. Kussmaul + knock → constrictiva.",
+  "front": "<b>Cardiología · Pericardio</b><br><br>Mujer de 60 años con cáncer de pulmón y disnea progresiva. TA 85/60 mmHg, FC 120 lpm, ingurgitación yugular y tonos cardiacos apagados. ¿Qué signo esperas encontrar?<br><br>A. Pulso paradójico: caída de la PAS >10 mmHg en la inspiración<br>B. Signo de Kussmaul con «knock» pericárdico<br>C. Pulso bisferiens<br>D. Soplo diastólico en foco aórtico",
+  "back": "<b>A. Pulso paradójico: caída de la PAS >10 mmHg en la inspiración</b><br><br>Taponamiento cardiaco: tríada de Beck (hipotensión + ingurgitación yugular + tonos apagados) + PULSO PARADÓJICO. El signo de Kussmaul y el «knock» pericárdico son de la pericarditis CONSTRICTIVA. Tratamiento del taponamiento: pericardiocentesis urgente.<br><br>🔑 <b>Taponamiento: tríada de Beck + PULSO PARADÓJICO. Kussmaul + knock → constrictiva.</b><br><br><small><b>Conceptos de esta tarjeta:</b> PAS: presión arterial sistólica</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q11",
+  "tipo": "dudosa",
+  "tema": "Cardiología · Valvulopatías",
+  "clave": "Presión diferencial amplia + pulso céler + Musset + soplo diastólico → INSUFICIENCIA AÓRTICA.",
+  "front": "<b>Cardiología · Valvulopatías</b><br><br>Varón de 45 años con pulsos «saltones», TA 160/45 mmHg, balanceo de la cabeza con cada latido y soplo diastólico decreciente en el borde esternal izquierdo. ¿Cuál es el diagnóstico?<br><br>A. Estenosis aórtica<br>B. Miocardiopatía hipertrófica obstructiva<br>C. Insuficiencia aórtica crónica severa<br>D. Estenosis mitral",
+  "back": "<b>C. Insuficiencia aórtica crónica severa</b><br><br>Presión diferencial muy amplia (PAS alta y PAD baja) + pulso céler (de Corrigan) + signo de Musset (balanceo de la cabeza) + soplo DIASTÓLICO decreciente = insuficiencia aórtica crónica severa. La estenosis aórtica da pulso débil y tardío y soplo sistólico; la estenosis mitral, retumbo diastólico en el ápex.<br><br>🔑 <b>Presión diferencial amplia + pulso céler + Musset + soplo diastólico → INSUFICIENCIA AÓRTICA.</b><br><br><small><b>Conceptos de esta tarjeta:</b> PAD: presión arterial diastólica</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q13",
+  "tipo": "dudosa",
+  "tema": "Psiquiatría · Antipsicóticos",
+  "clave": "Fiebre + rigidez + confusión + CK alta tras antipsicótico → SNM → suspender + dantroleno/bromocriptina.",
+  "front": "<b>Psiquiatría · Antipsicóticos</b><br><br>Varón de 30 años con esquizofrenia que empieza haloperidol. A los 4 días: fiebre de 40 °C, rigidez «en tubo de plomo», confusión, sudoración y CK de 15.000. ¿Cuál es la actitud?<br><br>A. Suspender el antipsicótico, soporte y dantroleno o bromocriptina<br>B. Subir la dosis de haloperidol<br>C. Ciproheptadina<br>D. Biperideno como único tratamiento",
+  "back": "<b>A. Suspender el antipsicótico, soporte y dantroleno o bromocriptina</b><br><br>Síndrome neuroléptico maligno: fiebre + rigidez + alteración de la conciencia + disautonomía + CK muy alta, al iniciar o subir un antipsicótico. Se suspende el fármaco y se da soporte, más dantroleno (relaja el músculo) o bromocriptina (agonista dopaminérgico). La ciproheptadina es para el síndrome serotoninérgico; el biperideno, para la distonía aguda.<br><br>🔑 <b>Fiebre + rigidez + confusión + CK alta tras antipsicótico → SNM → suspender + dantroleno/bromocriptina.</b><br><br><small><b>Conceptos de esta tarjeta:</b> SNM: síndrome neuroléptico maligno · CK: creatina cinasa</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q16",
+  "tipo": "dudosa",
+  "tema": "Nefrología · Glomerulonefritis",
+  "clave": "«Espículas / plata / subepitelial / anti-PLA2R» → NEFROPATÍA MEMBRANOSA (1.ª causa de nefrótico en el adulto).",
+  "front": "<b>Nefrología · Glomerulonefritis</b><br><br>Varón de 55 años con síndrome nefrótico. En la biopsia: engrosamiento difuso de la membrana basal con «espículas» en la tinción de plata y depósitos subepiteliales. ¿Cuál es el diagnóstico y el anticuerpo característico?<br><br>A. Nefropatía IgA; depósitos de IgA en el mesangio<br>B. Enfermedad de cambios mínimos; fusión de los podocitos<br>C. Nefropatía membranosa; anticuerpos anti-PLA2R<br>D. Glomerulonefritis membranoproliferativa; C3 bajo",
+  "back": "<b>C. Nefropatía membranosa; anticuerpos anti-PLA2R</b><br><br>La causa más frecuente de síndrome nefrótico en el adulto es la NEFROPATÍA MEMBRANOSA: espículas en la plata + depósitos subepiteliales + anti-PLA2R (forma primaria). Pista: «espículas / plata / anti-PLA2R → membranosa». Busca siempre un tumor en mayores de 50-60 años.<br><br>🔑 <b>«Espículas / plata / subepitelial / anti-PLA2R» → NEFROPATÍA MEMBRANOSA (1.ª causa de nefrótico en el adulto).</b><br><br><small><b>Conceptos de esta tarjeta:</b> MBG: membrana basal glomerular · PLA2R: receptor de la fosfolipasa A2</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q18",
+  "tipo": "dudosa",
+  "tema": "Neumología · Asma",
+  "clave": "Asma leve → budesonida-formoterol A DEMANDA (ya NO salbutamol solo).",
+  "front": "<b>Neumología · Asma</b><br><br>Paciente con asma leve, con síntomas una vez por semana. Según las guías actuales (GINA/GEMA), ¿cuál es el tratamiento preferente?<br><br>A. Salbutamol a demanda como único tratamiento<br>B. Montelukast diario<br>C. Tiotropio<br>D. Budesonida-formoterol a demanda",
+  "back": "<b>D. Budesonida-formoterol a demanda</b><br><br>Ya no se recomienda el salbutamol (SABA) solo, porque se asocia a más exacerbaciones graves y muertes. Lo preferente en el asma leve es un corticoide inhalado con formoterol a demanda (budesonida-formoterol), que trata a la vez la inflamación y el broncoespasmo.<br><br>🔑 <b>Asma leve → budesonida-formoterol A DEMANDA (ya NO salbutamol solo).</b><br><br><small><b>Conceptos de esta tarjeta:</b> SABA: β2 de acción corta · GCI: glucocorticoide inhalado</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q19",
+  "tipo": "dudosa",
+  "tema": "Dermatología · Tumores",
+  "clave": "Pápula PERLADA + telangiectasias en la cara → CARCINOMA BASOCELULAR.",
+  "front": "<b>Dermatología · Tumores</b><br><br>Varón de 70 años, agricultor, con una pápula perlada de bordes con telangiectasias en el ala nasal, de crecimiento lento y que a veces sangra. ¿Cuál es el diagnóstico?<br><br>A. Carcinoma basocelular<br>B. Carcinoma epidermoide<br>C. Queratosis seborreica<br>D. Melanoma nodular",
+  "back": "<b>A. Carcinoma basocelular</b><br><br>Pápula PERLADA con TELANGIECTASIAS, de crecimiento lento, en la cara = CARCINOMA BASOCELULAR, el cáncer de piel más frecuente. Casi nunca metastatiza, pero invade localmente. En zonas faciales delicadas o recidivas se usa la cirugía de Mohs.<br><br>🔑 <b>Pápula PERLADA + telangiectasias en la cara → CARCINOMA BASOCELULAR.</b><br><br><small><b>Conceptos de esta tarjeta:</b> CBC: carcinoma basocelular</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q20",
+  "tipo": "dudosa",
+  "tema": "Psiquiatría · Depresión",
+  "clave": "Depresión mayor → ISRS de 1.ª elección.",
+  "front": "<b>Psiquiatría · Depresión</b><br><br>Mujer de 35 años con un episodio depresivo mayor moderado y sin otras enfermedades. ¿Cuál es el tratamiento farmacológico de elección?<br><br>A. Antidepresivo tricíclico<br>B. ISRS (por ejemplo, sertralina)<br>C. Benzodiacepina<br>D. IMAO",
+  "back": "<b>B. ISRS (por ejemplo, sertralina)</b><br><br>Los ISRS son de primera elección por su eficacia y buena tolerancia. Los tricíclicos son igual de eficaces pero tienen más efectos adversos (anticolinérgicos, cardiotoxicidad, letales en sobredosis). Las benzodiacepinas no son antidepresivas. Los IMAO son de última línea por sus interacciones (crisis hipertensiva con la tiramina).<br><br>🔑 <b>Depresión mayor → ISRS de 1.ª elección.</b><br><br><small><b>Conceptos de esta tarjeta:</b> ISRS: inhibidores selectivos de la recaptación de serotonina · IMAO: inhibidores de la monoaminooxidasa</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q24",
+  "tipo": "dudosa",
+  "tema": "Cardiología · Insuficiencia cardiaca",
+  "clave": "IC con FEVI ↓: los 4 pilares (ARNI/IECA, BB, ARM, iSGLT2) bajan la mortalidad; la FUROSEMIDA solo alivia síntomas.",
+  "front": "<b>Cardiología · Insuficiencia cardiaca</b><br><br>Paciente con insuficiencia cardiaca y FEVI del 30 %. ¿Qué fármaco mejora los síntomas pero NO ha demostrado reducir la mortalidad?<br><br>A. Sacubitrilo-valsartán<br>B. Bisoprolol<br>C. Dapagliflozina<br>D. Furosemida",
+  "back": "<b>D. Furosemida</b><br><br>Los 4 pilares que reducen la mortalidad en la IC con FEVI deprimida: ARNI (sacubitrilo-valsartán) o IECA/ARA II, betabloqueante, antagonista mineralocorticoide (espironolactona/eplerenona) e iSGLT2 (dapagliflozina/empagliflozina). Los diuréticos de asa (furosemida) alivian la congestión pero no cambian el pronóstico.<br><br>🔑 <b>IC con FEVI ↓: los 4 pilares (ARNI/IECA, BB, ARM, iSGLT2) bajan la mortalidad; la FUROSEMIDA solo alivia síntomas.</b><br><br><small><b>Conceptos de esta tarjeta:</b> ARNI: sacubitrilo-valsartán · BB: betabloqueante · ARM: antagonista mineralocorticoide · iSGLT2: glucosúricos</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q26",
+  "tipo": "dudosa",
+  "tema": "Dermatología · Paniculitis",
+  "clave": "Eritema nodoso → paniculitis SEPTAL SIN vasculitis.",
+  "front": "<b>Dermatología · Paniculitis</b><br><br>Mujer de 25 años con nódulos rojos y dolorosos en la cara anterior de las piernas, que no se ulceran, tras una faringitis. ¿Qué mostrará la biopsia?<br><br>A. Vasculitis leucocitoclástica<br>B. Paniculitis lobulillar con vasculitis<br>C. Paniculitis septal sin vasculitis<br>D. Dermatitis de interfase",
+  "back": "<b>C. Paniculitis septal sin vasculitis</b><br><br>Eritema nodoso: nódulos dolorosos PRETIBIALES que no se ulceran ni dejan cicatriz. Es la paniculitis más frecuente: SEPTAL SIN vasculitis. Causas: infección estreptocócica (la más frecuente), sarcoidosis, fármacos, embarazo y enfermedad inflamatoria intestinal. La paniculitis lobulillar con vasculitis es el eritema indurado de Bazin (que sí se ulcera).<br><br>🔑 <b>Eritema nodoso → paniculitis SEPTAL SIN vasculitis.</b><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q27",
+  "tipo": "dudosa",
+  "tema": "Psiquiatría · Alcohol",
+  "clave": "Delirium tremens (48-72 h sin alcohol) → BENZODIACEPINAS + TIAMINA.",
+  "front": "<b>Psiquiatría · Alcohol</b><br><br>Varón de 50 años, gran bebedor, ingresado hace 3 días por una fractura. Presenta agitación, desorientación, alucinaciones visuales de insectos, temblor, fiebre y taquicardia. ¿Cuál es el tratamiento?<br><br>A. Haloperidol en monoterapia<br>B. Disulfiram<br>C. Naltrexona<br>D. Benzodiacepinas + tiamina",
+  "back": "<b>D. Benzodiacepinas + tiamina</b><br><br>Delirium tremens: aparece a las 48-72 h de dejar el alcohol, con alucinaciones visuales (zoopsias), agitación e hiperactividad autonómica (fiebre, taquicardia). Se trata con BENZODIACEPINAS (diazepam, o lorazepam si hay hepatopatía) + TIAMINA, que se da antes de la glucosa para prevenir el Wernicke. El haloperidol solo baja el umbral convulsivo. El disulfiram y la naltrexona son para la deshabituación.<br><br>🔑 <b>Delirium tremens (48-72 h sin alcohol) → BENZODIACEPINAS + TIAMINA.</b><br><small>Origen: banco mixto 1 (propia)</small>"
+ },
+ {
+  "qid": "q28",
+  "tipo": "dudosa",
+  "tema": "Nefrología · Ácido-base",
+  "clave": "Anión gap = Na − (Cl + HCO₃). Diarrea → acidosis metabólica con AG NORMAL (hiperclorémica).",
+  "front": "<b>Nefrología · Ácido-base</b><br><br>Varón de 40 años con diarrea profusa desde hace 5 días. pH 7,28, HCO3 14 mEq/L, PaCO2 29 mmHg, Na 140 y Cl 115 mEq/L. ¿Qué trastorno tiene?<br><br>A. Acidosis metabólica con anión gap aumentado<br>B. Alcalosis metabólica<br>C. Acidosis respiratoria<br>D. Acidosis metabólica con anión gap normal (hiperclorémica)",
+  "back": "<b>D. Acidosis metabólica con anión gap normal (hiperclorémica)</b><br><br>pH bajo con HCO3 bajo = acidosis metabólica (la PaCO2 baja es la compensación). Anión gap = Na − (Cl + HCO3) = 140 − (115 + 14) = 11 → NORMAL. Acidosis con anión gap normal e hipercloremia = pérdida de bicarbonato por DIARREA (o acidosis tubular renal). El anión gap aumentado es de la cetoacidosis, la acidosis láctica, la insuficiencia renal y los tóxicos.<br><br>🔑 <b>Anión gap = Na − (Cl + HCO₃). Diarrea → acidosis metabólica con AG NORMAL (hiperclorémica).</b><br><br><small><b>Conceptos de esta tarjeta:</b> AG: anión gap</small><br><small>Origen: banco mixto 1 (propia)</small>"
+ }
+]

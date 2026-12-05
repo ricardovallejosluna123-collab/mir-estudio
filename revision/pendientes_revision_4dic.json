@@ -1,0 +1,305 @@
+[
+ {
+  "nid": "1791907153121",
+  "guid": "x,EbI@WJ}f",
+  "deck": "MIR::03 Cardiologia::(Top 03) T10 Enfermedades de la aorta y patologia arterial",
+  "tags": "Aorta::B13_Casos_clinicos",
+  "front": "CASO: Disección tipo A con TA 190/100 y FC 100. ¿Qué das y en qué orden?",
+  "back": "Opioide → <b>labetalol IV</b> (PAS &lt;120, FC ≤60) → si PAS ≥120, <b>nitroprusiato o IECA IV</b> → <b>cirugía inmediata</b>.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Siglas:</b> <b>IECA</b> = inhibidores de la enzima convertidora de angiotensina; <b>PAS</b> = presión arterial sistólica; <b>TA</b> = tensión arterial; <b>FC</b> = frecuencia cardiaca</li></ul>",
+  "chips": [],
+  "texto": "esta bien esta, solo me gustaria un recordatorio  del orden de lo que se da porfavor osea en general. que es lo que se da en orden en la diseccion de la aorta"
+ },
+ {
+  "nid": "1791907153131",
+  "guid": "B:gBzH;L+W",
+  "deck": "MIR::03 Cardiologia::(Top 03) T10 Enfermedades de la aorta y patologia arterial",
+  "tags": "Aorta::B13_Casos_clinicos",
+  "front": "CASO: Fumador con claudicación IIA estable. ¿Tratamiento?",
+  "back": "<b>Dejar de fumar, estatina de alta potencia (LDL &lt;55), antiplaquetario (sintomático), ergoterapia</b>, control de HTA y DM; no revascularizar.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Siglas:</b> <b>LDL</b> = lipoproteínas de baja densidad; <b>HTA</b> = hipertensión arterial; <b>DM</b> = diabetes mellitus</li></ul>",
+  "chips": [
+   "No entiendo la respuesta"
+  ],
+  "texto": "En la tarjeta del tto solo me sale esto: Las dos estrategias más eficaces para aumentar la distancia de la marcha:\nEstatinas: ↓ síntesis de colesterol, estabilizan la placa y mejoran la distancia de la marcha.\nErgoterapia: caminar hasta que aparezca la claudicación para estimular la formación de circulación colateral que rodea la estenosis. No se recomienda con lesiones tróficas (Fontaine IV)."
+ },
+ {
+  "nid": "1792105637940",
+  "guid": "m[E)Um6]sv",
+  "deck": "MIR::03 Cardiologia::(Top 04) T6 Taquicardias",
+  "tags": "Taquicardias::Casos_clinicos",
+  "front": "CASO: Joven con síncope al sonar el despertador y T mellada.",
+  "back": "<b>SQTL2 (KCNH2, IKr ↓)</b>.",
+  "chips": [],
+  "texto": "todo bien en esta ahora ya me la se, solo actualiza el formato de la pregunta  aun caso mas mir oseaa esta bien pero no me pregunta nada al final o acomodarlo como veas conveniente"
+ },
+ {
+  "nid": "1792168441450",
+  "guid": "eTl4&OzF6",
+  "deck": "MIR::06 Neumologia::(Top 02) T2 Neoplasias pulmonares::01_Nodulo_pulmonar_solitario",
+  "tags": "marked Neoplasias_pulmonares::B1_Nodulo_pulmonar_solitario",
+  "front": "NPS &gt;8 mm de <b>BAJO riesgo</b>: ¿qué criterios cumple y cómo se maneja?",
+  "back": "Cumple <b>al menos 2 criterios de benignidad</b> (típicamente <b>&lt;35 años y no fumador</b>).<br><b>Manejo:</b> <b>TC de baja radiación semestral y a los 2 años</b>. Si se mantiene <b>estable → alta</b>; si <b>crece → considerarlo de alto riesgo</b>.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Siglas:</b> <b>NPS</b> = nódulo pulmonar solitario; <b>TC</b> = tomografía computarizada</li></ul>",
+  "chips": [
+   "Mnemotecnia",
+   "No entiendo la respuesta"
+  ],
+  "texto": "No entiendo de donde sale que es << 35 años y no fumador supongo que es un un cirtetio de la benignidad de los NPS de bajo riesgo no ? me gustiaria en esta los criterios almenos loas mas importantes de esta patologia porfavor "
+ },
+ {
+  "nid": "1792168441650",
+  "guid": "BWawbrG`1s",
+  "deck": "MIR::06 Neumologia::(Top 02) T2 Neoplasias pulmonares::08_Tratamiento_CNCP::A_Por_estadios",
+  "tags": "marked Neoplasias_pulmonares::B8A_Tratamiento_CNCP_por_estadios",
+  "front": "<b>CASO:</b> Epidermoide IIIB irresecable (T4N2), sin progresión tras QT-RT, EGFR nativo, PD-L1 del 40 %. ¿Consolidación?",
+  "back": "<b>Durvalumab 1 año</b> (EGFR nativo; PD-L1 ≥1 % según la EMA; iniciado en los 42 días tras la QT).<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Siglas:</b> <b>PD-L1</b> = ligando 1 de la proteína de muerte celular programada 1; <b>QT-RT</b> = quimioterapia + radioterapia; <b>EGFR</b> = receptor del factor de crecimiento epidérmico; <b>EMA</b> = Agencia Europea de Medicamentos; <b>QT</b> = quimioterapia</li></ul>",
+  "chips": [
+   "No entiendo la respuesta"
+  ],
+  "texto": ""
+ },
+ {
+  "nid": "1792395410866",
+  "guid": "F]tLAkgg}q",
+  "deck": "MIR::06 Neumologia::(Top 03) T3 Enfermedades de la pleura::02_Toracocentesis::A_Criterios_de_Light_y_bioquimica",
+  "tags": "P_B2A",
+  "front": "<b>Glucosa</b> y <b>pH</b> bajos: umbrales y causas.",
+  "back": "Glucosa <b>&lt; 60 mg/dl</b> (o cociente líquido/suero &lt; 0,5) y pH <b>&lt; 7,30</b> (consumo de glucosa en el líquido). Con <b>pH &lt; 7,20 y glucosa &lt; 60</b> (recuadro «Recuerda…»), 5 causas: 🧠 «<b>TAP-NE</b>»:<ul><li><b>T</b>uberculosis</li><li><b>A</b>rtritis reumatoide</li><li><b>P</b>araneumónico complicado</li><li><b>N</b>eoplasia</li><li>Rotura <b>E</b>sofágica</li></ul>El manual cita también el lupus en el listado general, pero luego dice que en el lupus glucosa y pH son <b>normales</b>.",
+  "chips": [],
+  "texto": "Todo bien en esta la marque por error seguro"
+ },
+ {
+  "nid": "1792395410869",
+  "guid": "h[unJ;24E+",
+  "deck": "MIR::06 Neumologia::(Top 03) T3 Enfermedades de la pleura::02_Toracocentesis::A_Criterios_de_Light_y_bioquimica",
+  "tags": "P_B2A",
+  "front": "<b>CASO</b>: IC con furosemida. Líquido/suero: proteínas 0,55; LDH 0,4; LDH líquido muy baja; gradiente de albúmina 1,5. ¿Exudado o trasudado?",
+  "back": "<b>Trasudado</b>. El cociente de proteínas (0,55) engaña por el diurético; el <b>gradiente de albúmina 1,5 (&gt; 1,2)</b> lo desenmascara como falso exudado. Además la LDH es baja y la IC es la causa típica.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Siglas:</b> <b>LDH</b> = lactato deshidrogenasa; <b>IC</b> = insuficiencia cardiaca</li></ul>",
+  "chips": [
+   "No entiendo la respuesta"
+  ],
+  "texto": "necesito un indaicion de eso del cociente de proteinas osea engaña al diuretico pero eso com afecta en que sea trasudado ?"
+ },
+ {
+  "nid": "1792556596852",
+  "guid": "uk15:g<J?h",
+  "deck": "MIR::06 Neumologia::(Top 08) T9 Enfermedades intersticiales 1 NII::01_Generalidades_EPID",
+  "tags": "leech sanguijuela_rehecha T9_B1",
+  "front": "CASO: varón de 58 años con disnea de esfuerzo y tos seca. FVC 60 %, FEV₁/FVC 0,85, DLCO 40 %. SpO₂ 96 % en reposo y 88 % al caminar.",
+  "back": "<b>Respuesta:</b> EPID en fase inicial (patrón restrictivo con DLCO baja).<ol><li><b>FVC 60 % ↓ y FEV1/FVC 0,85</b> (normal o alto) = patrón <b>restrictivo</b>, no obstructivo.</li><li><b>DLCO 40 % ↓↓</b> = falla el paso del oxígeno por la membrana alveolo-capilar.</li><li><b>SpO₂ normal en reposo y 88 % al caminar</b> = hipoxemia de esfuerzo, típica de la alteración de la difusión.</li><li>Regla: <b>restrictivo + DLCO ↓ = intersticial</b>; restrictivo + DLCO normal = pared torácica, músculo o obesidad.</li></ol><br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>EPID:</b> enfermedad pulmonar intersticial difusa.</li><li><b>Patrón restrictivo:</b> el pulmón no se expande bien: FVC ↓ con FEV1/FVC normal o alto.</li><li><b>Siglas:</b> <b>FEV1</b> = volumen espiratorio forzado en el primer segundo; <b>DLCO</b> = capacidad de difusión pulmonar del monóxido de carbono; <b>EPID</b> = enfermedades pulmonares intersticiales difusas; <b>FVC</b> = capacidad vital forzada</li></ul>",
+  "chips": [
+   "No entiendo la respuesta"
+  ],
+  "texto": "me gustaria saber como esos sintomas en su conjunto o por que al dinal llega a un epid porfavor"
+ },
+ {
+  "nid": "1792556596863",
+  "guid": "wh2]|k#C%R",
+  "deck": "MIR::06 Neumologia::(Top 08) T9 Enfermedades intersticiales 1 NII::02_Radiologia_FITNESS_LBA_y_biopsias",
+  "tags": "T9_B2",
+  "front": "<b>LBA</b> según la celularidad predominante en las EPID.",
+  "back": "<table border=\"1\" cellpadding=\"4\" style=\"border-collapse:collapse\"><tbody><tr><th>Predominio</th><th>Enfermedades</th></tr><tr><td><b>Linfocítico ↑ CD4/CD8</b></td><td><b>Sarcoidosis</b></td></tr><tr><td><b>Linfocítico ↓ CD4/CD8</b></td><td><b>NH crónica</b>, <b>NOC</b></td></tr><tr><td><b>PMN</b></td><td><b>FPI</b>, NH aguda</td></tr><tr><td><b>Eosinófilos</b></td><td>Eosinofilias pulmonares, neumonitis por fármacos (<b>excepto amiodarona</b>)</td></tr><tr><td><b>Macrófagos</b></td><td><b>Proteinosis alveolar</b> (PAS+), neumonitis por <b>amiodarona</b></td></tr><tr><td><b>Células de Langerhans &gt; 5 %</b></td><td><b>Histiocitosis X</b></td></tr></tbody></table>🧠 La <b>sarcoidosis</b> es la única con cociente CD4/CD8 <b>alto</b>.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Siglas:</b> <b>CD4/CD8</b> = cociente de linfocitos T CD4 y CD8; <b>EPID</b> = enfermedades pulmonares intersticiales difusas; <b>NOC</b> = neumonía organizada criptogenética; <b>FPI</b> = fibrosis pulmonar idiopática; <b>LBA</b> = lavado broncoalveolar; <b>PMN</b> = polimorfonucleares; <b>NH</b> = neumonitis por hipersensibilidad</li></ul>",
+  "chips": [
+   "Dividirla"
+  ],
+  "texto": ""
+ },
+ {
+  "nid": "1792556596880",
+  "guid": "bI^oRptk`q",
+  "deck": "MIR::06 Neumologia::(Top 08) T9 Enfermedades intersticiales 1 NII::03_FPI_patogenia_clinica_e_imagen",
+  "tags": "T9_B3",
+  "front": "<b>CASO</b>: mismo paciente. ¿Qué patrón espirométrico, qué DLCO y qué oxigenación esperas?",
+  "back": "<b>Restrictivo</b>, <b>DLCO baja</b> y <b>hipoxemia con ↑ gradiente A-a durante el ejercicio</b>.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Siglas:</b> <b>DLCO</b> = capacidad de difusión pulmonar del monóxido de carbono</li></ul>",
+  "chips": [],
+  "texto": "En esta por ejemplo dice MISMO PACIENTE pero a cual se reifere ? este tipo de pregutnas siempre debemos de colocar el enunciado anterior o almneos un cotextolo suficiente para entender a que se refire porfa"
+ },
+ {
+  "nid": "1792556596900",
+  "guid": "F)NAqSPbdn",
+  "deck": "MIR::06 Neumologia::(Top 08) T9 Enfermedades intersticiales 1 NII::05_Otras_neumonitis_idiopaticas",
+  "tags": "T9_B5",
+  "front": "<b>NID</b>: TCAR, LBA y diagnóstico.",
+  "back": "TCAR: <b>vidrio deslustrado</b> (puede haber zonas reticulares; <b>panal muy infrecuente</b>).<br>LBA: <b>macrófagos hiperpigmentados</b> (por el tabaco).<br>Diagnóstico: <b>biopsia</b>.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Siglas:</b> <b>TCAR</b> = tomografía computarizada de alta resolución; <b>LBA</b> = lavado broncoalveolar; <b>NID</b> = neumonía intersticial descamativa</li></ul>",
+  "chips": [
+   "Pregunta ambigua"
+  ],
+  "texto": "EN el NID que podemos en su:\nO similar a eso podria ser la preguna"
+ },
+ {
+  "nid": "1793051291729",
+  "guid": "q+M&L:bly%",
+  "deck": "MIR::06 Neumologia::(Top 09) T8 SDRA::02_Clinica_diagnostico_Berlin_y_pronostico",
+  "tags": "T8_B2",
+  "front": "Berlín: <b>gravedad con intubación</b> y PEEP exigida.",
+  "back": "<table border=\"1\" cellpadding=\"4\" style=\"border-collapse:collapse\"><tr><th>Gravedad</th><th>PaO₂/FiO₂</th><th>SatO₂/FiO₂</th></tr><tr><td><b>Leve</b></td><td>201-300</td><td>235-315</td></tr><tr><td><b>Moderado</b></td><td>101-200</td><td>148-235</td></tr><tr><td><b>Grave</b></td><td><b>≤ 100</b></td><td>≤ 148</td></tr></table>Se exige <b>PEEP ≥ 5 cmH₂O</b>.<br>🧠 <b>100 - 200 - 300</b> (de peor a mejor).<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Siglas:</b> <b>PEEP</b> = presión positiva al final de la espiración</li></ul>",
+  "chips": [],
+  "texto": "No entiendo cual es el PEEP "
+ },
+ {
+  "nid": "1793051298506",
+  "guid": "wq<t4PbpNe",
+  "deck": "MIR::06 Neumologia::(Top 06) T11 Enfermedades intersticiales 3 procesos no bien conocidos::02_Sarcoidosis_II_manifestaciones_extratoracicas_Lofgren_y_Heerfordt",
+  "tags": "T11_B2",
+  "front": "<b>CASO</b>: varón de 40 años con fiebre, uveítis, aumento bilateral de las parótidas y parálisis facial brusca.",
+  "back": "<b>Síndrome de Heerfordt-Waldenström</b> (fiebre uveoparotídea).",
+  "chips": [
+   "No entiendo la respuesta"
+  ],
+  "texto": "Ni se que es ese sdr explicalo porfa y como se relaciona a este caso y si plan este sdr tiene algo mas que ver con neumologia o es solo un sintoma de los que tiene."
+ },
+ {
+  "nid": "1793051315471",
+  "guid": "D@H-weEWk<",
+  "deck": "MIR::06 Neumologia::(Top 10) T7 Trastornos de la ventilacion::01_Hipoventilacion_e_hiperventilacion_alveolar",
+  "tags": "T7_B1",
+  "front": "<b>CASO</b>: varón de 45 años con depresión respiratoria grave tras un sedante; de día respira bien de forma voluntaria; gasometría diurna normal salvo HCO3 elevado; pausas centrales nocturnas.",
+  "back": "<b>Hipoventilación alveolar primaria (maldición de Ondina).</b> Se trata con <b>BiPAP</b> (o marcapasos diafragmático). No es SOH (no hay obesidad), ni miastenia, ni EPOC.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Siglas:</b> <b>BiPAP</b> = presión positiva con dos niveles (inspiratoria y espiratoria); <b>HCO3</b> = bicarbonato; <b>EPOC</b> = enfermedad pulmonar obstructiva crónica; <b>SOH</b> = síndrome de obesidad-hipoventilación</li></ul>",
+  "chips": [
+   "No entiendo la respuesta"
+  ],
+  "texto": "como se llega al dx ?"
+ },
+ {
+  "nid": "1793051315512",
+  "guid": "o}CwA@kF<_",
+  "deck": "MIR::06 Neumologia::(Top 10) T7 Trastornos de la ventilacion::04_Apnea_del_sueno_III_tratamiento_AOS_y_apnea_central",
+  "tags": "T7_B4",
+  "front": "<b>AC</b>: diagnóstico y primer paso del tratamiento.",
+  "back": "<b>Diagnóstico:</b> <b>polisomnografía</b>.<br><b>Primer paso y pilar del tratamiento:</b> <b>optimizar el tratamiento médico de la insuficiencia cardiaca</b> (MIR 24).",
+  "chips": [],
+  "texto": "Que es AC ?"
+ },
+ {
+  "nid": "1793051315517",
+  "guid": "El4_kQheGm",
+  "deck": "MIR::06 Neumologia::(Top 10) T7 Trastornos de la ventilacion::04_Apnea_del_sueno_III_tratamiento_AOS_y_apnea_central",
+  "tags": "marked T7_B4",
+  "front": "<b>CASO</b>: varón de 58 años con IAH 35/h, sin somnolencia (Epworth 4) y sin HTA.",
+  "back": "<b>Indicar CPAP</b>: el <b>IAH ≥ 30 (AOS grave)</b> es indicación <b>independientemente de los síntomas</b>. Cirugía y avance mandibular no son primera línea aquí.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Siglas:</b> <b>CPAP</b> = presión positiva continua en la vía aérea; <b>AOS</b> = apnea obstructiva del sueño; <b>HTA</b> = hipertensión arterial; <b>IAH</b> = índice de apnea-hipopnea</li></ul>",
+  "chips": [
+   "Pregunta ambigua"
+  ],
+  "texto": "solo me dice lo del paciente pero no me dice que debo de repsonder, en este caso seria que indicamos en el paciente ? o similar"
+ },
+ {
+  "nid": "1793342200113",
+  "guid": "E-+%;tGO(9",
+  "deck": "MIR::17 Dermatologia::(Top 02) T6 Infecciones::03_Herpes_simple_y_molusco",
+  "tags": "B3 marked",
+  "front": "<b>Ficha: aciclovir / valaciclovir / famciclovir (inhibidores de la ADN polimerasa vírica)</b>",
+  "back": "<ul><li><b>Qué es:</b> análogos de nucleósidos de la guanina que sirven contra los virus herpes. El <b>valaciclovir</b> es el precursor del aciclovir, con mejor absorción oral (una toma menos al día). <i>(Ampliación, no viene en el manual)</i></li><li><b>Cómo actúa (mecanismo en el herpes):</b> el virus los activa con su propia timidina-quinasa; el compuesto activo <b>se incorpora al ADN vírico y bloquea la ADN polimerasa</b>, así que el virus no puede copiarse. Actúan sobre el virus en replicación, no sobre el latente.</li><li><b>Dónde actúa:</b> células infectadas por el virus (dentro del núcleo, donde se copia el ADN).</li><li><b>Cómo se usa:</b> oral en brotes (más dosis y días en primoinfección); IV en eczema herpeticum o enfermedad grave; supresor a diario en recaídas frecuentes.</li><li><b>Cuándo se indica:</b> primoinfección y reactivación orolabial/genital, panadizo, eczema herpeticum, infección crónica en inmunodeprimidos.</li><li><b>Efectos adversos / precauciones:</b> bien tolerados; <b>ajustar dosis en insuficiencia renal</b> (neurotoxicidad y nefrotoxicidad si se acumulan) y mantener buena hidratación. <i>(Ampliación, no viene en el manual)</i></li></ul><br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Inhibidores de la ADN polimerasa vírica:</b> aciclovir, valaciclovir y famciclovir: impiden que el virus copie su ADN.</li><li><b>Siglas:</b> <b>ADN</b> = ácido desoxirribonucleico</li></ul>",
+  "chips": [
+   "Muy larga",
+   "No entiendo la respuesta"
+  ],
+  "texto": ""
+ },
+ {
+  "nid": "1793737325603",
+  "guid": "T3pG$-}!h]",
+  "deck": "MIR::03 Cardiologia::(Top 01) T4 Cardiopatia isquemica::Actualizacion_2026",
+  "tags": "CardiopatiaIsquemica::B13_Actualizacion_2026",
+  "front": "<b>CASO: Mujer de 80 años con FA a 170 lpm, dolor torácico, troponina elevada con curva y coronariografía solo con placas estables. ¿Tipo?</b>",
+  "back": "<b>Infarto secundario.</b> La arritmia causa el desequilibrio aporte-demanda (demanda alta por la taquicardia) y no hay complicación coronaria aguda.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Desequilibrio aporte-demanda:</b> el corazón necesita más O₂ del que le llega (taquicardia, anemia, hipotensión...).</li><li><b>Siglas:</b> <b>FA</b> = fibrilación auricular</li></ul>",
+  "chips": [
+   "No entiendo la respuesta"
+  ],
+  "texto": "no entiendo por que e sun infarto secundario"
+ },
+ {
+  "nid": "1794089388143",
+  "guid": "bEV3Gf38]N",
+  "deck": "MIR::14 Psiquiatria::(Top 01) T3 Trastornos del estado de ánimo::B04 Depresión secundaria y suicidio",
+  "tags": "marked PQ_T3",
+  "front": "<b>Factores de riesgo suicida (Tabla 4)</b>",
+  "back": "<ul><li><b>Sexo masculino:</b> las mujeres hacen más <b>intentos</b>; los hombres, más suicidios <b>consumados</b>.</li><li><b>Edad avanzada (>65 años)</b>; en adolescentes es la 3.ª causa de muerte.</li><li><b>Intento autolítico o autolesiones previas.</b></li><li>Enfermedad física crónica, dolorosa o incapacitante.</li><li>Desempleo; viudedad, separación o divorcio.</li><li><b>Síntomas psicóticos (depresión delirante).</b></li><li>Aislamiento social, medio rural.</li><li><b>Medios de alta letalidad</b> (precipitación, ahorcamiento) y <b>falta de medidas de autorrescate</b>.</li><li>Otros: abuso de alcohol, nivel sociocultural alto, raza blanca, antecedentes familiares.</li></ul><br><b>Protector:</b> la religión.<br>🔑 <b>Truco de la guía AMIR:</b> el orden de frecuencia por patologías sigue la regla «DESI fue a ALCOHete…» (tarjeta anterior).",
+  "chips": [
+   "Mnemotecnia"
+  ],
+  "texto": "todo bien "
+ },
+ {
+  "nid": "1794089388193",
+  "guid": "Js4~1Cm}ow",
+  "deck": "MIR::14 Psiquiatria::(Top 01) T3 Trastornos del estado de ánimo::B12 ISRS, IRSN y atípicos",
+  "tags": "marked PQ_T3",
+  "front": "<b>IRSN e ISRN: fármacos y qué añaden a los ISRS</b>",
+  "back": "<table border=\"1\" cellpadding=\"4\" style=\"border-collapse:collapse\"><tbody><tr><th>Grupo</th><th>Fármacos</th><th>Particularidades</th></tr><tr><td><b>IRSN</b></td><td>Venlafaxina, duloxetina, desvenlafaxina (metabolito de la venlafaxina, menos metabolismo hepático)</td><td>Como los ISRS más <b>aumento de TA, sudoración, secreción gástrica y broncoconstricción</b> (por la noradrenalina); leves y poco frecuentes</td></tr><tr><td><b>ISRN</b></td><td>Reboxetina</td><td>Perfil <b>estimulante</b>: más insomnio y ansiedad que los ISRS</td></tr></tbody></table><br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>IRSN / ISRN:</b> inhibidores de la recaptación de serotonina y noradrenalina / solo de noradrenalina.</li><li><b>Siglas:</b> <b>IRSN</b> = inhibidor de la recaptación de serotonina y noradrenalina; <b>ISRS</b> = inhibidor selectivo de la recaptación de serotonina; <b>TA</b> = tensión arterial</li></ul>",
+  "chips": [
+   "No entiendo la respuesta",
+   "Mnemotecnia"
+  ],
+  "texto": ""
+ },
+ {
+  "nid": "1794089388202",
+  "guid": "v%B8=*Ns-x",
+  "deck": "MIR::14 Psiquiatria::(Top 01) T3 Trastornos del estado de ánimo::B14 Cuadros resumen",
+  "tags": "marked PQ_T3",
+  "front": "<b>Cuadro resumen comparativo de los antidepresivos</b>",
+  "back": "<table border=\"1\" cellpadding=\"4\" style=\"border-collapse:collapse\"><tr><th>Grupo</th><th>Fármacos clave</th><th>Rasgo clave</th><th>Efecto adverso característico</th></tr><tr><td><b>IMAO</b></td><td>Tranilcipromina, fenelcina, moclobemida (reversible)</td><td>Bloquean la MAO; <b>depresión atípica</b>; lavado 2-5 semanas</td><td><b>Crisis hipertensiva por tiramina</b></td></tr><tr><td><b>Tricíclicos</b></td><td>Amitriptilina, clomipramina (sedantes); imipramina, desimipramina, nortriptilina (activadores)</td><td>Más eficaces, más efectos adversos</td><td><b>Anticolinérgicos, arritmias (QRS ancho)</b>; intoxicación: <b>bicarbonato</b></td></tr><tr><td><b>ISRS</b></td><td>Paroxetina, sertralina, fluoxetina, fluvoxamina, citalopram, escitalopram</td><td><b>Primera elección</b>; seguros en intoxicación</td><td>Digestivos, <b>disfunción sexual</b>, síndrome serotoninérgico</td></tr><tr><td><b>IRSN</b></td><td>Venlafaxina, duloxetina, desvenlafaxina</td><td>Como ISRS + noradrenalina</td><td><b>↑ TA</b>, sudoración</td></tr><tr><td><b>ISRN</b></td><td>Reboxetina</td><td>Estimulante</td><td>Insomnio y ansiedad</td></tr><tr><td><b>Atípicos</b></td><td>Trazodona, mianserina, mirtazapina, bupropion</td><td>Trazodona sedante; mianserina en ancianos; mirtazapina hipnótico; bupropion solo para <b>tabaco</b> (España)</td><td>Trazodona: <b>priapismo</b></td></tr><tr><td><b>Otros</b></td><td>Vortioxetina (multimodal), esketamina (nasal, NMDA, resistente)</td><td>—</td><td>—</td></tr></table><br><b>Datos clave:</b> efecto a las <b>4-6 semanas</b> · mantener <b>6-12 meses</b> · sin tolerancia ni dependencia · ancianos: <b>«DESI MIrA al NORTe»</b>.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Siglas:</b> <b>NMDA</b> = N-metil-D-aspartato; <b>IMAO</b> = inhibidor de la monoaminooxidasa; <b>IRSN</b> = inhibidor de la recaptación de serotonina y noradrenalina; <b>ISRS</b> = inhibidor selectivo de la recaptación de serotonina; <b>MAO</b> = monoaminooxidasa; <b>QRS</b> = complejo QRS del ECG; <b>TA</b> = tensión arterial</li></ul>",
+  "chips": [
+   "Dividirla"
+  ],
+  "texto": ""
+ },
+ {
+  "nid": "1794550357964",
+  "guid": "rcpD)fg/Fm",
+  "deck": "MIR::13 Nefrologia::(Top 03) T2 Glomerulonefritis::B1 Conceptos hematuria y clasificacion",
+  "tags": "marked NF_T2",
+  "front": "Glomerulopatías asociadas a ANCA (tabla 4): c-ANCA, p-ANCA y cuáles dan GNRP tipo III",
+  "back": "<table border=\"1\" cellpadding=\"4\" style=\"border-collapse:collapse\"><tr><th>c-ANCA (citoplasmático, antiproteinasa 3)</th><th>p-ANCA (perinuclear, antimieloperoxidasa)</th></tr><tr><td>• <b>Granulomatosis con poliangeítis (Wegener)</b>: muy sensible y específico (90 %)<br>• Churg-Strauss (puede dar c- o p-ANCA)</td><td>• <b>GNRP tipo III</b> (pauciinmune)<br>• <b>Poliangeítis microscópica</b><br>• Churg-Strauss<br>• Angeítis por hipersensibilidad (fármacos)</td></tr></table>Los ANCA no aparecen en la GNRP tipo I ni en la II.<br><br>⚡ <b>Detección rápida:</b> Wegener = c-ANCA; poliangeítis microscópica = p-ANCA.<br><br>🔑 <b>Pista del examen:</b> GNRP + ANCA positivo = <b>tipo III</b> y buen pronóstico relativo.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>ANCA:</b> autoanticuerpos contra el citoplasma del neutrófilo. <b>c-ANCA</b> (citoplasmático, antiproteinasa 3) y <b>p-ANCA</b> (perinuclear, antimieloperoxidasa).</li><li><b>Siglas:</b> <b>GNRP</b> = glomerulonefritis rápidamente progresiva; <b>GPA</b> = granulomatosis con poliangeítis; <b>PAM</b> = poliangeítis microscópica; <b>ANCA</b> = anticuerpos anticitoplasma de neutrófilo</li></ul>",
+  "chips": [
+   "Muy larga",
+   "No entiendo la respuesta"
+  ],
+  "texto": ""
+ },
+ {
+  "nid": "1794550357966",
+  "guid": "d@V+B6@SaY",
+  "deck": "MIR::13 Nefrologia::(Top 03) T2 Glomerulonefritis::B1 Conceptos hematuria y clasificacion",
+  "tags": "marked NF_T2",
+  "front": "Caso (LG MIR 2018 #130): varón de 28 años con hematuria macroscópica; ¿qué dato de la orina apoya GMN? (A hematíes dismórficos y/o cilindros hemáticos; B proteinuria de 1 g/día con tira reactiva negativa y microalbuminuria &gt;300 mg/24 h; C hematuria con piuria sin bacteriuria; D coágulos visibles en la orina)",
+  "back": "<b>Respuesta correcta: A.</b><br><br><b>Hematíes dismórficos y/o cilindros hemáticos</b>.<br><br>Pregunta con 4 opciones: A) hematíes dismórficos y/o cilindros hemáticos; B) proteinuria 1 g/día con tira negativa y microalbuminuria &gt;300 mg/24 h; C) hematuria con piuria sin bacteriuria; D) coágulos visibles.<br><b>Por qué las otras fallan:</b> B no orienta a GMN (la tira reactiva detecta albúmina; proteinuria con tira negativa sugiere otras proteínas, p. ej. cadenas ligeras); C (hematuria con piuria sin bacteriuria) sugiere vía urinaria (p. ej. tuberculosis); D (coágulos visibles) apunta a <b>vía urinaria</b>, nunca a glomerular.<br><br>⚡ <b>Detección rápida:</b> Hematuria + dismórficos/cilindros = glomerular; coágulos = urológica.<br><br>🔑 <b>Pista del examen:</b> Libro Gordo 2018 #130: cilindros hemáticos = <b>patognomónico</b> de daño glomerular; dismórficos sobre todo si &gt;80 %.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Cilindro hemático:</b> molde de hematíes que se forma en el túbulo; solo se origina si la sangre viene del <b>glomérulo</b> (patognomónico de daño glomerular).</li><li><b>Hematíes dismórficos:</b> hematíes deformados por el paso a través de la membrana basal glomerular; orientan a hematuria de origen glomerular.</li><li><b>Siglas:</b> <b>GMN</b> = glomerulonefritis</li></ul>",
+  "chips": [
+   "Formato desordenado",
+   "Pregunta ambigua"
+  ],
+  "texto": "la respuesta y el enunciado estan desordenado y no lo enteindo "
+ },
+ {
+  "nid": "1794550358028",
+  "guid": "Ni*~#Ve4,=",
+  "deck": "MIR::13 Nefrologia::(Top 03) T2 Glomerulonefritis::B6 Mesangial IgA (Berger)",
+  "tags": "NF_T2",
+  "front": "Caso (LG MIR 2022 #151): varón de 22 años, orina casi negra desde hace 12 h, catarro hace 4-5 días, PA 150/95, creatinina 0,8, proteinuria 0,75 g/24 h, 90 % dismórficos, autoinmunidad normal (A GMN aguda postinfecciosa; B nefropatía IgA; C nefritis tubulointersticial aguda; D nefropatía de cambios mínimos)",
+  "back": "<b>Respuesta correcta: B.</b><br><br><b>Nefropatía IgA (B).</b><br><br><b>Paso a paso:</b><ol><li>Hematuria macro + HTA + proteinuria no nefrótica + dismórficos = <b>síndrome nefrítico</b> (glomerular).</li><li>Latencia <b>4-5 días</b> (corta) → no postinfecciosa (precisa 1-2 semanas).</li><li>Sin datos de nefrótico → no cambios mínimos.</li></ol><b>Por qué no las otras:</b> NIA = síndrome tubular; postinfecciosa = latencia más larga y C3 bajo.<br><br>⚡ <b>Detección rápida:</b> Catarro + orina negra en 4-5 días + joven = IgA.<br><br>🔑 <b>Pista del examen:</b> Latencia corta = IgA.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Síndrome nefrítico:</b> hematuria + proteinuria <b>no nefrótica</b> + fracaso renal agudo + HTA (y edema/oliguria).</li><li><b>Siglas:</b> <b>HTA</b> = hipertensión arterial; <b>NIA</b> = nefritis intersticial aguda; <b>GMN</b> = glomerulonefritis; <b>IgA</b> = inmunoglobulina A; <b>PA</b> = presión arterial</li></ul>",
+  "chips": [
+   "Formato desordenado"
+  ],
+  "texto": ""
+ },
+ {
+  "nid": "1794727600977",
+  "guid": "zq:?kT*Y9m",
+  "deck": "MIR::13 Nefrologia::(Top 05) T8 Microangiopatia trombotica SHU y PTT::B1 Concepto fisiopatologia clinica y tratamiento",
+  "tags": "marked NF_T8",
+  "front": "¿Cuál es el mecanismo del SHU?",
+  "back": "El <b>SHU</b> se debe a una <b>activación anormal de la vía alternativa del complemento</b>:<ul><li><b>SHU típico (niño):</b> la toxina Shiga de E. coli enterohemorrágico activa el complemento directamente.</li><li><b>SHU atípico:</b> otros estímulos (infecciones banales) en personas con <b>mutaciones de los reguladores del complemento</b> (factores B, H y D, properdina…).</li></ul>Esta activación daña el endotelio y produce agregación plaquetaria y microtrombos.<br><br>🧠 <b>Mnemotecnia:</b> 🔑 «<b>E-C5</b>: <b>E</b>culizumab bloquea <b>C5</b>» (mía).<br><br>⚡ <b>Detección rápida:</b> SHU = complemento; PTT = ADAMTS13.<br><br>🔑 <b>Pista del examen:</b> «SHU atípico» → mutación del complemento → eculizumab.<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Toxina Shiga (verotoxina):</b> toxina de E. coli enterohemorrágico O157:H7 (y Shigella) que daña el endotelio; el antibiótico aumenta su liberación.</li><li><b>Siglas:</b> <b>SHU</b> = síndrome hemolítico urémico; <b>ADAMTS13</b> = A Disintegrin And Metalloproteinase with a ThromboSpondin type 1 motif, member 13; <b>PTT</b> = púrpura trombótica trombocitopénica</li></ul>",
+  "chips": [],
+  "texto": "que es el E-C5 ? solo agregar eso"
+ },
+ {
+  "nid": "1794968580017",
+  "guid": "tW:<]W@4/p",
+  "deck": "MIR::03 Cardiologia::(Top 06) T12 Enfermedades del pericardio::B4 Etiologias y dolor toracico",
+  "tags": "CAR_T12",
+  "front": "Caso: varón de 58 años, 3 días tras un IAM anterior transmural, con dolor pleurítico, roce pericárdico y ECG con ↑ST cóncavo difuso. ¿Tratamiento inicial más adecuado? (A Paracetamol, evitando AINE si responde; B Ibuprofeno 600 mg/8 h y colchicina; C Heparina sódica; D Prednisona a dosis altas)",
+  "back": "<b>Respuesta A: paracetamol.</b><br><br><b>Paso a paso:</b><ol><li>Primeros días tras IAM transmural + dolor pleurítico + roce + ECG = pericarditis postinfarto precoz.</li><li><b>A ✔:</b> paracetamol; los AINE retrasan la cicatrización del infarto.</li><li><b>B ✘:</b> sólo si no responde.</li><li><b>C ✘:</b> no se anticoagula.</li><li><b>D ✘:</b> los corticoides no son de primera línea.</li></ol><br><br>⚡ <b>Detección rápida:</b> Pericarditis a los 3 días de un IAM = paracetamol.<br><br>🔑 <b>Pista del examen:</b> Propia (elaborada sobre el Manual).<br><br><br><hr><b>📘 Conceptos de esta tarjeta</b><ul><li><b>Síndrome de Dressler:</b> pericarditis/pleuritis autoinmune con fiebre que aparece desde la primera semana tras un infarto.</li><li><b>Siglas:</b> <b>IAM</b> = infarto agudo de miocardio; <b>ECG</b> = electrocardiograma; <b>AINE</b> = antiinflamatorios no esteroideos; <b>ST</b> = segmento ST del ECG</li></ul>",
+  "chips": [
+   "Formato desordenado"
+  ],
+  "texto": ""
+ }
+]

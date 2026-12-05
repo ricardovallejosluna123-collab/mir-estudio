@@ -1,0 +1,193 @@
+Libro Gordo AMIR
+ Tema 3. Fármacos en Cardiología
+MIR 2023
+55.   ¿Cuál es el mecanismo por el que la ivabradi-
+      na, actuando en las células del nodo sinoauri-
+      cular, produce una disminución de la frecuen-
+      cia cardíaca?:
+      1. Potencia la repolarización al activar corrientes de
+         salida de potasio.
+      2. Modula los receptores beta-1 adrenérgicos.
+      3. Bloquea la corriente de marcapaso If.
+      4. Activa los receptores muscarínicos M2.
+  Pregunta sencilla sobre el mecanismo de acción de la
+  ivabradina. Este fármaco actúa inhibiendo las corrien-
+  tes de entrada de sodio del canal iónico If. Por este
+  mecanismo enlentece la despolarización de las célu-
+  las marcapasos disminuyendo con ello la frecuencia
+  cardiaca.
+                                            Respuesta: 3
+MIR 2021
+38.   Paciente de 72 años de edad que acude a urgen-
+      cias por presentar aparatoso e importante angio-
+      edema lingual. No presenta urticaria asociada ni
+      refiere antecedentes de alergia a fármacos o
+      alimentos. Entre sus antecedentes personales
+      destacan diabetes mellitus tipo 2, dislipemia,
+      hipertensión arterial, hipotiroidismo y enferme-
+      dad de Parkinson. En tratamiento habitual con
+      metformina, simvastatina, enalapril, tiroxina y
+      levodopa, ¿cuál de los siguientes fármacos es con
+      mayor probabilidad el fármaco causal del cuadro
+      clínico descrito?:
+      1. Enalapril.
+      2. Simvastatina.
+      3. Metformina o levodopa por igual.
+      4. Levodopa.
+  Pregunta sencilla sobre uno de los efectos secunda-
+  rios más típico de los IECA, el angioedema. Recuerda
+  que ante un paciente en tratamiento con IECA (en
+  este caso enalapril) que consulta por tos irritativa o
+  angioedema se debe sustituir el IECA por un ARA-II,
+  que no producen en general ni tos ni angioedema.
+                                            Respuesta: 1
+                                                               4
+=====COL2
+                     Preguntas MIR 2017-2026 y sus comentarios
+ MIR 2021
+ 127. La aparición de torsades de pointes, por alar-
+      gamiento del intervalo QT en el electrocardio-
+      grama, puede aparecer con más probabilidad
+      en el curso de un tratamiento antiarrítmico con
+      fármacos del grupo:
+      1. Ia (por ejemplo, procainamida).
+      2. Ib (por ejemplo, lidocaína).
+      3. II (por ejemplo, bisoprolol).
+      4. IV (por ejemplo, diltiazem).
+  Pregunta de dificultad moderada, dado que son
+  infrecuentes las preguntas directas sobre antiarrít-
+  micos en el MIR. Los antiarrítmicos que se asocian
+  típicamente a alargamiento del intervalo QT son los
+  de tipo III (amiodarona, sotalol) y los de tipo Ia (procai-
+  namida). Los antiarrítmicos de tipo Ib y Ic no alargan
+  el intervalo QT.
+                                              Respuesta: 1
+ MIR 2020
+ 152. Señale cuál de los siguientes grupos terapéuticos
+      ha demostrado disminuir la morbimortalidad
+      cardiovascular y total en pacientes hipertensos,
+      mayores de 55 años y con antecedentes de episo-
+      dios cardiovasculares o diabetes:
+      1. Bloqueantes de los canales del calcio (calcioanta-
+         gonistas).
+      2. Diuréticos.
+      3. Inhibidores del enzima convertidor de angiotensina.
+      4. Betabloqueantes.
+  Pregunta fácil. Los IECA son los antihipertensivos de
+  elección en pacientes con diabetes o con enfermedad
+  cardiovascular establecida. También están especial-
+  mente indicados como antihipertensivos en pacien-
+  tes con insuficiencia cardiaca y con HTA vasculorrenal
+  (salvo si existe estenosis bilateral de arterias renales,
+  que es una contraindicación para su uso).
+                                              Respuesta: 3
+#####PAGE 14
+Asignatura
+MIR 2020
+179. La asociación de fármacos inhibidores de la
+     enzima convertidora de la angiotensina y anta-
+     gonistas de la aldosterona puede ser útil en
+     algunos pacientes con insuficiencia cardiaca. No
+     obstante, deberemos vigilar especialmente en
+     estos casos:
+      1. La aparición o agravamiento de dislipemias.
+      2. Que pueden aumentar paradójicamente las ci-
+         fras tensionales.
+      3. La aparición de hiperpotasemia.
+      4. Los niveles de bradicininas circulantes.
+  Pregunta fácil. Los inhibidores del receptor de la
+  aldosterona (diuréticos ahorradores de potasio) tie-
+  nen riesgo de hiperpotasemia, por lo que deben
+  emplearse con precaución en pacientes que tomen
+  otros fármacos que puedan producir hiperpotasemia,
+  como los IECA/ARA-2 y los beta-bloqueantes.
+                                            Respuesta: 3
+MIR 2017
+205. Paciente de 90 años controlada en domicilio con
+     frecuentes demandas de atención domiciliaria.
+     En esta ocasión le avisan de nuevo por presentar
+     malestar general, náuseas, pérdida de apetito,
+     molestias abdominales inespecíficas, cansancio,
+     ligero aumento de su disnea habitual, y detec-
+     ción de pulso lento al controlar la cuidadora
+     la presión arterial en domicilio esta mañana.
+     Diagnosticada de doble lesión aórtica, fibrilación
+     auricular, insuficiencia cardiaca, isquemia por
+     embolia en pierna izquierda e HTA. En trata-
+     miento con furosemida 40 mg 2 comprimidos por
+     las mañanas, suplementos de potasio, digoxina 5
+     comprimidos de 0,25 mg a la semana, bisoprolol
+     1.5 mg/día, acenocumarol 1 mg/día y losartan
+     100 mg/día. En la exploración, eupneica en repo-
+     so, saturación O2 transcutánea 95%, PA 143/58
+     mmHg, FC 48 latidos por minuto, con bigeminis-
+     mo. Ligeros edemas maleolares, auscultación
+     pulmonar normal, auscultación cardiaca soplo
+     sistólico en foco aórtico. Temperatura y pulsos
+     distales sin cambios, palpación abdominal nor-
+     mal. ¿Cuál de las afirmaciones propuestas le
+     parece más probable?:
+      1. La paciente presenta empeoramiento de su ICC
+         por lo que se debe remitir a Urgencias para trata-
+         miento intensivo.
+      2. Los síntomas orientan a que podría tratarse de
+         una intoxicación digitálica.
+      3. Se trata de una dispepsia funcional por polime-
+         dicación y puede prescribir un inhibidor de la
+         bomba de protones para controlar los síntomas.
+      4. Se trata de cuadro de ansiedad en paciente plu-
+         ripatológica inmovilizada en domicilio, podría ini-
+         ciar tratamiento con ansiolíticos.
+                                                               5
+=====COL2
+                             Cardiología y Cirugía Cardiovascular
+  Caso clínico complejo pero que se saca con unas
+                                                                    CD
+  cuantas pistas que nos ofrece el enunciado: clínica
+  inespecífica con náuseas y anorexia + bradicardia +
+  bigeminismo. Estos datos hacen que lo más probable
+  sea una intoxicación digitálica. La técnica de examen
+  también podría haber servido para sacar la pregunta:
+  mientras que las opciones 1, 3 y 4 son tajantes (“la
+  paciente presenta”, “se trata de”), la opción 2 indica
+  posibilidad (“podría tratarse...”), y ya sabéis que “por
+  poder”, casi cualquier cosa puede ser.
+                                                Respuesta: 2
+  Tema 4. Cardiopatía isquémica
+ MIR 2026
+ 65.   Un hombre acude a la consulta para la revisión
+       del tratamiento farmacológico de un síndrome
+       coronario crónico. Si no existen comorbilidades,
+       ni otro tipo de factores asociados, ¿qué fármaco
+       de mantenimiento debería tomar este paciente
+       para la prevención de complicaciones graves y
+       mejora de la supervivencia?:
+       1. Nifedipino.
+       2. Acenocumarol.
+       3. Ácido acetilsalicílico.
+       4. Enalapril.
+  El tratamiento médico con beneficio pronóstico de
+  un paciente con síndrome coronario crónico con
+  FEVI preservada incluye la antiagregación indefinida
+  en monoterapia (con AAS o clopidogrel), y la terapia
+  hipolipemiante con objetivo de reducir los niveles de
+  LDL por debajo de 55mg/dl. Además, se puede consi-
+  derar añadir colchicina a dosis baja (0,5 mg/día), que
+  ha demostrado reducir el riesgo de IAM por su capaci-
+  dad antiinflamatoria. También pueden añadirse IECAs
+  en paciente con HTA, iSGLT2 en pacientes con DM,
+  aGLP1 en pacientes con DM y concretamente sema-
+  glutida en pacientes con IMC >27 kg/m2. Además, han
+  de considerarse antianginosos (para el tratamiento
+  sintomático) en pacientes con angina residual (beta-
+  bloqueantes, calcioantagonistas, nitratos, etc.).
+                                                Respuesta: 3
+ MIR 2026
+ 115. Acude a urgencias un paciente que comenzó
+      con dolor torácico hace 10 minutos estando
+      comiendo en un restaurante ceRca del hospital.
+      El electrocardiograma muestra una elevación
+      del segmento ST de 2 mm en derivaciones pre-
+      cordiales desde V1 a V4 ¿Cuál de las siguientes
+      afirmaciones es correcta?:
+#####PAGE 15
