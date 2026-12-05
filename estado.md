@@ -3,7 +3,7 @@
 Última actualización: **viernes 4 dic 2026, noche** (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
-- Chat del día iniciado: **no** (el chat que empiece el día pone aquí la fecha y su enlace).
+- Chat del día iniciado: 2026-12-05 (tarea de las 15:25) — https://claude.ai/code/session_01KEnFNoF7igSK1iCJVqBjjq
 
 ## Registro de cierres
 | Día | Bloques | Tarjetas generadas | Importadas en Anki | Carpeta/GitHub actualizada |
