@@ -1,0 +1,7 @@
+# CD T3 B2 (enviado en el chat del día del 5 dic, sesión 01KEnFNoF7igSK1iCJVqBjjq)
+- Contenido: betabloqueantes, calcioantagonistas y nitratos (manual pp. 31-32) + clase CA2 (Manjón: «los que CAMBIAN el pronóstico», «los pinos sí se asocian a BB», parche de NTG 8-20 h, BB + amlodipino).
+- Lámina: `Lamina_CD_T3_B2.png` (figuras en media/: CD_T3_tabla1_betabloqueantes, CD_T3_recuerda_BB_supervivencia_IC, CD_T3_regla_PACO, CD_T3_esquema_calcioantagonistas).
+- 13 preguntas enviadas (1-6 teóricas; 7-13 casos). Respuestas correctas de los casos:
+  7) B (bisoprolol + verapamilo, MIR 2014 #63) · 8) B (taquicardia refleja) · 9) C (diltiazem, MIR 2013 #235) · 10) A (propranolol en asmático) · 11) D (propranolol en angina vasoespástica) · 12) A (nitrato + iPDE5) · 13) B (bisoprolol dosis baja y titular).
+- Teóricas: 1) beta-1 inotropo/cronotropo −; beta-2 broncoconstricción + vasoconstricción · 2) carvedilol, bisoprolol, metoprolol, nebivolol · 3) PACO: pindolol, alprenolol, acebutolol, oxprenolol · 4) broncoespasmo, vasoespasmo, IC aguda grave, bloqueo AV/bradicardia (relativa: claudicación) · 5) dihidropiridinas = vasos, taquicardia refleja; verapamilo/diltiazem = corazón, bradicardizantes · 6) tolerancia/taquifilaxia; nitroprusiato.
+- Pendiente: Ricardo responde → corregir → tarjetas (script tipo herramientas/cd3b1.py, mazo `MIR::Cardiologia::(Top 10) T3 Farmacos en Cardiologia::B2 Betabloqueantes calcioantagonistas y nitratos`, tag `CD_T3 B2`) → enviar con la corrección el B3 ya preparado (`CD_T3_B3.md` + `Lamina_CD_T3_B3.png`).
