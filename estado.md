@@ -26,6 +26,7 @@
    - Mar 8: Gine T2/T12/T23/T32 (+ TEP B3-B4 tras estudiarlos).
    - Mié 9: Gine express + directo + repaso de espirometría con los extras de NM clase 1 (`pdfs/clases/NM_clase1_transcripcion.txt`).
    - Figuras de Gine ya recortadas en `gine/`.
+   - **Material para hacerlas: `deudas/`** (5 dic): GC T31, GC T29, NM T6 TEP B1-B2 y CD T13 B1-B2, con preguntas, respuestas, corrección y fallos de cada bloque (CD T13 B3-B5 ya tienen tarjetas).
 4. **Sanguijuelas**: reescribir 40 cada domingo (241 tarjetas con ≥ 4 fallos causan el 19 % de los fallos).
 5. **Control de retención** en el control del viernes (retención 4 dic: 66 % el 3 dic, 78 % a 7 días; FSRS optimizado el 4 dic, retención deseada 85 %).
 6. **Imágenes de internet que faltan** en tarjetas de Otorrino: angiofibroma, Ramsay Hunt, OMA, Rx de adenoides.
