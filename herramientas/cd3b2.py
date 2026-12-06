@@ -12,7 +12,7 @@ lib2.AUTO.update({"BB": "betabloqueante(s)", "ASI": "actividad simpaticomimétic
                   "iSGLT2": "inhibidores del cotransportador sodio-glucosa tipo 2 (-gliflozina)", "i.v.": "intravenosa"})
 D = "MIR::Cardiologia::(Top 10) T3 Farmacos en Cardiologia::B2 Betabloqueantes calcioantagonistas y nitratos"
 T = "CD_T3 B2"
-VN = "Valores normales: FC 60-100 lpm · PA < 140/90 mmHg (hipotensión < 90 de sistólica) · FEVI ≥ 50 % (reducida ≤ 40 %)."
+VN = "Valores normales: FC 60-100 lpm · PA < 140/90 mmHg (hipotensión < 90 de sistólica) · FEVI ≥ 50 % (actualización 2026: reducida < 50 %)."
 
 # ---------- Betabloqueantes ----------
 c2(D, T, "Betabloqueantes: ¿qué efecto produce el bloqueo de los receptores BETA-1 y el de los BETA-2, y DÓNDE está cada uno?",
@@ -26,12 +26,12 @@ c2(D, T, "Betabloqueantes: clasificación (cardioselectivos, no selectivos, vaso
 c2(D, T, "Betabloqueantes con ASI (actividad simpaticomimética intrínseca): ¿cuáles son y qué tienen de especial?",
    "PACO: PINDOLOL, ALPRENOLOL, ACEBUTOLOL, OXPRENOLOL. Son agonistas PARCIALES: bajan POCO la FC en reposo, pero impiden que suba con el ejercicio.",
    [], img=["CD_T3_regla_PACO.png"], mnemo="PACO = Pindolol, Alprenolol, aCebutolol, Oxprenolol.")
-c2(D, T, "IC con FEVI ≤ 40 %: ¿qué 4 betabloqueantes aumentan la supervivencia y cómo se inician?",
+c2(D, T, "IC con FEVI reducida (< 50 % desde las guías 2026): ¿qué 4 betabloqueantes aumentan la supervivencia y cómo se inician?",
    "CARVEDILOL, METOPROLOL, BISOPROLOL y NEBIVOLOL (MIR). Se empiezan con el paciente ESTABLE y EUVOLÉMICO, a DOSIS BAJA, subiendo hasta la DOSIS MÁXIMA TOLERADA.",
-   ["Por qué: frenan el exceso de catecolaminas que REMODELA el corazón.",
+   ["Actualización 2026 (guías ESC, AMIR): IC con FEVI REDUCIDA = FEVI < 50 % (desaparece la «levemente reducida» 41-49 %); el tratamiento que antes era para FEVI ≤ 40 % vale ahora para toda FEVI < 50 %. El manual de la 20.ª ed. aún dice ≤ 40 %.", "Por qué: frenan el exceso de catecolaminas que REMODELA el corazón.",
     "Bajan la MUERTE SÚBITA y la muerte por PROGRESIÓN de la IC.",
     "Clase: el objetivo NO es una cifra de FC, es la dosis máxima que aguante (lo limitan hipotensión y bradicardia).",
-    "Diabéticos con FEVI ≤ 40 %: indicados igual, aunque empeoran la glucemia y enmascaran las hipoglucemias."],
+    "Diabéticos con FEVI reducida: indicados igual, aunque empeoran la glucemia y enmascaran las hipoglucemias."],
    img=["CD_T3_recuerda_BB_supervivencia_IC.png"],
    mnemo="Clase: «los que CaMBiaN el pronóstico» = CArvedilol, Metoprolol, BIsoprolol, Nebivolol.",
    trampa="Atenolol o propranolol NO están entre los 4; «empezar a dosis plena» o «en plena descompensación» es incorrecto.")
@@ -65,7 +65,7 @@ c2(D, T, "VERAPAMILO y DILTIAZEM: ¿qué clase de antiarrítmico son, para qué 
    ["Clase: antes de darlos, confirmar con ECOCARDIOGRAMA que NO hay disfunción ventricular.",
     "Las dihidropiridinas NO frenan el nodo (no sirven para la FA).",
     "Útiles cuando el BB está contraindicado (p. ej. ASMÁTICO con FA rápida y FEVI normal → DILTIAZEM)."],
-   pista="FA rápida + asma + FEVI normal → diltiazem/verapamilo. FA rápida + FEVI ≤ 40 % → NUNCA verapamilo/diltiazem.")
+   pista="FA rápida + asma + FEVI normal → diltiazem/verapamilo. FA rápida + FEVI deprimida → NUNCA verapamilo/diltiazem.")
 c2(D, T, "¿Qué asociación de BETABLOQUEANTE + CALCIOANTAGONISTA hay que evitar y cuál es correcta? ¿Cómo se ve el problema en el ECG?",
    "EVITAR (precaución): BB + VERAPAMILO/DILTIAZEM (MIR 14, 63) → se suman → BRADICARDIA y BLOQUEO AV (incluso completo). CORRECTA: BB + DIHIDROPIRIDINA (amlodipino), muy usada en la angina.",
    ["Clase: «los PINOS SÍ se asocian a los BB»; el BB ahorra O2 y el «pino» vasodilata.",
@@ -88,7 +88,7 @@ c2(D, T, "Nitratos: CONTRAINDICACIONES y por qué es peligroso combinarlos con s
    pista="Angina con parche + «pastilla para la erección» + PA muy baja → nitrato + iPDE5: NO dar más nitratos.")
 c2(D, T, "Angina estable (clase): escalón del tratamiento antianginoso y rescate.",
    "1) BB (con FEVI preservada también verapamilo/diltiazem) → 2) BB + AMLODIPINO (suele ir ANTES que los nitratos) → 3) NITRATOS (oral o parche) → 4) RANOLAZINA (sobre todo enfermedad microvascular). RESCATE: NTG sublingual; si en 10-15 min no cede, otra y al hospital.", [],
-   recuerda="IC con FEVI reducida: «4 fantásticos» = BB + ARNI (o IECA/ARA II) + ARM + iSGLT2, todos a dosis máxima tolerada (límites: hipotensión e hiperpotasemia).")
+   recuerda="IC con FEVI reducida (< 50 % desde 2026): «4 fantásticos» (ahora «tratamiento médico fundacional») = BB + ARNI (o IECA/ARA II) + ARM + iSGLT2, todos a dosis máxima tolerada (límites: hipotensión e hiperpotasemia).")
 
 # ---------- Casos ----------
 case(D, T + " caso", "Caso (propia, basada en el dato MIR 2014 #63) · Varón de 74 años con HTA y angina estable en tratamiento con BISOPROLOL 5 mg/día. Hace 10 días se le añadió VERAPAMILO. Consulta por mareos y 2 presíncopes. PA 105/60 mmHg, FC 36 lpm regular. ECG en la imagen. ¿Qué explica mejor el cuadro?",
@@ -104,10 +104,10 @@ case(D, T + " caso", "Caso (propia) · TU FALLO · Varón de 69 años con IC y F
      ["A) Subir la dosis de bisoprolol si la tolera", "B) Mantener el resto del tratamiento a la dosis máxima tolerada",
       "C) Añadir diltiazem", "D) Revisar en unas semanas la FC tras ajustar el bisoprolol"],
      "C) Añadir DILTIAZEM.",
-     ["Paso a paso: 1) FEVI 30 % = reducida (≤ 40 %). 2) Verapamilo y diltiazem están CONTRAINDICADOS con FEVI deprimida (su efecto inotropo negativo empeora la IC). 3) Lo correcto para bajar la FC es subir el BB (que además alarga la vida).",
+     ["Paso a paso: 1) FEVI 30 % = reducida (< 50 % desde 2026). 2) Verapamilo y diltiazem están CONTRAINDICADOS con FEVI deprimida (su efecto inotropo negativo empeora la IC). 3) Lo correcto para bajar la FC es subir el BB (que además alarga la vida).",
       "Tu respuesta fue B: mantener los 4 fantásticos a dosis máxima tolerada es lo CORRECTO, no está contraindicado.",
       "A y D: también son correctas (ajustar el BB y reevaluar).", VN],
-     pista="FEVI ≤ 40 % → nunca verapamilo/diltiazem.")
+     pista="FEVI deprimida → nunca verapamilo/diltiazem.")
 case(D, T + " caso", "Caso (propia) · TU DUDA (B o D) · Mujer de 41 años, fumadora, con Raynaud. Dolor torácico opresivo en REPOSO, de MADRUGADA, de 10 min. ECG durante el dolor: elevación del ST en V2-V4 que se NORMALIZA al ceder; coronariografía SIN lesiones. Le habían pautado propranolol y los episodios son más frecuentes. ¿Qué es lo correcto?",
      ["A) Es una angina estable mal controlada; subir el propranolol", "B) Cambiar a atenolol, que al ser cardioselectivo es seguro en esta paciente",
       "C) Implantar un stent en la descendente anterior", "D) Retirar el propranolol e iniciar un calcioantagonista, con nitratos si hace falta"],
@@ -119,7 +119,7 @@ case(D, T + " caso", "Caso (propia) · TU FALLO · Varón de 64 años ingresado 
      ["A) Iniciar atenolol, porque al ser cardioselectivo es el más seguro en la IC", "B) No iniciar ningún BB hasta 6 meses de estabilidad",
       "C) Iniciar bisoprolol a dosis plena para bajar la FC por debajo de 60 cuanto antes", "D) Iniciar bisoprolol a dosis baja y subir hasta la dosis máxima tolerada"],
      "D) Bisoprolol a DOSIS BAJA y titular hasta la MÁXIMA TOLERADA.",
-     ["Paso a paso: 1) FEVI 28 % → BB indicado (aumenta la supervivencia). 2) Ya está estable y euvolémico → es el momento. 3) Se empieza BAJO y se sube poco a poco (manual: titulación hasta la máxima tolerada).",
+     ["Paso a paso: 1) FEVI 28 % (reducida) → BB indicado (aumenta la supervivencia). 2) Ya está estable y euvolémico → es el momento. 3) Se empieza BAJO y se sube poco a poco (manual: titulación hasta la máxima tolerada).",
       "Tu respuesta fue C: el fármaco es correcto, pero a dosis plena de golpe puede descompensar la IC (inotropo negativo) y dar hipotensión/bradicardia; además el objetivo no es «FC < 60», es la dosis máxima tolerada.",
       "A: el atenolol no está entre los 4 que alargan la vida. B: no hay que esperar meses; se inicia al estabilizarse.", VN],
      pista="BB en IC: bajo → subir → máxima tolerada (nunca dosis plena de entrada).")

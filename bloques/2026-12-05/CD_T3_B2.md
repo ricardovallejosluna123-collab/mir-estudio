@@ -12,7 +12,7 @@
 - iPDE5 = inhibidores de la fosfodiesterasa 5 (sildenafilo, tadalafilo) · i.v. = intravenosa
 
 **📏 Valores a mano**
-- FEVI: normal **≥ 50 %** · levemente reducida **41-49 %** · reducida **≤ 40 %**
+- FEVI: normal/preservada **≥ 50 %** · reducida **< 50 %** (⚠️ actualización 2026; el manual aún dice ≤ 40 % y «levemente reducida» 41-49 %, que desaparece)
 - FC normal **60-100 lpm** (bradicardia < 60) · PR normal **0,12-0,20 s**
 - PA: HTA **≥ 140/90 mmHg** · hipotensión **< 90 de sistólica**
 
@@ -35,11 +35,11 @@
 - **Esmolol**: el de vida media más corta → perfusión i.v.
 
 **Indicaciones**
-- ⭐ **IC con FEVI ≤ 40 %**: frenan el exceso de catecolaminas que «remodela» el corazón → **aumentan la supervivencia (MIR)** 📷[2]
+- ⭐ **IC con FEVI reducida** (**< 50 %** según la actualización 2026; el manual dice ≤ 40 %): frenan el exceso de catecolaminas que «remodela» el corazón → **aumentan la supervivencia (MIR)** 📷[2]
   - Solo 4: 🧠 «los que **CaMBiaN** el pronóstico» (clase): **Ca**rvedilol, **M**etoprolol, **Bi**soprolol, **N**ebivolol.
   - Bajan la muerte súbita y la muerte por progresión de la IC.
   - ⭐ Cómo empezar: con el paciente **estable y euvolémico**, a **dosis baja** y subiendo hasta la **máxima tolerada** (clase: aquí el objetivo no es «una cifra», es la dosis máxima que aguante).
-  - Diabéticos con FEVI ≤ 40 %: indicados igual, aunque empeoran el control de la glucosa y enmascaran las hipoglucemias.
+  - Diabéticos con FEVI reducida: indicados igual, aunque empeoran el control de la glucosa y enmascaran las hipoglucemias.
   - 🎯 Distractores típicos: atenolol o propranolol (no están entre los 4) o «empezar a dosis plena».
 - **MCH**: tratamiento sintomático de elección.
 - **Cardiopatía isquémica**: primer antianginoso habitual (baja FC y contractilidad → menos consumo de oxígeno). Tras un SCA: beneficio claro si FEVI ≤ 40 %; algo si 41-49 %; no parece aportar si ≥ 50 %.
@@ -92,7 +92,7 @@ Bloquean los canales de calcio → menos calcio dentro de la célula.
 ## Preguntas
 **Teóricas**
 1) *(propia)* ¿Qué efecto produce el bloqueo de los receptores beta-1 y el de los beta-2?
-2) *(propia)* ¿Cuáles son los 4 BB (betabloqueantes) que aumentan la supervivencia en la IC (insuficiencia cardiaca) con FEVI (fracción de eyección del ventrículo izquierdo) ≤ 40 % y cómo se empiezan?
+2) *(propia)* ¿Cuáles son los 4 BB (betabloqueantes) que aumentan la supervivencia en la IC (insuficiencia cardiaca) con FEVI (fracción de eyección del ventrículo izquierdo) reducida y cómo se empiezan?
 3) *(propia)* ¿Qué BB (betabloqueantes) tienen ASI (actividad simpaticomimética intrínseca)? Di la regla.
 4) *(propia)* Di 4 contraindicaciones de los BB (betabloqueantes).
 5) *(propia)* ¿En qué se diferencian las dihidropiridinas de verapamilo/diltiazem: dónde actúan, qué hacen con la FC (frecuencia cardiaca) y qué efecto adverso típico da cada grupo?
@@ -117,7 +117,7 @@ Bloquean los canales de calcio → menos calcio dentro de la célula.
 - C) Amlodipino
 - D) Nifedipino de acción prolongada
 
-10) *(propia)* Varón de 69 años con IC (insuficiencia cardiaca) con FEVI (fracción de eyección del ventrículo izquierdo) del 30 % (reducida ≤ 40 %) y FA (fibrilación auricular) permanente, en tratamiento con bisoprolol, sacubitrilo-valsartán, espironolactona y dapagliflozina. Está euvolémico, PA (presión arterial) 112/70 mmHg y FC (frecuencia cardiaca) 104 lpm. Para bajar la frecuencia, ¿qué opción está contraindicada?
+10) *(propia)* Varón de 69 años con IC (insuficiencia cardiaca) con FEVI (fracción de eyección del ventrículo izquierdo) del 30 % (reducida < 50 %) y FA (fibrilación auricular) permanente, en tratamiento con bisoprolol, sacubitrilo-valsartán, espironolactona y dapagliflozina. Está euvolémico, PA (presión arterial) 112/70 mmHg y FC (frecuencia cardiaca) 104 lpm. Para bajar la frecuencia, ¿qué opción está contraindicada?
 - A) Subir la dosis de bisoprolol si la tolera
 - B) Mantener el resto del tratamiento a la dosis máxima tolerada
 - C) Añadir diltiazem
@@ -141,7 +141,7 @@ Bloquean los canales de calcio → menos calcio dentro de la célula.
 - C) Cambiar el parche por mononitrato de isosorbide cada 8 horas sin descanso
 - D) Suspender el bisoprolol porque impide el efecto del nitrato
 
-14) *(propia)* Varón de 64 años ingresado por edema agudo de pulmón; ecocardiograma: FEVI (fracción de eyección del ventrículo izquierdo) 28 % (reducida ≤ 40 %). Tras diuréticos i.v. (intravenosos) está sin congestión, PA (presión arterial) 115/70 mmHg y FC (frecuencia cardiaca) 92 lpm. No toma betabloqueante. ¿Qué es lo más adecuado respecto al BB (betabloqueante)?
+14) *(propia)* Varón de 64 años ingresado por edema agudo de pulmón; ecocardiograma: FEVI (fracción de eyección del ventrículo izquierdo) 28 % (reducida < 50 %). Tras diuréticos i.v. (intravenosos) está sin congestión, PA (presión arterial) 115/70 mmHg y FC (frecuencia cardiaca) 92 lpm. No toma betabloqueante. ¿Qué es lo más adecuado respecto al BB (betabloqueante)?
 - A) Iniciar atenolol, porque al ser cardioselectivo es el más seguro en la IC (insuficiencia cardiaca)
 - B) No iniciar ningún BB (betabloqueante) hasta 6 meses de estabilidad
 - C) Iniciar bisoprolol a dosis plena para bajar la FC (frecuencia cardiaca) por debajo de 60 cuanto antes

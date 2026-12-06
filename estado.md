@@ -38,6 +38,8 @@
 13. **Memoria de preferencias casi llena** (~15,8 de 16 KB): tras renovarse el límite, condensarla con Ricardo (juntar líneas parecidas sin perder nada).
 14. **Anki desde el lun 7: 100 nuevas/día** (tarea de las 9:25 actualizada el 5 dic: NM 30, CD 20, GC 15, OR 15, DM 10, NR 10). Vacaciones AMIR 120. Previsión: atraso (~1.400 + deudas) a cero hacia finales de enero.
 
+15. **Actualización Cardio 2026** (`pdfs/otros/Actualizaci_n_20_Edici_n_CD_2026_1.pdf`, 2 págs.): IC con FEVI reducida = **< 50 %** (desaparece la levemente reducida 41-49 %); «tratamiento médico fundacional»; INRA permitido con FG < 30; finerenona solo FEVI ≥ 50 %; vericiguat FEVI ≤ 45 %; digoxina/digitoxina FEVI ≤ 40 % sintomáticos; hidralazina + nitratos FEVI ≤ 40 %; FEVI preservada: iSGLT2 + cualquier ARM; semaglutida/tirzepatida si IMC ≥ 30 y FEVI ≥ 45 %; estadios A-D (estadio B: BB, IECA si FEVI ≤ 40 %, eplerenona post-IAM diabético con FEVI ≤ 40 %); 5.ª definición de IAM: 3 tipos (primario, secundario, relacionado con procedimientos). Aplicado ya en CD T3 B2 (bloque y tarjetas). PENDIENTE: revisar las tarjetas existentes de CD T5 (IC) y T4 (definición/tipos de IAM) con estos cambios (proponer domingo 6 o lunes 7) y meter lo de digitálicos en el CD T3 B4.
+
 ## Datos de Anki
 - Anki 26.09.4 (Windows), perfil «Usuario 1», FSRS 85 %. Carpeta de importación: `C:\Users\ricar\AppData\Roaming\Anki2\importar\` (imágenes en `importar\media\`). Él importa con Herramientas → «Importar archivos de Claude» (complemento en `addons/importador_claude`).
 - Preajuste «Predeterminado» compartido por ~1.464 mazos: los límites por mazo van SIEMPRE en la pestaña «Este mazo».
