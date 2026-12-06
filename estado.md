@@ -4,7 +4,7 @@
 
 ## Chat del día
 - Chat del día iniciado: 2026-12-05 (sesión 01KEnFNoF7igSK1iCJVqBjjq). Ricardo se pasó a OTRO chat el 5 dic (sesión 01KEnFNmWcKoFrhgQF4zJxxc, 19:27): ese chat continúa el día.
-- Estado 5 dic 22:10 (chat hijo): CD T3 B2 corregido 9/14 + 21 tarjetas; B3 corregido 6/12 + 21 tarjetas; archivo del día con 42 tarjetas y 11 imágenes (`bloques/2026-12-05/anki_DIA_2026-12-05_MIR.txt`, sin importar). B4 ENVIADO (clave en CD_T3_B4_LEEME.md). Faltan: corregir B4 + tarjetas, TEP (b) B3 (propuesto al martes 8), deudas de tarjetas, importación nocturna. Gasto medido: ciclo B2→B3 = 6 % de la ventana de 5 h y ≈ 1 % semanal.
+- Estado 5 dic 23:15 (chat hijo): CD T3 TERMINADO. B2 9/14, B3 6/12, B4 5/12 (fallos B4: 7, 10, 12 duda; teóricas incompletas 1, 2, 4, 5). Tarjetas: B2 21 + B3 21 + B4 20 = 62 en `bloques/2026-12-05/anki_DIA_2026-12-05_MIR.txt` (18 imágenes, faltan: []), SIN IMPORTAR. ECG anotado de FA preexcitada (`media/CD_T6_ECG_FA_preexcitada_ANOTADO.png`) en tarjetas B3. Pendiente hoy: TEP (b) B3 (4.º bloque del día, propuesto al martes 8), importación nocturna. Deudas de tarjetas (GC T31/T29, TEP B1-B2, CD T13 B1-B3) → domingo 6 tras el simulacro.
 
 ## Registro de cierres
 | Día | Bloques | Tarjetas generadas | Importadas en Anki | Carpeta/GitHub actualizada |

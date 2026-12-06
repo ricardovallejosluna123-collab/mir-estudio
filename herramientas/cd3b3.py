@@ -28,7 +28,7 @@ c2(D, T, "Detección rápida: ¿cómo se reconoce en el ECG una FA PREEXCITADA?"
    "Taquicardia MUY RÁPIDA (≈ 200-300 lpm), IRREGULAR (FA) y con QRS ANCHOS y DISTINTOS ENTRE SÍ (cada latido llega a los ventrículos por un frente distinto: vía accesoria, nodo o fusión).",
    ["Cómo mirar el ECG: 1) ¿regular o irregular? → irregular = FA. 2) ¿QRS estrecho o ancho? → ancho. 3) ¿todos iguales? → NO, cambian de forma latido a latido → preexcitada.",
     "Diferencia con la torsades: la torsades «gira» alrededor de la línea sobre un QT largo; la FA preexcitada es irregular, rapidísima y sin ese giro."],
-   img=["CD_T6_fig13_ECG_FA_preexcitada_sinpie.png"],
+   img=["CD_T6_fig13_ECG_FA_preexcitada_sinpie.png", "CD_T6_ECG_FA_preexcitada_ANOTADO.png"],
    det="Joven + palpitaciones + FA con QRS anchos, irregulares y cambiantes = FA preexcitada (WPW).")
 c2(D, T, "Antiarrítmicos IA (procainamida, quinidina): efectos adversos. ¿Qué es el LUPUS INDUCIDO por fármacos?",
    "IA: alargan el QT (MIR 21, 127) → torsades · bloqueos AV/asistolia. QUINIDINA: ↑ toxicidad de la DIGOXINA, hipotensión ortostática, trombocitopenia, CINCONISMO (cefalea, mareo, tinnitus). PROCAINAMIDA prolongada: LUPUS INDUCIDO.",
@@ -103,7 +103,7 @@ case(D, T + " caso", "Caso (propia) · NO LO SABÍAS · Varón de 23 años con e
      ["Cómo leer el ECG: 1) IRREGULAR (los QRS no salen a intervalos iguales) → FA. 2) QRS ANCHOS. 3) Cada QRS con FORMA DISTINTA (unos más anchos, otros menos). 4) Muy rápido. → FA conducida por una vía accesoria = FA PREEXCITADA (WPW). Bien visto que era una FA: el dato que faltaba eran los QRS anchos y cambiantes.",
       "Paso a paso: joven + palpitaciones previas + FA con QRS anchos y cambiantes = WPW. Estable → PROCAINAMIDA (frena la vía). Inestable → CVE sincronizada.",
       "A, B y D frenan el NODO → todo pasa por la vía accesoria → riesgo de FV. Están PROHIBIDOS.", VN],
-     fimg=["CD_T6_fig13_ECG_FA_preexcitada_sinpie.png"], pista="FA + QRS anchos y distintos entre sí → no frenar el nodo → procainamida.")
+     fimg=["CD_T6_fig13_ECG_FA_preexcitada_sinpie.png"], img=["CD_T6_ECG_FA_preexcitada_ANOTADO.png"], pista="FA + QRS anchos y distintos entre sí → no frenar el nodo → procainamida.")
 case(D, T + " caso", "Caso (propia) · NO LO SABÍAS · Mujer de 62 años en tratamiento crónico con un antiarrítmico desde hace 1 año. Artralgias, fiebre, dolor pleurítico y derrame pericárdico leve. ANA positivos, ANTIHISTONA positivos, anti-ADN de doble cadena negativos. ¿Qué antiarrítmico tomaba?",
      ["A) Amiodarona", "B) Procainamida", "C) Flecainida", "D) Sotalol"],
      "B) PROCAINAMIDA (lupus inducido por fármacos).",
