@@ -22,3 +22,10 @@ Ricardo prepara el MIR (enero 2028) con AMIR. Escribe en español (Perú, hora d
 ## Si algo falla
 - GitHub no responde → pedirle que adjunte el PDF del día; el chat antiguo (4 dic) conserva todo como archivo.
 - El chat no está vinculado a su PC → enviarle el archivo del día con SendUserFile para que lo guarde él en la carpeta importar.
+
+## Desde el miércoles 9 dic: chat del día abierto por Ricardo (Opus 5.5 · Alto)
+La tarea de las 15:25 solo prepara el bloque 1 y lo guarda en `bloques/<fecha>/`. Ricardo abre un chat nuevo en nivel Alto (eligiendo su ordenador/carpeta si la app lo ofrece) y pega:
+
+> Empezamos el día. Usa mi repositorio privado ricardovallejosluna123-collab/mir-estudio: léelo empezando por INICIO.md y estado.md, carga el Bloque 1 que la tarea de las 15:25 dejó preparado en bloques/<fecha de hoy> y envíamelo. Este es el chat del día.
+
+Ese chat: clona el repo (add_repo con access push si hace falta), marca «Chat del día iniciado» en estado.md, envía la lámina (SendUserFile render) y el bloque (SendUserMessage) y sigue el día según este archivo.
