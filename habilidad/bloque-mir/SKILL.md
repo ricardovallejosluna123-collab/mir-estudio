@@ -21,6 +21,7 @@ Ricardo prepara el MIR (enero 2028) con AMIR y escribe en español (Perú, hora 
    - Todas las figuras, tablas y recuadros útiles del manual van en la lámina y se explican en el texto con [n].
    - Las imágenes de preguntas MIR van **sin** pie que revele la respuesta (recortar el pie si hace falta), con etiqueta «[n] … (pregunta X)».
    - Guardar cada recorte por separado (nombre `ASIG_Tn_figX_descripcion.png`) para las tarjetas.
+   - **Imágenes típicas SIEMPRE** (en el MIR son de suma importancia, en todas las asignaturas): si la explicación describe una imagen característica (ECG en Cardio, Rx/TC en Neumo, lesión en Derma, fondo de ojo en Oftalmo, otoscopia en Otorrino, frotis en Hemato…), va en la lámina: del manual (aunque esté en otra página), del cuaderno de imágenes del Libro Gordo o de internet (fuente fiable) si no está. En **Dermatología, el máximo de imágenes** posible.
 3. Escribir el bloque con este orden exacto (ver `references/ejemplo_bloque_express.md`):
    - Título: `# ASIG Tn · Bloque X/N (Top NN) · Hoy: X/N` (express: `Bloque 1/1 express`).
    - Subtítulo con tema, páginas y nº de preguntas MIR.
@@ -32,7 +33,7 @@ Ricardo prepara el MIR (enero 2028) con AMIR y escribe en español (Perú, hora 
      - **Profundidad según el Top**: Top altos = todo el manual con porqué y diagnóstico diferencial; express = solo lo preguntable, también con su porqué. Explicar mejor, no más largo (los bloques largos le marean).
    - Si conecta con algo ya visto: recuadro breve de repaso.
    - **Casos SIEMPRE tipo MIR exigente** (5 dic, regla fija): la base son las preguntas del Libro Gordo del tema (reescritas) y, si no hay, casos nuevos **igual de exigentes** siguiendo su patrón: un caso clínico con datos que obliguen a **deducir** (edad, antecedentes, exploración, pruebas con valores), **distractores verosímiles** (los errores típicos que el MIR pone; nada de opciones absurdas como «aspirina» para rellenar) y la pregunta sobre lo que el MIR repite. Objetivo: que sean preguntas que «casi fijo caen». Usar SIEMPRE: las líneas marcadas (MIR …) del manual, los recuadros «Recuerda»/reglas, y lo que dice el profesor en la clase (trucos de diagnóstico, tips de examen), tanto en la explicación como en las preguntas. Las teóricas siguen siendo cortas y directas.
-   - **Preguntas: 10-14.** Primero TODAS las teóricas (abiertas), luego TODOS los casos A-D. Numeradas `1)` `2)` … (**nunca** `1.`, ni en las teóricas). Cada sigla con su significado entre paréntesis. El origen va **al principio** de cada pregunta: `*(propia)*` o `**MIR 2022 #68 (reescrita)**`. Opciones **una por línea** (`- A) …`). No preguntar nada que no se haya explicado. Si el caso trae imagen (cuaderno del Libro Gordo), va en la lámina sin pie que revele la respuesta.
+   - **Preguntas: 10-14.** Primero TODAS las teóricas (abiertas), luego TODOS los casos A-D. Numeradas `1)` `2)` … (**nunca** `1.`, ni en las teóricas). Cada sigla con su significado entre paréntesis. El origen va **al principio** de cada pregunta: `*(propia)*` o `**MIR 2022 #68 (reescrita)**`. Opciones **una por línea** (`- A) …`). No preguntar nada que no se haya explicado. **Preguntas con imagen siempre que el tema lo pida**: buscar en el cuaderno de imágenes del Libro Gordo las preguntas con imagen del tema (y, si no hay, usar una imagen típica de internet o del manual en un caso propio); en cada bloque con patología visual, al menos un caso con imagen. La imagen va en la lámina sin pie que revele la respuesta y el caso dice «ver imagen [n]».
    - Cerrar con `📊 Recuerda mirar Ajustes > Uso`.
 4. Enviar: primero la lámina (SendUserFile, display render), luego el bloque (SendUserMessage). **Un bloque cada vez**; el siguiente se prepara mientras responde y se envía junto con la corrección.
 5. **Guardar al enviar** (regla fija desde el 5 dic): el texto completo del bloque en `bloques/<fecha>/<ASIG>_Tn_Bk.md` + su lámina, y commit + push en ese momento. Si Ricardo cambia de chat, el siguiente carga ese bloque en vez de rehacerlo.
@@ -41,6 +42,7 @@ Ricardo prepara el MIR (enero 2028) con AMIR y escribe en español (Perú, hora 
 - Resultado X/N. Acertadas: ✅ y como mucho un aporte breve.
 - Teóricas incompletas: ⚠️ y lo que faltó.
 - MC falladas o dudosas: **enunciado completo, opción marcada, correcta con explicación paso a paso y por qué fallan las otras**, 🔑 pista del examen.
+- **Preguntas con imagen**: al corregir (acierte o falle), enseñarle a leer la imagen: qué se ve, dónde mirar y qué hallazgo da el diagnóstico (p. ej. «ST elevado en II, III y aVF → inferior»). Lo mismo en su tarjeta, con la imagen.
 - Responder sus dudas. Lo que dice no saber se convierte en tarjeta.
 
 ## 3. Tarjetas (justo después de corregir)
@@ -64,4 +66,4 @@ Script por bloque como `references/ejemplo_tarjetas.py`, usando `scripts/lib2.py
 - Respuestas de chat breves fuera de los bloques; el detalle va al bloque y a las tarjetas.
 
 ## Checklist antes de enviar (2-3 pasadas)
-Título con Top y «Hoy: X/N» · todas las siglas definidas · valores a mano · todas las figuras en la lámina y citadas · 10-14 preguntas, teóricas primero, numeradas `1)` · origen al principio de cada pregunta · casos exigentes con distractores verosímiles · tips del profesor integrados · opciones en líneas separadas · bloque guardado en `bloques/<fecha>/` y subido · tarjetas con imágenes y `faltan: []` · cierre con `📊 Recuerda mirar Ajustes > Uso`.
+Título con Top y «Hoy: X/N» · todas las siglas definidas · valores a mano · todas las figuras en la lámina y citadas · 10-14 preguntas, teóricas primero, numeradas `1)` · origen al principio de cada pregunta · casos exigentes con distractores verosímiles · imágenes típicas en la lámina y casos con imagen si el tema lo pide · tips del profesor integrados · opciones en líneas separadas · bloque guardado en `bloques/<fecha>/` y subido · tarjetas con imágenes y `faltan: []` · cierre con `📊 Recuerda mirar Ajustes > Uso`.
