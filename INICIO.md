@@ -10,6 +10,7 @@ Ricardo prepara el MIR (enero 2028) con AMIR. Escribe en español (Perú, hora d
 5. Preparar el bloque 1 con la habilidad **bloque-mir** (si no está instalada, seguir `habilidad/bloque-mir/SKILL.md`). Herramientas en `herramientas/` (lib2.py, siglas_auto.py, build_dia.py, lamina.py). Imágenes ya hechas en `media/`.
 
 ## Durante el día
+- **Al ENVIAR cada bloque, guarda su texto completo** en `bloques/<fecha>/<ASIG>_Tn_Bk.md` (y su lámina) y haz commit + push en ese momento, antes de esperar la respuesta. Así, si Ricardo cambia de chat, el siguiente chat tiene el bloque exacto y no lo rehace (el 5 dic el B2 no se guardó y hubo que regenerarlo).
 - Un bloque cada vez; corregir; generar sus tarjetas; **commit + push después de cada bloque** (tarjetas, imágenes nuevas a `media/`, estado).
 - Copiar al trabajar: `cp herramientas/*.py <dir de trabajo>/` y crear `media_<fecha>/` con las imágenes del día (build_dia.py busca `media_*`).
 
