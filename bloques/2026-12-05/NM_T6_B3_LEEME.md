@@ -1,0 +1,3 @@
+# NM T6 B3 (5 dic): estratificación + tratamiento del TEP estable (pp 75-77). Lámina: Lamina_NM_T6_B3.png ([1] fig 8, [2] fig 4 eco VD, [3] fig 9).
+CLAVE: 7) D (MIR 2024 #202) · 8) B (clase: estable → no fibrinólisis) · 9) C (riesgo intermedio, MIR 18,18) · 10) A (IR avanzada → HNF) · 11) D (MIR 2023 #129, filtro) · 12) B (dabigatrán: HBPM ≥5 d y luego, sin solapar).
+B4 (pendiente, martes 8): duración (Tabla 1), TEP inestable (fibrinólisis MIR 2019 #155, trombectomía, catéter), filtro, otras embolias (grasa MIR 2025 #190) pp 77-80. LG de diagnóstico (2025 #165, 2022 #14, 2020 #27) → tarjetas sorpresa con las deudas TEP B1-B2.
