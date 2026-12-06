@@ -3,6 +3,7 @@
 Última actualización: **viernes 4 dic 2026, noche** (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- Chat del día iniciado: 2026-12-06 (tarea del domingo; sesión 01KEnFNmmXWKgxmmcyusowoC; disparada con retraso a las 18:27 Lima). Enviado CD T7 B1.
 - Chat del día iniciado: 2026-12-05 (sesión 01KEnFNoF7igSK1iCJVqBjjq). Ricardo se pasó a OTRO chat el 5 dic (sesión 01KEnFNmWcKoFrhgQF4zJxxc, 19:27): ese chat continúa el día.
 - Estado 5 dic 23:55 (chat hijo): DÍA 5 DIC CERRADO EN BLOQUES (4/4): CD T3 B2 9/14, B3 6/12, B4 5/12 (CD T3 terminado); NM T6 TEP B3 4/12 (fallos 8, 9, 11; teóricas incompletas 1, 3-6). Tarjetas del día: 77 (B2 21 + B3 21 + B4 20 + TEP B3 15) en `bloques/2026-12-05/anki_DIA_2026-12-05_MIR.txt`, 21 imágenes, faltan: [] → IMPORTADAS el 5 dic 23:50 (importador: nuevas 77, actualizadas 0, imágenes copiadas 21). Bloque 1 del dom 6 YA PREPARADO: `bloques/2026-12-06/CD_T7_B1.md` + lámina (clave en su LEEME). TEP (b) B4 → mar 8. Deudas de tarjetas (GC T31/T29, TEP B1-B2, CD T13 B1-B2) → dom 6 tras el simulacro; faltan los errores de Ricardo de esos días: se pidió al chat padre subirlos a `deudas/`.
 
