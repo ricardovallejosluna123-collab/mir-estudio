@@ -3,7 +3,7 @@
 Última actualización: **viernes 4 dic 2026, noche** (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
-- Chat del día iniciado: 2026-12-05 (sesión 01KEnFNoF7igSK1iCJVqBjjq). Ricardo se pasó a OTRO chat el 5 dic: ese chat continúa el día.
+- Chat del día iniciado: 2026-12-05 (sesión 01KEnFNoF7igSK1iCJVqBjjq). Ricardo se pasó a OTRO chat el 5 dic (sesión 01KEnFNmWcKoFrhgQF4zJxxc, 19:27): ese chat continúa el día.
 - Estado del 5 dic al cambiar de chat: CD T3 B2 ENVIADO (esperando sus respuestas; clave y notas en `bloques/2026-12-05/CD_T3_B2_LEEME.md`). CD T3 B3 PREPARADO (`bloques/2026-12-05/CD_T3_B3.md` + `Lamina_CD_T3_B3.png`, recortes en media/). Faltan: CD T3 B4 (digitálicos y resto, pp. 34-37) y TEP (b) B3; tarjetas del día y deudas (GC T31+T29, TEP B1-B2, CD T13 B1-B3); importación nocturna.
 
 ## Registro de cierres
