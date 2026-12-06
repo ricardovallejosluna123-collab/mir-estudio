@@ -13,6 +13,7 @@ Si la memoria de Claude no cargara, seguir esto. Si ambos existen y difieren, ma
 - Bloques de uno en uno; preparar el siguiente mientras responde y enviarlo con la corrección.
 - Empezar a preparar el material hacia las 3:30 pm para empezar a las 4-4:30 pm.
 - Al cierre de cada bloque: «📊 Recuerda mirar Ajustes > Uso».
+- Todo en español, también los avisos de las tareas programadas.
 - Esquemas visuales claros cuando hagan falta, sin llenar de dibujos. Flujogramas cuando no entienda algo o en lo de suma importancia, también como tarjeta; mantener la «detección rápida».
 - No preguntar nada que no se haya explicado. Definir TODA sigla antes de usarla.
 - Valores normales siempre a mano, en grupos pequeños (sobre todo en Otorrino); también en Anki.
@@ -37,6 +38,8 @@ Si la memoria de Claude no cargara, seguir esto. Si ambos existen y difieren, ma
 - Casos SIEMPRE tipo MIR exigente (5 dic): caso clínico que obligue a deducir, distractores verosímiles (nunca de relleno), basados en el Libro Gordo (reescritos) o nuevos igual de exigentes según su patrón («casi fijo que cae»); usar las líneas (MIR) del manual y los trucos y tips del profesor de la clase, en explicación y preguntas.
 - Libro Gordo como base: teóricas cortas + casos reescritos; propias derivadas del patrón del Libro Gordo. Las del Libro Gordo que no caben van a Anki como «sorpresa».
 - Preguntas en el chat, sin artefactos de preguntas.
+- Las del Libro Gordo del tema van como extra en su bloque; si abarcan muchos bloques, en un apartado final de refuerzo.
+- Origen al principio de cada pregunta; preguntas con imagen siempre que el tema lo pida (al menos un caso con imagen en patología visual).
 
 ## Correcciones
 - Explicar por qué fallan las otras opciones; en los fallos, paso a paso de cómo llegar al diagnóstico (chat y tarjeta).
@@ -47,6 +50,7 @@ Si la memoria de Claude no cargara, seguir esto. Si ambos existen y difieren, ma
 - Subdecks por bloque; tema con su Top: «(Top 01) …».
 - Tratamiento: fármaco de elección + cómo actúa; ficha del grupo de fármacos.
 - Lo que dice no saber → tarjetas.
+- Estadios de cáncer de pulmón: «el estadio X se forma por qué T+N y qué tratamiento».
 - Al final: conceptos raros y significado de siglas.
 - 1-2 de «detección rápida» por patología + dato llave; «🔑 Pista del examen».
 - Pregunta autosuficiente (nunca «mismo paciente» sin contexto; que diga qué hay que responder).

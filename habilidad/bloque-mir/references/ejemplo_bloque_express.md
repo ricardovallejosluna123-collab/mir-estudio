@@ -85,15 +85,15 @@ Para diferenciarlas, mira la **tabla [1]**, sobre todo las **pruebas** (es lo qu
 
 **Teóricas**
 
-1) ¿Cuáles son los pasos para tratar una epistaxis, en orden? ¿Cuál necesita ingreso? *(propia)*
+1) *(propia)* · ¿Cuáles son los pasos para tratar una epistaxis, en orden? ¿Cuál necesita ingreso?
 
-2) Rinitis alérgica vs eosinofílica no alérgica vs vasomotora: ¿qué prueba las diferencia? *(propia, tabla 1 del manual)*
+2) *(propia, tabla 1 del manual)* · Rinitis alérgica vs eosinofílica no alérgica vs vasomotora: ¿qué prueba las diferencia?
 
-3) ¿Cuál es el único tratamiento etiológico de la rinitis alérgica? ¿Cuánto dura? *(propia)*
+3) *(propia)* · ¿Cuál es el único tratamiento etiológico de la rinitis alérgica? ¿Cuánto dura?
 
-4) ¿Qué es la tríada ASA? ¿Y qué descartas siempre ante pólipos nasales en un niño? *(propia)*
+4) *(propia)* · ¿Qué es la tríada ASA? ¿Y qué descartas siempre ante pólipos nasales en un niño?
 
-5) ¿Qué tumor nasal benigno se puede volver maligno? ¿Y qué tumor maligno se relaciona con el serrín? *(propia)*
+5) *(propia)* · ¿Qué tumor nasal benigno se puede volver maligno? ¿Y qué tumor maligno se relaciona con el serrín?
 
 **Casos**
 
