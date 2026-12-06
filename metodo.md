@@ -34,6 +34,7 @@ Si la memoria de Claude no cargara, seguir esto. Si ambos existen y difieren, ma
 - Numerar «1) 2) 3)». Cada sigla con su significado entre paréntesis.
 - Opciones una por línea.
 - Origen SIEMPRE: «MIR 2022 #148, reescrita» o «propia».
+- Casos SIEMPRE tipo MIR exigente (5 dic): caso clínico que obligue a deducir, distractores verosímiles (nunca de relleno), basados en el Libro Gordo (reescritos) o nuevos igual de exigentes según su patrón («casi fijo que cae»); usar las líneas (MIR) del manual y los trucos y tips del profesor de la clase, en explicación y preguntas.
 - Libro Gordo como base: teóricas cortas + casos reescritos; propias derivadas del patrón del Libro Gordo. Las del Libro Gordo que no caben van a Anki como «sorpresa».
 - Preguntas en el chat, sin artefactos de preguntas.
 
