@@ -1,0 +1,1 @@
+- 5 dic 21:00: B3 rehecho (v2): origen al principio, casos exigentes, lámina con [4] torsades, [5] QT largo adquirido, [6] ECG FA preexcitada del caso 11. CLAVE: 7A 8B 9C 10B 11C 12B.

@@ -4,7 +4,7 @@
 
 ## Chat del día
 - Chat del día iniciado: 2026-12-05 (sesión 01KEnFNoF7igSK1iCJVqBjjq). Ricardo se pasó a OTRO chat el 5 dic (sesión 01KEnFNmWcKoFrhgQF4zJxxc, 19:27): ese chat continúa el día.
-- Estado del 5 dic al cambiar de chat: CD T3 B2 ENVIADO (esperando sus respuestas; clave y notas en `bloques/2026-12-05/CD_T3_B2_LEEME.md`). CD T3 B3 PREPARADO (`bloques/2026-12-05/CD_T3_B3.md` + `Lamina_CD_T3_B3.png`, recortes en media/). Faltan: CD T3 B4 (digitálicos y resto, pp. 34-37) y TEP (b) B3; tarjetas del día y deudas (GC T31+T29, TEP B1-B2, CD T13 B1-B3); importación nocturna.
+- Estado 5 dic 21:00 (chat hijo): CD T3 B2 (v2) CORREGIDO 9/14 (fallos: 1 parcial, 4 sin vasoespasmo, 10, 11 duda, 14) y TARJETAS generadas (21, `herramientas/cd3b2.py`, archivo del día `bloques/2026-12-05/anki_DIA_2026-12-05_MIR.txt`, sin importar aún). CD T3 B3 rehecho con la habilidad nueva y ENVIADO (clave: 7A 8B 9C 10B 11C 12B). Faltan: CD T3 B4, TEP (b) B3, deudas de tarjetas, importación nocturna. Ricardo pidió análisis del gasto real del ciclo (uso en 0 % antes de corregir el B2).
 
 ## Registro de cierres
 | Día | Bloques | Tarjetas generadas | Importadas en Anki | Carpeta/GitHub actualizada |
