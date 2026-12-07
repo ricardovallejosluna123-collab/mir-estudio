@@ -1,0 +1,25 @@
+{
+  "activado": true,
+  "solo_con_anki_en_primer_plano": true,
+  "milisegundos_entre_lecturas": 25,
+  "botones": {
+    "cuadrado": 0,
+    "x": 1,
+    "circulo": 2,
+    "triangulo": 3,
+    "L1": 4,
+    "R1": 5,
+    "create": 8,
+    "options": 9
+  },
+  "acciones": {
+    "x": "mostrar_o_bien",
+    "circulo": "otra_vez",
+    "cuadrado": "dificil",
+    "triangulo": "facil",
+    "options": "deshacer",
+    "L1": "marcar_estrella",
+    "R1": "bandera_roja",
+    "create": "nada"
+  }
+}
