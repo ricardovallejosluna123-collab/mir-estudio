@@ -2,7 +2,7 @@
 """Mando PS5 (DualSense por Bluetooth o cable) para repasar en Anki en Windows.
 
 X = mostrar respuesta / Bien · O = Otra vez · Cuadrado = Difícil · Triángulo = Fácil
-Options = deshacer · L1 = marcar (*) · R1 = bandera roja
+R2 (u Options) = deshacer (Ctrl+Z) · L1 = marcar (*) · R1 = bandera roja
 
 Lee el mando con la API de joystick de Windows (winmm.joyGetPosEx) mediante ctypes:
 no necesita instalar nada más (ni Steam, ni DS4Windows, ni pygame).

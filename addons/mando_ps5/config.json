@@ -9,6 +9,8 @@
     "triangulo": 3,
     "L1": 4,
     "R1": 5,
+    "L2": 6,
+    "R2": 7,
     "create": 8,
     "options": 9
   },
@@ -20,6 +22,8 @@
     "options": "deshacer",
     "L1": "marcar_estrella",
     "R1": "bandera_roja",
-    "create": "nada"
+    "create": "nada",
+    "R2": "deshacer",
+    "L2": "nada"
   }
 }
