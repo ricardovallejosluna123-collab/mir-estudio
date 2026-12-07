@@ -7,3 +7,4 @@ Siguiente: express T8+T9 (GC manual).
 ## Avance del B2 (express T8+T9)
 - Manual GC: T8 Patología médica (p. ~45), T9 Diabetes gestacional (p. ~47-49): confirmar con índice (líneas 899-912 de pdftotext págs 1-10).
 - Libro Gordo: T8 y T9 empiezan en la pág. impresa 216 (PDF 226); T10 en 218.
+- Confirmado: T8 = pp. 43-44 · T9 = pp. 45-48 (T10 empieza en 49).
