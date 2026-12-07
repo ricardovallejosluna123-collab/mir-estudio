@@ -108,7 +108,8 @@ case(D, T + " caso", "MIR 2024 #13. ECG de 12 derivaciones (ver imagen). ¿Cuál
      ["CÓMO LEER EL ECG: sin P y con línea de base irregular + RR IRREGULARES → FA (~70 lpm). QRS de 120 ms con rSR' en V1 → bloqueo de rama derecha; eje izquierdo → hemibloqueo anterior. ST elevado en II, III y aVF → isquemia inferior aguda.",
       "Los BAV son BRADIARRITMIAS: con FC normal e irregular no hay BAV. En la FA solo se habla de FA LENTA (alto grado: irregular y lenta) o FA BLOQUEADA (completo: regular y lenta).",
       "Tu respuesta: C (acierto, con dudas)."],
-     fimg=["CD_T7_MIR2024_13_ECG.png"])
+     img=["CD_T7_MIR2024_13_ECG_anotado.png"], fimg=["CD_T7_MIR2024_13_ECG.png"],
+     pista="FC normal + irregular → no hay BAV; en la FA solo FA lenta o FA bloqueada.")
 case(D, T + " caso", "Clase. Varón de 64 años con dolor torácico opresivo de 2 h. ECG: elevación del ST en II, III y aVF y BAV completo con escape de QRS ESTRECHO a 48 lpm. PA 115/70 mmHg, consciente y bien perfundido. ¿Actitud prioritaria?",
      ["A) Revascularización urgente (angioplastia primaria), con marcapasos transitorio solo si se hace inestable",
       "B) Marcapasos definitivo ya, porque el BAV completo siempre lo requiere",
