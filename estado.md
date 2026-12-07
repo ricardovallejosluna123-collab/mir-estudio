@@ -1,6 +1,6 @@
 # Estado del estudio MIR (actualizar al cerrar cada día)
 
-Última actualización: **viernes 4 dic 2026, noche** (desde el chat grande; el 5 dic empieza el sistema de chat diario).
+Última actualización: **lunes 7 dic 2026, madrugada** (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
 - Chat del día iniciado: 2026-12-06 (tarea del domingo; sesión 01KEnFNmmXWKgxmmcyusowoC; disparada con retraso a las 18:27 Lima). Enviado CD T7 B1 → corregido 4/11 (7 dic 02:30); 19 tarjetas en `bloques/2026-12-06/anki_DIA_2026-12-06_MIR.txt` SIN IMPORTAR. CD T7 B2 corregido 6/13 (7 dic; fallos 10, 12 dudosa; incompletas 1, 2, 4, 5, 6) → 17 tarjetas en `bloques/2026-12-07/anki_DIA_2026-12-07_MIR.txt`. **CD T7 TERMINADO. Hay que IMPORTAR: anki_DIA_2026-12-06 (19) + anki_DIA_2026-12-07 (17).** **Ricardo pidió mover al lunes 7**: tarjetas que se deben (deudas del sáb 5 y dom 6: GC T19/T10, Derma y Psiq «directo», GC T31/T29, TEP B1-B2, CD T13 B1-B2) + análisis semanal de Anki (+ sanguijuelas y marcadas, si da tiempo).
@@ -10,6 +10,7 @@
 ## Registro de cierres
 | Día | Bloques | Tarjetas generadas | Importadas en Anki | Carpeta/GitHub actualizada |
 |---|---|---|---|---|
+| 6-7 dic (madrugada) | 2/2 (CD T7 B1 4/11, B2 6/13; T7 terminado) | 36 (19 + 17, con 3 ECG anotados) | ❌ pendiente (lun 7, antes de Gine) | ✅ |
 | 4 dic | 5/5 (OR T6 B3, OR T2 express, OR T3 express, OR T5 express, CD T3 B1) | 229 (NM T1 82, CD T8 aórtica 36, CD T9 39, bloques 72) | ✅ 229/229, 55 imágenes (verificado) + 140 opciones en vertical | ✅ |
 
 ## Asignaturas
