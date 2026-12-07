@@ -11,6 +11,7 @@ import sys, time, ctypes
 from aqt import mw, gui_hooks
 from aqt.qt import QTimer, QAction, QApplication, QDialog, QVBoxLayout, QLabel, QPushButton
 from aqt.utils import tooltip, showInfo
+from . import hid_sony
 
 ES_WINDOWS = sys.platform.startswith("win")
 
@@ -30,6 +31,10 @@ if ES_WINDOWS:
         _winmm = ctypes.WinDLL("winmm")
         _winmm.joyGetPosEx.argtypes = [ctypes.c_uint, ctypes.POINTER(JOYINFOEX)]
         _winmm.joyGetPosEx.restype = ctypes.c_uint
+        try:
+            _winmm.joyConfigChanged.argtypes = [ctypes.c_uint32]
+        except Exception:
+            pass
     except Exception:
         _winmm = None
 
@@ -56,6 +61,10 @@ def _leer(joy_id):
 
 
 def _buscar_mando():
+    try:
+        _winmm.joyConfigChanged(0)   # que Windows vuelva a mirar los mandos conectados
+    except Exception:
+        pass
     for i in range(16):
         if _leer(i) is not None:
             return i
@@ -64,6 +73,17 @@ def _buscar_mando():
 
 def _botones_actuales():
     """Devuelve el estado (bits) de los botones o None si no hay mando."""
+    hb = hid_sony.ESTADO["bits"]
+    if hb is not None:                   # 1.º: lectura directa del mando de Sony
+        if _st.get("fuente") != "hid":
+            _st["fuente"] = "hid"
+            _st["prev"] = hb
+            tooltip("🎮 Mando conectado: %s" % (hid_sony.ESTADO["nombre"] or "PlayStation"))
+            return hb
+        return hb
+    if _st.get("fuente") == "hid":
+        _st["fuente"] = None
+        tooltip("🎮 Mando desconectado")
     if _winmm is None:
         return None
     if _st["joy"] is None:
@@ -75,6 +95,7 @@ def _botones_actuales():
         if _st["joy"] is None:
             return None
         _st["prev"] = _leer(_st["joy"]) or 0
+        _st["fuente"] = "winmm"
         if not _st["avisado"]:
             _st["avisado"] = True
             tooltip("🎮 Mando conectado")
@@ -216,12 +237,28 @@ def _probar():
 
     def ver(b):
         pulsados = [str(i) + (" (" + nombre_por_bit[i] + ")" if i in nombre_por_bit else "") for i in range(32) if b & (1 << i)]
-        info.setText("Mando nº %s detectado.\n\nPulsa cada botón: aquí sale su número.\n\nPulsado ahora: %s"
-                     % (_st["joy"], ", ".join(pulsados) or "—"))
+        e = hid_sony.ESTADO
+        if _st.get("fuente") == "hid":
+            como = "%s por %s (lectura directa)" % (e["nombre"], "Bluetooth" if e["bt"] else "cable")
+        else:
+            como = "joystick de Windows nº %s" % _st["joy"]
+        info.setText("Mando detectado: %s\n\nPulsa cada botón: aquí sale su número.\n\nPulsado ahora: %s"
+                     % (como, ", ".join(pulsados) or "—"))
 
     if _st["joy"] is None:
         _st["ultimo_scan"] = 0
-    info.setText("Buscando el mando… (si no aparece, comprueba que está emparejado por Bluetooth)")
+
+    def sin_mando():
+        if _st["probe"] is None or (hid_sony.ESTADO["bits"] is not None or _st["joy"] is not None):
+            return
+        e = hid_sony.ESTADO
+        info.setText("Buscando el mando…\n\nMandos de Sony vistos por Windows: %d\nInformes recibidos: %d\n%s\n\n"
+                     "Comprueba en Configuración → Bluetooth que pone «Conectado» (no solo «Emparejado»). "
+                     "Si no, pulsa el botón PS para que se conecte."
+                     % (e["sony_vistos"], e["informes"], e["error"] or ""))
+        QTimer.singleShot(1000, sin_mando)
+    info.setText("Buscando el mando…")
+    QTimer.singleShot(1500, sin_mando)
     _st["probe"] = ver
     d.finished.connect(lambda *_: _st.__setitem__("probe", None))
     d.resize(380, 200)
@@ -236,8 +273,12 @@ def _alternar():
 
 
 def _iniciar():
-    if _winmm is None:
+    if not ES_WINDOWS:
         return
+    try:
+        hid_sony.iniciar()
+    except Exception as e:
+        print("mando_ps5: HID no disponible", e)
     t = QTimer(mw)
     t.timeout.connect(_tick)
     t.start(max(10, int(_cfg()["milisegundos_entre_lecturas"])))
