@@ -8,14 +8,22 @@
 **Casos**
 7) ✅ B.
 
-❌ **11)** De estos tumores benignos de los senos paranasales, ¿cuál se asocia con malignización?
-- **Marcaste:** D) Osteoma.
+❌ **11) Marcaste D · Correcta: A**
+> **MIR 20XX #NN (reescrita)** ENUNCIADO COMPLETO, tal cual se envió en el bloque (en cita gris).
+> - A) …
+> - B) …
+> - C) …
+> - D) …
+
 - **Correcta: A) Papiloma invertido.**
-- Explicación paso a paso de por qué es la correcta.
+- **Cómo llegar paso a paso:** Paso 1 … Paso 2 … (fácil, en líneas cortas).
 - **Por qué no las otras:**
-  - **D) Osteoma:** por qué no.
+  - **D) Osteoma (la que marcaste):** por qué no.
   - **B) Mucocele:** por qué no.
+  - **C) …:** por qué no.
+- 🔑 **Pista del examen:** …
 - 🧠 Mnemotecnia si ayuda.
+- Si la pregunta lleva ECG/imagen: enviar ANTES la imagen ANOTADA (SendUserFile render) acorde a la explicación y decir en el texto dónde mirar.
 
 **Tarjetas:** N tarjetas del bloque añadidas, con tus fallos explicados. Llevas **X** para esta noche.
 

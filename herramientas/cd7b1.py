@@ -104,7 +104,7 @@ case(D, T + " caso", "Varón de 70 años ingresado hace 48 h por un IAM INFERIOR
       "C) BAV completo = P y QRS sin relación (disociación AV); aquí sí hay relación.",
       "D) En el 1.er grado TODAS las P conducen.",
       "Tu respuesta: A (fallo)."],
-     fimg=["CD_T7_fig3_Mobitz1.png"], pista="IAM inferior + PR que se alarga + QRS estrecho → Mobitz I → vigilar.")
+     img=["CD_T7_fig3_Mobitz1_anotada.png"], fimg=["CD_T7_fig3_Mobitz1.png"], pista="IAM inferior + PR que se alarga + QRS estrecho → Mobitz I → vigilar.")
 case(D, T + " caso", "Varón de 24 años, ciclista de competición, asintomático. En un reconocimiento: FC 46 lpm y PR 0,24 s (normal 0,12-0,20), con todas las P seguidas de QRS. ¿Qué es lo más adecuado?",
      ["A) Implantar un marcapasos", "B) Estudio electrofisiológico",
       "C) Nada: bradicardia sinusal y BAV de 1.er grado por tono vagal alto", "D) Suspender el deporte y Holter mensual"],
