@@ -14,6 +14,9 @@
 
 - **Esta noche (cuando Ricardo lo indique) — REPLAN COMPLETO del Plan (hasta el 30 may 2027, fin de fase)**: aplicar nivel C (suspender sus tarjetas; los temas de 0 preguntas ya iban «Anki directo», así que liberan sobre todo tiempo de Anki/deudas, no bloques), recontar bloques exactos por día y repartirlos de forma equitativa (hoy: 512 bloques del 8 dic al 30 may en 174 días, media 2,9; 43 días de 5 y 42 de 4, con colchones concentrados en abr-may) → objetivo bajar los picos a 3-4 bloques/día y, si cabe, algún día libre. + análisis de Anki, deudas, etiqueta `repe`, auditoría de Ankis (26 pendientes + nuevas). Plan v74 (mini simulacro del 30 dic, que es pausa, → 22 dic).
 
+- **7 dic 20:45 — REPARTO HECHO (Plan v75, `herramientas/reflow.py` + `verify.py`)**: 512 bloques (igual que antes), mismo orden de temas; máx. 4/día salvo 8-9 dic (ya fijados) y 19, 20, 22, 23 abr (Trauma, para proteger los colchones de abril). Colchones usados: 4-5 feb (IF), 26-27 feb (UR+MC), 21-22 may (ET pasa a 16-22 may). Colchones que quedan: 6-7 ene, 8-9-13-14-15-26 abr, 23-28 may (+29 fin de fase, 30 simulacro). ⚠ Febrero queda sin colchón. Sábados máx. 4, domingos 2, días de simulacro 2; 9 ene sigue siendo repaso DG.
+- **Nivel C en su Anki (7 dic)**: 0 tarjetas en repaso. Solo existen Neumo T16 (39 nuevas), T18 (25 nuevas + 1 suspendida), T19 (23 nuevas + 1 suspendida) = 87 nuevas por suspender (T16 hemoptisis/hemorragia alveolar: comprobar antes si se pregunta en otra asignatura). Gine T1/T4/T7/T15/T18/T33, Derma T7/T9/T12/T13/T14/T15, Psiq T6/T7/T8 y Nefro T10/T11 aún no tienen mazo → no crearlos (salen de las deudas). Temas base a dejar como esquema: GC T1 y T18 (y valorar GC T15 por Pediatría).
+
 ## Registro de cierres
 | Día | Bloques | Tarjetas generadas | Importadas en Anki | Carpeta/GitHub actualizada |
 |---|---|---|---|---|
