@@ -12,7 +12,6 @@ Si la memoria de Claude no cargara, seguir esto. Si ambos existen y difieren, ma
 - Título: «Tema · Bloque X/N (Top NN) · Hoy: X/N».
 - Bloques de uno en uno; preparar el siguiente mientras responde y enviarlo con la corrección.
 - Empezar a preparar el material hacia las 3:30 pm para empezar a las 4-4:30 pm.
-- Al cierre de cada bloque: «📊 Recuerda mirar Ajustes > Uso».
 - Todo en español, también los avisos de las tareas programadas.
 - Esquemas visuales claros cuando hagan falta, sin llenar de dibujos. Flujogramas cuando no entienda algo o en lo de suma importancia, también como tarjeta; mantener la «detección rápida».
 - No preguntar nada que no se haya explicado. Definir TODA sigla antes de usarla.

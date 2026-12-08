@@ -16,7 +16,7 @@ Ricardo prepara el MIR (enero 2028) con AMIR y escribe en español (Perú, hora 
 - En el repo: manuales en `pdfs/manuales/`, Libro Gordo en `pdfs/libro_gordo/`, imágenes ya recortadas en `media/`, registro de temas y Tops en `temas.md`, plan del día en el Plan de Estudio (ver `INICIO.md`).
 
 ## 1. Preparar el bloque
-Empezar a preparar hacia las **15:30** para que a las 16:00-16:30 arranque sin esperar. Manual AMIR **en orden, por patología, sin mezclar** conceptos; temas por Top (más preguntados primero); repaso en conjunto al final del tema.
+Manual AMIR **en orden, por patología, sin mezclar** conceptos; temas por Top (más preguntados primero); repaso en conjunto al final del tema.
 1. Extraer el texto del tema (`pdftotext -f A -l B manual.pdf t.txt`) y las preguntas del Libro Gordo del tema (columnas partidas).
 2. **Lámina** (una sola por bloque, abierta en el panel): renderizar las páginas (`pdftoppm -r 110`), hacer una vista general para localizar figuras, recortar a 200 ppp y montar con
    `python3 scripts/lamina.py salida.png "Título" img1.png "[1] etiqueta" img2.png "[2] etiqueta" ...`
@@ -44,7 +44,6 @@ Empezar a preparar hacia las **15:30** para que a las 16:00-16:30 arranque sin e
    - **Preguntas: 10-14** (según importancia), cortas y puntuales, centradas en lo preguntable. Primero TODAS las teóricas (abiertas: clasificaciones, listas, pasos, definiciones), luego TODOS los casos A-D; nunca mezcladas; evitar «relaciona cada…». Numeradas `1)` `2)` … (**nunca** `1.`, ni en las teóricas: él pega la sección y responde al lado). Cada sigla con su significado entre paréntesis. El origen va **al principio** de cada pregunta: `*(propia)*`, `*(clase)*` o `**MIR 2022 #68 (reescrita)**`. Enunciado completo que diga qué hay que responder. Opciones **una por línea** (`- A) …`). No preguntar nada que no se haya explicado. Preguntas en el chat, nunca en artefactos.
    - **Preguntas con imagen siempre que el tema lo pida**: buscar en el cuaderno de imágenes del Libro Gordo las preguntas con imagen del tema (y, si no hay, usar una imagen típica de internet o del manual en un caso propio); en cada bloque con patología visual, al menos un caso con imagen. La imagen va en la lámina sin pie que revele la respuesta y el caso dice «ver imagen [n]».
    - **Libro Gordo completo**: sus preguntas del tema van como extra en su bloque (si abarcan muchos bloques, en un apartado final de refuerzo). Las redundantes o que no caben en 14 van directas a Anki como **«sorpresa»** (pregunta completa + explicación); si son muchas y de conceptos distintos, ampliar el límite.
-   - Cerrar con `📊 Recuerda mirar Ajustes > Uso`.
 4. Enviar: primero la lámina (SendUserFile, display render), luego el bloque (SendUserMessage). **Un bloque cada vez, nunca dos juntos**; el siguiente se prepara mientras responde y se envía junto con la corrección.
 5. **Guardar al enviar** (regla fija desde el 5 dic): el texto completo del bloque en `bloques/<fecha>/<ASIG>_Tn_Bk.md` + su lámina, y commit + push en ese momento. Si Ricardo cambia de chat, el siguiente carga ese bloque en vez de rehacerlo.
 
@@ -86,5 +85,5 @@ Script por bloque como `references/ejemplo_tarjetas.py`, usando `scripts/lib2.py
 - Respuestas de chat breves fuera de los bloques; el detalle va al bloque y a las tarjetas.
 
 ## Checklist antes de enviar (2-3 pasadas)
-**Bloque**: título con Top y «Hoy: X/N» · todas las siglas definidas · valores a mano en grupos pequeños · TODAS las figuras en la lámina, citadas con 📷 [n] y explicadas · imágenes típicas en la lámina · 💡 porqué y 🎯 cómo lo pregunta el MIR · mnemotecnias del manual · tips del profesor integrados · sin «estirpe» · 10-14 preguntas, teóricas primero, numeradas `1)` · origen al principio de cada pregunta · casos exigentes con distractores verosímiles · casos con imagen si el tema lo pide · opciones en líneas separadas · nada preguntado sin explicar · guardado en `bloques/<fecha>/` y subido · cierre con `📊 Recuerda mirar Ajustes > Uso`.
+**Bloque**: título con Top y «Hoy: X/N» · todas las siglas definidas · valores a mano en grupos pequeños · TODAS las figuras en la lámina, citadas con 📷 [n] y explicadas · imágenes típicas en la lámina · 💡 porqué y 🎯 cómo lo pregunta el MIR · mnemotecnias del manual · tips del profesor integrados · sin «estirpe» · 10-14 preguntas, teóricas primero, numeradas `1)` · origen al principio de cada pregunta · casos exigentes con distractores verosímiles · casos con imagen si el tema lo pide · opciones en líneas separadas · nada preguntado sin explicar · guardado en `bloques/<fecha>/` y subido.
 **Tarjetas**: autosuficientes · imágenes y `faltan: []` · detección rápida y 🔑 pista · valores normales en casos · fallos explicados · «sorpresa» del Libro Gordo · importadas y verificadas.

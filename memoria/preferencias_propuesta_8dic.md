@@ -14,8 +14,7 @@ aliases: [preferencias, formato de respuestas]
 - [stated] Mnemotecnias para listas/combinaciones difíciles (explicación y tarjetas); destacar siempre las mnemotecnias y trucos de la guía AMIR
 - [stated] Bloques no demasiado largos (le marea); si es denso, a Anki por secciones (un subdeck por sección)
 - [stated] Título: «Tema · Bloque X/N (Top NN) · Hoy: X/N» (el Top dice cuánto empeño ponerle)
-- [stated] Bloques de uno en uno, nunca dos juntos; preparar el siguiente mientras responde y enviarlo con la corrección; material listo hacia las 15:30 para empezar a las 16-16:30 sin esperar
-- [stated] Al cierre de cada bloque, recordarle mirar Ajustes > Uso (no se puede dar el % de sesión)
+- [stated] Bloques de uno en uno, nunca dos juntos; preparar el siguiente mientras responde y enviarlo con la corrección
 - [stated] Esquemas visuales claros cuando hagan falta (p. ej. colores de la luz de Wood), sin llenar de dibujos. Flujograma/mapa mental cuando no entienda algo, al final de algunas patologías, cuando lo pida o en lo de suma importancia (diagnóstico, cómo se genera, evoluciona y trata, por qué un fármaco es mejor), también como tarjeta extra; mantener siempre la «detección rápida»
 - [stated] Definir siempre toda sigla o abreviatura (p. ej. VA, VO, «H.») antes de usarla; que no vuelva a faltar
 - [stated] Si se manejan valores: cuadro de valores normales a mano, en grupos pequeños (nunca todos juntos, le marea), también en Anki; sobre todo en Otorrino (en Cardio menos)
@@ -59,7 +58,7 @@ aliases: [preferencias, formato de respuestas]
 - [stated] Banco mixto → Anki: no duplicar (reprogramar la que ya existe); las nuevas en su asignatura con etiqueta banco::mixtoNN
 
 ## Plan y seguimiento
-- [stated] En un chat nuevo, «empezamos el día» = clonar su repo ricardovallejosluna123-collab/mir-estudio, seguir INICIO.md y estado.md, cargar el Bloque 1 de bloques/<fecha> y enviarlo (ese chat es el chat del día); al empezar, mostrar el «Plan de Estudio MIR» (https://claude.ai/artifact/T1YxNUdqvTBVxxgUnTEPEz) y decir brevemente lo que toca hoy
+- [stated] 8 dic: cada mañana, antes de sus Anki, él abre un chat nuevo y dice «empezamos el día» (ya no hay tarea de las 15:25 que prepare el bloque); «empezamos el día» = clonar su repo ricardovallejosluna123-collab/mir-estudio, seguir INICIO.md y estado.md, preparar (o cargar si ya está en bloques/<fecha>) el Bloque 1 y enviarlo (ese chat es el chat del día); al empezar, mostrar el «Plan de Estudio MIR» (https://claude.ai/artifact/T1YxNUdqvTBVxxgUnTEPEz) y decir brevemente lo que toca hoy
 - [stated] En el Plan, bloques de cada tema y total por día, contados EXACTOS en el manual (nunca aproximados); antes de darle cualquier cantidad, contarla con calma y revisar 2-3 veces (prefiere esperar a que se falle)
 - [stated] Dar siempre sugerencias a futuro sobre el plan y avisar si algo es perjudicial (p. ej. exceso de bloques)
 - [stated] Dentro de cada asignatura, temas por importancia (preguntas del Libro Gordo, más preguntados primero, con más energía); priorizar a toda costa los Top altos; si un tema de 4 bloques no se completa con uno de 1, adelantar un bloque del siguiente

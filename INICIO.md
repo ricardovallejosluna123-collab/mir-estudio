@@ -18,15 +18,10 @@ Ricardo prepara el MIR (enero 2028) con AMIR. Escribe en español (Perú, hora d
 1. Archivo del día → `C:\Users\ricar\AppData\Roaming\Anki2\importar\` e imágenes → `importar\media\` (device_commit_files; si un nombre ya existe, no hace falta reescribirlo).
 2. Él importa; verificar en su colección (stage de `collection.anki2`, comparar el primer campo de cada tarjeta) que entraron todas con sus imágenes.
 3. Actualizar `estado.md` (registro con las 4 casillas, pendientes) y guardar el archivo del día en `bloques/<fecha>/`. Commit + push.
-4. Cerrar con «📊 Recuerda mirar Ajustes > Uso».
 
 ## Si algo falla
 - GitHub no responde → pedirle que adjunte el PDF del día; el chat antiguo (4 dic) conserva todo como archivo.
 - El chat no está vinculado a su PC → enviarle el archivo del día con SendUserFile para que lo guarde él en la carpeta importar.
 
-## Desde el miércoles 9 dic: chat del día abierto por Ricardo (Opus 5.5 · Alto)
-La tarea de las 15:25 solo prepara el bloque 1 y lo guarda en `bloques/<fecha>/`. Ricardo abre un chat nuevo en nivel Alto (eligiendo su ordenador/carpeta si la app lo ofrece) y pega:
-
-> Empezamos el día. Usa mi repositorio privado ricardovallejosluna123-collab/mir-estudio: léelo empezando por INICIO.md y estado.md, carga el Bloque 1 que la tarea de las 15:25 dejó preparado en bloques/<fecha de hoy> y envíamelo. Este es el chat del día.
-
-Ese chat: clona el repo (add_repo con access push si hace falta), marca «Chat del día iniciado» en estado.md, envía la lámina (SendUserFile render) y el bloque (SendUserMessage) y sigue el día según este archivo.
+## Desde el 8 dic: chat del día abierto por Ricardo cada mañana (Opus 5.5 · Alto)
+Ya NO hay tarea de las 15:25 (Ricardo la desactiva; nunca borrarla). Cada mañana, antes de sus Anki, Ricardo abre un chat nuevo en nivel Alto y dice «empezamos el día». Ese chat: clona el repo (add_repo con access push), marca «Chat del día iniciado» en estado.md, muestra el Plan y lo que toca hoy, PREPARA el Bloque 1 (o lo carga si ya está en `bloques/<fecha>/`), envía la lámina (SendUserFile render) y el bloque (SendUserMessage) y sigue el día según este archivo. Ya no se cierra con «Ajustes > Uso» (8 dic: él lo mira solo).
