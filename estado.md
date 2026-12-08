@@ -1,6 +1,6 @@
 # Estado del estudio MIR (actualizar al cerrar cada día)
 
-Última actualización: **lunes 7 dic 2026, madrugada** (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
+Última actualización: **martes 8 dic 2026, 10:50** (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
 - Chat del día iniciado: 2026-12-07 (tarea de las 15:25 preparó GC T5 B4). **Chat del día real: abierto por Ricardo a las 16:44 (sesión 01KEnFNnLF1Jn6YWgxjfSpMo)**; enviado GC T5 B4 desde `bloques/2026-12-07/`.
@@ -28,6 +28,15 @@
 - **8 dic 01:00 (mismo chat)**: GC T8+T9 corregido 5/12 (+3 a medias) → 27 tarjetas (`cards_GC_T8T9.json`) añadidas a `bloques/2026-12-07/anki_DIA_2026-12-07_MIR.txt` (ahora 63; faltan: []). **Plan v80**: hoy mar 8 = 3 bloques (express T3+T6, T21, TEP B4); jue 10 = 5 (repaso espirometría + express T14+T16 + DG); vie 11 = 4 (express T17 + DG; Ricardo viaja, bloques al llegar, Anki sin internet); sáb 12 = 4 (express T26+T27 + DG); dom 13 = 2 (esquemas T31 + DG); mié 9 = 4 (asma). DG se corre 4 bloques y usa el colchón del 6 ene (queda el 7 ene). Enviado GC T3+T6 express (`bloques/2026-12-08/`).
 
 - **8 dic 01:40 — REVISIÓN COMPLETA DEL PLAN (v81)** (`herramientas/revision_8dic.py`; datos `plan/recount.json` palabras por tema y `plan/lg_por_tema.json` preguntas LG por tema). Hallado trabajo sin contar: degrabadas fijas como bloque (DG 1-2 el 12 y 17 dic, IF 29 ene y 4 feb, MC 20 feb, ED 11 y 18 mar, NR 8 y 15 abr), express > 3.600 palabras partidos en 2 (IF T6, NR T15+T7, PD T3+T13, ED T10+T11), temas ≥ 5 preguntas pasados a bloque normal (HM T11 3, RM T13 3, DG T14 2, NR T14 1), Psiquiatría contada (T4 4, T11 1, T9 1, T10 3 algo comprimido, express T12-14 ×2), GC T21 = 2 bloques, DG recontado (−4), repasos DG 11 y 12 ene cuentan 1 bloque. Ningún tema de los 16 manuales falta. Se usaron los colchones 7 ene, 5 feb y 10 mar. Quedan: 11, 18, 24, 27 feb · 5, 17, 19 mar · 13, 14, 15 (con degrabada NR 2), 26 abr · 26, 27, 28 may (+29 fin de fase). Único día de 5: jue 10 dic (pedido). Esta semana: mar 8 = 3, mié 9 = 4, jue 10 = 5, vie 11 = 4, sáb 12 = 4 (incl. degrabada DG 1), dom 13 = 2. UR, IM y OF siguen comprimidas a propósito. Degrabadas condicionales (HM, PD, RM, masterclass UR/IM/OF/TM/ET) NO cuentan: si llegan, salen de un colchón.
+
+
+## 8 dic (martes) · Chat del día (Ricardo, 10:15, Opus Alto; sesión 01KEnFNmxDCrXfphVsox4oa3)
+- Chat del día iniciado: 2026-12-08 10:15. Reenviado GC T21 B1 (Hoy: 1/3) con su lámina. Hoy: T21 B1, T21 B2, TEP B4 (3 bloques) + tarjetas que te debo 1/3.
+- ⚠ El repo era PÚBLICO (Ricardo avisado: ponerlo privado en Settings → Danger Zone).
+- **Plan v88**: 25 dic solo repasos (0 nuevas), 1 ene 55, 2 ene 90 (antes 55, descuido). Simulación: atraso a 0 pasa de ≈19 a **≈26 feb**; 22-28 feb vuelven a 55 y «nuevas del día anterior» desde el **1 mar**.
+- Tests PRE: Ricardo decide seguir el cronograma AMIR (el día que se abren, aunque vayamos adelantados) → sin cambios.
+- Nivel C: solo existían tarjetas en Neumo (ya suspendidas); los demás temas C nunca tuvieron mazo.
+- Memoria de preferencias: 16.375/16.384 caracteres → propuesta condensada (~11.540) enseñada a Ricardo, pendiente de su visto bueno; copia completa en `metodo.md`.
 
 ## Registro de cierres
 | Día | Bloques | Tarjetas generadas | Importadas en Anki | Carpeta/GitHub actualizada |
