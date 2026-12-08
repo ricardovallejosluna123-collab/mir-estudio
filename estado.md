@@ -36,6 +36,8 @@
 - **Plan v88**: 25 dic solo repasos (0 nuevas), 1 ene 55, 2 ene 90 (antes 55, descuido). Simulación: atraso a 0 pasa de ≈19 a **≈26 feb**; 22-28 feb vuelven a 55 y «nuevas del día anterior» desde el **1 mar**.
 - Tests PRE: Ricardo decide seguir el cronograma AMIR (el día que se abren, aunque vayamos adelantados) → sin cambios.
 - Nivel C: solo existían tarjetas en Neumo (ya suspendidas); los demás temas C nunca tuvieron mazo.
+- ✅ **Reparto de las 55 nuevas aplicado en su Anki (10:55, «Este mazo»)**: CD 12 · NM 20 · GC 15 (+ repasos 400 → 9999) · NF 4 · PQ 0 (antes 35, sin nuevas) · OR 2 · DM 2 = 55. **Jue 10 dic, cuando exista el mazo de Digestivo: NM 20 → 12 y DG 8.**
+- Material: los 19 manuales, el Libro Gordo completo (676 págs.) y su cuaderno de imágenes están en `pdfs/`. Falta el manual de Nefrología (NF), ya estudiada.
 - Memoria de preferencias: 16.375/16.384 caracteres → propuesta condensada (~11.540) enseñada a Ricardo, pendiente de su visto bueno; copia completa en `metodo.md`.
 
 ## Registro de cierres
