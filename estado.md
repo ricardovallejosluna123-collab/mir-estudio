@@ -116,3 +116,8 @@
 - ✅ Suspendidas las 69 de nivel C (Neumo T16 ::01 y ::02, T18, T19; quedan activas las 18 de T16 ::03 hemorragia alveolar).
 - ✅ Mazo MIR («Este mazo»): nuevas 55, repasos 9999. Tras guardar, hoy le quedaban 20 nuevas y 114 repasos que el tope de 450 escondía.
 - Límites propios de cada asignatura sin tocar (CD 10, NM 18, PQ 35, NF 2, GC 20, OR 5, DM 0): se reparten en el control del viernes 11.
+
+## 8 dic 03:55 · Plan v87 (cierre de la noche)
+- Ricardo: la pausa (24, 25, 30, 31 dic y 1 ene) también con nuevas → 90 como el resto de vacaciones. Proyección final (colección real tras importar y suspender: 1.381 nuevas MIR + 36 bloques de deudas × 12): **atraso a 0 ≈ 19 feb** (si la pausa fuera 55: ≈ 28 feb). Desde el 22 feb el Plan pone «las nuevas del día anterior». Tiempo previsto: dic ~3 h 20, ene ~4 h (pico), feb ~3 h 55, mar ~3 h, abr ~2 h 50, may ~3 h 05.
+- **Pendiente: reparto de las 55 por asignatura** (límites propios: CD 10, NM 18, PQ 35 —sin nuevas—, NF 2, GC 20, OR 5, DM 0). Propuesto esta semana: GC 15, CD 12, NM 12, DG 8 (cuando exista su mazo, 10 dic), NF 4, OR 2, DM 2, PQ 0. Hacerlo con el control del equipo o él mismo.
+- Deudas que quedan (programadas): tarjetas de 36 bloques (8, 9 y 10 dic). Auditoría: 45 ★ + 15 rojas (dom 13). Decisión pendiente: tests PRE.

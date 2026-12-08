@@ -12,11 +12,11 @@ def seq(f,start='2026-12-07'):
             n,s=units(t)
             for u in s: S[(t['t'],u)]+=1; where[(t['t'],u)].append(d['k'])
     return S,where
-A,_=seq('live_v81.html'); B,wB=seq('live_v85.html')
+A,_=seq('live_v81.html'); B,wB=seq('live_v87.html')
 print('Solo en v81:',sorted(set(A)-set(B))); print('Solo en v84:',sorted(set(B)-set(A)))
 print('Duplicados v84:',[(k,v,wB[k]) for k,v in B.items() if v>1])
 # orden de bloques por tema
-D=days('live_v85.html'); ids=collections.Counter(t['id'] for d in D for t in d['tasks'])
+D=days('live_v87.html'); ids=collections.Counter(t['id'] for d in D for t in d['tasks'])
 print('IDs repetidos:',[k for k,v in ids.items() if v>1])
 bad=[]
 for (s,u),ks in wB.items():
