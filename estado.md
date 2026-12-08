@@ -23,6 +23,8 @@
 
 - **7 dic 22:15 — Plan v78**: colchones extra en feb y mar (a petición de Ricardo, por Infecciosas): feb 5, 11, 18, 24, 27 · mar 5, 10, 17, 19 (+ libre 12 mar y Semana Santa) · abr 13, 14, 15, 26 · may 25-28 (+29 fin de fase) · ene 6-7. Se usaron los colchones de abr 7-9 y may 21-24. 502 bloques, mismo orden, máx. 4/día. Fechas: HM 8-13 ene · IF 13 ene-6 feb · UR 7-10 feb · MC 10 feb-3 mar · IM 3-6 mar · ED 7 mar-3 abr · NR 3-17 abr · OF 17-19 abr · TM 19-29 abr · PD 29 abr-7 may · RM 7-18 may · ET 19-24 may. Tests POST movidos tras el fin de su tema: MC → 4 mar, IM → 7 mar, ED → 4 abr, NR → 18 abr.
 
+- **7 dic 23:00 — Plan v79**: los sábados (o cualquier día) con test PRE/POST ya NO bajan bloques (Ricardo: no tomarlos en cuenta); 23 ene y 13 feb pasan a 4. Tests POST: MC 3 mar, IM 7 mar, ED 1 abr, NR 17 abr. Regla: 4 bloques todos los días; si un día le sobra energía, adelanta un bloque del día siguiente o del sábado (no se planifican miércoles de 5).
+
 ## Registro de cierres
 | Día | Bloques | Tarjetas generadas | Importadas en Anki | Carpeta/GitHub actualizada |
 |---|---|---|---|---|

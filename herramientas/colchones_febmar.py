@@ -12,8 +12,6 @@ def cap3(d):
     if k in COL: return 0
     if 'Semana Santa' in b: return ORIG[k]
     if 'Libre' in b or k=='2027-01-09': return 0
-    if k=='2027-02-13': return 2
-    if k in ('2027-01-23',): return 3
     return cap_std(d)
 ks=[d['k'] for d in days if '2027-01-08'<=d['k']<='2027-05-25']
 SUB={'hm','if','ur','mc','im','ed','nr','of','tm','pd','rm','et'}

@@ -1,4 +1,4 @@
-# GC T8+T9 · Bloque 1/1 express (Top 21 y Top 12) · Hoy: 2/5
+# GC T8+T9 · Bloque 1/1 express (Top 21 y Top 12) · Hoy: 2/4
 *T8 Patología médica en la gestación (2 preguntas MIR en 11 años) + T9 Diabetes gestacional (4) · Manual pp. 43-48 (T8 Fig. 1; T9 Fig. 1, Tabla 1 y regla «70-25-4») + clase GO1 · Libro Gordo: MIR 2020 #66, MIR 2018 #83, MIR 2026 #188, MIR 2025 #155, MIR 2023 #72, MIR 2021 #71*
 
 Es un bloque express: solo lo que el MIR pregunta. Profesora: «**De la diabetes gestacional siempre preguntan lo mismo… y las cifras las preguntan, os las tenéis que saber**» (en Gine casi no preguntan cifras, **salvo estas**).
