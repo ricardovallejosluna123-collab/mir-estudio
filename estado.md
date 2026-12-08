@@ -92,3 +92,7 @@
 ## 8 dic 02:35 · Plan v83 (verificación del lunes 7)
 - Lunes 7 = 3 bloques hechos: GC T5 B4, GC T8+T9, GC T3+T6 (este último estaba en el martes desde v80: al pedir «3 el lunes» se sacaron 2 del lunes en vez de 1). Ningún bloque perdido: T26+T27 → dom 13, T14+T16 → jue 10, T17 → vie 11, esquemas T31 → lun 14, T21 = 2 bloques (mar 8 + mié 9).
 - Martes 8 ahora = 2 (T21 B1 ya enviado + TEP B4). Propuesto subir T21 B2 al martes (mar 3 / mié 3): pendiente de que Ricardo elija.
+
+## 8 dic 02:40 · Plan v84
+- T21 B2 sube al martes 8 (mar = T21 B1-B2 + TEP B4 = 3) · asma B4 sube al miércoles 9 (mié = asma B1-B4 = 4) · jueves 10 = espirometría + T14+T16 + DG T30 B1-B2 = 4. Ya no hay ningún día de 5 en todo el Plan. Total desde el 8 dic: 523.
+- Subtextos viejos corregidos (T14+T16 NO estaba enviado).
