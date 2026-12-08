@@ -12,6 +12,8 @@
 
 - **7 dic 19:25**: mini simulacro de hoy → mar 8; desde enero mini simulacro diario de 15-20 (Plan v72); descarte, hora tope flexible, revisión dominical de fallos, regla de niveles y etiqueta `repe` aprobados (detalle en `metodo.md`).
 
+- **Esta noche (cuando Ricardo lo indique) — REPLAN COMPLETO del Plan (hasta el 30 may 2027, fin de fase)**: aplicar nivel C (suspender sus tarjetas; los temas de 0 preguntas ya iban «Anki directo», así que liberan sobre todo tiempo de Anki/deudas, no bloques), recontar bloques exactos por día y repartirlos de forma equitativa (hoy: 512 bloques del 8 dic al 30 may en 174 días, media 2,9; 43 días de 5 y 42 de 4, con colchones concentrados en abr-may) → objetivo bajar los picos a 3-4 bloques/día y, si cabe, algún día libre. + análisis de Anki, deudas, etiqueta `repe`, auditoría de Ankis (26 pendientes + nuevas). Plan v74 (mini simulacro del 30 dic, que es pausa, → 22 dic).
+
 ## Registro de cierres
 | Día | Bloques | Tarjetas generadas | Importadas en Anki | Carpeta/GitHub actualizada |
 |---|---|---|---|---|
