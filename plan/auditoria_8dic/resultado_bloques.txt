@@ -1,0 +1,157 @@
+unidades (bloques) desde el 8 dic: 523
+problemas: []
+
+TEMAS NORMALES: asig, tema, bloques plan, palabras, esperado(≈1300/bloque), palabras/bloque, preguntas LG, fechas
+DG  T11 plan  5 |   6800 pal | esp 5 |  1360 pal/bl | LG None | 2026-12-16→2026-12-17
+DG  T12 plan  3 |   3824 pal | esp 3 |  1274 pal/bl | LG None | 2026-12-19→2026-12-19
+DG  T14 plan  2 |   2027 pal | esp 2 |  1013 pal/bl | LG None | 2026-12-29→2026-12-29
+DG  T15 plan  2 |   2108 pal | esp 2 |  1054 pal/bl | LG None | 2026-12-17→2026-12-18
+DG  T16 plan  1 |   1848 pal | esp 1 |  1848 pal/bl | LG None | 2026-12-18→2026-12-18  <<< bloque largo
+DG  T19 plan  2 |   2325 pal | esp 2 |  1162 pal/bl | LG None | 2026-12-20→2026-12-20
+DG  T28 plan  4 |   5516 pal | esp 4 |  1379 pal/bl | LG None | 2026-12-14→2026-12-15
+DG  T30 plan  5 |   6907 pal | esp 5 |  1381 pal/bl | LG None | 2026-12-10→2026-12-11
+DG  T34 plan  2 |   2160 pal | esp 2 |  1080 pal/bl | LG None | 2026-12-14→2026-12-14
+DG  T36 plan  2 |   3237 pal | esp 2 |  1618 pal/bl | LG None | 2026-12-15→2026-12-16
+DG  T43 plan  3 |   3394 pal | esp 3 |  1131 pal/bl | LG None | 2026-12-21→2026-12-23
+DG  T48 plan  1 |   1718 pal | esp 1 |  1718 pal/bl | LG None | 2026-12-19→2026-12-19  <<< bloque largo
+DG  T49 plan  2 |   3103 pal | esp 2 |  1551 pal/bl | LG None | 2026-12-18→2026-12-18
+DG  T50 plan  2 |   3094 pal | esp 2 |  1547 pal/bl | LG None | 2026-12-26→2026-12-26
+DG  T52 plan  4 |   5664 pal | esp 4 |  1416 pal/bl | LG None | 2026-12-12→2026-12-13
+ED  T2  plan  7 |   9208 pal | esp 7 |  1315 pal/bl | LG None | 2027-03-11→2027-03-14
+ED  T3  plan  8 |  10284 pal | esp 8 |  1285 pal/bl | LG None | 2027-03-09→2027-03-11
+ED  T4  plan  5 |   6458 pal | esp 5 |  1291 pal/bl | LG None | 2027-03-18→2027-03-20
+ED  T5  plan 10 |  12370 pal | esp 10 |  1237 pal/bl | LG None | 2027-03-06→2027-03-09
+ED  T6  plan  3 |   3513 pal | esp 3 |  1171 pal/bl | LG None | 2027-03-26→2027-03-29
+ED  T7  plan  6 |   7278 pal | esp 6 |  1213 pal/bl | LG None | 2027-03-23→2027-03-25
+ED  T8  plan 11 |  13817 pal | esp 11 |  1256 pal/bl | LG None | 2027-03-14→2027-03-18
+ED  T9  plan  4 |   4820 pal | esp 4 |  1205 pal/bl | LG None | 2027-03-21→2027-03-22
+ET  T3  plan  3 |   4152 pal | esp 3 |  1384 pal/bl | LG None | 2027-05-22→2027-05-23
+ET  T5  plan  2 |   2766 pal | esp 2 |  1383 pal/bl | LG None | 2027-05-22→2027-05-22
+ET  T6  plan  2 |   2575 pal | esp 2 |  1287 pal/bl | LG None | 2027-05-21→2027-05-22
+ET  T7  plan  9 |  11776 pal | esp 9 |  1308 pal/bl | LG None | 2027-05-19→2027-05-21
+ET  T8  plan  4 |   4718 pal | esp 4 |  1179 pal/bl | LG None | 2027-05-24→2027-05-24
+GC  T21 plan  2 |   2522 pal | esp 2 |  1261 pal/bl | LG None | 2026-12-08→2026-12-08
+HM  T8  plan  4 |   5456 pal | esp 4 |  1364 pal/bl | LG None | 2027-01-07→2027-01-07
+HM  T11 plan  3 |   3291 pal | esp 3 |  1097 pal/bl | LG None | 2027-01-12→2027-01-13
+HM  T12 plan  4 |   5359 pal | esp 4 |  1339 pal/bl | LG None | 2027-01-08→2027-01-08
+HM  T16 plan  1 |   1555 pal | esp 1 |  1555 pal/bl | LG None | 2027-01-11→2027-01-11
+HM  T18 plan  2 |   3095 pal | esp 2 |  1547 pal/bl | LG None | 2027-01-10→2027-01-10
+HM  T19 plan  2 |   2169 pal | esp 2 |  1084 pal/bl | LG None | 2027-01-11→2027-01-11
+HM  T20 plan  1 |   1324 pal | esp 1 |  1324 pal/bl | LG None | 2027-01-12→2027-01-12
+IF  T1  plan  6 |   7721 pal | esp 6 |  1286 pal/bl | LG None | 2027-01-29→2027-01-31
+IF  T2  plan  5 |   6869 pal | esp 5 |  1373 pal/bl | LG None | 2027-01-24→2027-01-25
+IF  T3  plan  5 |   5863 pal | esp 5 |  1172 pal/bl | LG None | 2027-01-31→2027-02-01
+IF  T4  plan  4 |   5128 pal | esp 4 |  1282 pal/bl | LG None | 2027-01-25→2027-01-26
+IF  T5  plan  4 |   5670 pal | esp 4 |  1417 pal/bl | LG None | 2027-02-02→2027-02-02
+IF  T7  plan  4 |   5566 pal | esp 4 |  1391 pal/bl | LG None | 2027-02-04→2027-02-05
+IF  T8  plan  9 |  11422 pal | esp 9 |  1269 pal/bl | LG None | 2027-01-13→2027-01-15
+IF  T9  plan  4 |   4555 pal | esp 4 |  1138 pal/bl | LG None | 2027-02-03→2027-02-03
+IF  T10 plan  6 |   7620 pal | esp 6 |  1270 pal/bl | LG None | 2027-01-22→2027-01-23
+IF  T11 plan 13 |  16460 pal | esp 13 |  1266 pal/bl | LG None | 2027-01-15→2027-01-19
+IF  T12 plan 12 |  14951 pal | esp 12 |  1245 pal/bl | LG None | 2027-01-19→2027-01-22
+IF  T13 plan  3 |   4500 pal | esp 3 |  1500 pal/bl | LG None | 2027-02-05→2027-02-05
+IF  T14 plan 11 |  13727 pal | esp 11 |  1247 pal/bl | LG None | 2027-01-26→2027-01-29
+IM  T4  plan  4 |   5055 pal | esp 4 |  1263 pal/bl | LG None | 2027-03-03→2027-03-03
+IM  T6  plan  3 |   4054 pal | esp 3 |  1351 pal/bl | LG None | 2027-03-04→2027-03-04
+MC  T1  plan 15 |  19886 pal | esp 15 |  1325 pal/bl | LG None | 2027-02-23→2027-03-01
+MC  T2  plan  6 |   8344 pal | esp 6 |  1390 pal/bl | LG None | 2027-02-17→2027-02-19
+MC  T3  plan  9 |  11572 pal | esp 9 |  1285 pal/bl | LG None | 2027-02-20→2027-02-22
+MC  T4  plan  9 |  11640 pal | esp 9 |  1293 pal/bl | LG None | 2027-02-13→2027-02-15
+MC  T5  plan  3 |   3888 pal | esp 3 |  1296 pal/bl | LG None | 2027-03-02→2027-03-02
+MC  T6  plan  7 |   8929 pal | esp 7 |  1275 pal/bl | LG None | 2027-02-15→2027-02-17
+MC  T7  plan  9 |  11908 pal | esp 9 |  1323 pal/bl | LG None | 2027-02-09→2027-02-12
+MC  T8  plan  4 |   6264 pal | esp 5 |  1566 pal/bl | LG None | 2027-03-01→2027-03-02  <<< DIFERENTE
+NM  T5  plan  4 |   4845 pal | esp 4 |  1211 pal/bl | LG None | 2026-12-09→2026-12-09
+NM  T6  plan  4 |   5636 pal | esp 4 |  1409 pal/bl | LG None | 2026-12-08→2026-12-08
+NR  T1  plan  6 |   8385 pal | esp 6 |  1397 pal/bl | LG None | 2027-04-07→2027-04-08
+NR  T2  plan  5 |   6590 pal | esp 5 |  1318 pal/bl | LG None | 2027-04-05→2027-04-06
+NR  T3  plan 10 |  13011 pal | esp 10 |  1301 pal/bl | LG None | 2027-03-31→2027-04-05
+NR  T4  plan  3 |   3769 pal | esp 3 |  1256 pal/bl | LG None | 2027-04-08→2027-04-09
+NR  T5  plan  2 |   2991 pal | esp 2 |  1495 pal/bl | LG None | 2027-04-11→2027-04-12
+NR  T9  plan  4 |   5212 pal | esp 4 |  1303 pal/bl | LG None | 2027-04-09→2027-04-10
+NR  T10 plan  2 |   2127 pal | esp 2 |  1063 pal/bl | LG None | 2027-04-12→2027-04-12
+NR  T11 plan  3 |   3355 pal | esp 3 |  1118 pal/bl | LG None | 2027-04-10→2027-04-11
+NR  T14 plan  1 |   1156 pal | esp 1 |  1156 pal/bl | LG None | 2027-04-12→2027-04-12
+OF  T1  plan  4 |   5264 pal | esp 4 |  1316 pal/bl | LG 13 | 2027-04-17→2027-04-18
+PD  T1  plan 13 |  16745 pal | esp 13 |  1288 pal/bl | LG 19 | 2027-04-29→2027-05-02
+PD  T5  plan  3 |   3950 pal | esp 3 |  1316 pal/bl | LG 9 | 2027-05-05→2027-05-06
+PD  T6  plan  4 |   4777 pal | esp 4 |  1194 pal/bl | LG 14 | 2027-05-03→2027-05-04
+PD  T7  plan  2 |   3220 pal | esp 2 |  1610 pal/bl | LG 6 | 2027-05-06→2027-05-06
+PD  T10 plan  3 |   4130 pal | esp 3 |  1376 pal/bl | LG 11 | 2027-05-04→2027-05-05
+PD  T12 plan  4 |   5783 pal | esp 4 |  1445 pal/bl | LG 14 | 2027-05-02→2027-05-03
+PQ  T4  plan  4 |   4677 pal | esp 4 |  1169 pal/bl | LG None | 2026-12-26→2026-12-28
+PQ  T9  plan  1 |   1703 pal | esp 1 |  1703 pal/bl | LG None | 2026-12-28→2026-12-28  <<< bloque largo
+PQ  T10 plan  4 |   5753 pal | esp 4 |  1438 pal/bl | LG None | 2027-01-02→2027-01-03
+PQ  T11 plan  1 |   1353 pal | esp 1 |  1353 pal/bl | LG None | 2026-12-28→2026-12-28
+RM  T2  plan  4 |   5536 pal | esp 4 |  1384 pal/bl | LG 6 | 2027-05-14→2027-05-15
+RM  T3  plan 10 |  12426 pal | esp 10 |  1242 pal/bl | LG 20 | 2027-05-07→2027-05-10
+RM  T4  plan  4 |   5749 pal | esp 4 |  1437 pal/bl | LG 5 | 2027-05-17→2027-05-17
+RM  T6  plan  5 |   6900 pal | esp 5 |  1380 pal/bl | LG 9 | 2027-05-11→2027-05-12
+RM  T7  plan  5 |   6646 pal | esp 5 |  1329 pal/bl | LG 10 | 2027-05-10→2027-05-11
+RM  T8  plan  4 |   5208 pal | esp 4 |  1302 pal/bl | LG 8 | 2027-05-13→2027-05-13
+RM  T9  plan  3 |   4237 pal | esp 3 |  1412 pal/bl | LG 8 | 2027-05-14→2027-05-14
+RM  T12 plan  2 |   2461 pal | esp 2 |  1230 pal/bl | LG 7 | 2027-05-18→2027-05-18
+RM  T13 plan  3 |   3300 pal | esp 3 |  1100 pal/bl | LG 5 | 2027-05-18→2027-05-19
+RM  T16 plan  3 |   4325 pal | esp 3 |  1441 pal/bl | LG 7 | 2027-05-15→2027-05-16
+TM  T1  plan  4 |   5200 pal | esp 4 |  1300 pal/bl | LG 4 | 2027-04-28→2027-04-28
+TM  T2  plan  3 |   4463 pal | esp 3 |  1487 pal/bl | LG 8 | 2027-04-24→2027-04-25
+TM  T3  plan  3 |   3757 pal | esp 3 |  1252 pal/bl | LG 11 | 2027-04-23→2027-04-24
+TM  T4  plan  3 |   3542 pal | esp 3 |  1180 pal/bl | LG 11 | 2027-04-22→2027-04-23
+TM  T5  plan  4 |   4997 pal | esp 4 |  1249 pal/bl | LG 13 | 2027-04-19→2027-04-20
+TM  T6  plan  4 |   5222 pal | esp 4 |  1305 pal/bl | LG 14 | 2027-04-20→2027-04-21
+TM  T7  plan  2 |   2909 pal | esp 2 |  1454 pal/bl | LG 11 | 2027-04-23→2027-04-23
+TM  T8  plan  3 |   3468 pal | esp 3 |  1156 pal/bl | LG 6 | 2027-04-27→2027-04-27
+TM  T9  plan  2 |   2261 pal | esp 2 |  1130 pal/bl | LG 7 | 2027-04-25→2027-04-27
+TM  T10 plan  4 |   4745 pal | esp 4 |  1186 pal/bl | LG 12 | 2027-04-21→2027-04-22
+UR  T5  plan  4 |   4834 pal | esp 4 |  1208 pal/bl | LG 7 | 2027-02-06→2027-02-07
+UR  T7  plan  2 |   2218 pal | esp 2 |  1109 pal/bl | LG 8 | 2027-02-08→2027-02-09
+UR  T9  plan  3 |   4069 pal | esp 3 |  1356 pal/bl | LG 9 | 2027-02-08→2027-02-08
+
+EXPRESS:
+NM  express T1             bloques 1 |   8692 pal total | LG [None] | 2026-12-10
+GC  express T14+T16        bloques 1 |   2474 pal total | LG [None, None] | 2026-12-10
+GC  express T17            bloques 1 |   1408 pal total | LG [None] | 2026-12-11
+GC  express T26+T27        bloques 1 |   3082 pal total | LG [None, None] | 2026-12-13
+GC  express T31            bloques 1 |   5404 pal total | LG [None] | 2026-12-14
+CD  express T1+T2          bloques 1 |      0 pal total | LG [None, None] | 2026-12-21
+CD  express T15+T16        bloques 1 |      0 pal total | LG [None, None] | 2026-12-22
+CD  express T14+T17        bloques 1 |      0 pal total | LG [None, None] | 2026-12-27
+DG  express T5+T7          bloques 1 |   2651 pal total | LG [None, None] | 2026-12-28
+DG  express T33            bloques 1 |   1733 pal total | LG [None] | 2026-12-29
+DG  express T32            bloques 1 |   3134 pal total | LG [None] | 2026-12-29
+DG  express T24+T22+T23    bloques 1 |   2679 pal total | LG [None, None, None] | 2027-01-02
+DG  express T27+T26        bloques 1 |   2841 pal total | LG [None, None] | 2027-01-03
+PQ  express T13+T12+T14    bloques 1 |   6648 pal total | LG [None, None, None] | 2027-01-04
+DG  express T37+T39        bloques 1 |   2920 pal total | LG [None, None] | 2027-01-04
+PQ  express T1+T5          bloques 1 |   3136 pal total | LG [None, None] | 2027-01-04
+DG  express T42+T45+T44+T41 bloques 1 |   2809 pal total | LG [None, None, None, None] | 2027-01-04
+DG  express T46+T9         bloques 1 |   1777 pal total | LG [None, None] | 2027-01-05
+DG  express T18+T17        bloques 1 |   2876 pal total | LG [None, None] | 2027-01-05
+DG  express T25+T29        bloques 1 |   2863 pal total | LG [None, None] | 2027-01-05
+DG  express T2+T1          bloques 1 |   3398 pal total | LG [None, None] | 2027-01-05
+DG  express T38+T35        bloques 1 |   1598 pal total | LG [None, None] | 2027-01-06
+DG  express T10+T13+T6     bloques 1 |   3357 pal total | LG [None, None, None] | 2027-01-06
+DG  express T4             bloques 1 |   3077 pal total | LG [None] | 2027-01-06
+DG  express T40+T51        bloques 1 |   3025 pal total | LG [None, None] | 2027-01-06
+HM  express T2             bloques 1 |   1423 pal total | LG [None] | 2027-01-13
+IF  express T6             bloques 2 |   4221 pal total | LG [None] | 2027-02-06
+UR  express T10            bloques 1 |   2649 pal total | LG [7] | 2027-02-09
+UR  express T3+T4+T8       bloques 1 |   4011 pal total | LG [6, 4, 4] | 2027-02-09
+IM  express T2             bloques 1 |   3278 pal total | LG [None] | 2027-03-04
+IM  express T3+T1          bloques 1 |   3484 pal total | LG [None, None] | 2027-03-06
+ED  express T10+T11        bloques 2 |   3679 pal total | LG [None, None] | 2027-03-29
+ED  express T12+T13        bloques 1 |   2451 pal total | LG [None, None] | 2027-03-30
+NR  express T6             bloques 1 |   1189 pal total | LG [None] | 2027-04-16
+NR  express T8             bloques 1 |   2520 pal total | LG [None] | 2027-04-16
+NR  express T15+T7         bloques 2 |   3814 pal total | LG [None, None] | 2027-04-16
+NR  express T12            bloques 1 |    890 pal total | LG [None] | 2027-04-17
+OF  express T2             bloques 1 |   3489 pal total | LG [4] | 2027-04-18
+OF  express T3             bloques 1 |   1891 pal total | LG [5] | 2027-04-19
+OF  express T4             bloques 1 |   2163 pal total | LG [5] | 2027-04-19
+PD  express T2             bloques 1 |   2282 pal total | LG [4] | 2027-05-06
+PD  express T3+T13         bloques 2 |   4849 pal total | LG [4, 3] | 2027-05-07
+RM  express T11            bloques 1 |   2741 pal total | LG [3] | 2027-05-19
+ET  express T2             bloques 1 |   1618 pal total | LG [None] | 2027-05-25
+ET  express T1             bloques 1 |   4470 pal total | LG [None] | 2027-05-25
+
+PROBLEMAS: []

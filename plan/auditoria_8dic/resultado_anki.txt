@@ -1,0 +1,38 @@
+
+A) Lo que supuso el plan del 8 dic: 12 tarjetas en TODO bloque | tarjetas medias por bloque: 12.0 | generadas/día hasta feb: 45
+   ATRASO A CERO: 2027-02-28 | pendientes 31 ene: 457 · 28 feb: 0 · 31 mar: 0 · 31 may: 0
+   tiempo Anki/día: 12 3h16 01 3h58 02 4h03 03 3h15 04 2h55 05 3h12 | máx 4h31
+
+B) Regla real del 8 dic: Top altos 15, resto 12, express 10, bloque de clase 6, repasos 4 | tarjetas medias por bloque: 12.9 | generadas/día hasta feb: 46
+   ATRASO A CERO: 2027-03-18 | pendientes 31 ene: 519 · 28 feb: 142 · 31 mar: 0 · 31 may: 0
+   tiempo Anki/día: 12 3h16 01 3h58 02 4h03 03 3h31 04 3h05 05 3h27 | máx 4h31
+
+C) Algo por encima: Top altos 18, resto 14, express 10 | tarjetas medias por bloque: 15.1 | generadas/día hasta feb: 53
+   ATRASO A CERO: 2027-04-16 | pendientes 31 ene: 880 · 28 feb: 705 · 31 mar: 248 · 31 may: 0
+   tiempo Anki/día: 12 3h16 01 3h58 02 4h03 03 3h53 04 4h01 05 4h10 | máx 4h58
+
+D) Como hasta ahora (6-8 dic: 17-27 por bloque) | tarjetas medias por bloque: 18.2 | generadas/día hasta feb: 66
+   ATRASO A CERO: 2027-06-30 | pendientes 31 ene: 1655 · 28 feb: 1760 · 31 mar: 1548 · 31 may: 1603
+   tiempo Anki/día: 12 3h16 01 3h58 02 4h03 03 3h53 04 4h04 05 4h13 | máx 4h42
+
+bloques/día medio (7 ene-30 may, contando días sin bloques): 3.00 → con 55 nuevas, equilibrio = 18.3 tarjetas por bloque
+
+B con 55 nuevas/día | tarjetas medias por bloque: 12.9 | generadas/día hasta feb: 46
+   ATRASO A CERO: 2027-03-18 | pendientes 31 ene: 519 · 28 feb: 142 · 31 mar: 0 · 31 may: 0
+   tiempo Anki/día: 12 3h16 01 3h58 02 4h03 03 3h31 04 3h05 05 3h27 | máx 4h31
+
+B con 60 nuevas/día | tarjetas medias por bloque: 12.9 | generadas/día hasta feb: 46
+   ATRASO A CERO: 2027-02-22 | pendientes 31 ene: 334 · 28 feb: 0 · 31 mar: 0 · 31 may: 0
+   tiempo Anki/día: 12 3h20 01 4h07 02 4h08 03 3h16 04 3h00 05 3h25 | máx 4h39
+
+B con 65 nuevas/día | tarjetas medias por bloque: 12.9 | generadas/día hasta feb: 46
+   ATRASO A CERO: 2027-02-08 | pendientes 31 ene: 149 · 28 feb: 0 · 31 mar: 0 · 31 may: 0
+   tiempo Anki/día: 12 3h27 01 4h15 02 4h04 03 3h15 04 2h56 05 3h26 | máx 4h50
+
+B con 70 nuevas/día | tarjetas medias por bloque: 12.9 | generadas/día hasta feb: 46
+   ATRASO A CERO: 2027-01-30 | pendientes 31 ene: 0 · 28 feb: 0 · 31 mar: 0 · 31 may: 0
+   tiempo Anki/día: 12 3h32 01 4h23 02 3h57 03 3h11 04 2h58 05 3h24 | máx 4h39
+
+B con 60/día y 110 en vacaciones | tarjetas medias por bloque: 12.9 | generadas/día hasta feb: 46
+   ATRASO A CERO: 2027-02-01 | pendientes 31 ene: 14 · 28 feb: 0 · 31 mar: 0 · 31 may: 0
+   tiempo Anki/día: 12 3h32 01 4h25 02 3h52 03 3h10 04 2h58 05 3h25 | máx 5h06
