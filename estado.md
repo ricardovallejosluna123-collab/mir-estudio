@@ -25,6 +25,8 @@
 
 - **7 dic 23:00 — Plan v79**: los sábados (o cualquier día) con test PRE/POST ya NO bajan bloques (Ricardo: no tomarlos en cuenta); 23 ene y 13 feb pasan a 4. Tests POST: MC 3 mar, IM 7 mar, ED 1 abr, NR 17 abr. Regla: 4 bloques todos los días; si un día le sobra energía, adelanta un bloque del día siguiente o del sábado (no se planifican miércoles de 5).
 
+- **8 dic 01:00 (mismo chat)**: GC T8+T9 corregido 5/12 (+3 a medias) → 27 tarjetas (`cards_GC_T8T9.json`) añadidas a `bloques/2026-12-07/anki_DIA_2026-12-07_MIR.txt` (ahora 63; faltan: []). **Plan v80**: hoy mar 8 = 3 bloques (express T3+T6, T21, TEP B4); jue 10 = 5 (repaso espirometría + express T14+T16 + DG); vie 11 = 4 (express T17 + DG; Ricardo viaja, bloques al llegar, Anki sin internet); sáb 12 = 4 (express T26+T27 + DG); dom 13 = 2 (esquemas T31 + DG); mié 9 = 4 (asma). DG se corre 4 bloques y usa el colchón del 6 ene (queda el 7 ene). Enviado GC T3+T6 express (`bloques/2026-12-08/`).
+
 ## Registro de cierres
 | Día | Bloques | Tarjetas generadas | Importadas en Anki | Carpeta/GitHub actualizada |
 |---|---|---|---|---|
