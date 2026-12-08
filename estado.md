@@ -88,3 +88,7 @@
 - T3+T6: teóricas 2 completas (2, 3) + 2 incompletas (1 percentiles; 4: dijo «prohibida la eco TV» → es el TACTO); casos 5/8 (fallos 7 → A, 10 → C, 12 → D; dudosas 5 y 9 acertadas). RCTG anotado en media/.
 - 24 tarjetas T3+T6 → anki_DIA_2026-12-08_MIR.txt (faltan: []). Pendiente importar esta noche.
 - Enviado GC T21 B1 (Hoy 2/3). Después: TEP B4 (3/3).
+
+## 8 dic 02:35 · Plan v83 (verificación del lunes 7)
+- Lunes 7 = 3 bloques hechos: GC T5 B4, GC T8+T9, GC T3+T6 (este último estaba en el martes desde v80: al pedir «3 el lunes» se sacaron 2 del lunes en vez de 1). Ningún bloque perdido: T26+T27 → dom 13, T14+T16 → jue 10, T17 → vie 11, esquemas T31 → lun 14, T21 = 2 bloques (mar 8 + mié 9).
+- Martes 8 ahora = 2 (T21 B1 ya enviado + TEP B4). Propuesto subir T21 B2 al martes (mar 3 / mié 3): pendiente de que Ricardo elija.
