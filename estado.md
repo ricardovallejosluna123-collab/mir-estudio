@@ -96,3 +96,9 @@
 ## 8 dic 02:40 · Plan v84
 - T21 B2 sube al martes 8 (mar = T21 B1-B2 + TEP B4 = 3) · asma B4 sube al miércoles 9 (mié = asma B1-B4 = 4) · jueves 10 = espirometría + T14+T16 + DG T30 B1-B2 = 4. Ya no hay ningún día de 5 en todo el Plan. Total desde el 8 dic: 523.
 - Subtextos viejos corregidos (T14+T16 NO estaba enviado).
+
+## 8 dic 02:50 · Verificación final (Plan v85, `herramientas/check_final.py`)
+- Sin temas perdidos ni duplicados (v81 → v85 solo cambia Psiquiatría), sin IDs repetidos, bloques de cada tema en orden, ningún día > 4, domingos ≤ 2, POST de cada asignatura después de su último bloque.
+- Corregido: test POST GC del 8 → 15 dic (GC termina el 14); 5 ene tenía una etiqueta de «Colchón» vieja con 4 bloques de DG → quitada (enero sin colchones, como se dijo).
+- Aviso a Ricardo: 9 tests PRE caen después de empezar su asignatura (HM, IF, UR, MC, ED, TM, PD, RM, ET) porque vamos por delante del calendario AMIR; pendiente de que decida si los hace el primer día de cada asignatura.
+- Tarjetas: 0 de 106 estaban en su Anki (6 dic 19 + 7 dic 63 + 8 dic 24). Copiados los 3 archivos + 46 imágenes a `importar\` (1 imagen ya existía, la misma). Falta que él pulse «Importar archivos de Claude» y verificar.
