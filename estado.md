@@ -19,6 +19,8 @@
 
 - **7 dic 21:05 — Plan v76**: Ricardo subió los manuales de UR, OF, TM, PD y RM (ya en `pdfs/manuales/`). Sus bloques estaban ESTIMADOS; recontados con el manual (≈1.300 palabras/bloque, `plan/recuento_UR_OF_TM_PD_RM.json`): 127 → 114 bloques normales (−13). Total del Plan: 512 → 499. Ya no queda ningún día de 5 salvo 8-9 dic. Sin bloques por mes: dic 4, ene 4, feb 0 (27 feb con 1 solo bloque), mar 3, abr 9, may 9. Express y «Anki directo» de esas asignaturas sin cambios (pendiente: aplicar nivel B solo-Anki en UR, OF e IM si Ricardo lo confirma; Miscelánea NO es de baja importancia: 18,7 preg/examen en el Libro Gordo).
 
+- **7 dic 21:25 — Plan v77**: también HM, IF, MC, IM, ED, NR y ET tenían bloques ESTIMADOS → contados con el manual (`plan/recuento_palabras_por_tema.json`, ≈1.300 palabras/bloque): ED +5, ET +4, IF +9, HM −4, IM −1, MC −4, NR −6. Total del Plan: 502 bloques. Máx. 4/día salvo 8-9 dic. Colchones: 6-7 ene, 27 feb, 7-8-9-13-14-15-26 abr, 23-28 may (+29 fin de fase). Fechas por asignatura: DG 10 dic-5 ene · HM 8-13 ene · IF 13 ene-6 feb · UR 6-9 feb · MC 9-26 feb · IM 28 feb-2 mar · ED 2-18 mar · NR 18 mar-6 abr · OF 10-12 abr · TM 16-24 abr · PD 27 abr-5 may · RM 5-16 may · ET 16-22 may. Nivel B solo-Anki en UR, IM y OF: aprobado; no cambia bloques (sus temas de 1-2 preguntas ya eran «Anki directo»): sus mazos directos llevarán solo las preguntas del Libro Gordo + dato llave; los de 0 preguntas, fuera.
+
 ## Registro de cierres
 | Día | Bloques | Tarjetas generadas | Importadas en Anki | Carpeta/GitHub actualizada |
 |---|---|---|---|---|
