@@ -21,6 +21,8 @@
 
 - **7 dic 21:25 — Plan v77**: también HM, IF, MC, IM, ED, NR y ET tenían bloques ESTIMADOS → contados con el manual (`plan/recuento_palabras_por_tema.json`, ≈1.300 palabras/bloque): ED +5, ET +4, IF +9, HM −4, IM −1, MC −4, NR −6. Total del Plan: 502 bloques. Máx. 4/día salvo 8-9 dic. Colchones: 6-7 ene, 27 feb, 7-8-9-13-14-15-26 abr, 23-28 may (+29 fin de fase). Fechas por asignatura: DG 10 dic-5 ene · HM 8-13 ene · IF 13 ene-6 feb · UR 6-9 feb · MC 9-26 feb · IM 28 feb-2 mar · ED 2-18 mar · NR 18 mar-6 abr · OF 10-12 abr · TM 16-24 abr · PD 27 abr-5 may · RM 5-16 may · ET 16-22 may. Nivel B solo-Anki en UR, IM y OF: aprobado; no cambia bloques (sus temas de 1-2 preguntas ya eran «Anki directo»): sus mazos directos llevarán solo las preguntas del Libro Gordo + dato llave; los de 0 preguntas, fuera.
 
+- **7 dic 22:15 — Plan v78**: colchones extra en feb y mar (a petición de Ricardo, por Infecciosas): feb 5, 11, 18, 24, 27 · mar 5, 10, 17, 19 (+ libre 12 mar y Semana Santa) · abr 13, 14, 15, 26 · may 25-28 (+29 fin de fase) · ene 6-7. Se usaron los colchones de abr 7-9 y may 21-24. 502 bloques, mismo orden, máx. 4/día. Fechas: HM 8-13 ene · IF 13 ene-6 feb · UR 7-10 feb · MC 10 feb-3 mar · IM 3-6 mar · ED 7 mar-3 abr · NR 3-17 abr · OF 17-19 abr · TM 19-29 abr · PD 29 abr-7 may · RM 7-18 may · ET 19-24 may. Tests POST movidos tras el fin de su tema: MC → 4 mar, IM → 7 mar, ED → 4 abr, NR → 18 abr.
+
 ## Registro de cierres
 | Día | Bloques | Tarjetas generadas | Importadas en Anki | Carpeta/GitHub actualizada |
 |---|---|---|---|---|
