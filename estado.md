@@ -83,3 +83,8 @@
 - Express T13+T12+T14 pasa a 1 solo bloque (4 ene).
 - T9 (1 bloque) y express T1+T5 (1 bloque) ya estaban al mínimo; T6-T8 siguen en Anki directo.
 - Total sin cambios: 524 bloques. Días 2-4 ene = 4 · 2 · 4. Psiquiatría sigue acabando el 4 ene.
+
+## 8 dic 02:30 · GC T3+T6 corregido, T21 B1 enviado
+- T3+T6: teóricas 2 completas (2, 3) + 2 incompletas (1 percentiles; 4: dijo «prohibida la eco TV» → es el TACTO); casos 5/8 (fallos 7 → A, 10 → C, 12 → D; dudosas 5 y 9 acertadas). RCTG anotado en media/.
+- 24 tarjetas T3+T6 → anki_DIA_2026-12-08_MIR.txt (faltan: []). Pendiente importar esta noche.
+- Enviado GC T21 B1 (Hoy 2/3). Después: TEP B4 (3/3).
