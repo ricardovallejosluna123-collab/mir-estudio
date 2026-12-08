@@ -102,3 +102,11 @@
 - Corregido: test POST GC del 8 → 15 dic (GC termina el 14); 5 ene tenía una etiqueta de «Colchón» vieja con 4 bloques de DG → quitada (enero sin colchones, como se dijo).
 - Aviso a Ricardo: 9 tests PRE caen después de empezar su asignatura (HM, IF, UR, MC, ED, TM, PD, RM, ET) porque vamos por delante del calendario AMIR; pendiente de que decida si los hace el primer día de cada asignatura.
 - Tarjetas: 0 de 106 estaban en su Anki (6 dic 19 + 7 dic 63 + 8 dic 24). Copiados los 3 archivos + 46 imágenes a `importar\` (1 imagen ya existía, la misma). Falta que él pulse «Importar archivos de Claude» y verificar.
+
+## 8 dic 03:25 · Análisis de Anki + plan nuevo de Anki + Plan v86 depurado
+- Análisis (colección del 8 dic 02:55): repasos al día pero chocando con el tope de 450 (5 días seguidos; ~110 sin ver); ~2 h 40/día, ~15 s/movimiento; retención 1-7 dic 72 % (objetivo 85 %): NF 65, OR 70, NM 71, PQ 76, CD 77, DM 83. Más fallados: NF T2 38 %, NM T11 37 %, NM T1 36 %, NF T9 36 %, NF T1 35 %, NF T8 35 %. 235 sanguijuelas MIR (NM 103). Marcadas: 45 ★ + 15 rojas.
+- Atraso: 1.344 nuevas sin ver en MIR (NM 413, DM 347, OR 258, CD 183, NF 143) + 106 por importar + deudas 36 bloques. Generábamos ~60/día con 20 tarjetas/bloque y entraban 35 → crecía.
+- **Decidido (opción B)**: ~12 tarjetas/bloque; 55 nuevas/día, 90 en vacaciones AMIR, 0 en la pausa; sin tope de repasos; atraso a 0 ≈ 15 mar, luego las del día anterior. Nivel C Neumo: suspender 69 (T16 ::01 y ::02, T18, T19); se queda T16 ::03 hemorragia alveolar (18). Ricardo lo hace él en Anki (búsqueda enviada) + quitar tope (9999) + nuevas 55.
+- **Las 106 tarjetas (6, 7 y 8 dic) siguen SIN importar** a las 02:55: están en `importar\`; verificar cuando las importe.
+- Plan v86: notas de tareas limpiadas (201 + 52), 174 tareas de Anki con el plan nuevo, 13 tareas viejas quitadas (límites de nuevas antiguos, «Estudio GC: repaso», control de pausa…), Anki directo de nivel C quitados (DG, NF, PQ T6-8) y los mixtos dejados solo con temas de 1-3 preguntas (HM T6/T13, UR T11 y RM T14 tienen 3: van completos), deudas reescritas en 3 tareas (8, 9 y 10 dic), fases y pie reescritos.
+- Pendiente avisado: 9 tests PRE caen después de empezar su asignatura (decide Ricardo).

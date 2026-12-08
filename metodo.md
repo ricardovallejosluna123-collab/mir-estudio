@@ -46,7 +46,7 @@ Si la memoria de Claude no cargara, seguir esto. Si ambos existen y difieren, ma
 - En las de opción múltiple falladas: SIEMPRE enunciado completo, opción marcada y correcta con explicación. Acertadas: solo ✅ o un aporte breve.
 
 ## Tarjetas de Anki
-- Detalladas como el chat; toda la info en la respuesta. 70-80 por tema grande, menos en pequeños; un par de casos por bloque.
+- Detalladas como el chat; toda la info en la respuesta. **Desde el 8 dic: ~12 tarjetas por bloque de media** (Top altos hasta 18, Top medios ~15, express ~10); un par de casos por bloque. 1 tarjeta = 1 idea preguntable con sus puntos uno debajo del otro (clínica, diagnóstico, tratamiento, valores, 🔑 pista y detección rápida juntos); sin duplicar teórica y caso; pregunta del Libro Gordo como línea «Así lo preguntó el MIR…» si su concepto ya tiene tarjeta («sorpresa» aparte solo si es concepto nuevo). Siempre tarjeta propia: fallos y dudas, datos del profesor y tablas que el manual dice que se preguntan.
 - Subdecks por bloque; tema con su Top: «(Top 01) …».
 - Tratamiento: fármaco de elección + cómo actúa; ficha del grupo de fármacos.
 - Lo que dice no saber → tarjetas.
@@ -58,7 +58,7 @@ Si la memoria de Claude no cargara, seguir esto. Si ambos existen y difieren, ma
 - Formato nuevo: respuesta corta en negrita arriba y el detalle debajo, puntos uno debajo de otro; casos con opciones en vertical; valores normales de los parámetros del caso; recordatorio breve si cita un concepto de otro tema. Nunca quitar imágenes, valores ni «detección rápida».
 - Cuadros de Claude también a Anki (listas largas partidas en tarjetas de 2-3; flujogramas enteros).
 - Tras corregir cada bloque se generan sus tarjetas; un archivo del día que se importa por la noche; ningún bloque está terminado hasta que sus tarjetas están en Anki. Cierre del día: bloques hechos, tarjetas generadas, tarjetas importadas (+ repositorio actualizado).
-- Calidad sobre volumen; todas las vencidas, 70 nuevas.
+- Calidad sobre volumen. **Plan de Anki del 8 dic (opción B)**: todas las vencidas SIN tope; 55 nuevas/día (90 en vacaciones AMIR, 0 en la pausa y el 12 mar) hasta quitar el atraso (previsto ≈ 15 mar), después solo las del día anterior (~35-45). Si una semana pasa de 4 h/día, esa semana 40. Reparto de las nuevas por asignatura: Claude, en el control del viernes. Previsión: dic ~3 h, ene ~3 h 30, feb ~3 h 50 (pico), mar ~3 h 30, abr ~3 h, may ~3 h 10 (simulación con su historial; `herramientas/anki_sim/`).
 - Revisar 2-3 veces antes de enviar (imágenes, siglas, conceptos).
 - Banco mixto: no duplicar; nuevas en su asignatura con etiqueta banco::mixtoNN.
 
