@@ -72,3 +72,12 @@ Si la memoria de Claude no cargara, seguir esto. Si ambos existen y difieren, ma
 - Cuadros de planificación por Top y cronológicos, con promedio de bloques/día y 🔥 ✅ ⚠️.
 - Al mover tareas, quitarlas del día de origen (nada de «opcional»).
 - Si se comprime la conversación, decirle qué se resumió o cambió.
+
+## Decisiones del 7 dic (chat del día)
+- **«Mini simulacro»** = el antiguo «Banco AMIR mixto» (artefacto «Banco MIR mixto»: https://claude.ai/artifact/UZaqDq68afkgKYow7N4ZTA). Diciembre: 25-30 preguntas en los días ya fijados (el del lun 7 pasó al mar 8). **Desde el 1 de enero: uno al día de 15-20 preguntas al acabar los bloques** (salvo días de simulacro SM). Plan v72.
+- **Descarte**: en cada caso fallado o dudoso (corrección Y tarjeta), explicar qué dato del enunciado elimina cada opción incorrecta. En las tarjetas `case`, añadir los puntos «❌ X) … → se descarta porque …».
+- **Hora tope 23:30, flexible**: los días que no se llega (p. ej. por la mañana no pudo con el test de Anki), lo que falte pasa al día siguiente; no se alarga la noche.
+- **Domingo**: junto al análisis de Anki, revisar qué temas falla más en los mini simulacros; un tema de nivel B que falla varias veces sube de nivel.
+- **Regla de niveles** (aprobada; se revisa con el MIR 2027 del 23 ene 2027): A ≥ 3 preguntas o preguntado en los últimos 3 años = bloque normal/express · B 1-2 preguntas y la última hace ≥ 5 años = solo tarjetas de sus preguntas del Libro Gordo + 1-2 de dato llave; más tiempo solo si los simulacros pasan de ~100 netas · C 0 preguntas = fuera (comprobar antes en el Libro Gordo que no se pregunta en otra asignatura). Temas base (p. ej. GC T18 ciclo genital) = un esquema de repaso.
+- **Etiqueta `repe`** (aprobada): tarjetas cuyo concepto ha caído ≥ 2 veces en el Libro Gordo; en semanas apretadas y en el repaso final, primero esas.
+- Pendiente de decidir en el análisis de esta noche: aplicar lo anterior a las tarjetas ya hechas (propuesta: `repe` por etiqueta sin tocar el contenido; suspender, no borrar, las de nivel C; descarte solo al rehacer sanguijuelas y fallos).

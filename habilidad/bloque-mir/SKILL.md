@@ -52,6 +52,7 @@ Empezar a preparar hacia las **15:30** para que a las 16:00-16:30 arranque sin e
 - Resultado X/N. Acertadas: ✅ y como mucho un aporte breve.
 - Teóricas incompletas: ⚠️ y lo que faltó.
 - MC falladas o dudosas: **enunciado completo, opción marcada, correcta con explicación paso a paso de cómo llegar al diagnóstico y por qué fallan las otras**, 🔑 pista del examen.
+- **Descarte** (desde el 7 dic): en cada caso fallado o dudoso, qué dato del enunciado elimina cada opción incorrecta («❌ B) … → se descarta porque …»). También en su tarjeta.
 - **Preguntas con imagen**: al corregir (acierte o falle), enseñarle a leer la imagen: qué se ve, dónde mirar y qué hallazgo da el diagnóstico (p. ej. «ST elevado en II, III y aVF → inferior»). Lo mismo en su tarjeta, con la imagen.
 - Responder sus dudas. Lo que dice no saber o pide explicar se convierte en tarjeta.
 

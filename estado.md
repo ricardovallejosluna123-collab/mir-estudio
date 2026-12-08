@@ -10,6 +10,8 @@
 
 - **7 dic (chat de Ricardo, 19:10)**: GC T5 B4 corregido **11/13** (casos 7/7; fallos: teórica 2 «TTLP = trofoblasto intermedio + HPL» y 5 «metástasis 1.º pulmón, 2.º vagina»; dudosas 10 y 12 acertadas) → 19 tarjetas (16 + 3 sorpresa LG) añadidas a `bloques/2026-12-07/anki_DIA_2026-12-07_MIR.txt` (ahora 36: CD T7 B2 17 + GC T5 B4 19; faltan: []). **T5: faltan aún las tarjetas de B1-B3 (deuda).** Enviado GC T8+T9 express (clave en su LEEME). **Ricardo un poco mal de salud: hoy 4 bloques; express T17 movido al mar 8 en el Plan (v71).** Esta noche (cuando él lo indique): análisis de Anki + deudas + propuesta de nuevas/día + regla de niveles para temas poco preguntados (A ≥ 3 preguntas o reciente = bloque; B 1-2 y última hace ≥ 5 años = solo tarjetas LG + dato llave; C 0 preguntas = fuera salvo temas base) — pendiente de que él la apruebe.
 
+- **7 dic 19:25**: mini simulacro de hoy → mar 8; desde enero mini simulacro diario de 15-20 (Plan v72); descarte, hora tope flexible, revisión dominical de fallos, regla de niveles y etiqueta `repe` aprobados (detalle en `metodo.md`).
+
 ## Registro de cierres
 | Día | Bloques | Tarjetas generadas | Importadas en Anki | Carpeta/GitHub actualizada |
 |---|---|---|---|---|
