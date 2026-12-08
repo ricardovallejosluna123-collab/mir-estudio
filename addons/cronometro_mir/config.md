@@ -1,0 +1,3 @@
+- **inactividad_seg**: segundos sin mostrar ni responder tarjetas tras los que el cronómetro se pausa y descuenta ese tiempo (120).
+- **aviso_descanso_min**: minutos de tramo seguido tras los que avisa del descanso (135 = 2 h 15).
+- **descanso_min**: si estás fuera del repaso al menos estos minutos, al volver empieza un tramo nuevo (10).
