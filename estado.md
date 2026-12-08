@@ -76,3 +76,10 @@
 - 4 dic: chat nuevo cada día (este chat queda como archivo); material en este repositorio; habilidad «bloque-mir».
 - 4 dic: explicación con lenguaje sencillo pero contenido completo (💡 porqué, 🎯 cómo lo pregunta el MIR, profundidad según el Top).
 - 4 dic: opciones de los casos siempre una por línea.
+
+## 8 dic 01:40 · Plan v82 (Psiquiatría)
+- A petición de Ricardo: T4, T10 y T11 sin comprimir; el resto comprimido.
+- T10 vuelve a 4 bloques: 2 ene B1-B3 + 3 ene B4 (fin).
+- Express T13+T12+T14 pasa a 1 solo bloque (4 ene).
+- T9 (1 bloque) y express T1+T5 (1 bloque) ya estaban al mínimo; T6-T8 siguen en Anki directo.
+- Total sin cambios: 524 bloques. Días 2-4 ene = 4 · 2 · 4. Psiquiatría sigue acabando el 4 ene.
