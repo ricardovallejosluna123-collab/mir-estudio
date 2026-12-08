@@ -110,3 +110,9 @@
 - **Las 106 tarjetas (6, 7 y 8 dic) siguen SIN importar** a las 02:55: están en `importar\`; verificar cuando las importe.
 - Plan v86: notas de tareas limpiadas (201 + 52), 174 tareas de Anki con el plan nuevo, 13 tareas viejas quitadas (límites de nuevas antiguos, «Estudio GC: repaso», control de pausa…), Anki directo de nivel C quitados (DG, NF, PQ T6-8) y los mixtos dejados solo con temas de 1-3 preguntas (HM T6/T13, UR T11 y RM T14 tienen 3: van completos), deudas reescritas en 3 tareas (8, 9 y 10 dic), fases y pie reescritos.
 - Pendiente avisado: 9 tests PRE caen después de empezar su asignatura (decide Ricardo).
+
+## 8 dic 03:40 · Hecho en su PC (Claude con control del equipo)
+- ✅ Importadas las 106 tarjetas (6 dic 19 + 7 dic 63 + 8 dic 24), verificadas por primer campo en la colección; las 46 imágenes están en collection.media.
+- ✅ Suspendidas las 69 de nivel C (Neumo T16 ::01 y ::02, T18, T19; quedan activas las 18 de T16 ::03 hemorragia alveolar).
+- ✅ Mazo MIR («Este mazo»): nuevas 55, repasos 9999. Tras guardar, hoy le quedaban 20 nuevas y 114 repasos que el tope de 450 escondía.
+- Límites propios de cada asignatura sin tocar (CD 10, NM 18, PQ 35, NF 2, GC 20, OR 5, DM 0): se reparten en el control del viernes 11.
