@@ -51,6 +51,8 @@
 
 - Chat del día iniciado: 2026-12-09 10:20 (mismo chat que el 8; Ricardo dijo «empezamos el día»). Enviado NM T5 Asma B1 (Hoy: 1/4).
 
+- **Plan v90 (9 dic 10:35, Ricardo)**: Digestivo +4 bloques (55 → 59; total 523 → 527), con cada tema entero en un mismo día: 27 dic + express T5+T7 (dom = 3) · 28 dic express T18+T17 · 29 dic páncreas junto (T32 en 2 partes + T33) + T27+T26 · 3 ene esófago T37 y T39 por separado (dom = 3) · 4 ene T41+T42 y T44+T45 seguidos · 5 ene hígado junto (T14 B1-B2 + T46 + T9) · 9 ene express T25+T29 y T2+T1 + repaso DG. H. pylori (T20) como esquema dentro de T19 (20 dic). Ningún día > 4, domingos ≤ 3. Nota: en recount.json, «DG T8» abarca T8+T9 (págs. 39-42); T9 MASLD son págs. 41-42.
+
 ## 9 dic (madrugada, mismo chat del 8) · cierre del martes 8
 - ✅ Bloques del martes 8: 3/3 · GC T21 B1 5/11 (fallos 5, 8; dudosa 10; teóricas 1-3 a medias) · GC T21 B2 6/11 (fallos 6, 10; dudosas 7, 8; teórica 2 a medias) · NM T6 TEP B4 6/11 (fallos 7, 9; dudosa 8; teóricas 1, 3, 4 a medias). **GC T21 y NM T6 TEP TERMINADOS.**
 - ✅ Tarjetas generadas: 39 (13 + 13 + 13) en `bloques/2026-12-09/anki_DIA_2026-12-09_MIR.txt`, 9 imágenes, faltan: [].
