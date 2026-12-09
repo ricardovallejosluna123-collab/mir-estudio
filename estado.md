@@ -48,6 +48,14 @@
 - **Cronómetro MIR (8 dic 13:05)**: complemento nuevo `addons/cronometro_mir` (paquete `cronometro_mir.ankiaddon` enviado a Ricardo para instalarlo): cuenta hacia adelante solo en repaso, con Anki delante; pausa en menú/otra ventana y por inactividad (120 s, descontando); tiempo por asignatura y por tramo; aviso de descanso a las 2 h 15 de tramo; tramo nuevo tras ≥10 min fuera. Datos en `addons21/cronometro_mir/user_files/cronometro.json` → usarlos en el análisis del domingo (tiempo REAL de Anki).
 - Tareas «Chat del día» (15:25 y domingo 14:25): desactivarlas lo tiene que hacer Ricardo (a Claude se le denegó). Recordatorios viejos con reglas de Anki antiguas (14 dic DG 35/resto 0; 20 dic, 2 ene y recordatorio diario con 120 y 70): pendiente actualizarlos si él quiere.
 
+
+## 9 dic (madrugada, mismo chat del 8) · cierre del martes 8
+- ✅ Bloques del martes 8: 3/3 · GC T21 B1 5/11 (fallos 5, 8; dudosa 10; teóricas 1-3 a medias) · GC T21 B2 6/11 (fallos 6, 10; dudosas 7, 8; teórica 2 a medias) · NM T6 TEP B4 6/11 (fallos 7, 9; dudosa 8; teóricas 1, 3, 4 a medias). **GC T21 y NM T6 TEP TERMINADOS.**
+- ✅ Tarjetas generadas: 39 (13 + 13 + 13) en `bloques/2026-12-09/anki_DIA_2026-12-09_MIR.txt`, 9 imágenes, faltan: [].
+- ✅ Copiadas a su carpeta `importar\` (y `importar\media\`) a las 03:00; NM_T6_fig9_algoritmo_terapeutico.png ya existía allí (es la misma). ⏳ Falta que Ricardo pulse «Importar archivos de Claude» y verificar.
+- ⏳ PENDIENTE de Claude: «Tarjetas que te debo» 1/3 (TEP B1-B2, CD T13 B1-B2, GC T31, GC T29), 2/3 y 3/3 (10 dic). No se hicieron el 8.
+- Hoy mié 9: asma B1-B4 (4 bloques).
+
 ## Registro de cierres
 | Día | Bloques | Tarjetas generadas | Importadas en Anki | Carpeta/GitHub actualizada |
 |---|---|---|---|---|
