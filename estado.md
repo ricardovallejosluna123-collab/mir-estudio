@@ -49,6 +49,8 @@
 - Tareas «Chat del día» (15:25 y domingo 14:25): desactivarlas lo tiene que hacer Ricardo (a Claude se le denegó). Recordatorios viejos con reglas de Anki antiguas (14 dic DG 35/resto 0; 20 dic, 2 ene y recordatorio diario con 120 y 70): pendiente actualizarlos si él quiere.
 
 
+- Chat del día iniciado: 2026-12-09 10:20 (mismo chat que el 8; Ricardo dijo «empezamos el día»). Enviado NM T5 Asma B1 (Hoy: 1/4).
+
 ## 9 dic (madrugada, mismo chat del 8) · cierre del martes 8
 - ✅ Bloques del martes 8: 3/3 · GC T21 B1 5/11 (fallos 5, 8; dudosa 10; teóricas 1-3 a medias) · GC T21 B2 6/11 (fallos 6, 10; dudosas 7, 8; teórica 2 a medias) · NM T6 TEP B4 6/11 (fallos 7, 9; dudosa 8; teóricas 1, 3, 4 a medias). **GC T21 y NM T6 TEP TERMINADOS.**
 - ✅ Tarjetas generadas: 39 (13 + 13 + 13) en `bloques/2026-12-09/anki_DIA_2026-12-09_MIR.txt`, 9 imágenes, faltan: [].
