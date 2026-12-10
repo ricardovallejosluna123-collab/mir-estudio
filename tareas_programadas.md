@@ -27,3 +27,5 @@ Las que no dicen «convertida» siguen despertando el chat grande del 4 dic: el 
 - **Dom 3 ene, 14:30** — Análisis semanal; preparar la vuelta (jue 7 ene: Digestivo parte 2, T27, T29, T30).
 - **Vie 8 ene, 14:30** — Control semanal + auditoría (empieza Hematología T8 B1-B3 con los express de Digestivo; sáb 9 repaso DG con el Libro Gordo; dom 10 simulacro SM 07 8:00-12:30, corrección el lun 11).
 - **Dom 31 ene, 14:30** — Control: horas reales de Anki/día y segundos por tarjeta de enero; si Anki + bloques > ~10 h/día, proponer Plan B (4 bloques/día feb-mar); «Días fáciles»: recomendar si activar el domingo en «Reducido».
+
+- 10 dic 2026: «Chat del día MIR» lun-sáb 15:25 (trig_01U31A7svjsPATwftHUwKN5S) y domingo 14:25 (trig_01YLriDzPLp9ThNY3VqVpA1Y) DESACTIVADAS por petición de Ricardo (no borrar).

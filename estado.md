@@ -3,6 +3,7 @@
 Última actualización: **martes 8 dic 2026, 10:50** (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- ✅ **10 dic 16:50: tareas «Chat del día» (lun-sáb 15:25 y domingo 14:25) DESACTIVADAS a petición de Ricardo** (no borradas). Desde ahora él abre cada día el chat (Opus 5.5 · Alto) y dice «empezamos el día».
 - Chat del día iniciado: 2026-12-10 (tarea de las 15:25). Hoy (Plan): NM repaso exprés de espirometría · GC express T14+T16 · DG T30 B1-B2 = 4 bloques + tarjetas que te debo 3/3.
 - Chat del día iniciado: 2026-12-07 (tarea de las 15:25 preparó GC T5 B4). **Chat del día real: abierto por Ricardo a las 16:44 (sesión 01KEnFNnLF1Jn6YWgxjfSpMo)**; enviado GC T5 B4 desde `bloques/2026-12-07/`.
 - Chat del día iniciado: 2026-12-06 (tarea del domingo; sesión 01KEnFNmmXWKgxmmcyusowoC; disparada con retraso a las 18:27 Lima). Enviado CD T7 B1 → corregido 4/11 (7 dic 02:30); 19 tarjetas en `bloques/2026-12-06/anki_DIA_2026-12-06_MIR.txt` SIN IMPORTAR. CD T7 B2 corregido 6/13 (7 dic; fallos 10, 12 dudosa; incompletas 1, 2, 4, 5, 6) → 17 tarjetas en `bloques/2026-12-07/anki_DIA_2026-12-07_MIR.txt`. **CD T7 TERMINADO. Hay que IMPORTAR: anki_DIA_2026-12-06 (19) + anki_DIA_2026-12-07 (17).** **Ricardo pidió mover al lunes 7**: tarjetas que se deben (deudas del sáb 5 y dom 6: GC T19/T10, Derma y Psiq «directo», GC T31/T29, TEP B1-B2, CD T13 B1-B2) + análisis semanal de Anki (+ sanguijuelas y marcadas, si da tiempo).
