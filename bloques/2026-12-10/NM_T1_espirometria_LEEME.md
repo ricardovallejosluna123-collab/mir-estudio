@@ -1,0 +1,5 @@
+# NM T1 espirometría (repaso exprés) — clave
+7 C (trampa de la clase: IT = 70 no es obstrucción) · 8 B (CPT < 80 % → restricción + obstrucción) · 9 B (FEF 25-75 < 60 % con IT normal) · 10 B (SEPAR grave 35-49, por FEV1) · 11 B (PIM ↓, PEM normal, decúbito) · 12 A (EA: VR ↑) · 13 A (MIR 2019 #23, anulada en el original por la obesidad mórbida; reescrita con cifoescoliosis grave; IT 80,6 actual, CVF 50,4 % → restrictivo → bronquiectasias = obstructivas).
+Lámina: Lamina_NM_T1_espirometria.png ([10] = cuaderno LG 2019 imagen 23, media/NM_T1_MIR2019_img23_espirometria.png). Algoritmo de clase dibujado: media/NM_T1_algoritmo_espirometria_clase.png.
+Tarjetas: ya existen en el mazo NM T1 las de volúmenes, informe, patrones, 4 reglas, curvas, MIR 2018 #145, 2017 #24, 2019 #23. Nuevas solo con los extras de clase (algoritmo, mixto 2 pacientes, columnas del informe, trampa 70, 6 EPID obstructivas, parálisis diafragmática PIM/PEM, EA VR↑, FEF 25-75, SEPAR) + fallos.
+Bloque 2 de hoy: GC express T14+T16 (gemelar y puerperio).
