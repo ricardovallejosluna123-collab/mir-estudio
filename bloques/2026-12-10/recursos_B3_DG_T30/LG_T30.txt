@@ -1,0 +1,845 @@
+=== PAGE 111
+Asignatura
+ Tema 29. Síndrome de intestino irritable
+MIR 2021
+149. El diagnóstico del síndrome de intestino irritable
+     es principalmente clínico y se basa en síntomas
+     compatibles y la ausencia de signos o síntomas
+     de alarma. ¿Cuál de los siguientes NO se consi-
+     dera un signo o síntoma de alarma?:
+      1. Edad de aparición de los síntomas por encima de
+         los 50 años.
+      2. Pérdida de peso.
+      3. Sangre oculta en heces positiva.
+      4. Urgencia defecatoria.
+  Pregunta muy fácil y directa. Debemos conocer muy
+  bien cuáles son los síntomas de alarma en pacientes
+  con síntomas digestivos. La urgencia defecatoria es
+  un síntoma funcional.
+                                            Respuesta: 4
+MIR 2018
+86.   En el síndrome de colon irritable, es cierto que:
+      1. Los estudios rutinarios de laboratorio (análisis)
+         muestran anomalías específicas de este síndrome.
+      2. Dentro de los síntomas que nos hacen pensar en
+         un colon irritable se encuentran: dolor abdominal
+         nocturno, dolor progresivo y pérdida de peso.
+      3. Cursa con diarrea o estreñimiento; si se manifies-
+         tan ambos, queda descartada esta entidad.
+      4. En pacientes con colon irritable con predominio
+         de diarrea, el estudio diagnóstico debe incluir:
+         cultivo de heces, cribado de enfermedad celiaca,
+         colonoscopia con biopsias.
+  El síndrome de intestino irritable es un trastorno
+  funcional de la motilidad intestinal que consiste en la
+  aparición de dolor abdominal asociado a los cambios
+  del ritmo intestinal. Se trata de un diagnóstico de
+  exclusión: por tanto, cualquier dato de organicidad
+  (alteraciones de laboratorio, dolor o diarrea noctur-
+  nas, pérdida de peso) nos tienen que hacer pensar
+  en un diagnóstico alternativo. No necesariamente
+  cursa en forma de diarrea: existen formas clínicas con
+  predominio de diarrea, de estreñimiento o mixtas.
+  Cabe mencionar que la respuesta dada por correcta
+  es altamente matizable, puesto que en pacientes
+  menores de 50 años, con diarreas poco llamativas, sin
+  datos de alarma (como podrían ser los antecedentes
+  familiares de cáncer de colon o de enfermedad infla-
+  matoria intestinal), no sería preciso hacer colonos-
+  copia para establecer el diagnóstico si los estudios
+  analíticos y los cultivos fueran negativos y el paciente
+  cumpliera los criterios diagnósticos.
+                                            Respuesta: 4
+                                                              101
+                                    Digestivo y Cirugía General
+   Tema 30. Tumores del intestino delgado y grueso
+  MIR 2026
+  99.   Entre los principios oncológicos en el tratamien-
+        to del cáncer de colon se encuentran todas las
+        siguientes afirmaciones, EXCEPTO:
+        1. Hay que realizar una resección intestinal con már-
+           genes quirúrgicos amplios.
+        2. No hace falta hacer linfadenectomía.
+        3. Realizar resecciones en bloque si existe sospecha
+           de infiltración de órganos vecinos.
+        4. En ocasiones se da tratamiento neoadyuvante con
+           quimioterapia previa a la cirugía.
+                                                                  DG
+   El abordaje quirúrgico del cáncer colorrectal inclu-
+   ye resección con márgenes amplios, con inclusión
+   de órganos adyacentes en caso de extensión por
+   proximidad y con linfadenectomía reglada. Recuerda
+   que de esta última va a depender la estadificación
+   final postquirúrgica (y con ella, la indicación o no de
+   adyuvancia posterior a la cirugía). La neoadyuvancia
+   no es la norma, pero sí se plantea en tumores de
+   recto localmente avanzados; por eso, la opción 4 sí
+   es correcta (y la 2 la que hay que maRcar, por falsa).
+                                              Respuesta: 2
+  MIR 2026
+  153. En relación con el cribado de cáncer colorrectal
+       en el síndrome de Lynch (MLH1/MSH2), señale la
+       opción CORRECTA:
+        1. El paciente debe hacerse colonoscopias cada 10
+           años desde los 50 años.
+        2. El paciente debe hacerse colonoscopias cada 5
+           años desde los 40 años o 10 años antes del caso
+           más joven.
+        3. El paciente debe hacerse colonoscopias cada 1-2
+           años desde los 20-25 años o 25 años antes del
+           caso más joven en la familia.
+        4. El paciente debe hacerse colonoscopias solo si
+           test de sangre oculta en heces es positivo.
+   Pregunta directa. Los pacientes portadores de genes
+   causantes de cáncer colorrectal hereditario no poli-
+   pósico (síndrome de Lynch) deben iniciar cribado con
+   colonoscopia cada 1-2 años desde los 20-25 años o
+   2-5 años antes del caso más joven en la familia (lo
+   que primero ocurra). La cromoendoscopia puede
+   ser beneficiosa, pero su uso no está estandarizado,
+   siendo suficiente una colonoscopia de alta definición
+   y de buena calidad.
+                                              Respuesta: 3
+=== PAGE 112
+Libro Gordo AMIR
+MIR 2026
+206. Un hombre de 62 años es diagnosticado de
+     adenocaRcinoma de recto medio, confirmado
+     por biopsia endoscópica. La tomografía com-
+     putarizada toracoabdominopélvica no muestra
+     metástasis a distancia. ¿Qué prueba de imagen
+     es más adecuada para identificar la mejor opción
+     terapéutica local en este paciente?:
+        1. Tomografía computerizada de abdomen y pelvis
+           con contraste intravenoso y angiografía (angio
+           TAC).
+        2. Tomografía por emisión de positrones de pelvis
+           combinada con Tomografía computerizada (PET/
+           TC).
+        3. Resonancia magnética pélvica (RMN) con secuen-
+           cias de alta resolución del mesorrecto, con o sin
+           contraste.
+        4. Ecografía combinada abdomino-pélvica y endorrectal.
+     Pregunta de dificultad media por específica. El esta-
+     diaje de los tumores de recto requiere, además de
+     un estudio de extensión a distancia, una prueba
+     de estadificación local. Tradicionalmente para esta
+     indicación se ha empleado una RM pélvica o una
+     ecoendoscopia endorrectal. Metanálisis más recien-
+     tes parecen indicar cierta superioridad de la RM pél-
+     vica, independientemente de la administración o no
+     de contraste. La ecografía abdominal no tiene papel
+     en este estudio de extensión, lo que podría ayudarte
+     a discernir entre ambas opciones desde el punto de
+     vista de la técnica de examen.
+                                              Respuesta: 3
+MIR 2025
+1.      Mujer de 42 años que acude a la consulta de
+        genética por un diagnóstico reciente de cán-
+        cer de endometrio. En base a los antecedentes
+        familiares que constan en la imagen, ¿cuál de
+        los siguientes síndromes es más probable que
+        presente?:
+        1. Poliposis adenomatosa familiar.
+        2. Síndrome de Lynch.
+        3. Síndrome de cáncer de mama y ovario hereditario.
+        4. Síndrome de Cowden.
+     La imagen nos muestra un árbol genealógico con
+     una enfermedad con patrón de herencia autosómi-
+     ca dominante de predisposición a cáncer, ya que se
+     manifiesta en dos generaciones consecutivas y un
+     padre afecto transmite la enfermedad a su hija. De
+     entre las opciones, el único síndrome de predispo-
+     sición al cáncer que se manifiesta con los cánceres
+     descritos (endometrio, ovario, y CCR) es el síndrome
+     de Lynch o cáncer colorrectal hereditario no polipó-
+     sico. Debes saber el síndrome de Lynch tiene riesgo
+     elevado de CCR (hasta 80% y normalmente antes
+     de los 50) y asocian también mayor riesgo de otros
+                                                                 1
+                        Preguntas MIR 2017-2026 y sus comentarios
+      tumores (endometrio 15-60%; estómago 0,7-13%;
+      ovario 3-22%; tracto urinario 0,2-25%; intestino delga-
+      do 1-12%; cerebro 1,2-3,7%; tracto biliar 0,02-4%; pán-
+      creas 1-3,7%). De las otras opciones debes conocer
+      que siguen todas un patrón autosómco dominante,
+      como es habitual en muchos síndromes de predis-
+      posición al cáncer, aunque cursan con otros tipos de
+      tumores; la PAF (APC) se asocia a CCR y otros tumores
+      (papilar de tiroides, páncreas); el síndrome de cán-
+      cer de mama y ovario hereditario (BRCA1/2) asocia
+      fundamentalmente tumores de mama y ovario; el
+      síndrome de Cowden (PTEN) asocia hamartomas y
+      tumores malignos de mama, tiroides y endometrio.
+                                                 Respuesta: 2
+     MIR 2025
+     124. Mujer de 58 años que consulta por presentar
+          desde hace varios meses dolor abdominal epi-
+          gástrico intermitente, náuseas y pérdida de peso
+          involuntaria de 8 kg. Refiere episodios ocasiona-
+          les de vómitos biliosos, sin haber notado sangre
+          en los vómitos ni en las heces. Ha estado toman-
+          do antiácidos sin mucho alivio. En la exploración
+          física se aprecia abdomen blando, con dolor a la
+          palpación profunda en el epigastrio, sin masas
+          palpables ni signos de peritonitis. Los análisis
+          muestran anemia microcítica e hipocrómica y
+          ferropenia. En la gastroscopia lesión ulcerada en
+          la segunda porción del duodeno, que se biopsia.
+          El informe histológico confirma la presencia de
+          adenocarcinoma duodenal. Una TC abdominal
+          muestra la lesión limitada al duodeno, sin evi-
+          dencia de diseminación a ganglios linfáticos o
+          metástasis a distancia. ¿Cuál es el siguiente paso
+          más adecuado en el manejo de esta paciente?:
+          1. Observación y seguimiento periódico con endos-
+             copia digestiva alta debido a la localización del
+             tumor.
+          2. Quimioterapia neoadyuvante seguida de una nueva
+             evaluación para posible resección quirúrgica.
+          3. Duodenopancreatectomía cefálica (procedimiento
+             de Whipple) como tratamiento de elección.
+          4. Radioterapia dirigida al duodeno para controlar la
+             enfermedad local antes de considerar la cirugía.
+      Es un enunciado largo para acabar preguntando
+      acerca de algo muy concreto: cuál es el tratamiento
+      de un adenocarcinoma duodenal en estadio localiza-
+      do (operable) en un paciente joven. La mejor opción,
+      tratándose de una lesión en segunda porción duode-
+      nal en una paciente joven sin otras comorbilidades,
+      es la cirugía con intención curativa, que en este caso,
+      por su localización, sería una duodenopancreactec-
+      tomía cefálica. La neoadyuvancia con quimio/radio-
+      terapia se podría plantear en lesiones inicialmente
+      no resecables.
+                                                 Respuesta: 3
+02
+=== PAGE 113
+Asignatura
+MIR 2025
+143. En un paciente con cáncer colorrectal metastási-
+     co irresecable RAS nativo y con pérdida de expre-
+     sión de proteínas reparadoras del ADN (MSI-H).
+     ¿Cuál debe ser el tratamiento de elección de
+     primera línea?:
+      1. Quimioterapia + Anti-EGFR.
+      2. Inmunoterapia.
+      3. Quimioterapia.
+      4. Quimioterapia + Anti-VEGFR.
+  Pregunta novedosa pero esperadísima. El CCR con
+  inestabilidad de microsatélites, cuando es metas-
+  tásico, es subsidiario de tratamiento con anti PD1
+  (pembrolizumab o nivolumab) en monoterapia. Estos
+  tumores codifican proteínas aberrantes altamente
+  inmunogénicas, que son reconocidas por los linfoci-
+  tos T CD8+ y provocan una intensa respuesta contra
+  el tumor. Esto, que es lo que hace que tengan un
+  buen pronóstico cuando no son metastásicos, los
+  convierte en excelentes dianas para los inhibidores
+  de checkpoint.
+                                           Respuesta: 2
+MIR 2025                                                         M
+209. Hombre de 34 años con poliposis intestinal y                1
+     manifestaciones extraintestinales como hiper-
+     trofia congénita de retina y osteomas mandibu-
+     lares. Para hacer el diagnóstico genético se debe
+     analizar el gen:
+      1. Gen MYH.
+      2. Gen PTEN.
+      3. Gen APC.
+      4. Gen p53.
+  Pregunta clásica de MIR. Se trata de una poliposis que
+  asocia hipertrofia pigmentaria de la retina (concepto
+  repetido en MIR 2025 y MIR 2016), es decir, una poli-
+  posis adenomatosa familiar, resultado de mutaciones
+  en el gen APC. En algunas familias, la PAF asocia
+  osteomas, fibromas y tumores desmoides; cuando
+  esto ocurre, se le ha dado clásicamente el nombre de
+  síndrome de Gardner.
+                                           Respuesta: 3
+                                                                 M
+                                                                 1
+MIR 2024
+129. ¿Cuál de los siguientes genes puede estar afecta-
+     do en familias que desarrollan tumores malignos
+     de colon en sucesivas generaciones?:
+      1. RAS.
+      2. p53.
+                                                           103
+                               Digestivo y Cirugía General
+   3. BRCA1.
+   4. MLH1.
+La mutación de los genes MSH2, MSH6, MLH1, o PMS2,
+que codifican para proteínas reparadoras del ADN
+conocidas como proteínas MMR (missmatch repair)
+tienen como consecuencia la inestabilidad de micro-
+satélites (MSI-H). Cuando esta condición se transmite
+a la descendencia por mutaciones en la línea germi-
+nal, se constituye el síndrome de Lynch, que resulta
+ser el fenotipo de cáncer colorrectal hereditario más
+prevalente. Además de cáncer colorrectal, aumenta
+el riesgo de 25-60% para cáncer de endometrio en
+mujeres, 6-13% de cáncer gástrico y 4-12% de cáncer
+                                                             DG
+de ovario. Sobre las otras respuestas, la herencia de
+mutación germinal de BRCA-1 aumenta el riesgo de
+cáncer de mama y ovario. La mutación de p53 o RAS
+es muy frecuente en la oncogénesis muchos tipos de
+tumores, entre ellos el cáncer colorrectal, pero en la
+línea somática. Cuando se hereda una mutación de
+p53 en la línea germinal se constituye un síndrome
+de predisposición al cáncer hereditario que se conoce
+como Li Fraumeni.
+                                         Respuesta: 4
+IR 2024
+39. Hombre de 45 años que presenta un pólipo
+    sesil de aspecto macroscópicamente benigno en
+    colon sigmoide. Extraído mediante polipectomía
+    endoscópica, la biopsia muestra un adenocarci-
+    noma. ¿Cuál de los siguientes hallazgos anato-
+    mopatológicos indica alto riesgo de recurrencia
+    y es indicación de colectomía segmentaria?:
+   1. Tumor T1 con invasión de la submucosa sm3.
+   2. Distancia al borde de sección de 2,5 mm.
+   3. Tumor bien diferenciado.
+   4. Ausencia de invasión linfovascular.
+Pregunta fácil y directa sobre el CCR invasivo, que se
+define cuando la lesión tumoral alcanza la submuco-
+sa (respuesta correcta 1). El resto de respuestas son
+marcadores de buen pronóstico.
+                                         Respuesta: 1
+IR 2024
+53. ¿Cuál de los siguientes datos NO es relevante
+    antes de iniciar un tratamiento adyuvante con
+    fluorouracilo a un paciente intervenido de cán-
+    cer de colon?:
+   1. El aclaramiento de creatinina.
+   2. Determinación de la dihidropirimidina deshidro-
+      genasa (DPD).
+   3. Síntomas previos de neurotoxicidad.
+   4. Antecedentes de cardiopatía isquémica.
+=== PAGE 114
+Libro Gordo AMIR
+  Pregunta algo compleja sobre los efectos secunda-
+  rios y complicaciones que hay que tener en cuenta
+  cuando iniciamos un tratamiento con flurouracilo
+  (o 5-fluorouracilo, 5-FU) en un paciente con cáncer
+  colorrectal. Este quimioterápico se encuentra entre
+  los más utilizados en neoplasias digestivas y en el CCR
+  forma parte de esquemas como los famosos Folfox o
+  Folfirinox. La opción 1 es cierta, y lo es prácticamente
+  siempre cuando tenemos que pautar tratamientos
+  con terapias potencialmente muy tóxicas (siempre
+  evaluar función renal y hepática del paciente). La
+  opción 2 es cierta, la DPD es la enzima encargada
+  de metabolizar este fármaco y los pacientes con
+  deficiencia de DPD presentan un mayor riesgo de
+  toxicidad relacionada con las fluoropirimidinas como
+  el 5-FU, que incluye, por ejemplo, estomatitis, diarrea,
+  mucositis y neutropenia. La opción 3 no es correcta
+  (y es la respuesta, por tanto, a la pregunta), la neuro-
+  toxicidad es un efecto secundario muy característico
+  de los platinos (como el oxaliplatino) pero no de las
+  fluoropirimidinas. Por último, la opción 4 es correc-
+  ta ya que la cardiotoxicidad sí es característica del
+  5-FU: Se ha asociado cardiotoxicidad con la terapia
+  con fluoropirimidina, incluyendo infarto de miocar-
+  dio, angina, arritmias, miocarditis, muerte súbita,
+  miocardiopatía de estrés (takotsubo) y cambios elec-
+  trocardiográficos (incluyendo casos muy raros de
+  prolongación del QT). Estos eventos adversos son
+  más frecuentes en pacientes que reciben perfusión
+  continua de 5-fluorouracilo que en aquellos que
+  reciben por inyección en bolo. El historial previo de
+  enfermedad arterial coronaria puede ser un factor
+  de riesgo para algunas reacciones adversas cardía-
+  cas. Por cierto, otro grupo de quimioterápicos que
+  típicamente pueden producir cardiotoxicidad son las
+  antraciclinas, utilizadas mucho en el cáncer de mama
+  y cánceres hematológicos.
+                                            Respuesta: 3
+MIR 2024
+191. Según el Programa de Actividades Preventivas
+     y Promoción de la Salud de la semFyC, así como
+     de la US Preventive Task Force y la American
+     Cancer Society, ¿a partir de qué edad se reco-
+     mienda, con una recomendación tipo A, iniciar
+     las pruebas de cribado de cáncer colorrectal, en
+     población general asintomática?:
+     1. A partir de los 40 años.
+     2. A partir de los 50 años.
+     3. A partir de los 60 años.
+     4. A partir de los 65 años.
+  El cribado en la población que llamamos de riesgo
+  medio (esto es, población asintomática sin historia
+  familiar sugestiva de CCR hereditario) se inicia a los
+  50 años según las recomendaciones más habituales.
+  Recuerda que el aumento de casos en pacientes
+                                                             104
+                    Preguntas MIR 2017-2026 y sus comentarios
+  menores de 50 años ha motivado que cada vez se
+  hable más de adelantar el cribado a los 45 o incluso
+  los 40 años; no obstante, no se trata de una recomen-
+  dación establecida a día de hoy.
+                                             Respuesta: 2
+ MIR 2024
+ 203. En un paciente con cáncer de colon metastásico
+      ¿cuál de las siguientes determinaciones mole-
+      culares se deben realizar antes de comenzar el
+      tratamiento sistémico?:
+      1. EGFR, NRAS, KRAS, proteínas reparadoras, HER2.
+      2. NRAS, KRAS, BRAF, proteínas reparadoras.
+      3. EGFR, NRAS, KRAS, BRAF, proteínas reparadoras.
+      4. NRAS, KRAS, BRAF, proteínas reparadoras, PI3K.
+  En un paciente con CCR metastásico deben determi-
+  narse K-RAS y N-RAS, ya que los fármacos biológicos
+  anti-EGFR como el cetuximab o el panitumumab solo
+  se pueden administrar en caso de K-RAS y N-RAS no
+  mutado, es decir nativo o wild type. BRAF es otro
+  de los genes implicados en la vía de señalización de
+  EGFR y su determinación tiene transcendencia pues
+  su mutación puede predecir falta de respuesta a tra-
+  tamiento con anti-EGFR, y ser preferible entonces el
+  empleo de otros agentes biológicos como el bevacizu-
+  mab (anti-VEGF). La inestabilidad de microsatélites se
+  determina porque su presencia indica probable futi-
+  lidad terapéutica con la quimioterapia convencional,
+  y por otro lado predice mejor respuesta a inmunote-
+  rapia como el pembrolizumab (respuesta 2 correcta).
+                                             Respuesta: 2
+ MIR 2021
+ 157. La escisión mesorrectal total junto con resección
+      anterior de recto en el tratamiento del cáncer de
+      recto medio-bajo pretende:
+      1. Realizar una anastomosis con mayor facilidad.
+      2. Realizar una anastomosis más baja.
+      3. Disminuir el número de recurrencias locales.
+      4. Disminuir el intervalo libre de enfermedad.
+  La escisión total del mesorrecto consiste en la exé-
+  resis del tejido linfograso perirrectal incluyendo los
+  márgenes laterales y circunferenciales. La extirpación
+  del mesorrecto hacia el suelo pélvico se aplica en cán-
+  ceres del tercio medio al tercio inferior, ya que en los
+  de recto superior se extirpa unos 5 cm por debajo del
+  tumor primario y no el mesorrecto en su totalidad.
+                                             Respuesta: 3
+=== PAGE 115
+Asignatura
+MIR 2020
+131. Con respecto al síndrome de Lynch o carcinoma
+     colorrectal no polipósico hereditario, señale la
+     respuesta correcta:
+      1. Es un trastorno autosómico recesivo.
+      2. El fenotipo incluye predominio de tumores malig-
+         nos del colon en el lado derecho.
+      3. La progresión pólipo-cáncer es más lenta que en
+         el cáncer de colon esporádico.
+      4. Los tumores malignos extracolónicos suelen asen-
+         tar en pulmón o hígado.
+  Pregunta asequible a pesar de ser de memoria. El sín-
+  drome de Lynch es el síndrome de cáncer colorrectal
+  hereditario no polipósico más frecuente (2%). Es un
+  trastorno AD (respuesta 1 incorrecta), cuya progre-
+  sión pólipo-cáncer es más rápida que en el carcinoma
+  colorrectal esporádico (respuesta 3 incorrecta), y que
+  puede presentar otros tumores en la denomina-
+  da esfera Lynch (generalmente endometrio, ovario,
+  intestino delgado, estómago, urotelio): respuesta 4
+  incorrecta. La mayoría de los pacientes presentan
+  pólipos o carcinoma colorrectal en colon derecho
+  (respuesta 2 verdadera).
+                                           Respuesta: 2
+MIR 2019
+52.   Señale la respuesta INCORRECTA respecto a
+      los mecanismos de carcinogénesis en el cáncer
+      colorrectal:
+      1. La presencia de una alteración en los mecanismos
+         de reparación del ADN que afectan a las proteínas
+         del sistema MMR (MissMatch Repair) da lugar a un
+         exceso de mutaciones e inestabilidad de microsa-
+         télites. Esto ocurre en aproximadamente el 15%
+         de los cánceres colorrectales esporádicos y en los
+         asociados al síndrome de Lynch.
+      2. El cáncer colorrectal hereditario no polipósico se
+         asocia a la presencia de mutaciones germinales
+         en genes reparadores del ADN (MLH1, MLH2,
+         MSH6, PMS2).
+      3. Las mutaciones germinales en el gen APC se aso-
+         cian al cáncer colorrectal asociado a la poliposis
+         hereditaria.
+      4. El cáncer colorrectal hereditario no polipósico se
+         hereda con carácter autosómico recesivo.
+  Esta pregunta incluye conceptos sobre CCR heredita-
+  rio no polipósico o síndrome de Lynch, así como de
+  poliposis adenomatosa familiar (PAF). El síndrome de
+  Lynch se debe a mutaciones germinales en los genes
+  reparadores de ADN que se heredan de forma auto-
+  sómica dominante. Esto tiene como consecuencia
+  un fenotipo característico que denominamos ines-
+  tabilidad de microsatélites (IMS). Recuerda que este
+  fenotipo puede darse también en un 15% de tumores
+                                                              105
+                                    Digestivo y Cirugía General
+   esporádicos, simplemente por las mutaciones alea-
+   torias que tienen lugar durante la oncogénesis del
+   tumor, por lo que ante un hallazgo de IMS es obliga-
+   torio confirmar la sospecha de Lynch con un estudio
+   genético. La PAF (en este caso denominada poliposis
+   hereditaria) se debe a mutaciones germinales del gen
+   APC, que también se heredan con patrón autosómico
+   dominante.
+                                              Respuesta: 4
+  MIR 2019
+                                                                  DG
+  215. Los anticuerpos monoclonales dirigidos frente
+       al receptor del factor de crecimiento epidérmico
+       (EGFR), como el cetuximab o panitumumab están
+       indicados en una de las siguientes situaciones:
+        1. Tratamiento adyuvante de pacientes con cáncer
+           de colon estadio III y presencia de sobreexpresión
+           de EGFR.
+        2. Tratamiento neoadyuvante de pacientes con cán-
+           cer de recto estadio III en combinación con radio-
+           terapia, con mutaciones en K-Ras y/o N-Ras.
+        3. Tratamiento adyuvante en combinación con qui-
+           mioterapia en pacientes con cáncer de recto esta-
+           dios II y III, con sobreexpresión de EGFR.
+        4. Tratamiento de pacientes con cáncer colorrectal
+           avanzado (estadio IV) sin mutaciones en K-Ras ni
+           N-Ras.
+   Los anticuerpos antiEGFR se emplean como trata-
+   miento adyuvante en cáncer de colon metastásico
+   (estadío IV). Para ello, el único requisito imprescin-
+   dible es que no haya mutaciones de K-Ras ni N-ras,
+   dado que son las dianas del anticuerpo, y si éstos no
+   están en su estado nativo el fármaco no tendrá utili-
+   dad en este paciente. No te líes con las distinciones
+   entre cáncer de colon y cáncer de recto: recuerda
+   que, a efectos de quimioterapia, el cáncer de recto
+   tiene el mismo manejo que el cáncer de colon de
+   otras localizaciones.
+                                              Respuesta: 4
+  MIR 2018
+  78.   Hombre de 52 años de edad derivado al servicio
+        de digestivo por cuadro de hematoquecia, tenes-
+        mo y reducción del diámetro de las heces. Se
+        realizan una serie de pruebas, diagnosticándose
+        un adenocarcinoma de sigma sin metástasis a
+        distancia. El paciente es intervenido quirúrgi-
+        camente y remitido a la consulta de oncología
+        médica para valorar tratamiento quimioterápico
+        complementario. ¿Cuál de los siguientes factores
+        es de mal pronóstico tras la resección quirúrgica
+        y habrá que tener en cuenta a la hora de planifi-
+        car el tratamiento de quimioterapia?:
+=== PAGE 116
+Libro Gordo AMIR
+     1. La presencia de anemia al diagnóstico.
+     2. La existencia de antecedentes familiares de cán-
+        cer colorrectal.
+     3. El tamaño de la lesión primaria y la diferenciación
+        histológica.
+     4. La perforación o adhesión del tumor a órganos
+        adyacentes.
+  Pregunta de dificultad media por las múltiples res-
+  puestas que pueden hacernos dudar. La opción 4
+  nos plantea una clara situación en la que debemos
+  plantear QT al paciente ya que el cáncer colorrectal
+  (CCR) se ha extendido por fuera de la capa serosa
+  (perforando o adhiriéndose a otros órganos). Opción
+  4 correcta. La presencia de anemia no es un factor de
+  mal pronóstico ya que el paciente podría tenerla por
+  otra causa (recordad que en cambio, es un factor de
+  alarma del CCR). La existencia de antecedentes fami-
+  liares de CCR es un factor de riesgo para tener CCR
+  pero no es un motivo para darle QT a un paciente que
+  tiene dicho tumor. El tamaño en este caso no impor-
+  ta ni tiene significado para darle al paciente QT, en
+  cambio el grado de diferenciación histológica sí (aquí
+  podríamos dudar con la opción 4). En todo caso, la
+  opción 3 es falsa ya que nos ponen una suma de fac-
+  tores, es decir, el tamaño y el grado de diferenciación
+  y, como hemos explicado, el tamaño no lo es.
+                                           Respuesta: 4
+MIR 2018
+186. Mujer de 65 años sin antecedentes personales
+     de interés, intervenida de adenocarcinoma de
+     sigma que infiltra la serosa (T4) con afectación
+     de 2 ganglios de 35 aislados (N1). En el estudio de
+     extensión no se evidencian metástasis a distan-
+     cia (M0). ¿Cuál es el siguiente paso a realizar?:
+     1. Determinar mutación de KRAS y NRAS para
+        poder administrar un anti-EFGR en caso de no
+        ser mutado.
+     2. Asociar al tratamiento con quimioterapia bevaci-
+        zumab en caso de ser mutado.
+     3. Administrar una combinación de quimioterapia
+        con fluorouracilo y oxaliplatino.
+     4. Realizar tratamiento con radioterapia al tener
+        afectación ganglionar.
+  Pregunta fácil. La opción 4 es falsa porque, de entra-
+  da para el MIR, la RT está sólo indicada en el cáncer
+  de recto y no en el cáncer de colon. Por tanto la
+  respuesta correcta es la número 3: necesita QT adyu-
+  vante ya que es un estadio III. En casos con metástasis
+  a distancia (M1), se puede añadir a la QT adyuvante
+  fármacos biológicos como anti-EFGR o bevacizumab
+  (respuesta 1 y 2 incorrectas).
+                                           Respuesta: 3
+                                                              106
+                     Preguntas MIR 2017-2026 y sus comentarios
+  MIR 2017
+  214. Un hombre de 65 años, sin otras enfermedades
+       asociadas y con buen estado general, presenta
+       una recaída metastásica hepática de un ade-
+       nocarcinoma de colon por el que había sido
+       intervenido hace 3 años. La TC demuestra que
+       las lesiones hepáticas son múltiples y afectan a
+       todos los segmentos. El estudio molecular de la
+       biopsia hepática muestra mutaciones de K-ras.
+       ¿Qué tratamiento inicial considera más adecua-
+       do para el paciente?:
+       1. Trasplante hepático.
+       2. Quimioterapia y anticuerpo anti-EGFR (cetuximab).
+       3. Quimioterapia protocolo FOLFOX.
+       4. Tratamiento paliativo de los síntomas sin adminis-
+          tración de quimioterapia.
+   Pregunta de dificultad media-baja sobre el manejo de
+   las metástasis hepáticas en paciente con antecedente
+   de cáncer colorrectal (CCR). Se trata de un paciente
+   una recaída de un CCR tratado quirúrgicamente hace
+   3 años en forma de metástasis hepáticas múltiples.
+   En este caso, no está indicada la metastasectomía
+   ya que el paciente presenta más de 3 metástasis
+   porque nos dicen que afecta a todos los segmentos
+   hepáticos. No existe indicación de trasplante hepático
+   cuando existen metástasis hepáticas por CCR (res-
+   puesta 1 incorrecta). En el enunciado nos comentan
+   que existe mutación del K-Ras y en estas situaciones
+   no está indicado el tratamiento con anti-EGFR (res-
+   puesta 2 falsa). No es razonable indicar directamente
+   el tratamiento paliativo en un paciente en el que nos
+   dicen que tiene un buen estado general (respuesta
+   4 falsa). Por tanto, este paciente se beneficia de una
+   quimioterapia con protocolo FOLFOX (fluorouracilo +
+   oxaliplatino), siendo la respuesta 3 la correcta.
+                                              Respuesta: 3
+   Tema 32. Pancreatitis aguda
+  MIR 2026
+  152. Paciente con pancreatitis aguda grave por litia-
+       sis biliar, necrosis extensa estéril del cuerpo y
+       cola. A las 3 semanas, fiebre, dolor persistente,
+       PCR elevada. En el TAC de abdomen con contras-
+       te se observa una colección encapsulada con
+       niveles líquidoaire y necrosis pancreática. ¿Cuál
+       es la conducta MÁS adecuada?:
+       1. Laparotomía urgente con necrosectomía abierta.
+       2. Mantener tratamiento conservador, la presencia
+          de gas no sugiere infección.
+       3. Abordaje escalonado: drenaje mínimamente in-
+          vasivo (endoscópico/peRcutáneo) guiado y necro-
+          sectomía diferida si es necesario.
+       4. Esclerosis peRcutánea con alcohol absoluto.
+=== PAGE 117
+Asignatura
+  En esta pregunta nos plantean el concepto del “step-
+  up approach” ante una pancreatitis necrotizante con
+  colección encapsulada, que típicamente se desarrolla
+  más allá de las 3-4 semanas desde el inicio del cua-
+  dro. El concepto que subyace es que el tratamiento
+  debe ir en orden creciente de invasividad. El abordaje
+  consiste, ante sospecha de infección (gas en el inte-
+  rior de la colección, fiebre elevada, mala evolución
+  clínica, elevación de reactantes de fase), en realizar
+  una PAAF ecoguiada endoscópicamente o radioguia-
+  da de forma peRcutánea con cultivo del líquido y, en
+  caso de requerirse por mala evolución clínica, desbri-
+  damiento mediante necrosectomía ecoendoscópica.
+                                            Respuesta: 3
+MIR 2020
+168. Hombre de 57 años que acude a urgencias por
+     un dolor epigástrico de elevada intensidad, irra-
+     diado a espalda y a hipocondrio derecho, junto
+     a náuseas y vómitos de 12 horas de evolución.
+     En la exploración se encuentra afebril, estable
+     hemodinámicamente, lúcido y con buena per-
+     fusión. En la analítica destacan: 18.1 leucocitos
+     (80% neutrófilos), siendo el resto del hemograma
+     normal. La bioquímica es normal, incluyendo
+     calcio, LDH y triglicéridos, excepto una amilasa
+     de 3.000 U/L. Señale la respuesta correcta:
+      1. El cuadro clínico sugiere una colangitis aguda.
+      2. El paciente tiene probablemente una isquemia
+         mesentérica aguda.
+      3. No es necesario realizar prueba de imagen en ur-
+         gencias o en todo caso una ecografía abdominal.
+      4. Es preciso realizar una TC abdominal urgente.
+  Nos presentan una pancreatitis aguda (dolor abdo-
+  minal en epigastrio irradiado hacia espalda y en
+  cinturón hacia hipocondrio derecho con elevación de
+  amilasa). Para su diagnóstico nos vale con una clíni-
+  ca compatible y analítica con elevación de encimas
+  pancreáticas (respuesta 4 incorrecta). Para el estudio
+  etiológico podemos realizar una ecografía para ver si
+  el paciente presenta colelitiasis (respuesta correcta
+  3). Una colangitis aguda daría fiebre e hiperbilirrubi-
+  nemia o ictericia (respuesta 1 incorrecta). En la isque-
+  mia mesentérica aguda nos hubieran presentado un
+  paciente con factores de riesgo cardiovascular o con
+  fibrilación auricular (respuesta 2 incorrecta).
+                                            Respuesta: 3
+                                                             107
+                                    Digestivo y Cirugía General
+ MIR 2017
+ 85.   Mujer de 64 años, obesa, con dolor epigástrico
+       intenso irradiado en cinturón, febrícula, hipe-
+       ramilasemia marcada, hematocrito del 48% y
+       creatinina sérica discretamente elevada. En la
+       TC abdominal se evidencia un páncreas con
+       agrandamiento difuso, contorno irregular, infla-
+       mación alrededor de la glándula y una acumula-
+       ción de líquido intrapancreática. ¿Cuál de estas
+       opciones es CIERTA en relación al manejo de la
+       paciente?:
+       1. La reanimación mediante fluidoterapia enérgica
+          es básica en el tratamiento.
+       2. Debe administrarse desde el inicio antibiotera-
+          pia con fines profilácticos para evitar la necrosis
+                                                                  DG
+          infectada.
+       3. La nutrición parenteral total está indicada a partir
+          de las 48-72 horas.
+       4. El uso de inhibidores de la proteasa (aprotinina)
+          ha demostrado un efecto beneficioso en estos
+          casos.
+  Pregunta de dificultad media sobre el manejo del
+  cuadro que nos presentan, compatible con una pan-
+  creatitis aguda. En el momento del diagnóstico, lo
+  más importante que tenemos que tener en cuenta
+  es la fluidoterapia intravenosa durante las primeras
+  horas del cuadro para evitar complicaciones pos-
+  teriores como es el caso de la necrosis pancreática
+  (respuesta 1 correcta). Por otro lado, no está indicada
+  la administración de antibioterapia al inicio y menos
+  aún sin haber demostrado que existe infección de
+  una necrosis (repuesta 2 falsa). Está indicado iniciar
+  nutrición enteral lo antes posible, esto es, cuando
+  el paciente no presente datos de íleo paralítico y el
+  dolor inicial haya desaparecido, reservando la nutri-
+  ción parenteral para los casos de intolerancia o mala
+  evolución (respuesta 3 falsa). Por último, no está
+  indicado el uso de inhibidores de la proteasa en este
+  caso (respuesta 4 falsa). Clásicamente se apostaba
+  por una fluidoterapia "intensiva"; sin embargo, en el
+  estudio WATERFALL, coordinado por investigadores
+  españoles, se objetivó que una fluidoterapia más
+  moderada (en comparación con la intensiva clásica)
+  ofrecía mejores resultados y seguridad. En lo que res-
+  pecta a esta pregunta, la opción correcta no cambia
+  a la luz de estos datos que acabamos de comentar, y
+  sigue siendo la 1 sin duda alguna.
+                                              Respuesta: 1
+=== PAGE 118
+Libro Gordo AMIR
+ Tema 33. Pancreatitis crónica
+MIR 2026
+144. Un paciente de 56 años ha perdido 10kg en el
+     último año coincidiendo con un notable aumen-
+     to de las deposiciones que son pastosas, ama-
+     rillas y flotantes. Presenta dolor epigástrico-
+     mesogástrico postprandial que limita la ingesta.
+     Hace 4 años recibió tratamiento erradicador de
+     Helicobacter Pylori por úlcera duodenal recidi-
+     vante. ¿Cuál de las siguientes exploraciones en
+     heces le parece más útil en el primer estudio
+     para orientar el diagnóstico?:
+      1. Estudio coproparasitario.
+      2. Aclaramiento fecal de alfa-1-antitripsina.
+      3. Determinación de antígeno de Helicobacter Pylori
+         en heces.
+      4. Cuantificación de elastasa fecal.
+  El cuadro clínico de diarrea crónica de perfil estea-
+  torreico (heces pastosas, amarillentas y flotantes)
+  es sugestivo de malabsoRción intestinal secundaria
+  a insuficiencia pancreática exocrina (IPE), debiendo
+  descartar en primer lugar patología neoplásica aso-
+  ciada. La prueba de elección para el estudio de la IPE
+  es la elastasa fecal (respuesta 4 correcta), con una
+  muy buena sensibilidad y valor predictivo negativo
+  en comparación con el resto de las pruebas que estu-
+  dian la IPE. En cuanto al resto de opciones: un estudio
+  coproparasitario puede estar indicado en un despis-
+  taje de patógenos crónicos en una diarrea crónica,
+  pero no será nuestra primera opción en una diarrea
+  de 1 año de evolución y por ser estas típicamente de
+  características osmóticas o enteroinvasivas. Al haber
+  sido erradicado H. pylori hace 4 años es poco proba-
+  ble que este recidive, siendo además la clínica habi-
+  tual distinta de predominio dispéptico. Y un déficit de
+  alfa-1-antitripsina, si bien puede dar clínica diarreica,
+  es inmensamente menos prevalente y por lo tanto no
+  se solicitará de rutina en el primer estudio.
+                                             Respuesta: 4
+MIR 2023
+22.   Pregunta asociada a la imagen 22.
+      Varón de 75 años con dolor abdominal intermi-
+      tente, dispepsia y pérdida de peso. Se realiza TC
+      abdominal con contraste de la que se muestra
+      una imagen. Además de la observación casual de
+      un quiste renal izquierdo ¿cuál de los siguientes
+      hallazgos se encuentra?:
+      1. Tumoración en cola pancreática con calcificacio-
+         nes e invasión tumoral de arteria esplénica.
+      2. Calcificaciones pancreáticas difusas en cuerpo
+         y cola pancreática, indicativas de pancreatitis
+         aguda.
+                                                              108
+                       Preguntas MIR 2017-2026 y sus comentarios
+        3. Tumoración en cabeza pancreática con calcifica-
+           ciones e invasión tumoral de arteria esplénica.
+        4. Calcificaciones pancreáticas difusas en cuerpo y
+           cola pancreática, indicativas de pancreatitis crónica.
+   Pregunta fácil sobre una imagen bonita donde nos
+   enseñan un claro caso de pancreatitis crónica calcifi-
+   cada con una clínica típica. El resto de opciones son
+   falsas: no nos cuentan clínica típica de cáncer de pán-
+   creas (síndrome constitucional + ictericia indolora),
+   aunque recordad que dentro del contexto de pan-
+   creatitis crónica siempre debemos estar pendientes
+   de si el paciente desarrolla un cáncer de páncreas
+   (la pancreatitis crónica es una causa de cáncer de
+   páncreas). La pancreatitis aguda no da calcificaciones.
+                                                Respuesta: 4
+  MIR 2021
+  177. En la TC de abdomen con contraste intravenoso
+       realizada para estudio de pancreatitis crónica,
+       ¿cuál de los siguientes hallazgos es típico de esta
+       enfermedad?:
+        1. Ensanchamiento del marco duodenal.
+        2. Áreas focales de necrosis pancreática.
+        3. Aumento en el realce glandular en fase arterial.
+        4. Dilatación de conducto pancreático.
+   De todas las opciones que nos dan, la que típicamen-
+   te se asocia a pancreatitis crónica es la dilatación del
+   conducto pancreático principal o de Wirsung. El resto
+   de hallazgos son inespecíficos o se pueden ver en
+   pacientes con pancreatitis aguda, o que hayan tenido
+   una pancreatitis aguda en el pasado, pero no hablan
+   de pancreatitis crónica como tal.
+                                                Respuesta: 4
+  MIR 2018
+  39.   Mujer de 58 años con antecedente de tiroiditis
+        de Riedel. Presenta dolor abdominal, pérdida
+        de peso e ictericia obstructiva. Ante la sospecha
+        radiológica de carcinoma de páncreas, se rea-
+        liza una duodenopancreatectomía cefálica. En
+        el estudio anatomopatológico no encontramos
+        un carcinoma, sino abundantes células inflama-
+        torias con tendencia a rodear ductos, marcada
+        fibrosis, flebitis obliterante y más de 50 células
+        plasmáticas IgG4+ por campo de gran aumento.
+        ¿Cuál es el diagnóstico?:
+        1. Hamartoma pancreático.
+        2. Pancreatitis autoinmune.
+        3. Malacoplaquia.
+        4. Pancreatitis del surco.

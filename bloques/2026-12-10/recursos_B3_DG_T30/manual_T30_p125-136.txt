@@ -1,0 +1,1368 @@
+Tema 30
+
+Tumores del intestino delgado y grueso
+Autores: Beatriz Rodríguez-Batllori (44), Pablo Ramírez Alcázar (9), Antonio Miguel Martins Pinto da Costa (19), Eukene Rojo Aldama (35),
+Sara Pérez Ramírez (1), Carlos Ferre-Aracil (51).
+
+Pólipos serrados (10-30%)
+
+ENFOQUE MIR
+
+Su rasgo morfológico típico es el perfil en “dietes de sierra”
+del epitelio de la cripta. Dentro de esta categoría pueden
+distinguirse 3 subtipos (ver tabla 1):
+
+Debemos estudiar todo el apartado de cáncer colorrectal, es de
+máxima importancia. El cáncer hereditario es importante. Los
+síndromes polipósicos son poco preguntados, por lo que con un
+esquema recordatorio es suficiente. Aprende bien los tipos y los
+factores de riesgo de malignización de un pólipo.
+
+y Pólipo hiperplásico (PH): los más frecuentes dentro
+de la estirpe serrada (85% del total). Tamaño medio en
+torno a 5 mm. Coloración pálida o similar al resto de
+mucosa. Principalmente localizados en sigma y recto.
+La incidencia de displasia de alto grado sobre los PH es
+excepcional, y el riesgo de CCR es despreciable si son <5
+mm y están en colon izquierdo, por lo que se acepta la
+no extirpación de estas lesiones.
+
+30.1. Pólipos colorrectales
+Se denomina pólipo a todo tumor circunscrito que protruye
+desde la pared hacia la luz intestinal. La gran mayoría de
+los pólipos de colon y recto son <1 cm. Según la superficie
+de fijación a la pared intestinal, los pólipos pueden ser
+pediculados, planos o sésiles. Según la clasificación histológica pueden ser:
+
+y Pólipo serrado sésil (SSL): son lesiones preneoplásicas, con una 10-13% de prevalencia de displasia de alto
+grado. Consideradas la lesión de partida de CCR por la
+vía serrada de la carcinogénesis (vía BRAF, MSI).
+Morfología sésil o plana, color pálido similar a la mucosa
+circundante, bordes mal definidos (forma de nube) y suelen estar recubiertos de moco amarillento. Su tamaño
+medio supera los 10 mm y en su mayoría (>80%) se localizan proximales a colon descendente.
+
+Pólipos adenomatosos o adenomas (60-70%)
+Proliferación no invasiva de células epiteliales. En función
+del componente histológico predominante (tubular o velloso) pueden ser subclasificados en: adenomas tubulares
+(<20% de componente velloso), que suponen un 85% del
+total; adenomas vellosos (>80% de componente velloso),
+5% del total; y túbulo-vellosos (no cumplen ninguno de los
+criterios anteriormente descritos), 10% del total.
+
+Dadas sus características endoscópicas estas lesiones
+son muy difíciles de localizar y de resecar de forma completa, por ello se ha teorizado sobre su posible relación
+con el CCR de intervalo (aquel que aparece entre 2 colonoscopias).
+
+En función de las anormalidades citológicas y estructurales
+pueden diferenciarse en displasia de bajo grado y displasia
+de alto grado (este término es equivalente a carcinoma in
+situ o intramucoso, estadio Tis de la clasificación TNM).
+
+y Adenoma serrado tradicional (AST): muy poco frecuentes. Aparecen de forma preferente en colon distal.
+
+Otros (10-20%)
+
+Los adenomas constituyen la lesión de partida de la vía tradicional de la carcinogénesis (vía APC/KRAS), responsable
+de hasta el 75% de los carcinomas colorrectales (CCR). La
+secuencia adenoma-adenocarcinoma tiene una duración
+media entre 10-15 años.
+
+PÓLIPO HIPERPLÁSICO
+PÓLIPO
+SERRADO SÉSIL
+
+y Pólipos hamartomatosos: son consecuencia de la proliferación de células maduras de la mucosa. Se presentan
+principalmente en el contexto de algunas entidades clínicas: la poliposis juvenil, el síndrome de Peutz-Jeghers y
+los síndromes polipósicos PTEN (ver tabla 2).
+
+PREVALENCIA
+
+MORFOLOGÍA
+
+LOCALIZACIÓN
+
+POTENCIAL MALIGNO
+
++++
+
+Sésil/plano
+
+Recto/sigma
+
+−
+
+++
+
+Sésil/plano
+
+Colon derecho
+
++
+
+Sésil o pediculado
+
+Recto/sigma
+
+SIN DISPLASIA
+CON DISPLASIA
+ADENOMA SERRADO
+TRADICIONAL
+
+Tabla 1. Clasificación de las lesiones serradas.
+125
+
++
+++
+++
+
+Digestivo y Cirugía General
+
+Manual AMIR
+
+y (Pseudo)pólipos inflamatorios: se forman como consecuencia del proceso regenerativo de un foco inflamatorio, por lo que carecen de potencial de degeneración
+neoplásica. Frecuentes en enfermedad inflamatoria
+intestinal.
+
+Tratamiento
+El tratamiento de elección de los adenomas
+colorrectales es la polipectomía endoscópica
+y colonoscopia de control en función del número, tamaño e histología de los pólipos en 1,
+3, 5 o 10 años (MIR), pero en algunos adenomas se debe realizar la resección quirúrgica.
+
+y Pólipos fibrinoides: patología submucosa sin potencial
+de malignización.
+
+Pólipo sésil
+
+Siempre se debe realizar un análisis histológico ya que en
+los casos dónde se encuentren focos de displasia de alto
+grado o carcinoma in situ (no sobrepasa la muscularis
+mucosae (MIR)), la resección endoscópica es suficiente
+(MIR 16, 226; MIR). Sin embargo, si muestra carcinoma
+invasivo (afectación de la submucosa) debe procederse a
+una colectomía segmentaria por riesgo de diseminación
+(MIR 24, 139).
+
+Pólipo pediculado
+
+La polipectomía endoscópica puede complicarse en forma
+de hemorragia (<5%) o perforación (1/1000), especialmente
+si los pólipos son de gran tamaño, planos y/o situados en
+el colon derecho.
+
+Figura 1. Imagen endoscópica de diferentes formas de pólipos. El pólipo
+pediculado de la derecha va a ser extirpado de forma endoscópica.
+
+30.2. Cáncer colorrectal hereditario
+Mucosa
+
+Los síndromes de CCR hereditario representan el 5% de los
+CCR y son provocados por mutaciones con alta penetrancia
+que normalmente se heredan de forma autosómica dominante. Este grupo incluye (ver tabla 2):
+
+Muscularis mucosa
+Submucosa
+
+y Síndromes polipósicos (>10 pólipos):
+
+Muscularis propia
+
+- Poliposis de tipo adenomatoso.
+Vaso sanguíneo
+
+- Poliposis adenomatosa familiar (PAF): incluye los
+subtipos clínicos: poliposis adenomatosa familiar atenuada, síndrome de Gardner, síndrome de Turcot.
+
+Ganglios
+
+- Poliposis asociada al gen MUTYH.
+
+Figura 2. Capas del colon.
+
+- Poliposis de tipo serrado: síndrome de la poliposis
+serrada.
+
+Recuerda...
+
+- Poliposis de tipo hamartomatoso: síndrome de PeutzJeghers, poliposis juvenil y síndrome de Cowden.
+
+Factores de riesgo para malignización:
+y Pólipo serrado tradicional
+y Pólipo serrado con displasia
+y Tamaño >1 cm
+y Displasia de alto grado
+y ≥5 pólipos (adenomas o pólipos serrados)
+
+y Síndromes no polipósicos (<10 pólipos):
+- Síndrome de Lynch (cáncer colorrectal hereditario no
+polipósico).
+- Cáncer colorrectal familiar tipo X.
+
+Recuerda...
+
+Clínica
+
+El síndrome de Cronkhite-Canada es una forma de CCR
+no hereditario (MIR 14, 81) (probablemente de origen
+autoinmune) que se caracteriza por la presencia de pólipos
+a lo largo de todo el tracto digestivo excepto el esófago y
+por tener un riesgo aumentado de CCR. Además se asocia
+a otras manifestaciones como onicodistrofia, alopecia,
+hiperpigmentación cutánea y malabsorción intestinal.
+
+Generalmente no tienen traducción clínica. En los casos
+sintomáticos, la anemia crónica y la rectorragia constituyen las manifestaciones más frecuentes. Los adenomas
+localizados en el recto pueden manifestarse con tenesmo
+y emisión rectal de sangre y moco. En ocasiones, los adenomas vellosos en esta localización liberan cantidades
+elevadas de moco rico en potasio que pueden conducir a
+hipopotasemia y alcalosis metabólica.
+
+126
+
+Tumores del intestino delgado y grueso
+
+Tema 30
+
+HERENCIA
+
+HAMARTOMAS
+
+ADENOMAS
+
+SÍNDROME
+DE LYNCH
+(MIR 25, 1)
+
+POLIPOSIS
+ADENOMATOSA
+FAMILIAR
+(MIR 25, 209;
+MIR 11, 37)
+
+SÍNDROME DE
+PEUTZ-JEGHERS
+
+POLIPOSIS
+JUVENIL
+
+HAD
+Genes MMR (MLH1,
+MSH2, MSH6)
+
+HAD
+Gen APC (crom 5)
+
+SCREENING
+FAMILIARES
+
+TUMORES
+
+y <10 pólipos.
+y Adenoma.
+y Secuencia
+adenomacarcinoma
+acelerada.
+
+y Tipo 1: CCR.
+y Tipo 2: CCR,
+endometrio,
+estómago,
+urinario, etc.
+
+y Cientos o miles
+<1 cm.
+y Adenomas.
+y Cáncer colon
+izquierdo y recto
+(excepto PAF
+atenuada colon
+derecho).
+
+y Pólipos
+comienzan a los
+15 años Cáncer a
+los 40 años.
+y Adenomas y
+adenocarcinoma
+duodenal (2.ª
+causa de muerte)
+y Tumores
+desmoides (3.ª
+causa muerte).
+y Otros: cáncer de
+tiroides, cáncer
+de páncreas
+(MIR).
+
+y Hipertrofia
+epitelio
+pigmentario
+retina
+(MIR 16, 68).
+y Síndrome
+de Gardner:
+osteomas,
+t. desmoides,
+fibromas.
+y Síndrome de
+Turcot: tumores
+sistema nervioso
+central.
+
+y Endoscopia alta.
+y Colonoscopia.
+y Gen APC.
+
+y Hamartomas.
+y Intestino delgado
+> colon.
+
+y Cáncer colon.
+y Cáncer mama.
+y Cáncer de
+páncreas.
+y Otros: estómago,
+ovario.
+
+y Pigmentación
+periorificial piel
+y y mucosas.
+
+y Endoscopia
+alta y baja.
+y Cápsula
+endoscópica.
+y Ecoendoscopia
+pancreática.
+y Examen
+ginecológico.
+
+y Hamartomas y
+adenomas.
+y Rectosigma.
+y Niños.
+
+y Cáncer colon.
+y Otros: estómago.
+
+y Malformaciones
+congénitas.
+
+y Endoscopia
+alta y baja.
+
+HAD
+
+HAD
+
+MANIFESTACIONES
+EXTRACOLÓNICAS
+
+PÓLIPOS
+
+No
+
+y Colonoscopia.
+y Ecografía
+transvaginal.
+
+Tabla 2. CCR hereditario.
+
+Se ha descrito una variante denominada poliposis adenomatosa familiar atenuada (PAFA) que se caracteriza por
+un inicio más tardío, un menor número de pólipos, cáncer
+en el colon derecho en lugar de rectosigma y cáncer hacia
+los 50-60 años.
+
+Poliposis adenomatosa familiar
+Definición
+La poliposis adenomatosa familiar (PAF) es la enfermedad más importante de los síndromes de poliposis (ver
+tabla 2). Es poco frecuente, representando menos de un 1%
+de los tumores de colon. Se debe a una mutación en el gen
+APC del cromosoma 5 que se hereda de forma autosómica
+dominante.
+
+Manifestaciones
+Un 40% de los pacientes con PAF presentan manifestaciones extracolónicas asociadas. Entre las más frecuentes,
+destacan las lesiones gastrointestinales con pólipos gástricos, adenomas y adenocarcinomas en duodeno, que
+obligan al cribado con endoscopia alta a partir de los 25
+años para la detección precoz de estas lesiones. Otras
+manifestaciones son la hipertrofia congénita del epitelio
+pigmentario de la retina, tumores de partes blandas
+(desmoides, fibromas), osteomas, quistes epidermoides
+y neoplasias extraintestinales (tiroides, páncreas, sistema
+nervioso central y hepatoblastomas).
+
+Se caracteriza por la aparición de múltiples pólipos adenomatosos (>100) a lo largo de todo el intestino grueso, y que
+suelen iniciarse a partir de la pubertad.
+El diagnóstico se realiza tanto por las características clínicas (presencia de más de 100 pólipos adenomatosos en el
+colon), como por el diagnóstico genético al identificar una
+mutación patogénica en el gen APC. Se detectan mutaciones germinales de APC en más del 90% de los individuos
+con PAF clásica. La PAF tiene una un patrón de herencia
+autosómico dominante. Aproximadamente el 30% de los
+casos de PAF se originan por mutaciones germinales de
+novo del gen APC.
+127
+
+Digestivo y Cirugía General
+
+Manual AMIR
+
+Cuando la PAF se asocia a osteomas y tumores de partes
+blandas (quistes epidémicos, fibromas y tumores desmoides), se denomina síndrome de Gardner. De igual manera, en el síndrome de Turcot, la PAF se asocia a tumores
+del SNC, generalmente meduloblastomas.
+
+cuencias repetidas de nucleótidos que son particularmente
+susceptibles de adquirir errores durante la replicación del
+ADN, especialmente si hay un defecto en los genes MMR,
+lo que se evalúa al comparar el número de nucleótidos en
+regiones de microsatélites en el tejido tumoral respecto al
+normal; cuando son inconsistentes se dice que hay MSI un
+estado de inestabilidad de microsatélites (MIR 11, 206).
+
+Regla mnemotécnica
+
+Tipos de síndrome de Lynch
+
+Poliposis adenomatosa familiar
+Pólipos – Pubertad
+Cáncer – Cuarenta años
+
+y Síndrome de Lynch tipo I (MIR 20, 131): sólo CCR, típicamente en colon derecho. Son frecuentes los tumores
+metacrónicos.
+y Síndrome de Lynch tipo II: el tumor extracolónico más
+frecuente es el cáncer de endometrio. Otras neoplasias
+cuyo riesgo está aumentado son: estómago, ovario, vía
+urinaria, vía biliar y cerebro. Es dudosa la asociación con
+cáncer de mama.
+
+Regla mnemotécnica
+El síndrome de TURCOT se asocia a
+tumores del SNC (CABEZA DE TURCO).
+
+Variantes clínicas del síndrome de Lynch
+
+Tratamiento (MIR 11, 37)
+
+y Síndrome de Muir-Torre: se caracteriza por asociar
+neoplasias sebáceas (adenomas sebáceos, epiteliomas
+sebáceos, carcinomas sebáceos y queratoacantomas) de
+la piel.
+
+El tratamiento de la PAF debe ser siempre quirúrgico
+antes de los 25 años, de elección proctocolectomía con
+reservorio ileal y anastomosis ileoanal. También puede
+plantearse colectomía con anastomosis ileorrectal (menor
+morbilidad postoperatoria y mejores resultados funcionales) en función de edad de diagnóstico, fenotipo, historia
+familiar y decisión del paciente.
+
+y Síndrome de Turcot: se caracteriza por asociar tumores del sistema nervioso central. Este síndrome puede
+originarse por una mutación patogénica del gen APC o
+de alguno de los genes MMR. Las mutaciones de APC originan más frecuentemente meduloblastomas, mientras
+que las asociadas al síndrome de Lynch, glioblastomas.
+
+Seguimiento recomendado: rectoscopia cada 6-12 meses
+si existe remanente rectal, o cada 2 años en caso contrario.
+El tratamiento de la PAF atenuada es eminentemente endoscópico. Si no es posible, el tratamiento alternativo debe
+ser quirúrgico con opciones similares a las propuestas para
+la PAF clásica.
+
+Diagnóstico
+Actualmente, el diagnóstico de síndrome de Lynch requiere la demostración de una mutación germinal en
+algunos de los genes reparadores de los errores de replicación del ADN mencionados anteriormente.
+
+A pesar de que existe evidencia de la regresión de adenomas con el uso prolongado de AINE (sulindac, celecoxib…)
+su uso como quimioprevención en PAF/PAF atenuada no
+está contemplada en ninguna guía clínica.
+
+La selección de pacientes a los que realizar el test genético
+con el fin de confirmar o descartar esta enfermedad se ha
+visto modificada de forma sustancial. Inicialmente, la sospecha diagnóstica se establecía a partir del cumplimiento
+de todos los criterios de Ámsterdam.
+
+Síndrome de Lynch
+(cáncer colorrectal hereditario no polipósico)
+A pesar del nombre “no polipósico”, este tipo de carcinoma
+asienta también sobre pólipos adenomatosos, localizados
+a nivel de intestino grueso y con alto poder de malignización. Sin embargo, no es habitual encontrar gran cantidad
+de pólipos en el colon (a diferencia de la PAF, donde podemos encontrar hasta más de cien), sino que éstos existen
+en pequeño número, de ahí su nombre. Es la forma más
+frecuente de cáncer colorrectal (CCR) hereditario (2% de
+todos los cánceres colorrectales).
+
+y Tres o más familiares afectados de una neoplasia asociada a al síndrome de Lynch (CCR, cáncer de endometrio, intestino delgado, uréter o pelvis renal), uno de ellos
+familiar de primer grado de los otros dos.
+
+Los individuos con síndrome de Lynch se caracterizan por
+un incremento del riesgo de cáncer a lo largo de su vida: 5080% para CCR; 25-60% para cáncer de endometrio en mujeres; 6-13% de cáncer gástrico; y 4-12% de cáncer de ovario.
+
+Posteriormente, se propuso realizar el estudio para la
+detección de mutaciones en los genes MMR en todos los
+pacientes que cumplieran al menos uno de los criterios de
+Bethesda revisados:
+
+y Dos o más generaciones sucesivas afectas, y
+y Uno o más familiares afectos de CCR diagnosticado antes
+de los 50 años de edad.
+
+Su herencia es autosómica dominante con penetrancia alta. Se debe a mutaciones en genes reparadores
+del DNA (MMR), como MSH2, MSH6, MLH1 y PMS2
+(MIR 24, 129; MIR 19, 52; MIR 12, 212). Estos genes participan en
+la reparación del ADN y mutaciones en ellos originan acumulación de errores somáticos en distintos genes, lo que
+aumenta la frecuencia de cáncer. Los microsatélites son se-
+
+y CCR diagnosticado antes de los 50 años.
+y CCR sincrónicos o metacrónicos, o CCR en asociación con
+otro tumor del espectro del síndrome de Lynch.
+y CCR con infiltración linfocitaria, células en anillo de sello o
+crecimiento medular diagnosticado antes de los 60 años.
+
+128
+
+Tumores del intestino delgado y grueso
+
+Tema 30
+
+y Paciente con CCR y un familiar de 1.er grado con tumor
+asociado al síndrome de Lynch y con uno de los cánceres
+diagnosticado antes de los 50 años.
+
+Síndrome de Lynch de tipo X
+Familias con una alta carga de cáncer, cumplen criterios
+de Ámsterdam I, pero cuyos tumores no presentan MSI y
+no se identifica una mutación germinal en los genes MMR.
+
+y Paciente con CCR y dos o más familiares de 1.er o 2.º
+grado con tumores asociados al síndrome de Lynch, independientemente de la edad al diagnóstico.
+
+Síndrome de Lynch-like
+Individuos que presentan tumores con MSI y/o pérdida
+de expresión de alguna de las proteínas MMR, pero no se
+identifica ninguna mutación germinal en los genes MMR.
+
+Las nuevas guías clínicas recomiendan la realización sistemática de análisis de inestabilidad de microsatélites o
+inmunohistoquímica para las proteínas reparadoras en
+cualquier paciente con CCR (cribado universal). Hay que
+tener en cuenta que esta alteración no es diagnóstica de
+síndrome de Lynch, dado que puede darse de manera esporádica en cualquier tumor (mutación somática), sin que
+haya sido causada por una mutación germinal. Por eso, de
+ser positiva, debe seguirse de un análisis de mutaciones
+germinales asociadas al síndrome de Lynch.
+
+Síndrome de la poliposis serrada
+Es un síndrome recientemente descubierto con riesgo aumentado de CCR, que se define por los siguientes criterios
+de la OMS:
+
+Tras el diagnóstico, se debe realizar un estudio específico
+de la mutación del caso índice en los familiares de primer
+grado para identificar los portadores a quienes estará indicado el seguimiento con colonoscopias.
+
+y ≥5 pólipos serrados proximales al sigma, dos de ellos
+>10mm ó
+y 20 pólipos serrados a lo largo de todo el colon, ó
+y ≥1 pólipo serrado proximal al sigma con un familiar de
+primer grado con síndrome de poliposis serrada.
+
+Screening
+y CCR: colonoscopia (familiares primer grado) cada 1-2
+años a partir de los 25 años. Si el cáncer del familiar más
+joven se diagnosticó con <25 años, las colonoscopias se
+inician 5 años antes de la edad al diagnóstico de dicho
+familiar (MIR 26, 153).
+
+El seguimiento se realizará preferiblemente con cromoendoscopia anual, con resección de todos los pólipos. En caso
+de diagnosticar un CCR o en caso de que el tratamiento
+endoscópico no pueda controlar la enfermedad, se recomienda colectomía total con anastomosis ileorrectal y
+control endoscópico del recto.
+
+y Cáncer de endometrio y ovario: está menos establecido
+el beneficio del seguimiento que para el CCR. Sin embargo, puede ofrecerse cribado endometrial con ecografía transvaginal desde los 30-35 años.
+
+Los familiares de primer grado deben realizarse una colonoscopia cada 5 años a partir de los 40 años, o 10 años
+antes del caso más joven.
+
+y Cánceres de estómago y duodeno: el seguimiento por
+panendoscopia oral y duodenoscopia no está aceptado
+por todos los autores. Se recomienda a partir de los
+30-35 años cada 3-5 años, dependiendo de los hallazgos,
+en familias seleccionadas o de origen asiático. En casos
+de alto riesgo de cáncer gástrico también está recomendada la detección y erradicación de Helicobacter pylori.
+
+30.3. Cáncer colorrectal
+Es el tumor más frecuente en España y el segundo como
+causa de muerte por cáncer (después del de pulmón).
+Afecta con preferencia a los varones.
+Aproximadamente el 30% se diagnostican en fases avanzadas.
+
+y Cánceres de intestino delgado distal: no se recomienda
+de rutina, solo si el paciente presenta síntomas. Se realiza mediante cápsula endoscópica.
+
+(Ver tabla 3)
+
+y Tumores de vías urinarias: el riesgo es mayor en portadores de mutación del gen MSH2. El cribado se propone
+con citología de orina cada 1-2 años, con un nivel de
+recomendación bajo.
+
+Etiopatogenia (MIR)
+El 69% es esporádico, el 25% está relacionado con agregación familiar sin llegar a cumplir criterios para las formas
+hereditarias, el 2% es debido al síndrome de Lynch, el 1% a
+la poliposis adenomatosa familiar y el 1% a EII.
+
+Tratamiento
+En los casos en los que se detecta un cáncer colorrectal
+se debe realizar una colectomía total con anastomosis
+ileorrectal (MIR 12, 35) para tratar el tumor y prevenir la
+aparición de nuevos tumores. No se suele realizar una
+panproctocolectomía total con reservorio ileal porque presenta peores resultados funcionales, por lo que es obligatorio seguir realizando controles endoscópicos periódicos
+del recto no resecado.
+
+Factores de riesgo (MIR)
+y Edad >50 años. Sin embargo, la incidencia en pacientes
+entre 40-50 años está aumentando progresivamente en
+la última década, a expensas de tumores de colon izquierdo y recto.
+
+Otras cirugías: la histerectomía más salpingooforectomía
+bilateral se puede plantear en las mujeres que han cumplido sus deseos de tener hijos para disminuir el riesgo de
+tumores ginecológicos.
+
+y Sexo masculino.
+y Síndromes de CCR hereditario.
+
+129
+
+Digestivo y Cirugía General
+
+Manual AMIR
+
+INCIDENCIA Y MORTALIDAD POR CÁNCER EN ESPAÑA
+INCIDENCIA
+
+1º
+
+2º
+
+3º
+
+4º
+
+GLOBAL
+
+Colorrectal
+
+Mama
+
+Pulmón
+
+Próstata
+
+HOMBRES
+
+Próstata
+
+Colorrectal
+
+Pulmón
+
+Vejiga
+
+MUJERES
+
+Mama
+
+Colorrectal
+
+Pulmón
+
+Útero
+
+MORTALIDAD
+
+1º
+
+2º
+
+3º
+
+GLOBAL
+
+Pulmón
+
+Colorrectal
+
+Páncreas
+
+HOMBRES
+
+Pulmón
+
+Colorrectal
+
+Próstata
+
+MUJERES
+
+Pulmón
+
+Mama
+
+Colorrectal
+
+Tabla 3. Incidencia y mortalidad por cáncer en España. Documento 2024 de la Sociedad Española de Oncología Médica (SEOM).
+
+logía no recomienda el uso de AINEs (incluido AAS)
+en la profilaxis primaria de CCR de forma sistemática
+puesto que la intervención sobre estilos de vida (dieta,
+ejercicio…) y los programas de cribado son medidas más
+sencillas y parecen tener mejor perfil riesgo-beneficio. En
+pacientes entre 50-59 años con enfermedad cardiovascular, el uso de AINEs podría tener mayores beneficios
+que riesgo en la profilaxis de CCR.
+
+y Antecedente personal o familiar de CCR o de pólipos
+adenomatosos: el riesgo de CCR se duplica si hay un
+familiar de primer grado diagnosticado antes de los 60
+años o si hay dos familiares de primer grado con CCR
+independientemente de la edad.
+y Enfermedad inflamatoria intestinal.
+y Radioterapia abdominal.
+y Tabaco.
+
+Anatomía patológica
+
+y Ureterosigmoidostomía.
+y Ingesta de carne roja y procesada.
+
+Tipo histológico: adenocarcinoma en su gran mayoría
+(hasta un 95%); del resto de variantes destaca el adenocarcinoma mucinoso (hasta un 15%).
+
+y La bacteriemia o la endocarditis por Streptococcus gallolyticus (angiguamente denominado S. bovis) es una consecuencia de una neoplasia establecida y no un factor
+de riesgo.
+
+La localización por orden de frecuencia es:
+y Recto-sigma (más frecuente en sigma) (MIR).
+y Colon ascendente y ciego (MIR).
+
+Factores protectores
+
+y Colon transverso.
+
+y Ejercicio físico.
+
+y Colon descendente.
+
+y Dieta: rica en fibra, calcio, omega 3 (aunque aún no hay
+estudios que hayan demostrado reducir el riesgo de CCR).
+
+Morfología
+
+y Los AINEs, y especialmente el ácido acetilsalicílico (AAS),
+han demostrado inhibir la carcinogénesis colorrectal. El
+consumo de AAS reduce el riesgo de CCR (RR 0,73) y su
+mortalidad (RR 0,67).
+
+Vegetante (colon derecho); estenosante (colon izquierdo).
+
+Vías de diseminación
+
+Sin embargo, los estudios de los que se extrae esta
+conclusión se diseñaron para medir el efecto de AAS
+sobre la enfermedad cardiovascular, son heterogéneos
+y no muestran relación dosis-riesgo, por lo que estas
+conclusiones deben ser tomadas con cautela. En estos
+mismos estudios, el consumo de AAS también demostró
+incremento del riesgo de sangrado digestivo, hemorragia
+intracraneal e ictus hemorrágico.
+
+Metástasis más frecuentes en hígado (vía hematógena). Los
+de tercio inferior de recto pueden metastatizar a pulmón o
+hueso sin pasar por hígado (drenaje directo a vena cava) (MIR).
+
+Las recomendaciones recogidas por la US Preventive Services Task Force (USPSTF) sugieren uso de AAS a dosis baja
+como prevención primaria de enfermedad cardiovascular y CCR en población entre 50-59 años con un riesgo
+de enfermedad cardiovascular >10% y esperanza de vida
+>10 años. Entre 60-69 años hay que individualizar la recomendación y por encima de 70 no está recomendado.
+A pesar de la evidencia disponible y las recomendaciones
+de la USPSTF, la Asociación Española de Gastroentero-
+
+y Estadio I: estadios precoces con invasión hasta la muscular propia incluida (T1 y T2, N0, M0).
+
+Estadiaje
+Se utiliza la clasificación TNM:
+
+y Estadio II: invasión hasta la serosa o invasión local de
+órganos pericolorrectales (T3 y T4, N0, M0).
+y Estadio III: ganglios linfáticos regionales positivos (cualquier T con N+).
+y Estadio IV: metástasis de órganos o de ganglios linfáticos
+a distancia (M+).
+
+130
+
+Tumores del intestino delgado y grueso
+
+Tema 30
+
+Clínica
+
+Diagnóstico (MIR 11, 3; MIR 10, 233)
+De elección: colonoscopia con biopsia (completa, para
+buscar tumores sincrónicos) (MIR 11, 4; MIR).
+
+Recuerda...
+
+Otros: enema opaco (imagen en servilletero o en manzana
+mordida), colonoscopia virtual, ecoendoscopia (puede ser
+útil en el cáncer de recto).
+
+Ante un hombre o una mujer postmenopáusica con anemia
+ferropénica → colonoscopia para descartar el
+cáncer colorrectal (MIR 14, 82), y en segundo lugar
+gastroscopia para descartar neoplasia gástrica.
+
+A
+
+B
+
+La edad de presentación habitual del CCR esporádico se
+sitúa entre la sexta y la octava década de la vida, a diferencia de las formas hereditarias en las que el diagnóstico
+suele ser antes de los 50 años.
+La clínica depende de la localización:
+y Recto: puede manifestarse como un síndrome anorrectal, con urgencia rectal, tenesmo y diarrea con moco y
+sangre. No es infrecuente, en este contexto, la emisión
+de heces acintadas.
+
+Figura 4. A. Enema opaco en cáncer de colon, mostrando imagen característica. B. Imagen en corazón de manzana, provocada por una neoplasia
+de sigma estenosante.
+
+y Sigma, colon izquierdo, colon transverso: se manifiestan en general en forma de rectorragia y/o cambios
+en el ritmo deposicional (estreñimiento o falsa diarrea),
+condicionados por la reducción de la luz del colon. En
+algunos casos la manifestación inicial es la de un cuadro
+de obstrucción intestinal (MIR).
+
+y TC toracoabdominopélvico con contraste: para descartar la existencia de metástasis a distancia, principalmente
+a nivel hepático y pulmonar. El tumor primario se puede
+observar como un engrosamiento parietal irregular,
+acompañado o no de signos de obstrucción (MIR 11, 3).
+
+y Ciego y colon ascendente: produce habitualmente
+anemia ferropénica crónica (MIR), aunque también es
+posible que se manifieste en forma de enterorragia.
+El ciego es el lugar donde más se perfora el colon en
+cualquier localización de CCR, por dilatación proximal; el
+segundo lugar dónde más se perfora es el propio lugar
+de la neoplasia.
+
+y Ecografía endorrectal y RM pélvica: son las técnicas
+empleadas para la estadificación local del cáncer de
+recto. Ambas permiten observar la invasión en profundidad del tumor, la afectación de esfínteres y la existencia
+de adenopatías perirrectales, es decir, diagnostican la T
+y la N. La RM pélvica es superior independientemente de
+la administración o no de contraste, por lo que es la técnica de elección (MIR 26, 206).
+
+Complicaciones: obstrucción intestinal (la más frecuente) (MIR 11, 01; MIR), perforación, abscesos, fístulas.
+
+Colon
+transverso
+5
+Colon
+ascendente
+
+Colon
+descendente
+
+4
+
+6
+
+Anemia
+ferropénica
+
+*
+
+Sigma
+Ciego
+
+3
+
+Lugar de
+perforación
+
+1
+2
+Recto
+
+Tenesmo,
+rectorragia,
+urgencia
+
+Cambios del ritmo intestinal
+* Hematoquecia
+Obstrucción
+
+U: útero; R: recto; E: endoscopio.
+Figura 5. Cáncer rectal localizado en la pared posterolateral derecha. La
+línea hiperecoica corresponde a grasa perirrectal (flechas). La imagen
+muestra un nódulo linfático (cabezas de flecha) de ecogenicidad similar
+a la del tumor primario, lo que sugiere alta probabilidad de metástasis.
+
+Figura 3. Clínica del CCR según localización. Los números indican el orden
+en frecuencia de la localización del CCR.
+131
+
+Digestivo y Cirugía General
+
+Manual AMIR
+
+Detección precoz (screening)
+
+Estrategias de screening (MIR 24, 191)
+Las estrategias más aceptadas son:
+
+El objetivo del cribado de CCR es detectar esta patología
+en pacientes asintomáticos o detectar sus lesiones precursoras para reducir su incidencia y mortalidad. Para
+establecer una estrategia de cribado óptima es necesario
+primeramente definir la población que se va a beneficiar
+de la misma. Se estratifica la población en niveles de riesgo.
+
+y Test de sangre oculta en heces (TSOH) inmunológico:
+anual/bienal. Este test es sensible, específico y con
+mayor aceptación en la población. Los pacientes en tratamiento con AAS y un antiagregante inhibidor de P2Y12
+(clopidogrel, ticagrelor, prasugrel) presentan mayor tasa
+de falsos positivos.
+
+El nivel de riesgo de una población viene dado por los antecedentes familiares (AF) y personales (AP) de CCR de
+los individuos que la conforman, así como por su edad. En
+ausencia de otros factores de riesgo, la edad se ha demostrado como el principal factor que condiciona la aparición
+de CCR, incrementándose de forma significativa a partir de
+50 años, motivo por el cual la mayoría de estrategias de
+cribado definen esta edad como umbral de diferenciación.
+
+y Colonoscopia: cada 10 años. La colonoscopia permite
+detectar adenomas, es decir, lesiones precursoras. Por
+ello, sería la técnica de elección si los recursos económicos fueran ilimitados.
+
+El cribado de CCR en España
+Los programas de cribado en España se basan en TSOH
+inmunológico bienal (estrategia más coste-efectiva) en
+pacientes entre 50-75 años que no tengan AF de CCR; también se incluye a los pacientes con AF pero no sugestivos
+de un síndrome de CCR hereditario (ver tabla 4).
+
+Así, se definen 3 poblaciones en función del riesgo:
+y Riesgo bajo: pacientes sin AF ni AP de CCR, menores de
+50 años.
+Los individuos pertenecientes a esta población no se
+benefician de los efectos de un programa de cribado
+de CCR.
+
+Tratamiento del CCR localizado (estadios I-II-III)
+
+Ejemplo: paciente de 30 años, sano, sin AF de CCR.
+y Riesgo medio: individuos sin AF ni AP de CCR, ≥50 años.
+Constituyen la población diana de los programas de
+cribado.
+
+Cirugía
+Es el único tratamiento curativo. Consiste en la resección
+del tumor + márgenes de seguridad + ganglios de la zona.
+El tipo de resección anatómica que se debe hacer depende
+de la localización del tumor y no de su estadio (MIR).
+
+Ejemplo: paciente de 55 años sin AF ni AP de CCR.
+y Riesgo elevado: individuos con presencia de AF y/o AP
+de CCR. Estos pacientes requieren de medidas específicas de vigilancia.
+
+y Ciego o colon ascendente: hemicolectomía derecha.
+Anastomosis de íleon con colon restante (MIR).
+
+Ejemplo: paciente de 37 años con síndrome de Lynch.
+
+y Colon transverso proximal: hemicolectomía derecha
+ampliada (hasta cerca del ángulo esplénico). Anastomosis del íleon terminal al colon restante.
+
+Por encima de los 75 años, los beneficios de continuar con
+un programa de cribado de CCR en un paciente no están
+claros. Entre 76 y 85 años se recomienda individualizar
+la decisión, en función de la morbilidad y calidad de vida
+basal de los pacientes. Por encima de 85 años el cribado
+de CCR no está recomendado.
+
+CRIBADO
+POBLACIONAL
+
+CCR
+FAMILIAR
+
+CCR
+HEREDITARIO
+
+y Ángulo esplénico y colon descendente: hemicolectomía izquierda. Anastomosis terminoterminal de transverso con recto (colorrectal).
+
+FAMILIARES AFECTOS
+
+TÉCNICA
+
+EDAD DE INICIO
+
+PERIODICIDAD
+
+-
+
+TSOH
+
+50 años
+
+2 años
+
+Familiares de 2.º y 3.er
+grado exclusivamente
+
+TSOH
+
+50 años
+
+2 años
+
+1 único familiar de
+1.er grado
+
+TSOH
+
+50 años
+
+2 años
+
+≥2 familiares de 1.er grado
+
+Colonoscopia
+
+40 años (o 10 años
+antes del más joven)
+
+5 años
+
+Síndrome de Lynch
+
+Colonoscopia
+
+20-25 años (o 5 años
+antes del más joven)
+
+1-2 años
+
+Poliposis adenomatosa
+familiar
+
+Colonoscopia
+
+10-15 años
+
+1-2 años
+
+Tabla 4. Screening de CCR.
+132
+
+Tumores del intestino delgado y grueso
+
+Tema 30
+
+y Unión rectosigmoidea: resección segmentaria (sigmoidectomía más anastomosis terminoterminal).
+
+y Tumores T4.
+y CEA elevado prequirúrgico.
+
+y Recto: tercio superior (a más de 10 cm de ano): resección anterior con anastomosis colorrectal. Tercio
+medio (entre 10 y 5 cm): resección anterior baja con
+ileostomía de protección. Tercio inferior (menos de 5
+cm de margen anal): amputación abdominoperineal de
+Miles (extirpación de sigma, recto, esfínteres y ano) con
+colostomía permanente (MIR 10, 38). La escisión total
+del mesorrecto consiste en la exéresis del tejido linfograso perirrectal, incluyendo los márgenes laterales y
+circunferenciales. La extirpación del mesorrecto hacia
+el suelo pélvico se aplica en cánceres del tercio medio
+al tercio inferior del recto (MIR 21, 157), ya que en los
+de recto superior se extirpa el recto hasta unos 5 cm
+por debajo del tumor primario y no el mesorrecto en
+su totalidad.
+
+y Presentación clínica del tumor con perforación u obstrucción (MIR 18, 78).
+y Tumores pobremente diferenciados.
+y Extirpación de menos de 12 ganglios en la pieza quirúrgica.
+En cambio, en los pacientes con CCR estadio II y MSI/MRR,
+el riesgo de recaída es muy bajo y por lo tanto no está indicada la adyuvancia con QT (factor de buen pronóstico).
+La QT debe iniciarse lo antes posible tras la cirugía (<8
+semanas). Se basa en la combinación de fluoropirimidinas
+(5-fluorouracilo o capecitabina) con oxaliplatino: FOLFOX
+o CAPOX durante un periodo estimado de 3 a 6 meses en
+función del riesgo. Antes de iniciar el tratamiento, se aconseja analizar la funcionalidad de la enzima dihidropirimidina deshidrogenasa (DPD), responsable del metabolismo
+de las fluoropirimidinas. Su déficit (presente en un 3-5% de
+los pacientes) aumenta considerablemente la toxicidad del
+tratamiento (MIR 24, 153).
+
+La cirugía laparoscópica del cáncer de colon y recto
+(MIR) ofrece la ventaja de un menor dolor postoperatorio y de un retorno más rápido de la función intestinal,
+con el consiguiente adelantamiento del alta hospitalaria.
+Las tasas de supervivencia son similares a la cirugía por
+laparotomía. Por todo ello, se ha convertido en el gold
+standard cuando es factible. Habitualmente se prepara
+al paciente con neoadyuvancia, y la técnica más utilizada
+es una resección anterior baja. Es importante que los
+esfínteres estén libres (si están afectados se requerirán
+técnicas diferentes).
+
+Diagnóstico de cáncer de colon
+
+Estudio de extensión (TAC T-A-P)
+
+NO
+
+La microcirugía endoscópica transanal (MIR 15, 37; MIR)
+puede emplearse en los tumores localizados entre 2 y 20
+cm del margen anal (sobre todo <5 cm). Fue inicialmente
+desarrollada para la resección local de los tumores rectales benignos, pero puede ser un tratamiento alternativo
+para pacientes con cáncer rectal temprano (T1 y T2), pacientes no aptos para una cirugía mayor o en caso de tumores irresecables. Al no resecar los ganglios linfáticos,
+puede existir un mayor riesgo de recidiva local, por lo
+que se deben seleccionar adecuadamente los pacientes
+(siempre N0) y valorar dar tratamiento adyuvante con QT
+o RT antes o después de la cirugía.
+
+¿Veo metástasis?
+
+ESTADIO IV
+
+SI
+
+CIRUGÍA
+T1/T2 N0
+ESTADIO I
+AP
+
+T3/T4 N0
+ESTADIO II
+
+0
+FR*
+≥1
+
+T3/T4 N1
+ESTADIO III
+CONSIDERAR
+
+QT AYUDANTE
+
+Folfox/CapeOX
+Folfirinox
+
+* Invasión microvascular, linfovascular o perineural en la pieza quirúrgica; T4; CEA elevado prequirúrgico; presentación clínica con perforación
+u obstrucción; tumores pobremente diferenciados; extirpación de <12
+ganglios en la pieza quirúrgica.
+
+Operaciones urgentes:
+y Obstrucción: resección primaria con anastomosis si es
+posible. Si no, en dos tiempos (operación de Hartmann).
+y Perforación: resección tumoral y operación de Hartmann
+(MIR).
+
+Figura 6. Esquema de manejo básico del CCR.
+
+CCR metastásico (estadio IV)
+
+Radioterapia (RT)
+Se da únicamente en los tumores de recto y de manera
+preoperatoria. Su objetivo es disminuir la recurrencia locorregional y suelen asociarse a QT (similar a la dada en
+el resto de CCR) por su acción sinérgica. Se administra en
+pacientes con neoplasias de recto localmente avanzadas
+(T3/T4 y/o ganglios afectos N+).
+
+Biomarcadores
+En todos los pacientes con CCR metastásico se deben estudiar las mutaciones en el exón 2, 3 y 4 de RAS y la mutación V600E de BRAF. Se recomienda la determinación de
+MSI/MMR para la identificación de potenciales candidatos
+a terapias de rescate con inmunoterapia.
+
+Quimioterapia (QT)
+Cirugía
+
+Indicada en CCR estadios III (MIR 18, 186) y en el estadio
+II que presente alguno de los siguientes factores de mal
+pronóstico (MIR 26, 99):
+
+y Metástasis potencialmente resecables. Es importante
+seleccionar aquellos pacientes en los que las metástasis son resecables al diagnóstico, así como a los pacientes que inicialmente tienen lesiones no resecables pero
+
+y Invasión microvascular, linfovascular o perineural en la
+pieza quirúrgica.
+133
+
+Digestivo y Cirugía General
+
+Manual AMIR
+
+que podrían extirparse tras responder a un tratamiento
+inicial con QT (MIR 17, 214). Esta estrategia se denomina
+terapia conversiva y prolonga la supervivencia hasta
+en un 30-40% a los 5 años. (MIR 16, 177; MIR). Para poder
+llevarlo a cabo es fundamental que el paciente no tenga
+síntomas del tumor primario (obstrucción, sangrado,
+perforación).
+
+Hay una única excepción a este esquema: los CCR con
+inestabilidad de microsatélites (MSI)/déficit de MMR.
+Si son metastásicos, deben ser tratados con inmunoterapia (pembrolizumab o nivolumab (anti-PD1)) en
+monoterapia (MIR 25, 143). La QT citotóxica convencional
+con fluoropirimidinas debe reservarse a casos de no
+respuesta a inmunoterapia o no disponibilidad. Esto es
+aplicable tanto a los pacientes con síndrome de Lynch
+como a los casos esporádicos (MIR 24, 203). No es necesario determinar previamente el grado de expresión de
+proteínas PD-1.
+
+La decisión definitiva sobre qué secuencia seguir a la
+hora de plantear el tratamiento se decide en sesiones
+multidisciplinarias con todos los especialistas implicados.
+Hay que recordar que si la cirugía del colon y de la metástasis no son demasiado agresivas (p. ej.: hemicolectomía
+derecha y resección segmentaria hepática) se pueden
+realizar en el mismo acto quirúrgico.
+
+y Segunda línea y sucesivas: más del 50% de las pacientes con CCRm reciben una segunda línea de tratamiento
+y hasta un 25% reciben una tercera. La selección del tratamiento depende del performance status del paciente,
+del tratamiento empleado en primera línea, de la función
+orgánica y del estatus de RAS/BRAF.
+
+y Metástasis irresecables: en este caso se da tratamiento
+paliativo con QT.
+y Obstrucción intestinal: en los casos que debutan como
+una obstrucción intestinal en el colon izquierdo puede
+plantearse colocar una prótesis o stent que mejore la
+obstrucción, para realizar una cirugía programada posteriormente, o bien como tratamiento definitivo paliativo
+en pacientes no operables o con enfermedad muy avanzada. Si no es posible colocar la prótesis o el paciente
+presenta alguna complicación se deberá realizar una
+cirugía urgente que debe cumplir unos adecuados criterios oncológicos.
+
+Cáncer de recto
+Diagnosticarlo y estadificarlo
+Decidir neoadyuvancia o no
+
+Tumores en recto medio o bajo con
+adenopatías o de tamaño grande
+
+y Técnicas ablativas: termoablación, radioterapia estereotáxica quimioembolización, radioembolización.
+
+Tumores en recto superior,
+N0 o de tamaño pequeño
+
+Radioterapia
+
+y Operaciones paliativas: extirpación de masa tumoral y
+derivación de las heces (ostomías).
+
+Cirugía
+¿Podemos preservar los esfínteres?
+
+Quimioterapia
+y Primera línea: se basa en la administración de poli-QT
+asociada a un agente biológico: bevacizumab (anti-VEGF,
+de efecto antiangiogénico), cetuximab o panitumumab (anti-EGFR, ralentizan el crecimiento del tumor)
+(MIR 10, 126). Como principales efectos adversos del bevacizumab se encuentran hemorragias (epistaxis, rectorragias tumorales), hipertensión arterial, y aumento
+ligero del riesgo de accidentes vasculares. Entre los efectos adversos de los anti-EGFR destaca el eczema acneiforme (MIR 12, 123), parecido al acné juvenil, en la cara y
+el tronco.
+
+Amputación abdomino-perineal
+
+Resecciones anteriores
+
+Figura 7. Algoritmo de tratamiento del cáncer de recto.
+
+Pronóstico
+La supervivencia media global a los 5 años es del 61%
+(MIR). El pronóstico depende fundamentalmente del estadio tumoral. Así, en los pacientes con estadio I, II, III y IV,
+de acuerdo con la clasificación TNM (MIR), la supervivencia
+a los cinco años es del 95-100%, el 70-85%, el 50-70% y el
+5-15%, respectivamente.
+
+Los esquemas de QT incluyen una fluoropirimidina
+(5-fluorouracilo o capecitabina), asociada a oxaliplatino (FOLFOX o CAPOX) o irinotecán (FOLFIRI)
+(MIR 17, 214; MIR 16, 177). El uso del triplete FOLFOXIRI
+también está aceptado.
+
+Otros factores de mal pronóstico son: tumores del colon
+derecho, mutación en BRAF, edad avanzada, complicaciones (perforación, obstrucción), comorbilidades, diferenciación tumoral, invasión vascular, CEA basal, y la presencia de
+alteraciones moleculares como la aneuploidia, sobreexpresión de p53 e hipometilación.
+
+Respecto a la elección del fármaco biológico, los antiEGFR sólo se han mostrado efectivos en pacientes que
+no presenten mutaciones en K-RAS y N-RAS (MIR 19, 215).
+Por ello, en tumores con mutaciones en RAS (KRAS o
+NRAS) o en BRAF, la QT se administra en combinación
+con bevacizumab.
+
+30.4. Tumores de intestino delgado
+
+En cambio, en tumores RAS y BRAF wild type, la selección del agente biológico depende de la localización del
+tumor primario: en los tumores de colon izquierdo la QT
+se combina con cetuximab o panitumumab (MIR 19, 215),
+mientras que en los tumores de colon derecho la QT se
+combina con bevacizumab.
+
+Representan entre un 3 a 6% de las neoplasias gastrointestinales. El 60% son malignos. Son de diagnóstico difícil, ya
+que provocan síntomas abdominales vagos e inespecíficos
+y los estudios radiológicos habituales suelen ser normales.
+Se debe pensar siempre en ellos cuando en un paciente
+se observen:
+
+134
+
+Tumores del intestino delgado y grueso
+
+Tema 30
+
+y Episodios recidivantes e inexplicables de dolores cólicos
+abdominales.
+
+Linfoma
+La mayoría son linfomas de tipo B y se sitúan en íleon
+(MIR 10, 27). Para distinguir un linfoma intestinal primario de
+la afectación intestinal de un linfoma de otra localización se
+deben cumplir estos criterios: no presencia de adenopatías
+palpables o visibles en la radiografía de tórax, morfología de
+sangre periférica normal, hígado y bazo no afectos y afectación exclusivamente de los ganglios linfáticos regionales.
+
+y Brotes intermitentes de obstrucción intestinal en ausencia de enfermedad inflamatoria intestinal o cirugía
+abdominal previa.
+y Invaginación intestinal en el adulto (causa más frecuente: tumores benignos).
+y Hemorragia intestinal crónica con estudios radiológicos normales.
+
+Factores de riesgo: H. pylori, enfermedad celíaca, EII, VIH.
+Existen tres grupos principales:
+y Linfoma del tejido linfoide asociado a la mucosa (MALT)
+(ver manual de Hematología).
+
+Tumores malignos
+
+y Linfoma de células T asociado a enteropatía por intolerancia al gluten.
+
+Son factores de riesgo para su aparición la EII, el SIDA y el
+esprúe celíaco. Destacan:
+
+y Otros tipos de linfomas.
+
+Adenocarcinoma
+
+Tumor carcinoide
+
+Es el tumor maligno más frecuente. Suele originarse de un
+adenoma, localizarse en duodeno y yeyuno y tener metástasis al diagnóstico. Se asocia más frecuentemente a: Sd.
+Lynch, poliposis adenomatosa familiar, Sd. Peutz-Jeghers y
+la enfermedad de Crohn ileal.
+
+(Ver manual de Endocrinología)
+
+y Clínica: obstrucción intestinal y hemorragia.
+y Diagnóstico: endoscopia con biopsia. TC para el estadiaje.
+y Tratamiento: quirúrgico. Si esta cerca de la región periampular se realizará una dudodenopancreatectomía
+cefálica de Whipple (MIR 25, 124; MIR).
+y Pronóstico: 20% de supervivencia a los 5 años.
+
+135
+
+Digestivo y Cirugía General
+
+Manual AMIR
+
+136
+
+
