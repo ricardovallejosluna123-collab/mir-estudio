@@ -43,6 +43,7 @@ Si la memoria de Claude no cargara, seguir esto. Si ambos existen y difieren, ma
 ## Correcciones
 - Explicar por qué fallan las otras opciones; en los fallos, paso a paso de cómo llegar al diagnóstico (chat y tarjeta).
 - En las de opción múltiple falladas: SIEMPRE enunciado completo, opción marcada y correcta con explicación. Acertadas: solo ✅ o un aporte breve.
+- **Formato fijo de cada fallo o duda (Ricardo lo considera perfecto; recordado el 11 dic)**: «❌ **N) Marcaste X · Correcta: Y**» y debajo el ENUNCIADO COMPLETO con TODAS las opciones en cita gris (`> …`, una opción por línea), luego «Correcta», «Cómo llegar paso a paso», «Por qué no las otras» (la marcada primero) y 🔑 pista. Plantilla: `habilidad/bloque-mir/references/ejemplo_correccion.md` (la copia sincronizada de la habilidad está desactualizada: manda la del repo).
 
 ## Tarjetas de Anki
 - Detalladas como el chat; toda la info en la respuesta. **Desde el 8 dic: ~12 tarjetas por bloque de media** (Top altos hasta 18, Top medios ~15, express ~10); un par de casos por bloque. 1 tarjeta = 1 idea preguntable con sus puntos uno debajo del otro (clínica, diagnóstico, tratamiento, valores, 🔑 pista y detección rápida juntos); sin duplicar teórica y caso; pregunta del Libro Gordo como línea «Así lo preguntó el MIR…» si su concepto ya tiene tarjeta («sorpresa» aparte solo si es concepto nuevo). Siempre tarjeta propia: fallos y dudas, datos del profesor y tablas que el manual dice que se preguntan.
