@@ -70,6 +70,7 @@
 - ⏳ **Anki: cuando exista el mazo de Digestivo, reparto NM 22 → 14 y DG 8** (control del viernes 11).
 - ⏳ «Tarjetas que te debo» 3/3 (GC T2, T12, T23, T32, express T20, T22+T24, T25, T11+T13): NO hechas hoy → pasar al Plan.
 - Complementos de Anki: paquetes finales de los 6 en `addons/paquetes/` (enviados a Ricardo).
+- **Viaje (desde vie 11): Ricardo usa su LAPTOP** (tiene Anki y Claude). La PC (DESKTOP-T7D57GG) queda apagada. Para importar en la laptop: pedir acceso a su carpeta `AppData\Roaming\Anki2\importar` (es otro dispositivo; usuario quizá distinto), comprobar que tenga instalado el Importador de Claude (paquetes en `addons/paquetes/`) y escribir allí el archivo del día + imágenes. Si las 50 del 10 dic NO se importaron en la PC antes de salir, escribirlas también en la laptop. Antes de importar, que sincronice.
 - Vie 11 (Plan): control semanal · DG T30 B3-B5 · GC express T17. Recursos de T30 en `bloques/2026-12-10/recursos_B3_DG_T30/` (B3-B4 = 30.3 CCR págs. 129-134; B5 = intestino delgado 134-136).
 
 ## Registro de cierres
