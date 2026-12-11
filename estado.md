@@ -1,6 +1,6 @@
 # Estado del estudio MIR (actualizar al cerrar cada día)
 
-Última actualización: **martes 8 dic 2026, 10:50** (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
+Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
 - ✅ **10 dic 16:50: tareas «Chat del día» (lun-sáb 15:25 y domingo 14:25) DESACTIVADAS a petición de Ricardo** (no borradas). Desde ahora él abre cada día el chat (Opus 5.5 · Alto) y dice «empezamos el día».
@@ -63,9 +63,19 @@
 - ⏳ PENDIENTE de Claude: «Tarjetas que te debo» 1/3 (TEP B1-B2, CD T13 B1-B2, GC T31, GC T29), 2/3 y 3/3 (10 dic). No se hicieron el 8.
 - Hoy mié 9: asma B1-B4 (4 bloques).
 
+## 10 dic (jueves) · Chat del día (tarea de las 15:25; sesión 01KEnFNpzSUa7Y18kvtWyn92)
+- ✅ **Bloques 4/4**: NM T1 repaso de espirometría 8/13 (fallos 7 trampa IT = 70, 9 FEF 25-75; teórica 4 sospechar/confirmar restricción al revés) · GC express T14+T16 casos 6/8 (fallos 7 STFF, 9 corte 32 s/1.500 g; teóricas todas incompletas) · DG T30 B1 pólipos casos 5/6 (fallo 7: Tis con bordes libres → solo control) · DG T30 B2 CCR hereditario casos 5/7 (fallos 10 Lynch AD, 11 IHQ alterada → estudio germinal; teórica 4 mezcló Lynch con PAF).
+- ✅ Tarjetas: 50 (12 + 13 + 11 + 14) en `bloques/2026-12-10/anki_DIA_2026-12-10_MIR.txt`, 24 imágenes, faltan: [].
+- ✅ Copiadas a `importar\` (archivo + 20 imágenes nuevas; 4 de NM T1 ya existían, son las mismas) el 11 dic 02:20. ⏳ **Falta que Ricardo importe y verificar** (primer campo en collection.anki2). Mazo nuevo: `MIR::Digestivo::(Top 01) T30 …` (build_dia.py no numera Digestivo: tras importar, ver si el importador lo mueve a un mazo numerado y añadir DG al mapa NUM).
+- ⏳ **Anki: cuando exista el mazo de Digestivo, reparto NM 22 → 14 y DG 8** (control del viernes 11).
+- ⏳ «Tarjetas que te debo» 3/3 (GC T2, T12, T23, T32, express T20, T22+T24, T25, T11+T13): NO hechas hoy → pasar al Plan.
+- Complementos de Anki: paquetes finales de los 6 en `addons/paquetes/` (enviados a Ricardo).
+- Vie 11 (Plan): control semanal · DG T30 B3-B5 · GC express T17. Recursos de T30 en `bloques/2026-12-10/recursos_B3_DG_T30/` (B3-B4 = 30.3 CCR págs. 129-134; B5 = intestino delgado 134-136).
+
 ## Registro de cierres
 | Día | Bloques | Tarjetas generadas | Importadas en Anki | Carpeta/GitHub actualizada |
 |---|---|---|---|---|
+| 10 dic | 4/4 (NM T1 espirometría, GC T14+T16, DG T30 B1-B2) | 50 (24 imágenes) | ⏳ en importar\, falta verificar | ✅ |
 | 6-7 dic (madrugada) | 2/2 (CD T7 B1 4/11, B2 6/13; T7 terminado) | 36 (19 + 17, con 3 ECG anotados) | ❌ pendiente (lun 7, antes de Gine) | ✅ |
 | 4 dic | 5/5 (OR T6 B3, OR T2 express, OR T3 express, OR T5 express, CD T3 B1) | 229 (NM T1 82, CD T8 aórtica 36, CD T9 39, bloques 72) | ✅ 229/229, 55 imágenes (verificado) + 140 opciones en vertical | ✅ |
 
