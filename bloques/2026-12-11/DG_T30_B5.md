@@ -46,8 +46,8 @@
 ## 2. Repaso de todo el tema 📷 [1] [2]
 Mira el **cuadro resumen** 📷 [1] fila por fila. Es lo que hay que llevarse del T30. Te marco lo que más fallaste estos días:
 - **Pólipos (B1)**: lo que malignizan los adenomas = **velloso, > 1 cm, displasia de alto grado, ≥ 5 pólipos**. La frontera es la **submucosa** (ahí empiezan los linfáticos): si no la pasa → basta la polipectomía; si la invade → colectomía.
-- **Hereditarios (B2)** 📷 [2]: **PAF** = APC, > 100 adenomas, retina (HCEPR); **Lynch** = genes MMR, MSI, colon derecho, endometrio. La MSI alterada en un CCR **no** diagnostica Lynch → **estudio germinal**.
-- **Diagnóstico (B3)**: anemia ferropénica en varón → **colonoscopia** · recto: local = **RM pélvica**, distancia = **TC**.
+- **Hereditarios (B2)** 📷 [2]: **PAF** = APC, > 100 adenomas, retina (HCEPR, hipertrofia del epitelio pigmentario de la retina); **Lynch** = genes MMR, MSI, colon derecho, endometrio. La MSI alterada en un CCR **no** diagnostica Lynch → **estudio germinal**.
+- **Diagnóstico (B3)**: anemia ferropénica en varón → **colonoscopia** · recto: local = **RM pélvica** (resonancia magnética), distancia = **TC**.
 - **Tratamiento (B4)**: adyuvancia = **III siempre, II con factores**, con **FOLFOX/CAPOX sin biológicos** · RT **solo recto y antes de operar** · metastásico: **MSI → anti-PD-1; mutado o derecho → bevacizumab; nativo e izquierdo → anti-EGFR**.
 
 ---
@@ -83,7 +83,7 @@ Mira el **cuadro resumen** 📷 [1] fila por fila. Es lo que hay que llevarse de
 - C) Descartar Lynch porque el tumor es esporádico hasta que se demuestre lo contrario.
 - D) Hacer una gastroscopia para descartar poliposis duodenal.
 
-8) *(propia, repaso B4)* Varón de 64 años operado de un adenocarcinoma de colon derecho. Pieza: tumor T3 (llega a la serosa), 0 de 18 ganglios afectados, sin invasión vascular ni perineural, bien diferenciado. CEA prequirúrgico normal. El tumor presenta MSI alta. TC sin metástasis. ¿Qué tratamiento complementario está indicado?
+8) *(propia, repaso B4)* Varón de 64 años operado de un adenocarcinoma de colon derecho. Pieza: tumor T3 (llega a la serosa), 0 de 18 ganglios afectados, sin invasión vascular ni perineural, bien diferenciado. CEA (antígeno carcinoembrionario) prequirúrgico normal. El tumor presenta MSI alta. TC sin metástasis. ¿Qué tratamiento complementario está indicado?
 - A) FOLFOX durante 6 meses.
 - B) Ninguno: solo seguimiento.
 - C) Pembrolizumab por la MSI.
