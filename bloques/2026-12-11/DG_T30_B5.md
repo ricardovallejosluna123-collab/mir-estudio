@@ -1,4 +1,4 @@
-# DG T30 · Bloque 5/5 (Top 01) · Hoy (sáb 12): 2/5
+# DG T30 · Bloque 5/5 (Top 01) · Hoy (sáb 12): 1/4
 **Tumores del intestino delgado y grueso · 30.4 Tumores de intestino delgado + repaso de todo el tema** · Manual DG págs. 134-135 · 1 pregunta MIR del Libro Gordo (+ repaso del T30)
 
 **Siglas del bloque**

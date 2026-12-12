@@ -1,4 +1,4 @@
-# DG T30 · Bloque 4/5 (Top 01) · Hoy (sáb 12): 1/5
+# DG T30 · Bloque 4/5 (Top 01) · Hoy (vie 11): 2/2
 **Tumores del intestino delgado y grueso · 30.3 Cáncer colorrectal (II): tratamiento y pronóstico** · Manual DG págs. 132-134 · 8 preguntas MIR del Libro Gordo en este bloque
 
 **Siglas del bloque**
