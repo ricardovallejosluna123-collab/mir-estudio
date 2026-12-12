@@ -50,7 +50,7 @@
 ## 3. Fármacos que vas a ver (ficha rápida)
 - **Fluoropirimidinas (5-FU iv, capecitabina oral)**: falsifican una base del ADN (pirimidina) → la célula tumoral no puede copiar su ADN. Las degrada la enzima **DPD**: si falta (3-5 %) → toxicidad grave → **estudiar DPD antes** (MIR 24, 153).
 - **Oxaliplatino** (platino: une las hebras del ADN) e **irinotecán** (inhibe la topoisomerasa I, la enzima que desenrolla el ADN): se combinan con la fluoropirimidina.
-- **Bevacizumab = anti-VEGF**: bloquea la señal que pide nuevos vasos al tumor (antiangiogénico) → el tumor «se queda sin riego». Efectos adversos: **hemorragias** (epistaxis, rectorragia), **HTA**, accidentes vasculares.
+- **Bevacizumab = anti-VEGF**: bloquea la señal que pide nuevos vasos al tumor (antiangiogénico) → el tumor «se queda sin riego». Efectos adversos: **hemorragias** (epistaxis, rectorragia), **HTA** (hipertensión arterial), accidentes vasculares.
 - **Cetuximab / panitumumab = anti-EGFR**: tapan el receptor que manda «crece» a la célula. Pero la señal baja por **RAS** y **BRAF**: si RAS está **mutado**, la señal está encendida por debajo y tapar el receptor **no sirve** → **solo en RAS nativo**. Efecto adverso típico: **erupción acneiforme** en cara y tronco (MIR 12, 123).
   - 🧠 Imagen: EGFR es el **interruptor** de la pared; RAS es el **cable**. Si el cable está en cortocircuito (mutado), apagar el interruptor no apaga la luz.
 - **Pembrolizumab / nivolumab = anti-PD-1** (inmunoterapia): quitan el freno PD-1 a los linfocitos T → atacan al tumor.
@@ -67,7 +67,7 @@
 - ⭐ **Estadio II con MSI** → riesgo de recaída muy bajo → **NO** QT (la MSI aquí es de **buen pronóstico**).
 - **Estadio I** → solo cirugía.
 - Esquema: **FOLFOX o CAPOX**, empezar **< 8 semanas**, durante **3-6 meses**.
-- 🎯 MIR 2018 #78: tras operar un sigma, ¿qué factor obliga a pensar en QT? → **perforación o adhesión a órganos vecinos**. Distractores: anemia al diagnóstico (es síntoma, no pronóstico), AF de CCR (riesgo, no pronóstico), **tamaño** del tumor (no cuenta).
+- 🎯 MIR 2018 #78: tras operar un sigma, ¿qué factor obliga a pensar en QT? → **perforación o adhesión a órganos vecinos**. Distractores: anemia al diagnóstico (es síntoma, no pronóstico), AF (antecedentes familiares) de CCR (riesgo, no pronóstico), **tamaño** del tumor (no cuenta).
 
 ## 5. CCR metastásico (estadio IV)
 **Biomarcadores (siempre, antes de tratar)** (MIR 24, 203)
