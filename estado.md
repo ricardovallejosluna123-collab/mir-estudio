@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- Chat del día iniciado: 2026-12-11 (abierto por Ricardo el sáb 12 a las 00:46; hace ahora los bloques del viernes 11: DG T30 B3-B5 + GC express T17 = 4).
 - ✅ **10 dic 16:50: tareas «Chat del día» (lun-sáb 15:25 y domingo 14:25) DESACTIVADAS a petición de Ricardo** (no borradas). Desde ahora él abre cada día el chat (Opus 5.5 · Alto) y dice «empezamos el día».
 - Chat del día iniciado: 2026-12-10 (tarea de las 15:25). Hoy (Plan): NM repaso exprés de espirometría · GC express T14+T16 · DG T30 B1-B2 = 4 bloques + tarjetas que te debo 3/3.
 - Chat del día iniciado: 2026-12-07 (tarea de las 15:25 preparó GC T5 B4). **Chat del día real: abierto por Ricardo a las 16:44 (sesión 01KEnFNnLF1Jn6YWgxjfSpMo)**; enviado GC T5 B4 desde `bloques/2026-12-07/`.
