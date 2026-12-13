@@ -9,6 +9,9 @@ Ricardo prepara el MIR (enero 2028) con AMIR. Escribe en español (Perú, hora d
 4. Marcar en `estado.md` «Chat del día iniciado: <fecha>» y hacer commit + push.
 5. Preparar el bloque 1 con la habilidad **bloque-mir** (si no está instalada, seguir `habilidad/bloque-mir/SKILL.md`). Herramientas en `herramientas/` (lib2.py, siglas_auto.py, build_dia.py, lamina.py). Imágenes ya hechas en `media/`.
 
+## Controles y análisis con fecha (desde el 13 dic)
+Ya no hay tareas que salten solas: mira `tareas_programadas.md` → «Con fecha». Si hoy toca un **control/análisis** (o quedó uno pendiente), hazlo **al final del día**, tras los bloques. Si toca un **cambio de límites de Anki** (14 y 20 dic, 2 y 7 ene), hazlo **al empezar**, antes de sus Anki. Anki se sincroniza por AnkiWeb: la colección de cualquier equipo (PC o laptop) tiene TODO el historial de repasos tras sincronizar; lo único local de cada equipo son los datos de los complementos (Informe MIR, Temporizador/Cronómetro MIR).
+
 ## Durante el día
 - **Al ENVIAR cada bloque, guarda su texto completo** en `bloques/<fecha>/<ASIG>_Tn_Bk.md` (y su lámina) y haz commit + push en ese momento, antes de esperar la respuesta. Así, si Ricardo cambia de chat, el siguiente chat tiene el bloque exacto y no lo rehace (el 5 dic el B2 no se guardó y hubo que regenerarlo).
 - Un bloque cada vez; corregir; generar sus tarjetas; **commit + push después de cada bloque** (tarjetas, imágenes nuevas a `media/`, estado).

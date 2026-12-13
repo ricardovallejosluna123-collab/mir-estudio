@@ -95,6 +95,8 @@
 - **Cardio**: T3 Fármacos en curso (B1 hecho; B2-B4 el sáb 5 según el Plan).
 - Resto: ver Plan de Estudio (https://claude.ai/artifact/T1YxNUdqvTBVxxgUnTEPEz).
 
+- **13 dic:** las tareas con fecha (14 dic → 31 ene) quedaron DESACTIVADAS; los controles los hace el chat del día (ver `INICIO.md` y `tareas_programadas.md`). ⏳ Pendiente: control del vie 11 + análisis del dom 13, juntos al final de un día, con la laptop sincronizada (todo el historial de Anki está en su colección). Datos de tiempo: los de la PC (hasta el jue 10) están en sus complementos de la PC; si la PC no se enciende, usar solo los de la laptop y decirlo.
+
 ## Pendientes (en orden de prioridad)
 1. **Revisión de tarjetas marcadas** (* y bandera roja): 26 tarjetas con comentarios de Ricardo → `revision/pendientes_revision_4dic.json` (incluye guid, mazo, frente, reverso, chips y su texto). Reescribirlas actualizando la MISMA nota (CSV con #guid column:1 para conservar el progreso). Peticiones generales que salen de ahí y que se aplican SIEMPRE: casos con enunciado completo (nunca «mismo paciente» sin contexto) y que digan qué hay que responder; siglas explicadas (PEEP, AC, E-C5…); opciones en vertical. Previsto: dom 6 dic (o sáb 5 si sobra tiempo).
 2. **Mnemotecnias de nombres de fármacos de Psiquiatría** (le cuesta mucho) + ofrecida una hoja de nombres de fármacos psiquiátricos el domingo.
