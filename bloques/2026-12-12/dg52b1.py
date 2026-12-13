@@ -27,18 +27,40 @@ c2(D, T, "Injertos de piel: indicaciones y las 4 contraindicaciones (con el ejem
 c2(D, T, "Colgajos: clasificación por aporte sanguíneo (3) y por transferencia (3), con ejemplo del retardado.",
    "APORTE: ALEATORIO/random (plexo subdérmico) · AXIAL (pedículo conocido) · DE PERFORANTES (vasos pequeños de un vaso conocido: DIEP, ALT, SCIP) · TRANSFERENCIA: LOCALES/LOCORREGIONALES pediculados (pedículo NO se corta: avance, rotación, transposición → solo zonas PRÓXIMAS) · LIBRES (pedículo se corta + MICROCIRUGÍA → CUALQUIER parte) · CRUZADOS/RETARDADOS (se corta a las 3-4 semanas; p. ej. COLGAJO FRONTAL en reconstrucción NASAL).",
    ["Por tejido: adipocutáneo, muscular, musculocutáneo, fasciocutáneo, óseo, osteocutáneo", "El 12 dic faltó el ejemplo (colgajo frontal nasal)"])
-c2(D, T, "Tabla 2 (1/3): DIEP y TRAM/VRAM — región, pedículo, usos y la debilidad que deja el TRAM.",
-   "DIEP: abdomen inferior (piel + grasa), PERFORANTES de la EPIGÁSTRICA INFERIOR PROFUNDA → RECONSTRUCCIÓN MAMARIA · TRAM/VRAM (incluye músculo recto): MEDIASTINO o PERINÉ → debilidad de la pared POR DEBAJO de la LÍNEA ARCUATA (MIR 21, 60).",
-   ["Porqué bajo la arcuata: ahí detrás del recto solo quedan fascia transversalis y peritoneo → sin músculo, hernias",
-    "El recto se nutre de epigástricas superior e inferior profundas; nervios entre oblicuo interno y transverso"], img=["DG_T52_tabla2_colgajos.png"])
-c2(D, T, "Tabla 2 (2/3): ALT, SCIP y dorsal ancho — región, pedículo y usos.",
-   "ALT: cara ANTEROLATERAL del muslo · RAMA DESCENDENTE de la CIRCUNFLEJA FEMORAL LATERAL · cabeza y cuello, miembro inferior; supra o subfascial; de perforantes y fasciocutáneo (MIR 19, 209) · SCIP: INGLE · perforante de la circunfleja ilíaca superficial · defectos PEQUEÑOS y finos (dorso de mano), LINFEDEMA · DORSAL ANCHO: espalda · vasos TORACODORSALES · PEDICULADO en MAMA, LIBRE en grandes defectos.",
-   ["El 12 dic no dijiste el pedículo del ALT", "Perforantes del ALT: por el septo entre vasto lateral y recto anterior, o a través del vasto lateral"],
-   img=["DG_T52_tabla2_colgajos.png"], mnemo="ALT = «A Lateral»: anterolateral → circunfleja femoral LATERAL.")
-c2(D, T, "Tabla 2 (3/3): gastrocnemio medial, peroné y gracilis — región, pedículo y usos.",
-   "GASTROCNEMIO MEDIAL: cara interna del gemelo · ARTERIA SURAL MEDIAL · CARA INTERNA DE LA RODILLA y tercio proximal de la pierna (MIR 20, 55) · PERONÉ: arteria peronea · reconstrucción ÓSEA y de MANDÍBULA · GRACILIS: cara interna del muslo · circunfleja femoral MEDIAL · NEUROTIZADO para PARÁLISIS FACIAL (sonrisa) o radial; también mama.",
-   ["El 12 dic pusiste ALT para la cara interna de la rodilla: es el GASTROCNEMIO MEDIAL (el ALT pediculado llega a la cara EXTERNA o la rótula, no a la interna)"],
-   img=["DG_T52_tabla2_colgajos.png"], pista="Cara interna de rodilla → gastrocnemio medial · mandíbula → peroné · sonrisa → gracilis · mama → DIEP.")
+TB=["DG_T52_tabla2_colgajos.png"]
+c2(D, T, "Tabla 2 · Colgajo DIEP: región, tipo, pedículo y uso principal. ¿Qué cambia si lleva músculo (TRAM/VRAM)?",
+   "ABDOMEN INFERIOR · piel + grasa (de PERFORANTES, sin músculo) · PERFORANTES de los vasos EPIGÁSTRICOS INFERIORES PROFUNDOS · RECONSTRUCCIÓN MAMARIA (gold standard tras radioterapia).",
+   ["Si incluye el músculo recto → TRAM/VRAM: reconstrucción de MEDIASTINO o PERINÉ",
+    "El TRAM deja DEBILIDAD de la pared POR DEBAJO de la LÍNEA ARCUATA (MIR 21, 60): ahí detrás del recto solo quedan fascia transversalis y peritoneo → hernias",
+    "En la mama se anastomosa a los vasos MAMARIOS INTERNOS (microcirugía)"], img=TB,
+   pista="Mama (sobre todo radiada) → DIEP.")
+c2(D, T, "Tabla 2 · Colgajo ALT: región, pedículo, tipo y usos.",
+   "Cara ANTEROLATERAL del MUSLO · RAMA DESCENDENTE de la arteria CIRCUNFLEJA FEMORAL LATERAL · de PERFORANTES y FASCIOCUTÁNEO (fino) · CABEZA Y CUELLO y MIEMBRO INFERIOR.",
+   ["Disección SUPRAFASCIAL o SUBFASCIAL (incluye fascia)", "Perforantes: por el septo entre vasto lateral y recto anterior, o atravesando el vasto lateral",
+    "Pediculado llega a la cara EXTERNA de la rodilla o la rótula, NO a la interna", "Trampa MIR 2019 #209: «circunfleja femoral MEDIAL» = FALSO",
+    "El 12 dic no recordabas el pedículo"], img=TB, mnemo="ALT = «A Lateral»: anterolateral → circunfleja femoral LATERAL.")
+c2(D, T, "Tabla 2 · Colgajo SCIP: región, pedículo y usos.",
+   "INGLE · PERFORANTE de la arteria CIRCUNFLEJA ILÍACA SUPERFICIAL · colgajo cutáneo para defectos PEQUEÑOS y de POCO GROSOR (p. ej. DORSO DE LA MANO) · también en LINFEDEMA.",
+   ["Se usa LIBRE (microcirugía) → puede llevarse a cualquier parte (MIR 2024 #57: sí llega al cuello)"], img=TB)
+c2(D, T, "Tabla 2 · Colgajo DORSAL ANCHO: región, pedículo, tipo y usos (pediculado vs libre).",
+   "ESPALDA · vasos TORACODORSALES · MUSCULAR o MUSCULOCUTÁNEO · PEDICULADO en RECONSTRUCCIÓN MAMARIA · LIBRE para cubrir GRANDES DEFECTOS.",
+   ["En la mama pasa por un túnel subcutáneo a la mama del mismo lado; suele necesitar prótesis para dar volumen",
+    "Es el colgajo LOCAL más usado en la mama (el DIEP es el LIBRE más usado)"], img=TB)
+c2(D, T, "Tabla 2 · Colgajo GASTROCNEMIO MEDIAL: región, pedículo y usos.",
+   "Cara INTERNA del GEMELO · arteria SURAL MEDIAL · CARA INTERNA DE LA RODILLA y TERCIO PROXIMAL de la PIERNA (MIR 20, 55).",
+   ["Pediculado: se rota a la rodilla en prótesis infectadas, artritis séptica, fracturas de meseta tibial",
+    "El 12 dic pusiste ALT para la cara interna de la rodilla (falló el caso 10)"], img=TB,
+   pista="Cara interna de la rodilla → gastrocnemio medial.")
+c2(D, T, "Tabla 2 · Colgajo de PERONÉ: región, pedículo y usos.",
+   "Cara EXTERNA de la PIERNA · arteria PERONEA · RECONSTRUCCIÓN ÓSEA y de MANDÍBULA.",
+   ["Es un colgajo óseo u osteocutáneo (lleva hueso)"], img=TB, pista="Mandíbula → peroné.")
+c2(D, T, "Tabla 2 · Colgajo GRACILIS: región, pedículo y usos.",
+   "Cara INTERNA del MUSLO · arteria CIRCUNFLEJA FEMORAL MEDIAL · NEUROTIZADO para la PARÁLISIS FACIAL (reanimar la sonrisa) o RADIAL · también en MAMA.",
+   ["Neurotizado = se le conecta un nervio para que el músculo se mueva → reconstrucción DINÁMICA",
+    "Ojo: gracilis = femoral MEDIAL; ALT = femoral LATERAL"], img=TB, pista="Sonrisa en parálisis facial → gracilis neurotizado.")
+c2(D, T, "🔎 Detección rápida de colgajos: ¿qué colgajo para cada defecto? (cara interna de rodilla · mandíbula · sonrisa en parálisis facial · mama radiada)",
+   "RODILLA (cara interna) → GASTROCNEMIO MEDIAL · MANDÍBULA → PERONÉ · SONRISA → GRACILIS neurotizado · MAMA radiada → DIEP.",
+   ["Y si te preguntan si un colgajo «llega»: LIBRE → a cualquier sitio · PEDICULADO → solo a zonas cercanas"], img=TB)
 c2(D, T, "Parálisis facial: reconstrucción dinámica vs estática, qué se hace primero y opciones dinámicas.",
    "Primero DINÁMICA (que se mueva): TRANSFERENCIAS NERVIOSAS (nervio motor sano → facial dañado, en los primeros meses) o MÚSCULO NEUROTIZADO (GRACILIS) · ESTÁTICA (solo iguala ambos lados) DESPUÉS, si la dinámica fracasa.",
    ["MIR 2020 #56: «estática antes que dinámica» = FALSO"])
