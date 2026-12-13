@@ -4,6 +4,7 @@
 **Siglas del bloque**
 - **SCQ**: superficie corporal quemada (en %) · **V**: voltios
 - **ABCDE**: vía aérea (*Airway*), respiración (*Breathing*), circulación (*Circulation*), neurológico (*Disability*), exposición (*Exposure*)
+- **IPP**: injerto de piel parcial
 
 **📏 Números a mano**
 - Grupo 1 (extensión): palma de la mano del paciente **con los dedos = 1 %** · regla de los nueves (abajo)
