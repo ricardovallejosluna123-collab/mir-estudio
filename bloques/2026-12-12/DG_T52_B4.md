@@ -5,7 +5,7 @@
 - **ABCDE**: vía aérea, respiración, circulación, neurológico, exposición · **SCQ**: superficie corporal quemada (%)
 - **SNG**: sonda nasogástrica · **IBP**: inhibidor de la bomba de protones · **HBPM**: heparina de bajo peso molecular
 - **CO**: monóxido de carbono · **CO₂**: dióxido de carbono · **FRA**: fracaso renal agudo · **O₂**: oxígeno
-- **UGQ**: Unidad de Grandes Quemados
+- **UGQ**: Unidad de Grandes Quemados · **DIEP**: colgajo de perforantes de la epigástrica inferior profunda
 
 **📏 Números a mano**
 - Grupo 1 (Parkland): **4 ml × kg × % SCQ** de Ringer lactato en 24 h → **50 % en las primeras 8 h**, 50 % en las 16 h siguientes
@@ -73,7 +73,8 @@ Mira el **cuadro resumen** 📷 [4] fila por fila; la última columna son las tr
 - **Contracción**: IPT → **primaria**; IPP → **secundaria** («el total se encoge al principio; el parcial, después»).
 - **Colgajos**: cara interna de la **rodilla → gastrocnemio medial**; **libre** llega a cualquier sitio, **pediculado** solo cerca.
 - **Mama**: radiada → **DIEP** (piel + grasa del abdomen → vasos mamarios internos); el dorsal ancho es el **local**.
-- **Implantes**: contractura **capsular** (no muscular); BIA-ALCL = **seroma tardío**.
+- **Implantes**: contractura **capsular** (no muscular); BIA-ALCL (linfoma asociado a implantes) = **seroma tardío**.
+- **Quemado crítico**: después de sumar, **compara bien** con el umbral (27 % > 25 % = crítico).
 
 ---
 
