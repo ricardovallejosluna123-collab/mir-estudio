@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 13 dic 00:40 · ✅ IMPORTADAS Y VERIFICADAS en la laptop: 11 dic 32/32 + 12 dic 68/68 (primer campo en collection.anki2+wal); imágenes 8 + 14 copiadas (comprobadas en collection.media). Mazos DG T30 (B1-B5) y T52 (B1-B4). SÁB 12 CERRADO: bloques 5/5 · tarjetas 68 · importadas ✅ · repo ✅. Que sincronice.
 - 13 dic 00:35 · LAPTOP (deviceName «ricardo», usuario Windows «Asus»: C:\Users\Asus\AppData\Roaming\Anki2, importador_claude instalado). Comprobado en su colección: 10 dic (50) ✅ ya importadas; 11 dic (32) y 12 dic (68) NO → copiados ambos archivos + 22 imágenes a importar\ y importar\media\. ⏳ Falta que pulse «Importar archivos de Claude» y verificar (stage collection.anki2, primer campo).
 - 13 dic 00:30 · DÍA SÁB 12 CERRADO EN BLOQUES (5/5): T30 B5 + T52 B1-B4 (T30 y T52 TERMINADOS). Archivo bloques/2026-12-12/anki_DIA_2026-12-12_MIR.txt = 68 tarjetas (14 imágenes, faltan: []). Por importar: 11 dic (32) + 12 dic (68) (+ comprobar si las 50 del 10 dic entraron). Domingo 13: GC T17 + GC T26+T27 (+ degrabada DG 1 si llega) + control/análisis.
 - 12 dic 23:35 · Pidió 5 bloques hoy: T52 B4 preparado (NO enviado; se manda con la corrección del B3). Plan v93: sáb 12 = T30 B5 + T52 B1-B4 (5) · dom 13 = GC T17 + GC T26+T27 (+ degrabada DG 1 si llega) + control/análisis.
