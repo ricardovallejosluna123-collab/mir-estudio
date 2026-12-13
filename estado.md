@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 12 dic 23:00 · T52 B1 corregido (12 tarjetas; archivo del 12 = 23 tarjetas). Enviado T52 B2 (Hoy 3/4). Queda T52 B3 hoy.
 - 12 dic 20:01 · B5 corregido (11 tarjetas → anki_DIA_2026-12-12). T30 TERMINADO. Enviado DG T52 B1 (injertos y colgajos), Hoy 2/4.
 - 12 dic 03:50 · Plan v92: vie 11 = T30 B3-B4 (2) · sáb 12 = T30 B5 + T52 B1-B3 (4) · dom 13 = 3 (+ degrabada DG 1 si llega).
 - 12 dic 03:47 · Plan v91 publicado: vie 11 = solo T30 B3 · sáb 12 = T30 B4-B5 + T52 B1-B3 (5, excepción pedida) · dom 13 = T52 B4 + GC T26+T27 + GC T17 + degrabada DG 1 si llega (3-4) + control semanal junto al análisis. Corregidos B3 (5/7) y B4 (2/8); 32 tarjetas en bloques/2026-12-11/anki_DIA_2026-12-11_MIR.txt (sin importar). B5 enviado.
