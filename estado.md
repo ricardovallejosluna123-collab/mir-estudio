@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 13 dic 17:20 · GC T17 corregido 11/13 (casos 7/7; incompletas teóricas 1 estatinas y 6 O'Sullivan/SGB; dudosas 8 y 12 acertadas) → 13 tarjetas en bloques/2026-12-13/anki_DIA_2026-12-13_MIR.txt (4 imágenes, faltan: []). Enviado GC T26+T27 express (Hoy 2/2; clave en su LEEME). Después: análisis semanal + control del vie 11 (datos PC por escritorio remoto). Push ya autorizado (add_repo push OK).
 - Chat del día iniciado: 2026-12-13 14:55 (Ricardo, «empezamos»). Enviado GC T17 express (Hoy 1/2). ⚠ add_repo con push BLOQUEADO por el modo automático: commits locales sin subir.
 - 13 dic 00:40 · ✅ IMPORTADAS Y VERIFICADAS en la laptop: 11 dic 32/32 + 12 dic 68/68 (primer campo en collection.anki2+wal); imágenes 8 + 14 copiadas (comprobadas en collection.media). Mazos DG T30 (B1-B5) y T52 (B1-B4). SÁB 12 CERRADO: bloques 5/5 · tarjetas 68 · importadas ✅ · repo ✅. Que sincronice.
 - 13 dic 00:35 · LAPTOP (deviceName «ricardo», usuario Windows «Asus»: C:\Users\Asus\AppData\Roaming\Anki2, importador_claude instalado). Comprobado en su colección: 10 dic (50) ✅ ya importadas; 11 dic (32) y 12 dic (68) NO → copiados ambos archivos + 22 imágenes a importar\ y importar\media\. ⏳ Falta que pulse «Importar archivos de Claude» y verificar (stage collection.anki2, primer campo).
