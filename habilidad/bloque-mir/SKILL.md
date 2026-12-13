@@ -24,7 +24,7 @@ Manual AMIR **en orden, por patología, sin mezclar** conceptos; temas por Top (
    - Las imágenes de preguntas MIR van **sin** pie que revele la respuesta (recortar el pie si hace falta), con etiqueta «[n] … (pregunta X)».
    - Guardar cada recorte por separado (nombre `ASIG_Tn_figX_descripcion.png`) para las tarjetas.
    - **Imágenes típicas SIEMPRE** (en el MIR son de suma importancia, en todas las asignaturas): si la explicación describe una imagen característica (ECG en Cardio, Rx/TC en Neumo, lesión en Derma, fondo de ojo en Oftalmo, otoscopia en Otorrino, frotis en Hemato…), va en la lámina: del manual (aunque esté en otra página), del cuaderno de imágenes del Libro Gordo o de internet (fuente fiable) si no está. En **Dermatología, el máximo de imágenes** posible.
-   - Toda imagen nueva se añade también a la **galería de esquemas** (https://claude.ai/artifact/QDPJ4dXsR2UCfx5gNrpeU1, mismo enlace; fuente local `galeria/galeria4.html`), al menos al cierre del día.
+   - Cada imagen se guarda en `media/` del repo (la galería de esquemas se eliminó el 13 dic: no crearla ni actualizarla).
 3. Escribir el bloque con este orden exacto (ver `references/ejemplo_bloque_express.md`):
    - Título: `# ASIG Tn · Bloque X/N (Top NN) · Hoy: X/N` (express: `Bloque 1/1 express`).
    - Subtítulo con tema, páginas y nº de preguntas MIR.

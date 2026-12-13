@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 13 dic 18:20 · Galería de esquemas ELIMINADA (artefacto borrado, quitada del método, de la memoria y de la habilidad; galeria4.html fuera del repo). Las imágenes siguen en media/.
 - 13 dic 18:20 · GC T26+T27 corregido 7/13 (fallos 7 y 11; dudosa 12 acertada; incompletas 1, 2, 5, 6) → 17 tarjetas. DÍA 13 CERRADO EN BLOQUES (2/2). Archivo del día: 30 tarjetas (T17 13 + T26/T27 17), 14 imágenes, faltan: [] → POR IMPORTAR. Pendiente hoy: análisis semanal + control vie 11 (datos de complementos de la PC por escritorio remoto) e importar.
 - 13 dic 17:20 · GC T17 corregido 11/13 (casos 7/7; incompletas teóricas 1 estatinas y 6 O'Sullivan/SGB; dudosas 8 y 12 acertadas) → 13 tarjetas en bloques/2026-12-13/anki_DIA_2026-12-13_MIR.txt (4 imágenes, faltan: []). Enviado GC T26+T27 express (Hoy 2/2; clave en su LEEME). Después: análisis semanal + control del vie 11 (datos PC por escritorio remoto). Push ya autorizado (add_repo push OK).
 - Chat del día iniciado: 2026-12-13 14:55 (Ricardo, «empezamos»). Enviado GC T17 express (Hoy 1/2). ⚠ add_repo con push BLOQUEADO por el modo automático: commits locales sin subir.
@@ -114,7 +115,7 @@
 4. **Sanguijuelas**: reescribir 40 cada domingo (241 tarjetas con ≥ 4 fallos causan el 19 % de los fallos).
 5. **Control de retención** en el control del viernes (retención 4 dic: 66 % el 3 dic, 78 % a 7 días; FSRS optimizado el 4 dic, retención deseada 85 %).
 6. **Imágenes de internet que faltan** en tarjetas de Otorrino: angiofibroma, Ramsay Hunt, OMA, Rx de adenoides.
-7. **Galería de esquemas** (https://claude.ai/artifact/QDPJ4dXsR2UCfx5gNrpeU1): añadir las imágenes nuevas (fuente local: `galeria/galeria4.html`).
+7. ~~Galería de esquemas~~: ELIMINADA el 13 dic a pedido de Ricardo (ya no se actualiza; las imágenes quedan en `media/`).
 8. **Lunes 7 dic 9:25**: ajuste de Anki (tarea ya convertida, ver `tareas_programadas.md`).
 9. **Convertir el resto de tareas con fecha** (11, 13, 14, 18, 20, 23, 28 dic; 2, 3, 8, 31 ene) a chat nuevo antes de que se ejecuten (ver `tareas_programadas.md`).
 10. **Habilidad bloque-mir**: versión final del 5 dic (guardar al enviar, numeración `1)`, clases en `pdfs/clases/`, ahorro de uso, verificación por primer campo) en `habilidad/bloque-mir`; si cambia, reempaquetarla y enviársela.

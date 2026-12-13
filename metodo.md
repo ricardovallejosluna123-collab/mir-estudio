@@ -26,7 +26,7 @@ Si la memoria de Claude no cargara, seguir esto. Si ambos existen y difieren, ma
 - Preguntas con imagen siempre que la requieran (cuaderno de imágenes del Libro Gordo o internet); al corregir y en la tarjeta, enseñar a identificar lo que hay en la imagen. Imágenes típicas descritas (Rx, ECG…) también en la lámina.
 - Dermatología: el máximo de imágenes. Le encantan los cuadros resumen comparativos al final del tema (también en Anki).
 - Las tarjetas importadas SIEMPRE con sus imágenes.
-- Toda imagen nueva se añade a la galería de esquemas (https://claude.ai/artifact/QDPJ4dXsR2UCfx5gNrpeU1), en el mismo enlace.
+- (13 dic) La galería de esquemas se ELIMINÓ: las imágenes van en la lámina de cada bloque, en las tarjetas y en `media/`. No volver a crearla ni actualizarla.
 
 ## Preguntas del bloque
 - 10-14, cortas y centradas en lo preguntable.
