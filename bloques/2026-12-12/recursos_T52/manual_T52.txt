@@ -1,0 +1,316 @@
+Tema 52
+Cirugía plástica
+Autores: Álvaro Gómez Serrano (2), Luis Asensio Gómez (2), Sergio Se
+                           ENFOQUE MIR
+  Tema que en las últimas convocatorias está ganando importan-
+  cia relativa dentro de los temas de Cirugía. Es recomendable
+  tener una idea clara de las diferencias entre injerto y colgajo y
+  sus principales tipos, así como sobre la evaluación y manejo de
+  las quemaduras.
+ 52.1. Cirugía reconstructiva (MIR 20, 56)
+La Cirugía Plástica, Estética y Reparadora es la especialidad
+médica que se ocupa de la corrección quirúrgica de todo
+proceso congénito, adquirido, tumoral o involutivo, que re-
+quiere reparación o reposición de estructuras que afectan
+a la forma y función corporal.
+Esto implica la individualización de cada caso dependiendo
+tanto de las características y comorbilidades del paciente,
+como de la complejidad del defecto a tratar. Por ello exis-
+ten dos principios básicos en la cirugía reconstructiva:
+y Escalera reconstructiva: la elección de la técnica va de
+  menor a mayor complejidad, siendo de elección el mé-
+  todo más sencillo. Concepto clásico.
+y Ascensor reconstructivo: elección de la técnica basada
+  en el mejor resultado estético y funcional posible, lo que
+  habitualmente conlleva el uso de técnicas más comple-
+  jas. Concepto moderno.
+Injertos y colgajos
+Constituyen las dos técnicas principales en cirugía plástica.
+Injertos (MIR 23, 61)
+Consisten en la movilización de un tejido de una zona
+donante a una zona receptora SIN preservar su vascu-
+larización original. Esto implica que deberán ser vascu-
+larizados por la zona receptora mediante un proceso de
+neoangiogénesis.
+Existen injertos de diferente naturaleza: piel, grasa, tendón,
+nervio, hueso, cartílago, etc.
+La viabilidad de los injertos depende principalmente de la
+calidad del lecho receptor y de la capacidad de generación
+de una nueva vascularización de este (tejido de granula-
+ción). Pueden ser autoinjertos (más utilizados), isoinjertos,
+aloinjertos (piel de cadáver)...
+Los más comúnmente utilizados son los injertos de
+piel, que proporcionan cobertura cutánea en multitud
+de patologías, siendo las más frecuentes las pérdidas de
+sustancia cutáneas primarias o tras escisión de una lesión
+o en quemaduras.
+-----COL2 p215-----
+villa-Ribota (43).
+Según el grosor se dividen en:
+y Injerto de piel parcial (IPP): incluyen la epidermis y un
+grosor de dermis variable (no completa). Estos tienen un
+peor resultado estético que los IPT, pero una menor mor-
+bilidad de la zona donante (cicatriza por reepitelización) y
+posibilidad de cobertura de una superficie más extensa
+que los IPT. Tienen mayor tasa de supervivencia cuanto
+más finos sean.
+y Injerto de piel total (IPT): incluyen la epidermis y la to-
+talidad de la dermis. Mejor resultado estético que los IPP,
+aunque mayor tasa de fallo de prendimiento por reque-
+rir mejores condiciones del lecho receptor. Necesidad de
+cierre primario o uso de IPP para cubrir la zona donante.
+Todos los injertos sufren un proceso de contracción o
+pérdida de volumen. Existen dos tipos de contracción:
+primaria, que se produce en el momento de obtención del
+injerto, y secundaria, que se produce tras el prendimiento
+del injerto en el lecho receptor. Los IPP sufren menor con-
+tracción primaria y mayor contracción secundaria. Los IPT
+sufren mayor contracción primaria y menor contracción
+secundaria (MIR). Se puede realizar un mallado de los IPP
+para aumentar la superficie de cobertura y disminuir el
+tamaño del área donante (2:1, 3:1...).
+INDICACIONES                     CONTRAINDICACIONES
+y Defectos de piel de ≥1 cm.          y Infección del sitio donante o
+y Defectos de piel en zonas             receptor.
+de piel tensa donde no se           y Sangrado excesivo del sitio
+puede movilizar piel de               receptor.
+alrededor.                          y Edema del sitio receptor.
+y Grandes pérdidas                    y Aporte sanguíneo
+cutáneas que necesitan ser            inadecuado (como ocurre
+minimizadas.                          en un tendón que no tiene
+y Cobertura para defectos que           paratendón, que es la
+no se pueden cerrar.                  estructura que rodea a un
+tendón proveyéndole de
+lubricación y vascularización)
+(MIR 25, 51).
+Tabla 1. Indicaciones y contraindicaciones de injertos parciales y completos.
+Colgajos (MIR 24, 57)
+Consisten en la movilización de tejidos de una zona do-
+nante a una zona receptora PRESERVANDO su vascula-
+rización original a través de su pedículo (arteria y vena).
+Existen diferentes clasificaciones según diversos aspectos
+como:
+y Tipo de tejido: adipocutáneo, muscular, musculocutá-
+neo, fasciocutáneo, óseo, osteocutáneo...
+215
+=====PAGE 215=====
+Manual AMIR
+y Aporte sanguíneo: aleatorio o random, donde la vascu-
+  larización no está centrada en un vaso conocido, sino en
+  el plexo subdérmico; axiales, con un pedículo arteriove-
+  noso conocido; de perforantes, vasos de menor calibre
+  que emergen de un vaso conocido.
+y Transferencia:
+  - Colgajos locales y locorregionales: donde se pre-
+    serva el pedículo original y se realizan técnicas de
+    avance, transposición, rotación... Son colgajos pedi-
+    culados, donde el eje vascular no se corta y se utilizan
+    en regiones anatómicas próximas entre sí (MIR).
+  - Colgajos libres: donde el pedículo original se corta y se
+    moviliza hasta el área del defecto a tratar, realizando
+    una anastomosis microquirúrgica entre los vasos
+    donantes (del propio colgajo) y los vasos de la zona
+    receptora, por lo que pueden utilizarse en cualquier
+    parte del cuerpo.
+  - Cruzados o retardados: se implantan en la zona
+    receptora sin seccionar el pedículo original. Tras 3-4
+    semanas en las que se produce la neovascularización
+    desde la zona receptora, puede cortarse el pedículo.
+    Por ejemplo: colgajo frontal en reconstrucción nasal.
+(Ver tabla 2)
+             COLGAJO                       REGIÓN ANATÓMICA
+                 DIEP                    Abdomen inferior. Colgajo
+                                             de piel y grasa.
+     (DEEP INFERIOR EPIGASTRIC
+           PERFORATORS)                    Si incluye músculo se
+     (MIR 25, 50; MIR 20, 60)             denomina TRAM/VRAM.
+                 ALT
+      (ANTEROLATERAL THIGH)            Cara anterolateral del muslo
+           (MIR 19, 209)
+                 SCIP
+      (SUPERFICIAL CIRCUMFLEX                       Ingle
+         ILIAC PERFORATOR)
+         DORSAL ANCHO                             Espalda
+    GASTROCNEMIO MEDIAL
+         (MIR 20, 55)                     Cara interna del gemelo
+                PERONÉ                   Cara externa de la pierna
+             GRACILIS                      Cara interna del muslo
+Tabla 2. Colgajos más frecuentemente utilizados: se nombran según s
+gracilis...
+-----COL2 p216-----
+Digestivo y Cirugía General
+52.2. Expansión tisular
+La expansión tisular es una técnica aplicable a colgajos e
+injertos antes de su creación, con el objetivo de aumentar
+la cantidad de tejido viable para la reconstrucción. El meca-
+nismo para desarrollar esta expansión tisular es mecánico,
+y se realiza colocando una prótesis debajo del tejido que
+deseamos utilizar.
+El ritmo de expansión suele comenzar a las 2 semanas de
+colocar el expansor: la prótesis o expansor aumenta de
+tamaño con la introducción progresiva de suero salino, y
+el aumento de volumen provoca la salida del líquido inters-
+ticial de los tejidos, la fragmentación de las fibras elásticas
+y cambios moleculares en el colágeno. Con el tiempo, esto
+genera una respuesta que aumenta la producción de colá-
+geno y la cantidad de piel. El dolor del paciente y la dureza
+del tejido se emplean para guiar la actitud. El proceso
+termina cuando la superficie del injerto o colgajo es sufi-
+ciente para cubrir el defecto objetivo. Una de las ventajas
+de este mecanismo es asegurar la cobertura del defecto
+con un tejido con adecuado aporte vascular y sensibilidad
+conservada, favoreciendo una mayor probabilidad de éxito
+de la técnica.
+PEDÍCULO                              USOS
+Mama.
+Perforantes de vasos             VRAM/TRAM: Reconstrucción
+epigástricos inferiores         de mediastino o periné. Mayor
+profundos.                 debilidad de pared abdominal
+bajo la linea arcuata.
+Puede usarse suprafascial
+Rama descendente de arteria         o subfascial (incluye fascia).
+.
+circunfleja femoral lateral.       Reconstrucción de cabeza y
+cuello y miembro inferior.
+Colgajo cutáneo. Defectos
+pequeños y de poco grosor
+Perforante de circunfleja
+(p. ej.: dorso de mano).
+ilíaca superficial
+También en linfedema.
+Muscular o musculocutáneo.
+Se usa pediculado en
+Vasos toracodorsales             reconstrucción mamaria
+y libre en cobertura de
+grandes defectos.
+Cara interna de rodilla y
+Arteria sural medial
+tercio proximal de pierna
+Reconstrucción ósea
+Arteria peronea
+y de mandíbula.
+Puede usarse neurotizado
+para reconstrucción funcional
+Arteria circunfleja                de parálisis nerviosa
+femoral medial                  (parálisis facial o radial).
+También en mama.
+u pedículo (DIEP, ALT, SCIP, dorsal ancho, gastrocnemio medial, radial, peroné,
+216
+=====PAGE 216=====
+Tema 52
+A nivel histológico, la dermis y epidermis adelgazan, se
+atrofia la grasa subdérmica y aumentan la vascularización
+y la cantidad de piel, creando un colgajo o injerto de mayor
+área viable. El tejido subsidiario de expandirse tiene que
+poder hacerlo: por lo tanto, tejidos radiados o con cicatri-
+ces no son candidatos a ello.
+La causa más frecuente de fallo en la expansión tisular
+es la creación de un “bolsillo” demasiado pequeño para
+el expansor (MIR 26, 77), provocando su extrusión por la
+cicatriz o la erosión e isquemia del tejido en expansión.
+ 52.3. Reconstrucción mamaria (MIR 22, 61; MIR 22, 62)
+Uno de los campos más importantes de la Cirugía Plástica
+lo constituye la reconstrucción mamaria, que forma parte
+del tratamiento integral del cáncer de mama.
+Existen diferentes tipos de reconstrucción: cirugía onco-
+plástica, reconstrucción con implantes, autóloga (con tejido
+propio de la paciente), etc. También se puede hacer una
+clasificación según el tiempo de reconstrucción: inmediata
+(se realiza el tratamiento oncológico y reconstructivo en la
+misma cirugía) o diferida (se realiza en cirugías diferentes).
+La cirugía oncoplástica, también conocida como recons-
+trucción parcial inmediata, se constituye por la aplica-
+ción de técnicas y patrones propios de la cirugía plástica
+para reconstruir defectos derivados de la tumorectomía
+u otro tipo de cirugía conservadora. No se puede usar en
+mastectomías.
+En la recontrucción post-mastectomía se pueden utilizar:
+y Implantes: dispositivos de material biocompatible. Son
+  susceptibles de infección y otras complicaciones propias
+  de los mismos. Es preferible su uso en pacientes que NO
+  reciban radioterapia.
+  - Expansor: prótesis temporal. Se coloca durante la ci-
+    rugía y en las sucesivas revisiones de va rellenando de
+    suero salino. Actúa como expansor tisular. Requiere
+    el recambio por una prótesis definitiva en un segundo
+    tiempo.
+  - Prótesis: las más usadas son de silicona. Las hay con
+    diferentes características y formas. Son susceptibles
+    de complicaciones específicas (ver más adelante).
+y Reconstrucción autóloga: se usan injertos de grasa
+  (lipofilling) y colgajos locales o libres (microcirugía). De
+  elección en pacientes que asocien radioterapia.
+  - Colgajos locales: el más utilizado es el colgajo dorsal
+    ancho, que se transfiere de manera pediculada desde
+    la espalda a la mama ipsilateral a través de un túnel
+    subcutáneo. Puede utilizarse como colgajo muscular
+    o asociar una isla cutánea. Suelen asociarse al uso de
+    prótesis para conseguir un volumen suficiente.
+  - Colgajos libres: el más utilizado es el colgajo DIEP.
+    Se utilizan la piel y la grasa del abdomen basadas
+    en perforantes, y mediante técnicas de microcirugía
+    se anastomosan a los vasos receptores de la mama
+    (vasos mamarios internos). Es el gold standard de
+    reconstrucción en pacientes sometidas a radiote-
+    rapia. Otros colgajos libres utilizados si la paciente no
+    es candidata a DIEP (no tiene suficiente tejido en el
+    abdomen) son: TUG/PAP (cara interna de muslo), SGAP
+    (glúteo) o LAP (lumbar).
+-----COL2 p217-----
+Cirugía plástica
+Recuerda...
+La radioterapia afecta negativamente a la elasticidad
+y capacidad de expansión de los tejidos, además de
+aumentar la tasa de complicaciones de los implantes. Por
+eso en cualquier pregunta MIR en la que la paciente
+haya recibido radioterapia, probablemente la respuesta
+sea el uso de un colgajo, habitualmente el DIEP.
+Complicaciones específicas de los implantes
+Además de las complicaciones clásicas como el hematoma,
+el seroma o la infección, podemos encontrar:
+y Contractura capsular: la formación de una cápsula
+ante cualquier cuerpo extraño es una reacción normal.
+Cuando esta formación de la cápsula es excesiva puede
+provocar deformidad y dolor que requiera de trata-
+miento quirúrgico (capsulectomía).
+y Extrusión de la prótesis: se produce una necrosis de los
+tejidos de sostén y la prótesis se expone al exterior, con
+el consiguiente riesgo de infección. Obliga a su retirada.
+y Rotura del implante: se diagnostica por ecografía o RM.
+Se debe retirar.
+y Linfoma anaplásico de células gigantes asociado a im-
+plantes mamarios (BIA-ALCL): linfoma no-Hodgkin. Se
+asocia a implantes texturizados. Se manifiesta como apa-
+rición de un seroma tardío (>1 año) desde la colocación
+de la prótesis. Inmunohistoquímica del líquido: CD30 +
+y ALK-. Se trata mediante capsulectomía y retirada de la
+prótesis ± quimioterapia. No se conoce la causa, aunque
+hay hipótesis que apuntan a una inflamación crónica por
+colonización bacteriana.
+52.4. Linfedema
+Es un acúmulo de linfa, un líquido con gran contenido
+proteico, en el tejido celular subcutáneo (a diferencia del
+edema típico, que se debe solo al líquido extravasado del
+sistema vascular). La causa más frecuente es la iatrogenia
+(vaciamiento axilar) tras realización de linfadenectomías
+regionales, siendo la radioterapia otro factor que aumenta
+su incidencia. Es especialmente frecuente, por lo tanto, tras
+el tratamiento del cáncer de mama. El signo de Stemmer
+positivo consiste en pellizcar la piel de la base del segundo
+dedo del pie en su cara superior: si no lo podemos pellizcar
+porque es muy terso, el signo es positivo y muy específico
+de linfedema (MIR 26, 16).
+El componente proteico en el linfedema puede producir
+crónicamente fibrosis. Por este motivo, hay que favorecer
+el drenaje linfático con ejercicios específicos y fisioterapia.
+La liposucción es una opción en linfedemas crónicos para
+reducir la fibrosis extensa. Los diuréticos, en este caso, no
+tendrían ningún efecto y podrían incluso empeorar la fi-
+brosis al aumentar la concentración proteica en el espacio
+extracelular.
+El tratamiento del linfedema se puede resumir en:
+y Medidas físicas: vendajes compresivos, elevación de ex-
+tremidades, dispositivos de presión neumáticos, ejercicio
+físico y fisioterapia descongestiva (MIR 25, 106).
+217
+=====PAGE 217=====

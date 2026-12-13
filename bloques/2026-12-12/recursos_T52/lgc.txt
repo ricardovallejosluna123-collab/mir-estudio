@@ -1,0 +1,560 @@
+Libro Gordo AMIR
+ Tema 51. Cirugía mínimamente invasiva
+MIR 2017
+70.   ¿Cuál de las siguientes NO se considera una com-
+      plicación general del acceso laparoscópico en
+      cirugía abdominal?:
+      1. Hemorragia de órganos sólidos.
+      2. Íleo paralítico.
+      3. Hernia en los orificios de acceso abdominal.
+      4. Neumomediastino.
+  Pregunta de dificultad media/alta. Todas las compli-
+  caciones que se comentan en la pregunta puedes
+  suceder después de una cirugía por abordaje lapa-
+  roscópico pero sólo una de ellas no es específica
+  de esta vía de abordaje. La hemorragia de órganos
+  sólidos se produce por la introducción en una vís-
+  cera maciza de uno de los trócares. La hernia de los
+  orificios de los trócares se produce cuando parte del
+  contenido abdominal prottuye a través de uno de los
+  orificios realizados para introducir los trócares y por
+  último el neumomediastino se produce porque el
+  neumoperitoneo diseca el hiato esofágico y pasa al
+  mediastino. El íleo paralítico no es característico del
+  abordaje laparoscópico, de hecho una de las ventajas
+  de este abordaje es que lo reduce respecto al abor-
+  daje abierto.
+                                            Respuesta: 2
+ Tema 52. Cirugía plástica
+MIR 2026
+16.   Mujer de 63 años de edad con diagnóstico de cán-
+      cer de endometrio estadio I. Ha sido intervenida
+      mediante histerectomía radical más linfadenec-
+      tomía pélvica y para-aórtica, finalizando con
+      radioterapia. En la exploración física se objetiva
+      un signo de Stemmer positivo. Tras visualizar
+      la imagen (IMAGEN 16), ¿cuál de estas opciones
+      considera que es la correcta?:
+      1. La paciente presenta una linfangitis, que se tra-
+         tará mediante pauta de amoxicilinaclavulánico
+         durante 10 días.
+      2. La paciente tiene un lipedema, que se tratará con
+         actividad física de bajo impacto con el objetivo de
+         mejorar la circulación.
+      3. La paciente presenta un linfedema, que se tratará
+         mediante prenda de presoterapia a medida y dre-
+         naje linfático manual.
+      4. La paciente presenta una sospecha de trombo-
+         sis venosa profunda en la extremidad, por lo que
+         solicitaremos un estudio de imagen con doppler
+         vascular para confirmar el diagnóstico.
+                                                               132
+-----COL2 p142-----
+Preguntas MIR 2017-2026 y sus comentarios
+Concepto repetido del MIR 2025: el linfedema.
+Recordad que no es exclusivo del brazo tras vacia-
+miento axilar, sino que puede aparecer en cualquier
+zona con drenaje alterado. Su signo clínico específico
+es el de Stemmer positivo (imposibilidad de pellizcar
+la piel del dorso del 2º dedo del pie).
+Respuesta: 3
+MIR 2026
+76.   ¿Cuál de las siguientes afirmaciones sobre las
+quemaduras de espesor paRcial profundo es
+correcta?:
+1. Se caracterizan por dolor intenso y eritema maR-
+cado, sin formación de ampollas.
+2. Afectan solo la epidermis y suelen sanar sin dejar
+cicatriz.
+3. Presentan destrucción de la epidermis y dermis
+reticular, con pérdida de sensibilidad y mayor
+riesgo de infección.
+4. No requieren injerto cutáneo ya que cicatrizan es-
+pontáneamente en menos de una semana.
+Pregunta sencilla sobre las quemaduras y su clasifi-
+cación según el estrato de la piel a la que afecta. Las
+quemaduras grado 2, profundas o de espesor paRcial
+profundo, son las que afectan a la dermis reticular y
+las que no duelen y no se regeneran solas sin injerto
+cutáneo.
+Respuesta: 3
+MIR 2026
+77.   Respecto a la técnica de expansión tisular, la
+razón más frecuente de fallos es:
+1. Bolsa pequeña respecto al expansor.
+2. Llenado del expansor de forma muy lenta.
+3. Mal cálculo de las medidas necesarias.
+4. Llenado del expansor de forma rápida.
+Pregunta difícil y muy específica de cirugía plástica.
+Los expansores tisulares son una técnica muy fre-
+cuente en cirugía plástica para aumentar la cantidad
+de tejido disponible tanto para cobertura local como
+para distancia (colgajo o injerto). La causa más fre-
+cuente de fallo en esta técnica es una bolsa pequeña
+para el expansor. Condiciona mal posicionamiento
+y aumento focal de la presión que puede provocar
+zonas de isquemia o extrusión. Evidentemente un
+mal cálculo de medidas podrá afectar a la cobertura
+definitiva (del colgajo o injerto), pero suele ser más
+corregible. La velocidad de llenado puede llevar al
+fracaso, pero es menos frecuente.
+Respuesta: 1
+=====PAGE 142=====
+Asignatura
+MIR 2025
+51.   ¿Cuál de los siguientes escenarios podría supo-
+      ner una contraindicación para el uso de un injer-
+      to de piel parcial como cobertura de un defecto
+      cutáneo?:
+      1. Cuando el defecto cutáneo abarca una gran su-
+         perficie corporal.
+      2. En un paciente con comorbilidades médicas
+         significativas.
+      3. Cuando hay un tendón sin paratendón en la base
+         de la herida.
+      4. Cuando hay una infección activa en el lecho de la
+         herida.
+  Pregunta teóricamente impugnable sobre cirugía
+  plástica, pero que finalmente el ministerio no recti-
+  ficó. Un injerto, ya sea parcial o completo, depende
+  para su supervivencia no de sí mismo, sino del lecho
+  donde se coloque (recordad que un colgajo es una
+  unidad anatómica que depende de sí mismo, al ir con
+  su vaso). Un paratendón es una estructura de tejido
+  conectivo vascularizado que protege algunos tendo-
+  nes (el tendón es completamente avascular) cuando
+  no están rodeados de vaina sinovial. Por lo tanto,
+  con una avulsión, si desaparece el paratendón (que
+  nutriría el injerto), un injerto nunca prendería sobre
+  un tendón avascular. La opción 4 es completamente
+  debatible; un injerto no se debe colocar sobre un teji-
+  do infectado nunca, salvo que se haya realizado pre-
+  viamente un desbridamiento del mismo y limpiado
+  de la infección. En esta caso la 3 es mucho más inco-
+  rrecta que la 4 porque la 4 tiene una vía para poder
+  hacerlo, pero sin duda mala decisión del Ministerio el
+  no anular esta pregunta.
+                                           Respuesta: 3
+MIR 2025
+106. Mujer de 46 años que tras 10 años de mastecto-
+     mía derecha con vaciamiento ganglionar seguida
+     de quimioterapia y radioterapia presenta linfe-
+     dema de brazo derecho de larga evolución con
+     importante edema y empastamiento, sin signos
+     de celulitis. ¿Cuál de las siguientes medidas tera-
+     péuticas NO está recomendada?:
+      1. Realización de actividad física con elevación del
+         miembro superior derecho.
+      2. Terapia física con fisioterapia descongestiva.
+      3. Diuréticos para reducir edema.
+      4. Liposucción.
+  Cuando un tumor de mama requiere una linfadenec-
+  tomía axilar/vaciamiento ganglionar, la complicación
+  crónica más importante es el linfedema. Este es
+  diferente al edema, pues es un acúmulo de linfa, un
+  líquido con gran contenido proteico, en el tejido celu-
+  lar subcutáneo; a diferencia del edema típico, que se
+  debe al líquido extravasado del sistema vascular. El
+                                                             133
+-----COL2 p143-----
+Digestivo y Cirugía General
+linfedema, crónicamente, por el acúmulo proteico,
+puede producir fibrosis. Por este motivo, hay que
+favorecer el drenaje linfático con ejercicios especí-
+ficos y fisioterapia. La liposucción es una opción en
+linfedemas crónicos para reducir la fibrosis extensa.
+Los diuréticos, en este caso, no tendrían ningún efec-
+to y podrían incluso empeorar la fibrosis al aumentar
+la concentración proteica en el espacio extracelular al
+eliminar agua.
+Respuesta: 3
+MIR 2025
+DG
+181. En relación con la marca producida por el paso
+de la corriente eléctrica a través de la piel (tam-
+bién conocida como lesión electroespecífica o
+marca de Jelinek), ¿cuál de las siguientes afirma-
+ciones es cierta?:
+1. La mayor parte de las lesiones producidas por la
+corriente eléctrica en medio doméstico y laboral
+proceden de fuentes de alto voltaje.
+2. Las lesiones dérmicas dependen del efecto de un
+aumento de la temperatura generado sobre la
+dermis.
+3. La corriente de bajo voltaje produce lesiones pro-
+fundas, mientras que la de alto voltaje da lugar a
+lesiones superficiales adyacentes al punto de con-
+tacto con la corriente eléctrica.
+4. La marca eléctrica es diagnóstica del lugar en el
+que se ha producido el contacto y, por tanto, el
+punto de entrada de la corriente en el cuerpo.
+Pregunta muy difícil por ser un concepto nuevo de
+cirugía plástica/medicina legal. La lesión electroes-
+pecífica de Jellinek es diferente a lesión térmica a
+nivel histopatológico. Cuando la corriente eléctrica
+atraviesa un cuerpo, de modo impredecible, altera
+sobre todo los tejidos con electrolitos produciendo
+daño celular, y a nivel de la piel puede aparecer en
+la entrada de la corriente eléctrica o en la salida a
+modo de piel apergaminada y blanco amarillento por
+aumento de temperatura produciendo una necrosis
+coagulativa atípica. Recordad que las corrientes de
+alto voltaje son de ámbitos industriales y las de bajo
+voltaje las domésticas. Cuanto más voltaje mayor
+daño profundo respecto a menos voltaje.
+Respuesta: 2
+MIR 2024
+57.   ¿Cuál de los siguientes colgajos NO PODRÍA ser
+utilizado para realizar la reconstrucción de un
+defecto en la región cervical posterior?:
+1. Colgajo anterolateral fasciocutáneo de muslo,
+pediculado.
+2. Colgajo libre de músculo dorsal ancho con isla
+cutánea.
+=====PAGE 143=====
+Libro Gordo AMIR
+      3. Colgajo pediculado de trapecio (musculocutáneo).
+      4. Colgajo libre SCIP (derivado del sistema circunflejo
+         ilíaco superficial).
+  Los colgajos son una unidad anatómica cuya vascu-
+  larización depende de sí misma. Recordamos que
+  existen dos tipos: libre o pediculado/de rotación. Es
+  libre si su arteria la seccionamos y nos lo llevamos
+  a otro lado a anastomosar esa arteria a otra donde
+  colocamos el colgajo; y es pediculado/de rotación si
+  su arteria nutricia no se reseca de su sitio, sino que
+  se moviliza para que llegue bien a donde tenga que
+  llegar. Entendiendo este concepto se resuelve la pre-
+  gunta, que nos dice reconstruir la región cervical pos-
+  terior. ¿Podemos trasladar al cuello un colgajo libre?
+  Sí, por lo tanto, no necesito saber si es más o menos
+  frecuente ese colgajo. El SCIP puede llegar. ¿Colgajo
+  libre del dorsal ancho? Mismo concepto, puedo lle-
+  varlo hasta allí. ¿Colgajo pediculado? Hay dos en las
+  respuestas: uno cercano, el del trapecio y otro MUY
+  lejos en el muslo. ¿Cómo voy a llevar un colgajo pedi-
+  culado del muslo al cuello? Por eso, la respuesta 1 no
+  se podría.
+                                             Respuesta: 1
+MIR 2023
+61.   Con respecto a los injertos cutáneos, señale la
+      respuesta INCORRECTA:
+      1. Unos de los lechos considerados injertables por
+         su rica vascularización es el tejido de granulación.
+      2. Podemos clasificarlos en injertos de piel parcial
+         (si presentan sólo la epidermis) o injertos de
+         piel total (si presentan la epidermis y la dermis
+         subyacente).
+      3. Suelen presentar un proceso de contracción, que
+         aparece tanto a la hora de ser extraídos como
+         después de haber sido injertados.
+      4. Dentro de las comorbilidades médicas asociadas
+         a la pérdida del injerto podemos destacar la dia-
+         betes, el tabaquismo y la vasculopatía periférica.
+  Pregunta difícil y novedosa que se responde con la
+  definición de lo que es un injerto parcial y uno com-
+  pleto: un injerto parcial es aquel que tiene epidermis
+  y dermis, pero el grosor de la dermis no es completo;
+  un injerto total comprende la epidermis y toda la der-
+  mis. El grosor de la dermis condiciona la contracción
+  que va a tener nuestro injerto: cuanto menos grosor,
+  más contracción (pero todos los injertos se van a
+  contraer en mayor medida). Hay casos en los que la
+  contracción es necesaria o deseable en determinadas
+  heridas, y para ello es mejor un injerto parcial. Hay
+  que aclarar algunos puntos más: el tejido de granula-
+  ción es un tejido en fase de cicatrización muy vascu-
+  larizado, por lo tanto, si encima colocamos un injerto,
+  las posibilidades de que “prenda” y se agarre bien
+  son mayores. El término injertable puede resultar
+  confuso, y en realidad la definición en el diccionario
+                                                                13
+-----COL2 p144-----
+Preguntas MIR 2017-2026 y sus comentarios
+es “que se puede injertar”, pero aquí el examinador
+del MIR nos pregunta si es un buen tejido sobre el
+que se pueda injertar. La pérdida del injerto puede
+verse condicionada por factores del paciente que
+afectan de modo general a la piel y a varios procesos
+como el de cicatrización. El tabaco, la diabetes o la
+vasculopatía se traducen en una irrigación subóptima
+de la piel que puede condicionar cualquier fenómeno
+de cicatrización en la misma.
+Respuesta: 2
+MIR 2022
+61.   El conocimiento de la anatomía de la mama es
+fundamental a la hora de realizar intervenciones
+quirúrgicas en cirugía plástica. Señale cuál de los
+siguientes troncos nerviosos es el encargado en
+la mayoría de los casos de inervar el complejo
+areola-pezón:
+1. Rama cutánea lateral del nervio intercostobraquial.
+2. Ramas cutáneas mediales del plexo cervical.
+3. Rama cutánea medial del nervio torácico largo.
+4. Rama cutánea lateral de los nervios intercostales.
+Pregunta difícil acerca de la anatomía quirúrgica de la
+mama. La vascularización del complejo areola-pezón
+(CAP) es fundamental a la hora de establecer cual-
+quier técnica quirúrgica para mantener la viabilidad
+del mismo. Su inervación es también importante de
+cara a ser mantenida tras una cirugía reconstructiva
+o estética mamaria en la medida de lo posible. Esta
+inervación cutánea no se realiza por un único nervio,
+sino que es determinada por ramas de los nervios
+intercostales que se encargan también en su variante
+arterial de la vascularización mamaria.
+Respuesta: 4
+MIR 2022
+62.   Mujer de 57 años intervenida de mamoplastia
+de aumento con prótesis hace 4 años. Refiere
+que desde hace 2 años su mama izquierda está
+más rígida que la derecha y que en ocasiones le
+ha producido molestias al realizar esfuerzos con
+su brazo izquierdo. En la exploración física pre-
+senta asimetría evidente de ambas mamas con
+aumento de la consistencia y cierta deformidad
+de la mama izquierda y desplazamiento modera-
+do hacia el hueco axilar. ¿Cuál de los siguientes
+es el diagnóstico más probable?:
+1. Seroma crónico con colonización bacteriana.
+2. Linfoma anaplásico de células grandes asociado a
+prótesis mamarias.
+3. Contractura capsular.
+4. Carcinoma ductal infiltrante de mama.
+4
+=====PAGE 144=====
+Asignatura
+  Complicación más frecuente de los implantes mama-
+  rios tanto reconstructivos como estéticos. Cualquier
+  cuerpo externo al organismo (como un implante
+  mamario) es rodeado por una cápsula fibrosa que
+  lo aisla. Con el paso del tiempo esta cápsula va
+  engrosándose y las fibras de colágeno modifican su
+  disposición, pudiendo dar lugar a una contractura
+  capsular, que se presentará como en la paciente con
+  una alteración morfológica de la mama con elevación
+  del implante y dolor a la palpación (la mama afecta se
+  encuentra más dura y consistente). Su manejo pasa
+  por un explante y capsulectomía completo, y reposi-
+  ción de un nuevo implante mamario.
+                                           Respuesta: 3
+MIR 2021
+60.   En cuanto a la anatomía de la pared abdomi-
+      nal en relación con la cirugía reconstructiva es
+      FALSO que:
+      1. La inervación de los músculos rectos abdominales
+         procede de nervios que discurren entre el mús-
+         culo transverso abdominal y el músculo oblicuo
+         interno.
+      2. Tras la disección y rotación de un colgajo TRAM
+         (transversus rectus abdominis musculus) se pro-
+         duce una debilidad de la pared abdominal espe-
+         cialmente por encima de la línea arcuata.
+      3. La irrigación del músculo recto abdominal pro-
+         viene principalmente de los vasos epigástricos
+         inferiores y superiores profundos.
+      4. El músculo recto abdominal puede utilizarse para
+         reconstrucción de defectos mediastínicos.
+  Pregunta muy difícil sobre un colgajo poco actual y
+  totalmente en desuso como es el TRAM. De este col-
+  gajo muscular del músculo recto abdominal es justo
+  esto lo fundamental a recordar, que es un colgajo ya
+  no utilizado debido a la gran morbilidad que causa.
+  Ésta se debe a que provoca un daño en la pared
+  abdominal por la utilización del músculo recto abdo-
+  minal que da lugar a una incompetencia y hernias
+  en la misma. Esto es lo que nos describe la opción
+  2, que sin embargo en la opción a marcar (opción 2
+  falsa) ya que esta debilidad es mayor en la parte más
+  inferior del abdomen (por debajo de la línea arcuata)
+  ya que por debajo de esta línea la fascia posterior del
+  músculo es fina y solo compuesta por la fascia trans-
+  versalis y peritoneo parietal, mientras que por encima
+  se le unen además las fascias del oblicuo menor y del
+  transverso. El resto de las opciones son verdaderas,
+  siendo el recto abdominal pediculado como colgajo
+  de rotación una opción para la reconstrucción del
+  mediastino, gracias a su doble vascularización por las
+  arterias epigástricas profundas superior e inferior y
+  estando inervado por ramas nerviosas que circulan
+  entre el oblicuo interno y el músculo transverso.
+                                           Respuesta: 2
+                                                            135
+-----COL2 p145-----
+Digestivo y Cirugía General
+MIR 2020
+55.   Señale cuál de los siguientes es el colgajo loco-
+rregional indicado para la cobertura de un defec-
+to cutáneo de la cara interna de la rodilla:
+1. Colgajo de músculo recto abdominal transverso
+basado en la arteria epigástrica inferior profunda.
+2. Colgajo de gastrocnemio medial, basado en la ar-
+teria sural media.
+3. Colgajo anterolateral de muslo, basado en la
+rama descendente de la arteria circunfleja femo-
+ral lateral.
+4. Colgajo radial fasciocutáneo, basado en ramas
+perforantes de la arteria radial.
+DG
+Pregunta acerca de los colgajos locorregionales en
+la que nos preguntan por el de elección para la
+cobertura de la cara interna de la rodilla. Se trata de
+una pregunta poco habitual en el examen MIR, pero
+que si contestamos mediante técnica MIR podemos
+transformar en una pregunta no tan difícil. Los col-
+gajos locorregionales son aquéllos que utilizamos en
+zonas contiguas a la zona que se quiere cubrir y que
+se utilizan de forma pediculada. Esto hace que ni el
+colgajo radial ni el colgajo recto abdominal sean posi-
+bles opciones para la cobertura de la rodilla dada su
+ubicación, lo que excluye las opciones 1 y 4. El colgajo
+anterolateral de muslo (ALT), como su propio nombre
+indica se basa en la rama descendente de la arteria
+cincunfleja femoral LATERAL. Puede utilizarse pedicu-
+lado a flujo reverso para la cobertura de la cara exter-
+na de la rodilla o incluso de la rótula, pero no es capaz
+de llegar a cubrir la cara interna. El colgajo de elección
+para la cobertura de la cara interna de la rodilla es el
+gastrocnemio medial, un colgajo pediculado que se
+rota para permitir la cobertura de esta zona en casos
+de artritis sépticas, prótesis de rodilla infectadas,
+fracturas de meseta tibial... El Ministerio finalmente
+anuló esta pregunta por la eventual posibilidad (rara)
+de poder utilizar el ALT, si bien la respuesta a marcar
+debía ser el gastrocnemio medial.
+Respuesta: A
+MIR 2020
+56.   En cuanto a la reconstrucción de la sonrisa en
+pacientes con parálisis facial, podemos afirmar
+que:
+1. No se recomienda realizar una reconstrucción di-
+námica sin hacer previamente una reconstrucción
+estática.
+2. La reconstrucción dinámica consiste en realizar
+una transferencia de músculo neurotizado.
+3. La reconstrucción estática está indicada en casos
+en los que la parálisis facial lleva establecida
+menos de un año.
+4. Las suturas nerviosas directas desde un nervio
+motor con el nervio facial dañado pueden ser rea-
+lizadas en los primeros meses de producirse la
+lesión del nervio facial.
+=====PAGE 145=====
+Libro Gordo AMIR
+  regunta muy específica acerca de la reconstrucción
+  en la parálisis facial. Una vez confirmada la lesión
+  nerviosa y en caso de no recuperación de la misma,
+  es siempre preferible y primera opción realizar una
+  reconstrucción dinámica (opción 1 falsa). Esta recons-
+  trucción dinámica puede realizarse desde un primer
+  momento en caso de objetivarse lesión nerviosa o
+  bien esperar a confirmar la ausencia de recuperación
+  en caso de que sea más dudosa. En cualquier caso
+  esta reconstrucción dinámica consiste en transferen-
+  cias nerviosas (opción 4 correcta) desde un nervio
+  sano hasta el nervio lesionado, o bien en transferen-
+  cias musculares neurotizadas (clásicamente el mús-
+  culo gracilis neurotizado) (opción 2 correcta) que per-
+  miten recuperar la función de la sonrisa. La recons-
+  trucción estática debe aplazarse hasta confirmar la
+  ausencia de éxito en las reconstrucciones dinámicas
+  y va orientada a conseguir minimizar las diferencias
+  entre el lado sano y el afecto (opción 3 falsa). Si bien
+  las opciones 2 y 4 son las dos válidas, fue dada como
+  correcta la opción 4 ya que la reconstrucción dinámi-
+  ca consiste en transferencias musculares como dice
+  la opción 2, pero también en transferencias nervio-
+  sas, lo que hace más correcta la opción 4.
+                                             Respuesta: 4
+MIR 2019
+208. Un hombre de 46 años acude a las 11 de la noche
+     a urgencias por presentar lesiones blanquecinas
+     y rojas, sin flictenas, muy dolorosas, en ambos
+     pies. El paciente es trabajador de la construcción
+     y refiere haber estado trabajando esa mañana
+     con cemento (óxido cálcico). Señale la respuesta
+     correcta:
+     1. El paciente ha sufrido una quemadura química
+        por un ácido por lo que se debe realizar cura con
+        un álcalis para parar la reacción química. Poste-
+        riormente cura de la quemadura con sulfadiacina
+        argéntica y reevaluación de la misma en las si-
+        guientes horas.
+     2. El paciente ha sufrido una quemadura química
+        por álcalis por lo que se debe proceder al lavado
+        exhautivo con agua y jabón y después de compro-
+        bar el pH de la piel, cura local con sulfadiacina ar-
+        géntica y reevaluación de las quemaduras en las
+        siguientes horas.
+     3. Dado el tiempo transcurrido posiblemente sea
+        una reacción alérgica. Se procederá a la aplicación
+        de corticoide tópico y a la toma de antihistamíni-
+        cos orales.
+     4. Dado el uso continuado de botas para la reali-
+        zación de su trabajo el paciente presenta una
+        colononización por hongos y debe tratarse con
+        antifúngicos tópicos.
+  Pregunta en la que un paciente tras contacto con
+  una sustancia abrasiva por motivos laborales sufre
+  una lesión en las plantas de los pies que han estado
+                                                                13
+-----COL2 p146-----
+Preguntas MIR 2017-2026 y sus comentarios
+en contacto de naturaleza óxido. Esta exposición
+sumada a las lesiones blanquecinas y rojas al mismo
+tiempo descartan la posibilidad de que el paciente
+tenga una reacción alérgica o una colonización fún-
+gica (respuestas 3 y 4 falsas). Ante esta exposición a
+una sustancia abrasiva debemos pensar en una que-
+madura química. En ellas es fundamental recordar
+que no deben ser neutralizadas por una sustancia de
+pH contrario ya que daría lugar a una reacción exo-
+térmica que provocaría una gran liberación de calor
+con un agravamiento del daño producido (respuesta
+1 falsa). Su tratamiento básico incluye un lavado
+profuso de la quemadura para eliminar por arrastre
+el contacto químico. Posteriormente en quemaduras
+químicas debemos minimizar el uso de tratamientos
+tópicos con cremas siendo el más indicado en caso
+de quemaduras profundas que requieran una cober-
+tura con cremas la sulfadiazina argéntica (respuesta
+2 correcta).
+Respuesta: 2
+MIR 2019
+209. En relación al colgajo anterolateral del muslo,
+señale la respuesta INCORRECTA:
+1. Se trata de un colgajo de perforantes.
+2. Está irrigado por ramas de la arteria femoral cir-
+cunfleja medial.
+3. Puede obtenerse realizando una disección tanto
+suprafascial como subfascial.
+4. Las perforantes musculocutáneas atraviesan el
+músculo vasto lateral antes de irrigar la piel del
+colgajo.
+Pregunta de gran complejidad que sin embargo uti-
+lizando técnica MIR podemos transformarla en algo
+más sencilla. El colgajo anterolateral de muslo (ALT)
+se trata de uno de los colgajos de perforantes (res-
+puesta correcta 1) más habituales en la práctica de
+un Servicio de Cirugía Plástica y constituye la primera
+indicación en la cobertura de pérdidas de sustancia
+que requieran un grosor pequeño (secuelas de frac-
+tura de tobillo, defectos en cara...). Se trata de un
+colgajo vascularizado por perforantes de la arteria
+circunfleja femoral lateral (respuesta falsa 2) que en
+la mayor parte de los casos emergen a través del
+septo que separa el vasto lateral y el recto anterior
+del cuádriceps, aunque en otras ocasiones pueden
+emerger a través del vasto lateral (opción 4 correcta).
+Este colgajo se caracteriza por ser un colgajo fascio-
+cutáneo y por tanto de escaso grosor pero en situa-
+ciones en las que requerimos disminuir al máximo el
+grosor del mismo (defectos en dorso de pie, pacien-
+tes con panículo adiposo muy grueso en los que el
+colgajo sería demasiado grande...) podemos realizar
+una modalidad más compleja en la que la disección
+incluye la arteria perforante una vez emergida la
+fascia profunda (fascia lata) y de este modo disminuir
+su grosor (opción 3 correcta). Esta pregunta es muy
+6
+=====PAGE 146=====
