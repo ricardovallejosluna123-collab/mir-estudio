@@ -1,4 +1,4 @@
-> ✅ HECHO el 14 dic 2026: 31 tarjetas (bloques/2026-12-14/gc31deuda.py) + 12 del repaso de esquemas (gc31x.py). Pendiente de importar con el archivo del día.
+> ✅ HECHO el 14 dic 2026: 30 tarjetas (bloques/2026-12-14/gc31deuda.py) + 12 del repaso de esquemas (gc31x.py). Pendiente de importar con el archivo del día.
 
 # Deuda de tarjetas · GC T31 Patología mamaria (Top 01 de Gine) · B1-B5 + repaso de esquemas
 
