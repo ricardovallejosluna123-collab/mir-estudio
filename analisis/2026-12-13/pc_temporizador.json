@@ -1,0 +1,83 @@
+{
+ "2026-12-02": {
+  "n": 293,
+  "t": 3459.8,
+  "otra_vez": 71,
+  "over": 15,
+  "over_repasos": 15,
+  "nuevas": 16,
+  "t_nuevas": 152.5
+ },
+ "2026-12-03": {
+  "n": 790,
+  "t": 15176.9,
+  "over": 171,
+  "over_repasos": 152,
+  "otra_vez": 234,
+  "nuevas": 40,
+  "t_nuevas": 1289.7
+ },
+ "2026-12-04": {
+  "n": 686,
+  "t": 11422.3,
+  "otra_vez": 208,
+  "over": 102,
+  "over_repasos": 102,
+  "nuevas": 1,
+  "t_nuevas": 13.8
+ },
+ "2026-12-05": {
+  "n": 602,
+  "t": 2922.6,
+  "otra_vez": 102,
+  "over": 19,
+  "over_repasos": 18,
+  "nuevas": 35,
+  "t_nuevas": 102.0
+ },
+ "2026-12-06": {
+  "n": 782,
+  "t": 10996.4,
+  "otra_vez": 213,
+  "over": 97,
+  "over_repasos": 91,
+  "nuevas": 42,
+  "t_nuevas": 513.2
+ },
+ "2026-12-07": {
+  "n": 675,
+  "t": 11176.0,
+  "otra_vez": 145,
+  "over": 122,
+  "over_repasos": 118,
+  "nuevas": 39,
+  "t_nuevas": 285.2
+ },
+ "2026-12-08": {
+  "n": 927,
+  "t": 12908.5,
+  "over": 152,
+  "over_repasos": 138,
+  "otra_vez": 245,
+  "nuevas": 65,
+  "t_nuevas": 1325.3
+ },
+ "2026-12-09": {
+  "n": 915,
+  "t": 12944.3,
+  "otra_vez": 202,
+  "over": 147,
+  "over_repasos": 136,
+  "nuevas": 63,
+  "t_nuevas": 1204.7
+ },
+ "2026-12-10": {
+  "n": 862,
+  "t": 10334.2,
+  "otra_vez": 168,
+  "over": 132,
+  "over_repasos": 128,
+  "nuevas": 61,
+  "t_nuevas": 437.8
+ }
+}

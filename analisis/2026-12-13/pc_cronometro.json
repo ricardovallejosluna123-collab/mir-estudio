@@ -1,0 +1,87 @@
+{
+ "2026-12-08": {
+  "total_s": 9.003226000117138,
+  "asignaturas": {
+   "PANCREATITIS AGUDA": 9.003226000117138
+  },
+  "tramos": [
+   {
+    "inicio": "02:56",
+    "fin": "02:57",
+    "s": 9.003226000117138
+   }
+  ],
+  "pausas_inactividad": 0,
+  "avisos_descanso": 0
+ },
+ "2026-12-09": {
+  "total_s": 11887.904323900351,
+  "asignaturas": {
+   "Cardiologia": 3508.723643199308,
+   "Neumologia": 4691.49912420148,
+   "Ginecologia": 749.6952695001382,
+   "Nefrologia": 2250.3829557995778,
+   "Psiquiatria": 212.24805489950813,
+   "Otorrinolaringologia": 233.16214250028133,
+   "Dermatologia": 242.1931338000577
+  },
+  "tramos": [
+   {
+    "inicio": "11:00",
+    "fin": "13:24",
+    "s": 7870.1029896007385
+   },
+   {
+    "inicio": "21:06",
+    "fin": "21:08",
+    "s": 116.12807039986365
+   },
+   {
+    "inicio": "23:55",
+    "fin": "01:29",
+    "s": 3901.673263899749
+   }
+  ],
+  "pausas_inactividad": 8,
+  "avisos_descanso": 0,
+  "tarjetas": 915
+ },
+ "2026-12-10": {
+  "total_s": 9598.303143100813,
+  "asignaturas": {
+   "MIR": 14.012200699886307,
+   "Cardiologia": 3337.861308499938,
+   "Neumologia": 4839.959559300682,
+   "Ginecologia": 582.4952207005117,
+   "Nefrologia": 592.6551783999894,
+   "Psiquiatria": 141.20843069977127,
+   "Otorrinolaringologia": 64.09389409981668,
+   "Dermatologia": 26.01735070021823
+  },
+  "tramos": [
+   {
+    "inicio": "10:23",
+    "fin": "11:16",
+    "s": 3040.508536899928
+   },
+   {
+    "inicio": "11:59",
+    "fin": "13:50",
+    "s": 5212.170195600716
+   },
+   {
+    "inicio": "14:00",
+    "fin": "14:03",
+    "s": 156.20058870012872
+   },
+   {
+    "inicio": "21:46",
+    "fin": "22:06",
+    "s": 1189.42382190004
+   }
+  ],
+  "pausas_inactividad": 5,
+  "avisos_descanso": 0,
+  "tarjetas": 862
+ }
+}
