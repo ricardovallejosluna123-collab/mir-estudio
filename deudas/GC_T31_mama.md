@@ -1,3 +1,5 @@
+> ✅ HECHO el 14 dic 2026: 31 tarjetas (bloques/2026-12-14/gc31deuda.py) + 12 del repaso de esquemas (gc31x.py). Pendiente de importar con el archivo del día.
+
 # Deuda de tarjetas · GC T31 Patología mamaria (Top 01 de Gine) · B1-B5 + repaso de esquemas
 
 - **Estudiado:** miércoles 18 nov 2026 (B1-B4) y jueves 19 nov (B5) en el chat grande (turnos ~1683-1705). Repaso de esquemas T31 programado el 24-25 nov.
@@ -48,9 +50,9 @@
 - **8)** El fibroadenoma es la 1.ª causa de tumor mamario en **< 25 años** y crece con la gestación y la lactancia.
 
 ### Aportes → tarjetas (no hubo fallos)
-- [ ] Telorrea sanguinolenta: cáncer, papilomatosis y **papiloma intraductal** (benigna más frecuente).
-- [ ] Ectasia ductal: mamografía (descartar cáncer) + galactografía + citología; habitualmente sin tratamiento.
-- [ ] Fibroadenoma: 1.ª causa de tumor mamario < 25 años; crece en gestación y lactancia.
+- [x] Telorrea sanguinolenta: cáncer, papilomatosis y **papiloma intraductal** (benigna más frecuente).
+- [x] Ectasia ductal: mamografía (descartar cáncer) + galactografía + citología; habitualmente sin tratamiento.
+- [x] Fibroadenoma: 1.ª causa de tumor mamario < 25 años; crece en gestación y lactancia.
 
 ---
 
@@ -108,9 +110,9 @@
 - 2, 4, 5, 6, 7, 8, 9 y 12 ✓.
 
 ### Fallos y «no sé» → tarjetas
-- [ ] T1: orden de cánceres **ginecológicos** «ME OCupa la Vulva» vs tabla SEOM de la mujer española (no confundir).
-- [ ] T3: BRCA riesgo de mama 60-85 %; ovario BRCA1 40-60 % vs BRCA2 10-20 % (→ «sorpresa»).
-- [ ] Caso 10 (dudó): MFQ sin atipias NO es factor de riesgo (solo la forma con atipias, 4 %).
+- [x] T1: orden de cánceres **ginecológicos** «ME OCupa la Vulva» vs tabla SEOM de la mujer española (no confundir).
+- [x] T3: BRCA riesgo de mama 60-85 %; ovario BRCA1 40-60 % vs BRCA2 10-20 % (→ «sorpresa»).
+- [x] Caso 10 (dudó): MFQ sin atipias NO es factor de riesgo (solo la forma con atipias, 4 %).
 - Contenido: incidencia/mortalidad SEOM 2024; 90-95 % esporádico; BRCA AD; p53; PALB2 alto / CHEK2 moderado; prevención BRCA (salpingooforectomía 35-40 en BRCA1 / 40-45 en BRCA2, reduce ovario 80-90 %; mastectomía profiláctica o RM + mamografía); factores hormonales («años de estrógeno»); irradiación, Lynch II, nivel socioeconómico, grasas, obesidad, alcohol, Klinefelter.
 
 ---
@@ -171,8 +173,8 @@
 - (Al corregir se decidió partir T31 en 5 bloques: B4 anatomía patológica y estadificación; B5 tratamiento.)
 
 ### Aportes → tarjetas
-- [ ] T7: lesión no palpable → BAG guiada por estereotaxia (palpable → BAG directa); PAAF negativa no descarta.
-- [ ] T9: indicaciones completas del estudio de extensión (G3, localmente avanzado, axila +, HER2 +, triple negativo) + pruebas (TAC abdominopélvico + gammagrafía ósea, o PET-TAC).
+- [x] T7: lesión no palpable → BAG guiada por estereotaxia (palpable → BAG directa); PAAF negativa no descarta.
+- [x] T9: indicaciones completas del estudio de extensión (G3, localmente avanzado, axila +, HER2 +, triple negativo) + pruebas (TAC abdominopélvico + gammagrafía ósea, o PET-TAC).
 - Contenido: autoexploración no reduce mortalidad; piel de naranja; cribado 1-2 años 50-69 (40-49 y 70-74 menos evidencia); signos de malignidad (🧠 «ESPÍCULA, CALCI, RETRACCIÓN»); microcalcificaciones = signo más precoz; tabla BI-RADS 0-6 (🧠 «0 pide más, 1-2 sigue, 3 espera, 4-5 biopsia, 6 ya está biopsiado»); eco de elección < 35 y embarazo (sombra posterior = malignidad); RM (multifocalidad, cicatrices, prótesis, cribado BRCA); BAG y estereotaxia (S 91 %, E 96 %); lesiones B3a/B3b y su manejo (biopsia quirúrgica, BAV o seguimiento).
 
 ---
@@ -235,10 +237,10 @@
 - Aportes: 1) correcta (ductal infiltrante 70-80 %, lobulillar 10 %); 2) faltó la mnemotecnia 🧠 **«Tiene MUCho MEjor Pronóstico»**; 4) CDIS: cirugía conservadora + **RT según riesgo de recidiva + hormonoterapia si RH+**; 6) faltó luminal A vs B: ambos RE+ y HER2−, **Ki67 alto = B, bajo = A**; 7) faltó el cuadrante: **superoexterno → axilares; internos → mamaria interna**; 9) faltó HER2: **20-25 %**, **resistencia a antihormonales** y **beneficio de antraciclinas**; 10) faltó **T4d = carcinoma inflamatorio**, **N1 = axilares móviles**, **N2 = axilares fijos** (o mamaria interna sin axila); 8) bien (pulmonar; mama = 1.ª causa de metástasis ósea; enunciado mal redactado por Claude).
 
 ### Fallos y «no sé» → tarjetas
-- [ ] T3: por qué el lobulillar es más agresivo + metástasis inusuales (leptomeninges…).
-- [ ] Caso 12: basal-like = triple negativo (RH−, HER2−).
-- [ ] Caso 13: T2N1 = IIb (tabla de estadios partida en tarjetas pequeñas: T1-T4 × N0-N3) + **un par de tarjetas extra de TNM/estadios** (lo pidió).
-- [ ] T2: «Tiene MUCho MEjor Pronóstico». T4: manejo completo del CDIS. T6: luminal A vs B por Ki67. T7: cuadrante → ganglios. T9: HER2 20-25 %, resistencia hormonal, antraciclinas. T10: T4d inflamatorio; N1 vs N2.
+- [x] T3: por qué el lobulillar es más agresivo + metástasis inusuales (leptomeninges…).
+- [x] Caso 12: basal-like = triple negativo (RH−, HER2−).
+- [x] Caso 13: T2N1 = IIb (tabla de estadios partida en tarjetas pequeñas: T1-T4 × N0-N3) + **un par de tarjetas extra de TNM/estadios** (lo pidió).
+- [x] T2: «Tiene MUCho MEjor Pronóstico». T4: manejo completo del CDIS. T6: luminal A vs B por Ki67. T7: cuadrante → ganglios. T9: HER2 20-25 %, resistencia hormonal, antraciclinas. T10: T4d inflamatorio; N1 vs N2.
 - Contenido: CDIS/CLIS; tipos invasivos; grado I-III; algoritmo IHQ (HER2 → RE → Ki67; 🧠 «A = Amable, B = Brava»; luminal A más frecuente, triple negativo más agresivo); clínica (nódulo 80 %, eccema areola-pezón, piel de naranja, inflamatorio); diseminación linfática/hemática (pulmón, hueso, ojo); TNM completo; tabla de estadios (🧠 «T4 o N3 = IIIb siempre; N2 con T1-3 = IIIa»; Tis = 0; M1 = IV); factores de mal pronóstico (n.º de ganglios el más importante).
 
 ---
@@ -288,15 +290,15 @@ Nota: el 18 nov se envió una 1.ª versión del B5 (10 teóricas + MIR 2020 #73,
 - Para el **mazo de cierre del T31** se prometió: los fallos (3, 6, 8, 11), las «sorpresa» MIR 2020 #73, MIR 2023 #146 y MIR 2017 #171, y el algoritmo de la Figura 7.
 
 ### Fallos y «no sé» → tarjetas
-- [ ] T1: cirugía conservadora contraindicada (4 del tumor) + «sin RT posible no hay conservadora» (RT previa, embarazo 1.er-2.º trimestre, no cumplimiento).
-- [ ] T2: RT tras mastectomía (márgenes, piel/pectoral/costilla, axila +); estadio I con mastectomía → no RT.
-- [ ] T3: BSGC = quitar el centinela; positiva → linfadenectomía axilar completa (niveles I-II); negativa → nada más.
-- [ ] T4: 5 indicaciones de linfadenectomía (inflamatorio, cirugía axilar previa, BSGC + o fallida, N2-3, persistencia tras neoadyuvancia).
-- [ ] T6 (no sabía): IA en premenopáusica → supresión ovárica (análogos GnRH u ooforectomía) y por qué (feedback FSH/LH).
-- [ ] Caso 8: triple negativo G3 Ki67 alto con centinela negativo → QT (antraciclinas + taxanos) + RT; sin hormonoterapia ni trastuzumab.
-- [ ] Caso 11: IPA requisitos (> 60 a, ≤ 2 cm, unifocal, N0, RH+, no lobulillar, sin CIS extenso ni invasión vascular); no en multicéntrico.
-- [ ] «Sorpresa»: MIR 2020 #73, MIR 2023 #146, MIR 2017 #171 (+ las de la 1.ª versión del B5: 2019 #213, 2023 #143, 2024 #150).
-- [ ] Algoritmo de tratamiento (Figura 7) entero como tarjeta + tabla de hormonoterapia partida (🧠 «Pre → Tamo (útero); Post → IA (huesos)»).
+- [x] T1: cirugía conservadora contraindicada (4 del tumor) + «sin RT posible no hay conservadora» (RT previa, embarazo 1.er-2.º trimestre, no cumplimiento).
+- [x] T2: RT tras mastectomía (márgenes, piel/pectoral/costilla, axila +); estadio I con mastectomía → no RT.
+- [x] T3: BSGC = quitar el centinela; positiva → linfadenectomía axilar completa (niveles I-II); negativa → nada más.
+- [x] T4: 5 indicaciones de linfadenectomía (inflamatorio, cirugía axilar previa, BSGC + o fallida, N2-3, persistencia tras neoadyuvancia).
+- [x] T6 (no sabía): IA en premenopáusica → supresión ovárica (análogos GnRH u ooforectomía) y por qué (feedback FSH/LH).
+- [x] Caso 8: triple negativo G3 Ki67 alto con centinela negativo → QT (antraciclinas + taxanos) + RT; sin hormonoterapia ni trastuzumab.
+- [x] Caso 11: IPA requisitos (> 60 a, ≤ 2 cm, unifocal, N0, RH+, no lobulillar, sin CIS extenso ni invasión vascular); no en multicéntrico.
+- [x] «Sorpresa»: MIR 2020 #73, MIR 2023 #146, MIR 2017 #171 (+ las de la 1.ª versión del B5: 2019 #213, 2023 #143, 2024 #150).
+- [x] Algoritmo de tratamiento (Figura 7) entero como tarjeta + tabla de hormonoterapia partida (🧠 «Pre → Tamo (útero); Post → IA (huesos)»).
 - Contenido: cirugía (arpón, márgenes, Madden, reconstrucción inmediata); axila (BSGC con Tc-99m + azul, OSNA, TAD tras neoadyuvancia); QT (objetivo supervivencia global, St. Gallen, antraciclinas + taxanos, neoadyuvancia; trastuzumab ± pertuzumab, T-DXd, inmunoterapia en TN PD-L1+, inhibidores CDK4/6 «-ciclib»); RT (obligada tras conservadora, IPA, contraindicaciones); hormonoterapia (5 años, hasta 10; tamoxifeno, IA, raloxifeno, análogos LH-RH, fulvestrant); formas especiales (inflamatorio: QT neoadyuvante + mastectomía + linfadenectomía + RT; Paget 99 % con carcinoma; filodes: recidiva/sarcoma; varón: peor pronóstico, mastectomía radical + RT si ganglios).
 
 ---
