@@ -7,3 +7,11 @@
 - Más falladas: Eaton-Lambert, osmol gap, caso presbiacusia (OR T1), cuadros resumen de GMN (2), restrictivo VR↓/VR↑, estable vs inestable, alcalosis generador/perpetuador, NTIA tóxica, MCD, Bohr/Haldane, IAo/Austin Flint, heparinas en TEP, tipos de NTG, flujograma ETG.
 - CONTROL: archivos del día 6-13 dic TODOS importados (405/405). DEUDAS sin tarjetas: GC T31, T29, T19, T5 B1-B3, T10, T30, T28, T2, T12, T23, T32, express T20, T22+T24, T25, T11+T13 y CD T13 B1-B2 (material en deudas/ para T31, T29, CD T13, TEP).
 - 13 dic: 30/30 importadas en la laptop, 14 imágenes en collection.media ✅
+
+## Estimación del fin del atraso de nuevas (14 dic, Plan v94)
+- Punto de partida: 1280 nuevas sin ver + ≈ 385 de las «tarjetas que te debo» (14-23 dic) = ≈ 1665.
+- Ritmo real de tarjetas: 346 en 22 bloques (7-13 dic) = ≈ 15,7 por bloque (objetivo ~12).
+- Con el Plan (60 / 90 en vacaciones / 65 desde el 7 ene; desde el 15 feb solo las del día anterior):
+  - 15,7/bloque: NO se acaba (14 feb ≈ 570 pendientes; 31 dic ≈ 1150). Con 75 en enero: 14 feb ≈ 180. Con 85: 9 feb.
+  - 13,5/bloque: con 65 no (14 feb ≈ 110); con 75 → 6 feb; con 85 → 28 ene.
+  - 12/bloque: con 65 → 7 feb; con 75 → 28 ene; con 85 → 23 ene.
