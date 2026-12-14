@@ -1,0 +1,113 @@
+{
+ "2026-12-10": {
+  "total_s": 2.008382400032133,
+  "asignaturas": {
+   "PANCREATITIS AGUDA": 2.008382400032133
+  },
+  "tramos": [
+   {
+    "inicio": "01:53",
+    "fin": "01:53",
+    "s": 2.008382400032133
+   }
+  ],
+  "pausas_inactividad": 0,
+  "avisos_descanso": 0
+ },
+ "2026-12-11": {
+  "total_s": 6714.320820698515,
+  "asignaturas": {
+   "Cardiologia": 2809.76579389954,
+   "Neumologia": 3201.0533785000443,
+   "Ginecologia": 161.05681839957833,
+   "Nefrologia": 332.3846721993759,
+   "Dermatologia": 90.04680389957502,
+   "Psiquiatria": 51.99930670019239,
+   "Otorrinolaringologia": 68.0140471002087
+  },
+  "tramos": [
+   {
+    "inicio": "17:06",
+    "fin": "21:27",
+    "s": 6714.320820698515
+   }
+  ],
+  "pausas_inactividad": 20,
+  "avisos_descanso": 0,
+  "tarjetas": 814
+ },
+ "2026-12-12": {
+  "total_s": 10179.155633200426,
+  "asignaturas": {
+   "Neumologia": 3859.396638100501,
+   "Cardiologia": 2369.2484725997783,
+   "Nefrologia": 1890.4776079999283,
+   "Ginecologia": 1414.3823988004588,
+   "Dermatologia": 111.26793289976195,
+   "Psiquiatria": 319.2558025000617,
+   "Otorrinolaringologia": 215.1267802999355
+  },
+  "tramos": [
+   {
+    "inicio": "14:49",
+    "fin": "14:49",
+    "s": 1.9963039001449943
+   },
+   {
+    "inicio": "15:31",
+    "fin": "18:29",
+    "s": 8117.126414800063
+   },
+   {
+    "inicio": "00:59",
+    "fin": "01:01",
+    "s": 0.0
+   },
+   {
+    "inicio": "01:32",
+    "fin": "02:13",
+    "s": 2060.032914500218
+   }
+  ],
+  "pausas_inactividad": 5,
+  "avisos_descanso": 1,
+  "tarjetas": 903
+ },
+ "2026-12-13": {
+  "total_s": 11427.561916299988,
+  "asignaturas": {
+   "Neumologia": 4037.5416959999984,
+   "Cardiologia": 4024.3040169999986,
+   "Nefrologia": 606.0221165000003,
+   "Dermatologia": 229.31650399999853,
+   "Ginecologia": 1193.2586988999974,
+   "Psiquiatria": 319.3610350999952,
+   "Otorrinolaringologia": 1017.7578487999999
+  },
+  "tramos": [
+   {
+    "inicio": "10:05",
+    "fin": "12:47",
+    "s": 8547.913187399996
+   },
+   {
+    "inicio": "21:17",
+    "fin": "21:41",
+    "s": 1305.3576455999937
+   },
+   {
+    "inicio": "22:59",
+    "fin": "22:59",
+    "s": 33.125747999998566
+   },
+   {
+    "inicio": "23:24",
+    "fin": "23:53",
+    "s": 1541.1653353000002
+   }
+  ],
+  "pausas_inactividad": 6,
+  "avisos_descanso": 1,
+  "tarjetas": 960
+ }
+}
