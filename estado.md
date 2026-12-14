@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 14 dic 16:40 · Apagón en casa de Ricardo (sigue desde el teléfono). PREPARADOS y guardados (sin enviar): GC_T31_express.md (Hoy 3/4) y DG_T28_B1.md (Hoy 4/4), con láminas y claves en sus LEEME. Se envían con la corrección del bloque anterior. Pendiente: tarjetas que te debo GC T31 (imágenes ya recortadas: GC_T31_*.png en media/).
 - 14 dic 16:00 · T34 B1 corregido (casos 7/8; fallo 13 → B; teóricas 1, 4, 5, 6 incompletas) → 16 tarjetas (cards_DG_T34_B1.json; archivo del día = 16, 5 imágenes, faltan: []). Enviado T34 B2 (Hoy 2/4; clave en su LEEME; lámina con cuadro resumen T34). Siguen: GC express T31 + DG T28 B1. Condensación DM+OR: Ricardo la lanza en un chat aparte (freno al 75 %).
 - 14 dic 10:05 · Enviado DG T34 B1 (Hoy 1/4; clave en su LEEME). Uso semanal 47 % (se reinicia el mar 15).
 - 14 dic 12:15 · ✅ CONDENSADO DM+OR TERMINADO EN SU ANKI (laptop): importadas 135 + 106 = 241 (tag condensado_14dic, con imágenes); 563 viejas sin ver SUSPENDIDAS desde el explorador (búsqueda nid:… is:new → 563, comprobado is:suspended = 563); límites «Este mazo» DM 2 y OR 2 (total diario: CD 12 · NM 14 · GC 15 · DG 15 · NF 4 · OR 2 · DM 2 · PQ 0 = 64); sincronizado. Nota: en la laptop Ctrl+Mayús+; no abre la consola de depuración (teclado español): usar el explorador.
