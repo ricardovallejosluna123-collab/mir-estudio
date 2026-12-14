@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 14 dic 18:25 · GC T31 express corregido (casos 3/6; fallos 8, 9, 11: triple negativo / luminal B / BRCA AD) → 12 tarjetas · archivo del día: 40 tarjetas, 19 imágenes, faltan []. ENVIADO DG T28 B1 (Hoy 4/4). En curso: tarjetas que te debo GC T31 (deudas/GC_T31_mama.md).
 - 14 dic 17:40 · T34 B2 corregido (casos 7/7) → 12 tarjetas · archivo del día: 28 tarjetas, 10 imágenes, faltan [] (/mnt/user-data/outputs/anki/anki_DIA_2026-12-14_MIR.txt; regenerar con build_dia.py si se pierde). ENVIADO GC T31 express (Hoy 3/4). Siguiente listo: DG T28 B1 (se envía con la corrección del B3). Sin importar aún (apagón).
 - 14 dic 16:40 · Apagón en casa de Ricardo (sigue desde el teléfono). PREPARADOS y guardados (sin enviar): GC_T31_express.md (Hoy 3/4) y DG_T28_B1.md (Hoy 4/4), con láminas y claves en sus LEEME. Se envían con la corrección del bloque anterior. Pendiente: tarjetas que te debo GC T31 (imágenes ya recortadas: GC_T31_*.png en media/).
 - 14 dic 16:00 · T34 B1 corregido (casos 7/8; fallo 13 → B; teóricas 1, 4, 5, 6 incompletas) → 16 tarjetas (cards_DG_T34_B1.json; archivo del día = 16, 5 imágenes, faltan: []). Enviado T34 B2 (Hoy 2/4; clave en su LEEME; lámina con cuadro resumen T34). Siguen: GC express T31 + DG T28 B1. Condensación DM+OR: Ricardo la lanza en un chat aparte (freno al 75 %).
