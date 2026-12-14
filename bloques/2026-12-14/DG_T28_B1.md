@@ -56,7 +56,7 @@
 - **Serosa**: CU normal · EC afectada con frecuencia.
 - **Estenosis fibrosas**: CU muy raras · EC frecuentes.
 - **Fístulas espontáneas**: CU casi nunca · EC **10 %** (enterocutáneas o internas).
-- ⭐ **Pseudopólipos**: **frecuentes en la CU** (MIR 23, 14), raros en la EC. Son **inflamatorios** (tejido de granulación tras un brote grave) y **NO malignizan**.
+- ⭐ **Pseudopólipos**: **frecuentes en la CU** (MIR 23, 14), raros en la EC. Son **inflamatorios** (tejido de granulación tras un brote grave) y **NO malignizan**. Una pieza con mucosa **desflecada** (deshilachada) y **muchos pseudopólipos** = **CU** grave; la poliposis adenomatosa, las parasitosis y el linfoma **no** dan pseudopólipos inflamatorios.
 - **Lesiones anales**: CU 10 % · **EC 75 %**.
 - 🎯 **MIR 2026 #150 (trampas):**
   - «Afectación parcheada con recto respetado **obliga siempre** a diagnosticar Crohn» → FALSO (hay CU atípicas).
@@ -136,7 +136,7 @@
 - A) Inflamatorio.
 - B) Estenosante.
 - C) Fistulizante.
-- D) Perianal.
+- D) Inflamatorio con malabsorción.
 
 11) *(propia)* Sobre la colitis ulcerosa, señale la afirmación INCORRECTA:
 - A) El recto está afectado en prácticamente todos los casos.
