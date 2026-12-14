@@ -34,10 +34,18 @@ def _ins(conc):
     f, b, t, d = cards[-1]
     block = _conc(conc)
     sig = '<div style="%s">Siglas:' % SIG_STYLE
+    txt = ' '.join(conc)
+    have = b.split(sig)[1] if sig in b else ''
+    extra = []
+    for kk, v in lib2.AUTO.items():
+        if re.search(r'(?<![A-Za-zÁÉÍÓÚÑ0-9])' + re.escape(kk) + r'(?![A-Za-zÁÉÍÓÚÑ0-9])', txt) and '<b>%s</b>' % kk not in have:
+            extra.append('<b>%s</b> = %s' % (kk, v))
     if sig in b:
         b = b.replace(sig, block + sig, 1)
+        if extra:
+            b = b[:-len('</div></div>')] + ' · ' + ' · '.join(extra) + '</div></div>'
     else:
-        b = b[:-len('</div>')] + block + '</div>'
+        b = b[:-len('</div>')] + block + ('<div style="%s">Siglas: %s</div>' % (SIG_STYLE, ' · '.join(extra)) if extra else '') + '</div>'
     assert '\t' not in b and '\n' not in b
     cards[-1] = (f, b, t, d)
 
