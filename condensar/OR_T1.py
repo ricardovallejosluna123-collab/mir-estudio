@@ -267,7 +267,8 @@ k(D, T, "SORDERA SÚBITA (MIR 25, 57): definición, clínica, acumetría, tratam
 
 k(D, T, "OTOTÓXICOS: aminoglucósidos vestibulotóxicos (MIR) vs cocleotóxicos, diuréticos de asa, quinina, salicilatos y platinos (cómo es cada sordera).",
   "VESTIBULOTÓXICOS: ESTREPTOMICINA y GENTAMICINA (MIR) · COCLEOTÓXICOS: dihidroestreptomicina, neomicina, amikacina, kanamicina (también nefrotóxicos; la insuficiencia renal potencia; puede progresar tras suspender) · DIURÉTICOS DE ASA: bilateral, a menudo REVERSIBLE · QUININA: reversible + acúfenos + retina · SALICILATOS: dosis-dependiente, revierte a las 72 h · CISPLATINO/CARBOPLATINO: IRREVERSIBLE, empieza en AGUDOS, muy alta en niños.",
-  ["Mnemotecnia de todos: «QUIen OSA ERIrme A MI con PLATINO del VANCO SALmantino» = quinina, diuréticos de ASA, eritromicina, aminoglucósidos, platinos, vancomicina, salicilatos"],
+  ["Mnemotecnia de todos: «QUIen OSA ERIrme A MI con PLATINO del VANCO SALmantino» = quinina, diuréticos de ASA, eritromicina, aminoglucósidos, platinos, vancomicina, salicilatos",
+   "Dan hipoacusia NEUROSENSORIAL BILATERAL, sobre todo de AGUDOS; al juntar dos el riesgo se SUMA (caso del repaso: paciente con CISPLATINO al que se añade GENTAMICINA; el paracetamol, el omeprazol o la amoxicilina no son ototóxicos)"],
   img=["OR_T1_mnemo_ototoxicos.png"], mnemo="Gentamicina y Estreptomicina te tumban (equilibrio).",
   trampa="«OSA» = diuréticos de asa (furosemida), no la aspirina (va en «SALicilatos»).")
 
