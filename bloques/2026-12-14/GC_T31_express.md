@@ -97,7 +97,7 @@ Lee la tabla por columnas. Lo más preguntado, fila a fila:
 - ⭐ **Diseminación**: mama y endometrio **linfática** · cérvix por **contigüidad** · ovario **implantes peritoneales** · vulva contigüidad > linfática.
 - ⭐ **¿Hasta qué estadio se opera?** Mama, endometrio y vulva: **todos salvo metástasis** · cérvix: solo **por debajo del IIB** (hasta IIA); el **IIB** ya invade los **parametrios** → QT-RT, no cirugía · ovario: si se puede lograr una **citorreducción óptima (R0)**.
 
-> 🔎 **Detección rápida:** mujer joven, **G3**, **RE −, RP −, HER2 −**, Ki67 muy alto → **triple negativo** → QT (antraciclinas + taxanos) ± neoadyuvante; **sin** hormonoterapia ni trastuzumab.
+> 🔎 **Detección rápida:** mujer joven, **G3** (grado histológico 3, el más indiferenciado), **RE −, RP −, HER2 −**, Ki67 muy alto → **triple negativo** → QT (antraciclinas + taxanos) ± neoadyuvante; **sin** hormonoterapia ni trastuzumab.
 
 ---
 
