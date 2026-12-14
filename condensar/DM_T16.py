@@ -6,7 +6,7 @@ import lib2, siglas_dm
 lib2.AUTO.update(siglas_dm.DM)
 lib2.AUTO.update({"DRESS": "reacción a fármacos con eosinofilia y síntomas sistémicos", "PEGA": "pustulosis exantemática generalizada aguda",
   "UCI": "unidad de cuidados intensivos", "TNF": "factor de necrosis tumoral", "SPEE": "síndrome de la piel escaldada estafilocócica",
-  "GOT": "transaminasa (AST; normal < 40 U/l)", "GPT": "transaminasa (ALT; normal < 40 U/l)", "EM": "eritema multiforme"})
+  "GOT": "transaminasa (AST; normal &lt; 40 U/l)", "GPT": "transaminasa (ALT; normal &lt; 40 U/l)", "EM": "eritema multiforme"})
 D = "MIR::Dermatologia::(Top 06) T16 Toxicodermias::Condensado"
 T = "DM_T16 condensado_14dic"
 TC = T + " caso"
