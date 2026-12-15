@@ -22,6 +22,7 @@
     :root { --bg: #1b1b1d; --panel: #262628; --ink: #f1efe8; --muted: #a3a19a; --line: #3a3a3d;
       --accent: #8fb8e8; --new: #78a9e6; --lrn: #ef8a7f; --rev: #7fc883; }
   }
+  [hidden] { display: none !important; }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink);
     font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
@@ -63,6 +64,15 @@
   .switch input:checked + span { background: var(--good); }
   .switch input:checked + span::after { transform: translateX(20px); }
   .pill { display: inline-block; font-size: 13px; padding: 2px 9px; border-radius: 99px; background: var(--bg); color: var(--muted); }
+
+  /* Lista de asignaturas, como en Anki */
+  .decks { margin: 12px -6px 4px; border-top: 1px solid var(--line); }
+  .dk { display: flex; align-items: center; width: 100%; gap: 6px; padding: 13px 6px; background: none; color: var(--ink); border-bottom: 1px solid var(--line); text-align: left; font-size: 17px; }
+  .dk b { flex: 1; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .dk span { width: 34px; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; font-size: 16px; }
+  .dk span.z { color: var(--line) !important; }
+  .dk.done b { color: var(--muted); font-weight: 500; }
+  .dk:active { background: var(--bg); }
 
   /* Estudio */
   #study { background: var(--panel); }
@@ -106,7 +116,7 @@
 <body>
 
 <section id="home" class="screen on">
-  <div class="brand"><img src="./apple-touch-icon.png" alt=""><h1>Anki Viaje</h1><span class="pill">v3 · con temporizador</span></div>
+  <div class="brand"><img src="./apple-touch-icon.png" alt=""><h1>Anki Viaje</h1><span class="pill">v4 · por asignatura</span></div>
 
   <div id="deckBox" class="card-box" hidden>
     <p class="deck-name" id="deckName"></p>
@@ -117,7 +127,8 @@
       <div class="count c-rev"><b id="hRev">0</b><span>Repasar</span></div>
     </div>
     <div class="sub" id="answeredInfo"></div>
-    <button class="btn btn-primary" id="btnStudy">Estudiar</button>
+    <div class="decks" id="decks"></div>
+    <button class="btn btn-primary" id="btnStudy">Estudiar todo seguido</button>
     <button class="btn btn-secondary" id="btnSend">Enviar repasos al PC</button>
     <button class="btn btn-quiet" id="btnCopy">Plan B: copiar repasos como texto</button>
   </div>
@@ -151,7 +162,7 @@
 
 <section id="study" class="screen">
   <div class="topbar">
-    <button id="btnBack">‹ Inicio</button>
+    <button id="btnBack">‹ Mazos</button>
     <div class="tcounts"><span id="sNew" style="color:var(--new)">0</span><span id="sLrn" style="color:var(--lrn)">0</span><span id="sRev" style="color:var(--rev)">0</span></div>
     <span class="timer ok" id="timer" aria-label="Segundos restantes">25</span>
     <button id="btnUndo">Deshacer</button>
@@ -160,8 +171,8 @@
   <iframe id="frame" title="Tarjeta" sandbox="allow-scripts"></iframe>
   <div id="finished">
     <div class="big">🎉</div>
-    <h2 style="margin:8px 0">¡Terminaste las tarjetas del viaje!</h2>
-    <p class="sub" id="finishedInfo"></p>
+    <h2 style="margin:8px 0" id="finishedTitle">¡Terminaste las tarjetas del viaje!</h2>
+    <p class="sub" id="finishedInfo" style="white-space:pre-line"></p>
     <button class="btn btn-primary" id="btnSend2" style="max-width:340px">Enviar repasos al PC</button>
     <button class="btn btn-quiet" id="btnBack2" style="max-width:340px">Volver al inicio</button>
   </div>
@@ -279,30 +290,28 @@ function buildSession(b) {
   };
 }
 
-function counts() {
-  let n = 0, r = 0;
-  for (const cid of S.mainQ) (byId.get(cid).kind === "new" ? n++ : r++);
-  return { n, l: S.learnQ.length, r };
+const gOf = (cid) => byId.get(cid).g || "";
+// S.focus = asignatura elegida (null = todas seguidas)
+const inFocus = (cid, g = S.focus) => g == null || gOf(cid) === g;
+function counts(g = null) {
+  let n = 0, r = 0, l = 0;
+  for (const cid of S.mainQ) if (inFocus(cid, g)) (byId.get(cid).kind === "new" ? n++ : r++);
+  for (const e of S.learnQ) if (inFocus(e.cid, g)) l++;
+  return { n, l, r };
 }
 
 function pickNext() {
   if (S.forceNext != null) {
     const cid = S.forceNext;
-    if (S.mainQ[0] === cid) return { cid, src: "main" };
-    const i = S.learnQ.findIndex((e) => e.cid === cid);
-    if (i >= 0) return { cid, src: "learn" };
+    if (S.mainQ.includes(cid)) return { cid, src: "main" };
+    if (S.learnQ.some((e) => e.cid === cid)) return { cid, src: "learn" };
     S.forceNext = null;
   }
-  const now = Date.now();
-  let best = -1;
-  S.learnQ.forEach((e, i) => { if (e.due <= now && (best < 0 || e.due < S.learnQ[best].due)) best = i; });
-  if (best >= 0) return { cid: S.learnQ[best].cid, src: "learn" };
-  if (S.mainQ.length) return { cid: S.mainQ[0], src: "main" };
-  if (S.learnQ.length) {   // adelantar aprendizaje si no queda nada más
-    best = 0; S.learnQ.forEach((e, i) => { if (e.due < S.learnQ[best].due) best = i; });
-    return { cid: S.learnQ[best].cid, src: "learn" };
-  }
-  return null;
+  const now = Date.now(), lq = S.learnQ.filter((e) => inFocus(e.cid)).sort((a, b) => a.due - b.due);
+  if (lq.length && lq[0].due <= now) return { cid: lq[0].cid, src: "learn" };
+  const m = S.mainQ.find((cid) => inFocus(cid));
+  if (m !== undefined) return { cid: m, src: "main" };
+  return lq.length ? { cid: lq[0].cid, src: "learn" } : null;   // adelantar aprendizaje si no queda nada más
 }
 
 // pasos de (re)aprendizaje en minutos -> [segundos o null, nuevo paso]
@@ -362,7 +371,7 @@ function renderCard(card, side) {
 }
 
 function updateTopCounts() {
-  const c = counts();
+  const c = counts(S.focus);
   $("sNew").textContent = c.n; $("sLrn").textContent = c.l; $("sRev").textContent = c.r;
   ["sNew", "sLrn", "sRev"].forEach((id) => $(id).classList.remove("cur"));
   if (current) {
@@ -480,11 +489,15 @@ function showNext() {
     current = null; stopTimer(); $("timer").textContent = "–";
     $("frame").style.display = "none"; $("answerbar").style.display = "none";
     $("finished").classList.add("on");
-    const pend = S.answers.length - S.sent;
-    $("finishedInfo").textContent = pend > 0
+    const pend = S.answers.length - S.sent, t = counts(), rest = t.n + t.l + t.r;
+    $("finishedTitle").textContent = rest ? `¡Terminaste ${S.focus}!` : "¡Terminaste las tarjetas del viaje!";
+    $("btnSend2").hidden = !!rest;
+    $("btnBack2").textContent = rest ? "Elegir otra asignatura" : "Volver al inicio";
+    $("btnBack2").className = "btn " + (rest ? "btn-primary" : "btn-quiet");
+    $("finishedInfo").textContent = rest ? `Quedan ${rest} tarjetas en otras asignaturas. Buen momento para un descanso.` : pend > 0
       ? `Tienes ${pend} respuestas sin enviar al PC.`
       : "Todo enviado. Recuerda importarlo en Anki del PC.";
-    const ts = todayStats(); if (ts) $("finishedInfo").textContent += " " + ts + ".";
+    const ts = todayStats(); if (ts) $("finishedInfo").textContent += "\n" + ts + ".";
     updateTopCounts();
     return;
   }
@@ -520,7 +533,7 @@ async function answer(ease) {
     const { cid, src } = current;
     const card = byId.get(cid), st = S.cs[cid];
     const rec = { cid, src, prev: { ...st } };
-    if (src === "main") { S.mainQ.shift(); }
+    if (src === "main") { rec.idx = S.mainQ.indexOf(cid); S.mainQ.splice(rec.idx, 1); }
     else {
       const i = S.learnQ.findIndex((e) => e.cid === cid);
       rec.entry = S.learnQ[i]; S.learnQ.splice(i, 1);
@@ -547,8 +560,9 @@ async function undo() {
     const i = S.learnQ.findIndex((e) => e.cid === rec.cid && e.due === rec.inserted);
     if (i >= 0) S.learnQ.splice(i, 1);
   }
-  if (rec.src === "main") S.mainQ.unshift(rec.cid); else S.learnQ.push(rec.entry);
+  if (rec.src === "main") S.mainQ.splice(rec.idx || 0, 0, rec.cid); else S.learnQ.push(rec.entry);
   S.forceNext = rec.cid;
+  if (S.focus != null) S.focus = gOf(rec.cid);
   await saveSession();
   toast("Respuesta deshecha");
   showNext();
@@ -571,7 +585,20 @@ function refreshHome() {
     (pend > 0 ? ` · <span class="pill">${pend} sin enviar al PC</span>` : (S.answers.length ? " · todo enviado ✓" : "")) +
     (todayStats() ? `<br>${todayStats()}` : "");
   const left = c.n + c.l + c.r;
-  $("btnStudy").textContent = left ? "Estudiar" : "Mazo terminado";
+  $("btnStudy").textContent = left ? "Estudiar todo seguido" : "Mazo terminado";
+  const gs = [...new Set(bundle.cards.map((x) => x.g || ""))], box = $("decks");
+  box.textContent = ""; box.hidden = gs.length < 2;
+  if (gs.length > 1) for (const g of gs) {
+    const k = counts(g), row = document.createElement("button"), nm = document.createElement("b");
+    const done = !(k.n + k.l + k.r);
+    row.className = "dk" + (done ? " done" : ""); row.disabled = done;
+    nm.textContent = (done ? "✓ " : "") + g; row.append(nm);
+    for (const [v, col] of [[k.n, "--new"], [k.l, "--lrn"], [k.r, "--rev"]]) {
+      const x = document.createElement("span"); x.textContent = v; x.style.color = `var(${col})`; if (!v) x.className = "z"; row.append(x);
+    }
+    row.onclick = () => study(g);
+    box.append(row);
+  }
   $("btnStudy").disabled = !left;
   $("btnSend").disabled = !S.answers.length;
   $("btnCopy").hidden = !S.answers.length;
@@ -665,7 +692,8 @@ async function sendResults() {
 /* ---------------- eventos ---------------- */
 $("btnLoad").onclick = () => $("file").click();
 $("file").onchange = (e) => { const f = e.target.files[0]; e.target.value = ""; loadFile(f); };
-$("btnStudy").onclick = () => { go("study"); showNext(); };
+function study(g) { if (S.focus !== g) S.forceNext = null; S.focus = g; saveSession(); go("study"); showNext(); }
+$("btnStudy").onclick = () => study(null);
 $("btnBack").onclick = $("btnBack2").onclick = () => go("home");
 $("btnSend").onclick = $("btnSend2").onclick = sendResults;
 $("btnUndo").onclick = undo;

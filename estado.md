@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 15 dic 12:10 · Anki Viaje v4 publicada: lista de asignaturas con contadores (nuevas/aprendiendo/repasar); se toca una y solo salen las suyas; al acabarla, «Elegir otra asignatura». Conserva el mazo y los repasos ya cargados. El complemento no cambia.
 - 15 dic 12:02 · Mazo MIR exportado al iPhone (registro en addons21/anki_viaje/user_files/exportaciones_Usuario_1.json de la laptop); app v3 instalada desde Safari. No repasar en la laptop hasta importar los repasos.
 - 15 dic · Enviado DG T28 B2 (Hoy 1/4; clave en bloques/2026-12-15/DG_T28_B2_LEEME.md). Lo responde en la terminal (18-19 h). Siguen T28 B3, B4 y T36 B1. Pendientes del día: importar repasos del iPhone, tarjetas que te debo GC T29, test POST GC, mini simulacro 2.
 - 15 dic 11:50 · ✅ ANKI VIAJE v3 PUBLICADA E INSTALADA. App: https://ricardovallejosluna123-collab.github.io/anki-interent-sin/ (repo público `anki-interent-sin`, copia en `viaje/repo`). Complemento en la LAPTOP (addons21/anki_viaje) y en `addons/`; en la PC sigue el antiguo. Novedades: cuenta atrás 25 s (📖 sin cuenta en nuevas, aprendiendo y falladas), cronómetro por asignatura y tramo, una asignatura tras otra, nuevas repartidas según límites «Este mazo», imágenes aligeradas, y al importar suma los tiempos a Temporizador y Cronómetro MIR. Probado de punta a punta en una copia (817 tarjetas, 12,6 MB). Al importar: verificar revlog.
