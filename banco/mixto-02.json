@@ -1,0 +1,359 @@
+{
+ "titulo": "Mini simulacro 2 · lun 14 dic (Cardio, Neumo, Nefro, Gine, Digestivo, Derma, Psiq, ORL)",
+ "fecha": "Lun 14 dic",
+ "orden": 3,
+ "minutos": 38,
+ "asignaturas": "Cardiología 6 · Neumología 5 · Nefrología 4 · Ginecología 4 · Digestivo 2 · Dermatología 2 · Psiquiatría 1 · Otorrino 1 (todas propias, en modo examen)",
+ "preguntas": [
+  {
+   "tema": "Cardiología · Cardiopatía isquémica",
+   "origen": "propia",
+   "enunciado": "Varón de 63 años con dolor torácico de 2 horas. ECG: elevación del ST en II, III y aVF, con elevación también en V4R. TA 85/50 mmHg, ingurgitación yugular y pulmones limpios. ¿Qué medida es más adecuada mientras se prepara la angioplastia?",
+   "opciones": [
+    "Nitroglicerina intravenosa y furosemida",
+    "Sobrecarga de volumen con suero salino y evitar los nitratos",
+    "Morfina y furosemida intravenosas",
+    "Betabloqueante intravenoso para frenar la frecuencia"
+   ],
+   "correcta": "B",
+   "explicacion": "Infarto inferior + ST elevado en V4R + hipotensión + ingurgitación yugular con pulmones LIMPIOS = infarto del VENTRÍCULO DERECHO. El VD depende de la precarga → VOLUMEN. ❌ A y C: nitratos, morfina y diuréticos bajan la precarga y hunden la TA. ❌ D: el betabloqueante empeora el shock (y a menudo hay bradicardia).",
+   "id": "q01"
+  },
+  {
+   "tema": "Cardiología · Insuficiencia cardiaca",
+   "origen": "propia",
+   "enunciado": "En la insuficiencia cardiaca con FEVI reducida, ¿cuál de estos fármacos NO ha demostrado reducir la mortalidad?",
+   "opciones": [
+    "Inhibidores del SGLT2",
+    "Antagonistas del receptor de mineralocorticoides",
+    "Digoxina",
+    "Betabloqueantes"
+   ],
+   "correcta": "C",
+   "explicacion": "Los 4 pilares que bajan la mortalidad: ARNI/IECA/ARA II, betabloqueante, antagonista mineralocorticoide e iSGLT2. La DIGOXINA reduce los INGRESOS pero no la mortalidad (igual que los diuréticos de asa, que solo alivian síntomas).",
+   "id": "q02"
+  },
+  {
+   "tema": "Cardiología · Taquiarritmias",
+   "origen": "propia",
+   "enunciado": "Mujer de 58 años con fibrilación auricular permanente y estenosis mitral reumática moderada-grave. ¿Qué tratamiento antitrombótico es el indicado?",
+   "opciones": [
+    "Apixabán",
+    "Acenocumarol (antagonista de la vitamina K)",
+    "Ácido acetilsalicílico",
+    "No precisa anticoagulación si su CHA2DS2-VA es 1"
+   ],
+   "correcta": "B",
+   "explicacion": "Estenosis mitral moderada-grave (y prótesis mecánica) + FA → SOLO antivitamina K, sea cual sea el CHA2DS2-VA. ❌ A: los ACOD no están indicados en la estenosis mitral significativa. ❌ C: el AAS no previene el ictus de la FA. ❌ D: la estenosis mitral ya obliga a anticoagular.",
+   "id": "q03"
+  },
+  {
+   "tema": "Cardiología · Aorta",
+   "origen": "propia",
+   "enunciado": "Varón de 59 años, hipertenso mal controlado, con dolor torácico brusco y desgarrador que irradia a la espalda. TA 170/95 en el brazo derecho y 130/80 en el izquierdo. La angio-TC muestra un flap intimal en la aorta ascendente que se extiende hasta la descendente. ¿Cuál es el tratamiento definitivo?",
+   "opciones": [
+    "Betabloqueante intravenoso y control en la UCI como único tratamiento",
+    "Endoprótesis en la aorta descendente",
+    "Fibrinolisis",
+    "Cirugía urgente"
+   ],
+   "correcta": "D",
+   "explicacion": "Disección que afecta a la aorta ASCENDENTE = tipo A (Stanford) → CIRUGÍA URGENTE (el betabloqueante solo es el puente para bajar TA y FC). ❌ A: el tratamiento médico solo es definitivo en la tipo B no complicada. ❌ B: la endoprótesis es para la tipo B complicada. ❌ C: la fibrinolisis está contraindicada (empeora la disección).",
+   "id": "q04"
+  },
+  {
+   "tema": "Cardiología · Taquiarritmias",
+   "origen": "propia",
+   "enunciado": "Varón de 34 años con un síncope en reposo por la noche. Su padre murió de forma súbita a los 40 años. ECG basal: elevación del ST de V1 a V2 de 2 mm en «aleta de tiburón» (patrón tipo 1 espontáneo). ¿Cuál es la actitud correcta?",
+   "opciones": [
+    "Implantar un DAI",
+    "Betabloqueantes y revisión en 6 meses",
+    "Test de flecainida para confirmar el diagnóstico",
+    "Estudio electrofisiológico y, si es negativo, alta"
+   ],
+   "correcta": "A",
+   "explicacion": "Brugada con patrón tipo 1 ESPONTÁNEO + SÍNCOPE arrítmico (en reposo, nocturno) = alto riesgo de muerte súbita → DAI. ❌ B: los betabloqueantes no protegen en el Brugada. ❌ C: el test de fármacos (flecainida/ajmalina) solo se hace si el patrón tipo 1 NO es espontáneo. ❌ D: con síncope y tipo 1 espontáneo no hace falta el estudio para indicar el DAI.",
+   "id": "q05"
+  },
+  {
+   "tema": "Cardiología · Dislipemia",
+   "origen": "propia",
+   "enunciado": "Varón de 61 años, 3 meses después de un síndrome coronario agudo, en tratamiento con atorvastatina 80 mg. LDL 80 mg/dL. ¿Cuál es el siguiente paso?",
+   "opciones": [
+    "Mantener el tratamiento, porque el LDL es < 100 mg/dL",
+    "Cambiar a rosuvastatina 40 mg",
+    "Añadir ezetimiba",
+    "Iniciar directamente un inhibidor de PCSK9"
+   ],
+   "correcta": "C",
+   "explicacion": "Muy alto riesgo (SCA) → objetivo LDL < 55 mg/dL y reducción ≥ 50 %. Con estatina de alta intensidad a dosis máxima sin llegar → escalón siguiente: EZETIMIBA (bloquea la absorción intestinal de colesterol). Escalera: estatina → + ezetimiba → + iPCSK9. ❌ B: cambiar de una estatina potente a otra apenas aporta. ❌ D: el iPCSK9 va después de la ezetimiba.",
+   "id": "q06"
+  },
+  {
+   "tema": "Neumología · EPOC",
+   "origen": "propia",
+   "enunciado": "Varón de 68 años con EPOC, FEV1 45 %, 2 exacerbaciones en el último año (una con ingreso). Lleva LABA + LAMA. Eosinófilos en sangre 350/µL. ¿Qué cambio está indicado?",
+   "opciones": [
+    "Pasar a monoterapia con LAMA",
+    "Añadir azitromicina como primer paso",
+    "Añadir roflumilast",
+    "Añadir un corticoide inhalado (triple terapia)"
+   ],
+   "correcta": "D",
+   "explicacion": "Sigue exacerbando con LABA + LAMA y tiene eosinófilos ≥ 300 (≥ 100 ya cuenta) → añadir CORTICOIDE INHALADO (triple terapia). ❌ B y C: azitromicina y roflumilast (este, si FEV1 < 50 % y bronquitis crónica) son opciones si sigue exacerbando con eosinófilos bajos o ya con triple terapia. ❌ A: desescalar no tiene sentido.",
+   "id": "q07"
+  },
+  {
+   "tema": "Neumología · TEP",
+   "origen": "propia",
+   "enunciado": "Mujer de 55 años con TEP. TA 125/80 mmHg, sin hipotensión. La angio-TC muestra dilatación del ventrículo derecho y la troponina está elevada. ¿Cuál es la actitud correcta?",
+   "opciones": [
+    "Anticoagulación con heparina, ingreso con monitorización y fibrinolisis solo si se descompensa",
+    "Fibrinolisis sistémica inmediata",
+    "Filtro de vena cava",
+    "Anticoagulación oral y alta precoz a domicilio"
+   ],
+   "correcta": "A",
+   "explicacion": "Normotensa + disfunción de VD + troponina elevada = riesgo INTERMEDIO-ALTO → anticoagular (HBPM) y MONITORIZAR; fibrinolisis de RESCATE si se inestabiliza. ❌ B: la fibrinolisis de entrada es para el TEP de alto riesgo (hipotensión/shock). ❌ C: el filtro, solo si no se puede anticoagular. ❌ D: el alta precoz es para el riesgo bajo.",
+   "id": "q08"
+  },
+  {
+   "tema": "Neumología · Pleura",
+   "origen": "propia",
+   "enunciado": "Varón de 50 años con neumonía y derrame pleural. Toracocentesis: líquido turbio no purulento, pH 7,05, glucosa 30 mg/dL y LDH 1.500 U/L. ¿Qué hay que hacer?",
+   "opciones": [
+    "Solo antibiótico y control radiológico",
+    "Pleurodesis con talco",
+    "Colocar un tubo de drenaje torácico",
+    "Toracocentesis evacuadora y repetir en 1 semana"
+   ],
+   "correcta": "C",
+   "explicacion": "Derrame paraneumónico COMPLICADO: pH < 7,20, glucosa < 60 mg/dL o LDH muy alta (o pus = empiema) → DRENAJE con tubo + antibiótico. ❌ A: con solo antibiótico se tabica. ❌ B: la pleurodesis es para derrames malignos recidivantes. ❌ D: una punción aislada no basta.",
+   "id": "q09"
+  },
+  {
+   "tema": "Neumología · Cáncer de pulmón",
+   "origen": "propia",
+   "enunciado": "Fumador de 64 años con una masa hiliar y calcio de 13,5 mg/dL (normal 8,5-10,5) con PTH suprimida. ¿Cuál es el tipo histológico más probable?",
+   "opciones": [
+    "Adenocarcinoma",
+    "Carcinoma epidermoide",
+    "Carcinoma microcítico",
+    "Carcinoma de células grandes"
+   ],
+   "correcta": "B",
+   "explicacion": "Hipercalcemia con PTH baja = secreción de PTHrP (péptido relacionado con la PTH) → carcinoma EPIDERMOIDE (central, hiliar, fumador). ❌ C: el microcítico da SIADH y Cushing (ACTH ectópica), no hipercalcemia. ❌ A: periférico, más en no fumadores y mujeres.",
+   "id": "q10"
+  },
+  {
+   "tema": "Neumología · Intersticiales",
+   "origen": "propia",
+   "enunciado": "Varón de 70 años, exfumador, con disnea progresiva y crepitantes «en velcro» en ambas bases. La TCAR muestra un patrón de neumonía intersticial usual con panalización subpleural basal, sin otra causa. ¿Qué tratamiento está indicado?",
+   "opciones": [
+    "Antifibrótico (nintedanib o pirfenidona)",
+    "Prednisona a dosis altas",
+    "Prednisona + azatioprina + N-acetilcisteína",
+    "Ciclofosfamida"
+   ],
+   "correcta": "A",
+   "explicacion": "Patrón NIU típico sin causa = FIBROSIS PULMONAR IDIOPÁTICA → ANTIFIBRÓTICOS (frenan el descenso de la capacidad vital) y valorar trasplante. ❌ B, C y D: los corticoides e inmunosupresores NO sirven en la FPI; la triple terapia aumentó la mortalidad.",
+   "id": "q11"
+  },
+  {
+   "tema": "Nefrología · Glomerulopatías",
+   "origen": "propia",
+   "enunciado": "Varón de 56 años con edemas, proteinuria de 9 g/24 h, albúmina 2,1 g/dL (normal 3,5-5) y sedimento sin hematíes. Anticuerpos anti-PLA2R positivos. ¿Diagnóstico más probable?",
+   "opciones": [
+    "Enfermedad de cambios mínimos",
+    "Glomeruloesclerosis focal y segmentaria",
+    "Nefropatía IgA",
+    "Glomerulonefritis membranosa"
+   ],
+   "correcta": "D",
+   "explicacion": "Síndrome nefrótico del adulto + anti-PLA2R = MEMBRANOSA primaria (causa más frecuente de nefrótico en el adulto). Detección rápida: espículas en la plata, depósitos subepiteliales, anti-PLA2R. ❌ A: niños. ❌ C: hematuria tras infección. ❌ B: no tiene anticuerpo marcador.",
+   "id": "q12"
+  },
+  {
+   "tema": "Nefrología · Potasio",
+   "origen": "propia",
+   "enunciado": "Paciente con enfermedad renal crónica, potasio de 7,2 mEq/L (normal 3,5-5) y ondas T picudas con QRS ensanchado en el ECG. ¿Qué es lo PRIMERO que hay que administrar?",
+   "opciones": [
+    "Resinas de intercambio iónico",
+    "Gluconato cálcico intravenoso",
+    "Furosemida",
+    "Insulina con glucosa"
+   ],
+   "correcta": "B",
+   "explicacion": "Hiperpotasemia con cambios en el ECG → 1.º GLUCONATO CÁLCICO: estabiliza la membrana del miocardio en minutos (no baja el potasio). Después, meter el K en la célula (insulina + glucosa, salbutamol) y sacarlo del cuerpo (resinas, diuréticos, diálisis). ❌ D va en 2.º lugar; ❌ A y C son lentas.",
+   "id": "q13"
+  },
+  {
+   "tema": "Nefrología · Sodio",
+   "origen": "propia",
+   "enunciado": "Mujer de 72 años, asintomática, con sodio de 128 mEq/L (normal 135-145), euvolémica, osmolalidad urinaria 450 mOsm/kg, sodio urinario 60 mEq/L y función tiroidea y suprarrenal normales. ¿Cuál es el tratamiento inicial?",
+   "opciones": [
+    "Restricción hídrica",
+    "Suero salino hipertónico al 3 %",
+    "Suero salino fisiológico",
+    "Hemodiálisis"
+   ],
+   "correcta": "A",
+   "explicacion": "Hiponatremia euvolémica + orina concentrada (> 100) + Na urinario alto (> 40) con tiroides y suprarrenal normales = SIADH. Leve y asintomática → RESTRICCIÓN HÍDRICA (si falla: urea oral o vaptanes, que bloquean el receptor V2 de la ADH). ❌ B: hipertónico solo si hay síntomas graves. ❌ C: el fisiológico puede EMPEORAR el SIADH (excreta la sal y retiene el agua).",
+   "id": "q14"
+  },
+  {
+   "tema": "Nefrología · Fracaso renal agudo",
+   "origen": "propia",
+   "enunciado": "Varón de 80 años con vómitos y diarrea durante 4 días. Creatinina 2,8 mg/dL (basal 1,0). Sodio en orina 12 mEq/L, EFNa 0,4 % y osmolalidad urinaria 600 mOsm/kg. ¿Qué tipo de fracaso renal tiene?",
+   "opciones": [
+    "Necrosis tubular aguda",
+    "Nefritis intersticial aguda",
+    "Prerrenal",
+    "Obstructivo"
+   ],
+   "correcta": "C",
+   "explicacion": "Riñón que AHORRA sodio y concentra: Na orina < 20, EFNa < 1 %, osmolalidad urinaria > 500 → PRERRENAL (por la deshidratación). ❌ A: en la NTA el túbulo no reabsorbe: Na orina > 40, EFNa > 2 %, orina isostenúrica (~300).",
+   "id": "q15"
+  },
+  {
+   "tema": "Ginecología · Hipertensión en el embarazo",
+   "origen": "propia",
+   "enunciado": "Gestante de 34 semanas con TA 165/112 mmHg, proteinuria y cefalea intensa con fotopsias. ¿Qué fármaco es fundamental para prevenir la eclampsia?",
+   "opciones": [
+    "Labetalol",
+    "Hidralazina",
+    "Sulfato de magnesio",
+    "Diazepam"
+   ],
+   "correcta": "C",
+   "explicacion": "Preeclampsia con criterios de gravedad (TA ≥ 160/110, cefalea, fotopsias) → SULFATO DE MAGNESIO para PREVENIR las convulsiones (vigilar reflejos, diuresis y respiración; antídoto: gluconato cálcico). ❌ A y B bajan la TA pero no previenen la eclampsia. ❌ D: el diazepam no es de elección.",
+   "id": "q16"
+  },
+  {
+   "tema": "Ginecología · Hemorragias del 3.er trimestre",
+   "origen": "propia",
+   "enunciado": "Gestante de 35 semanas con preeclampsia que presenta dolor abdominal brusco, sangrado vaginal oscuro escaso, útero «de piedra» y bradicardia fetal de 90 lpm. ¿Cuál es la actitud?",
+   "opciones": [
+    "Cesárea urgente",
+    "Tocolisis y corticoides",
+    "Inducción del parto y vigilancia",
+    "Ecografía transvaginal y actitud expectante"
+   ],
+   "correcta": "A",
+   "explicacion": "Preeclampsia + dolor brusco + hipertonía + sangre oscura + bradicardia = ABRUPTIO con feto VIVO en riesgo → EXTRACCIÓN URGENTE (cesárea). ❌ B: la tocolisis está contraindicada. ❌ C: no da tiempo a un parto inducido con bradicardia. ❌ D: la expectante es para la placenta previa leve con feto inmaduro.",
+   "id": "q17"
+  },
+  {
+   "tema": "Ginecología · Cáncer de mama",
+   "origen": "propia",
+   "enunciado": "Mujer de 66 años operada con tumorectomía y BSGC: carcinoma ductal infiltrante de 1,4 cm, grado 1, ganglio centinela negativo, RE 95 %, HER2 negativo, Ki67 8 %. ¿Tratamiento adyuvante?",
+   "opciones": [
+    "QT con antraciclinas y taxanos, RT e inhibidor de la aromatasa",
+    "Solo RT",
+    "Trastuzumab y RT",
+    "RT e inhibidor de la aromatasa, sin QT"
+   ],
+   "correcta": "D",
+   "explicacion": "Regla de 3 preguntas: ¿RH +? SÍ → hormonoterapia (posmenopáusica → IA) · ¿HER2 +? NO → sin trastuzumab · ¿Saint-Gallen? NO (ganglio −, ≤ 2 cm, Ki67 bajo = LUMINAL A, 66 años) → sin QT · conservadora → RT. ❌ A: sin criterios de QT. ❌ B: RH + siempre lleva hormonoterapia. ❌ C: HER2 negativo.",
+   "id": "q18"
+  },
+  {
+   "tema": "Ginecología · Diabetes gestacional",
+   "origen": "propia",
+   "enunciado": "Gestante de 26 semanas, sin factores de riesgo, con un test de O'Sullivan (50 g de glucosa) de 152 mg/dL a la hora. ¿Qué hay que hacer?",
+   "opciones": [
+    "Diagnosticar diabetes gestacional e iniciar insulina",
+    "Realizar una sobrecarga oral con 100 g de glucosa",
+    "Repetir el O'Sullivan en 4 semanas",
+    "Nada: es normal"
+   ],
+   "correcta": "B",
+   "explicacion": "El O'Sullivan es CRIBADO (positivo si ≥ 140 mg/dL); no diagnostica. Si es positivo → SOG de 100 g (diagnóstica con 2 o más valores alterados). ❌ A: no hay diagnóstico todavía (y el 1.er escalón sería dieta). ❌ C y D: 152 ya es positivo.",
+   "id": "q19"
+  },
+  {
+   "tema": "Digestivo · Cáncer colorrectal",
+   "origen": "propia",
+   "enunciado": "¿Cuál es el cribado poblacional del cáncer colorrectal en la población de riesgo medio en España?",
+   "opciones": [
+    "Colonoscopia cada 10 años desde los 40 años",
+    "Sangre oculta en heces anual desde los 45 años",
+    "Sangre oculta en heces inmunológica cada 2 años entre los 50 y los 69 años",
+    "Colonoscopia virtual cada 5 años desde los 50 años"
+   ],
+   "correcta": "C",
+   "explicacion": "Programa poblacional español: SOH INMUNOLÓGICA BIENAL de 50 a 69 años; si es positiva → colonoscopia. La colonoscopia directa es para el riesgo alto (familiares, EII, Lynch…), no para el cribado poblacional.",
+   "id": "q20"
+  },
+  {
+   "tema": "Digestivo · Cáncer colorrectal",
+   "origen": "propia",
+   "enunciado": "Varón de 62 años con un adenocarcinoma de recto a 7 cm del margen anal, estadificado por RM pélvica como T3N1, sin metástasis. ¿Cuál es el tratamiento?",
+   "opciones": [
+    "Tratamiento neoadyuvante (QT-RT) seguido de resección con escisión total del mesorrecto",
+    "Resección directa y QT adyuvante solo si hay ganglios positivos",
+    "Polipectomía endoscópica",
+    "QT paliativa"
+   ],
+   "correcta": "A",
+   "explicacion": "Recto MEDIO-BAJO localmente avanzado (T3-T4 o N+) → NEOADYUVANCIA (QT-RT o terapia neoadyuvante total) y después cirugía con ESCISIÓN TOTAL DEL MESORRECTO. Es distinto del colon, que se opera de entrada. ❌ B: es el esquema del colon. ❌ C: solo para pólipos malignizados favorables. ❌ D: no hay metástasis.",
+   "id": "q21"
+  },
+  {
+   "tema": "Dermatología · Melanoma",
+   "origen": "propia",
+   "enunciado": "Mujer de 45 años con un melanoma de extensión superficial en la espalda, de 1,2 mm de Breslow, sin ulceración y sin adenopatías palpables. ¿Qué actitud es la correcta?",
+   "opciones": [
+    "Ampliación con margen de 0,5 cm, sin más estudios",
+    "Ampliación con margen de 1-2 cm y biopsia selectiva del ganglio centinela",
+    "Linfadenectomía regional directa",
+    "Ampliación con margen de 3 cm e interferón"
+   ],
+   "correcta": "B",
+   "explicacion": "Margen según el Breslow: in situ 0,5 cm · ≤ 1 mm 1 cm · 1-2 mm 1-2 cm · > 2 mm 2 cm. BSGC si Breslow > 0,8 mm (o ≤ 0,8 ulcerado). ❌ A: margen del in situ. ❌ C: la linfadenectomía directa solo si hay adenopatías clínicas. ❌ D: el interferón ya no se usa; el margen máximo es 2 cm.",
+   "id": "q22"
+  },
+  {
+   "tema": "Dermatología · Ampollosas",
+   "origen": "propia",
+   "enunciado": "Varón de 82 años con prurito intenso y ampollas grandes y TENSAS sobre piel eritematosa en el abdomen y la cara interna de los muslos, sin lesiones en las mucosas. Signo de Nikolsky negativo. ¿Diagnóstico más probable?",
+   "opciones": [
+    "Pénfigo vulgar",
+    "Dermatitis herpetiforme",
+    "Necrólisis epidérmica tóxica",
+    "Penfigoide ampolloso"
+   ],
+   "correcta": "D",
+   "explicacion": "Anciano + prurito + ampollas TENSAS + Nikolsky NEGATIVO + sin mucosas = PENFIGOIDE AMPOLLOSO (ampolla SUBepidérmica, anti-BP180/BP230). ❌ A: pénfigo = ampollas FLÁCIDAS, Nikolsky +, mucosas afectadas (ampolla intraepidérmica). ❌ B: vesículas pequeñas muy pruriginosas en codos y rodillas, celiaquía. ❌ C: por fármacos, Nikolsky +, despegamiento extenso y mucosas.",
+   "id": "q23"
+  },
+  {
+   "tema": "Psiquiatría · Antipsicóticos",
+   "origen": "propia",
+   "enunciado": "Varón de 28 años que empezó con haloperidol hace 5 días. Presenta fiebre de 39,8 °C, rigidez muscular intensa, sudoración, TA fluctuante y confusión. CK 12.000 U/L (normal < 200). ¿Cuál es el manejo?",
+   "opciones": [
+    "Aumentar la dosis de haloperidol por agitación",
+    "Añadir biperideno y mantener el antipsicótico",
+    "Retirar el antipsicótico, medidas de soporte y dantroleno o bromocriptina",
+    "Paracetamol y antibiótico empírico, manteniendo el antipsicótico"
+   ],
+   "correcta": "C",
+   "explicacion": "Fiebre + RIGIDEZ + disautonomía + confusión + CK muy alta tras empezar un antipsicótico = SÍNDROME NEUROLÉPTICO MALIGNO → RETIRAR el antipsicótico, soporte (hidratación por la rabdomiólisis) y dantroleno (relajante muscular) o bromocriptina (agonista dopaminérgico). ❌ B: el biperideno es para la distonía aguda. ❌ A y D: mantener el fármaco puede matar.",
+   "id": "q24"
+  },
+  {
+   "tema": "Otorrino · Vértigo",
+   "origen": "propia",
+   "enunciado": "Mujer de 60 años con crisis de vértigo de segundos de duración al girarse en la cama, sin hipoacusia ni acúfenos. En la maniobra de Dix-Hallpike hacia la derecha aparece un nistagmo rotatorio con latencia de unos segundos y que se agota. ¿Cuál es el tratamiento?",
+   "opciones": [
+    "Betahistina de forma crónica",
+    "Maniobra de reposicionamiento de Epley",
+    "Corticoides intratimpánicos",
+    "Sedantes vestibulares durante 3 meses"
+   ],
+   "correcta": "B",
+   "explicacion": "Vértigo de SEGUNDOS con los cambios de posición + Dix-Hallpike positivo (latencia, nistagmo rotatorio, agotable) = VÉRTIGO POSICIONAL PAROXÍSTICO BENIGNO (otolitos en el conducto semicircular posterior) → maniobra de EPLEY. ❌ A y C: son de la enfermedad de Ménière. ❌ D: los sedantes vestibulares retrasan la compensación; solo unos días.",
+   "id": "q25"
+  }
+ ]
+}
