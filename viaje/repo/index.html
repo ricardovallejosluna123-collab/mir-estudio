@@ -103,6 +103,14 @@
   #finished.on { display: flex; }
   #finished .big { font-size: 44px; }
 
+  #btnNote.has { background: #ffe2a8; border-radius: 10px; }
+  #noteBox { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-start; justify-content: center; padding: calc(var(--top) + 56px) 16px 16px; z-index: 9; }
+  #noteBox.on { display: flex; }
+  #noteBox .card-box { width: 100%; max-width: 440px; margin: 0; }
+  #noteText { width: 100%; height: 110px; font: inherit; padding: 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--ink); resize: none; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 4px; }
+  .chips button { padding: 8px 12px; border-radius: 99px; background: var(--bg); color: var(--ink); border: 1px solid var(--line); font-size: 15px; }
+
   /* Diálogo y aviso */
   #modal { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: center; justify-content: center; padding: 24px; z-index: 10; }
   #modal.on { display: flex; }
@@ -116,7 +124,7 @@
 <body>
 
 <section id="home" class="screen on">
-  <div class="brand"><img src="./apple-touch-icon.png" alt=""><h1>Anki Viaje</h1><span class="pill">v4 · por asignatura</span></div>
+  <div class="brand"><img src="./apple-touch-icon.png" alt=""><h1>Anki Viaje</h1><span class="pill">v5 · con notas</span></div>
 
   <div id="deckBox" class="card-box" hidden>
     <p class="deck-name" id="deckName"></p>
@@ -165,7 +173,8 @@
     <button id="btnBack">‹ Mazos</button>
     <div class="tcounts"><span id="sNew" style="color:var(--new)">0</span><span id="sLrn" style="color:var(--lrn)">0</span><span id="sRev" style="color:var(--rev)">0</span></div>
     <span class="timer ok" id="timer" aria-label="Segundos restantes">25</span>
-    <button id="btnUndo">Deshacer</button>
+    <button id="btnNote" aria-label="Nota para la auditoría">✏️</button>
+    <button id="btnUndo" aria-label="Deshacer" style="font-size:22px">↶</button>
   </div>
   <div class="crono" id="crono"><span id="cAsig"></span><span id="cTime"></span></div>
   <iframe id="frame" title="Tarjeta" sandbox="allow-scripts"></iframe>
@@ -187,6 +196,13 @@
   </div>
 </section>
 
+<div id="noteBox"><div class="card-box">
+  <p class="deck-name">¿Qué quieres cambiar de esta tarjeta?</p>
+  <div class="chips" id="chips"></div>
+  <textarea id="noteText" placeholder="Escribe o dicta aquí…"></textarea>
+  <button class="btn btn-primary" id="nSave">Guardar nota</button>
+  <button class="btn btn-quiet" id="nCancel">Cancelar</button>
+</div></div>
 <div id="modal"><div class="card-box">
   <p id="mText"></p>
   <button class="btn btn-primary" id="mOk">Aceptar</button>
@@ -380,6 +396,7 @@ function updateTopCounts() {
   }
   const sentLocked = S.answers.length <= S.sent;
   $("btnUndo").disabled = !S.undo.length || sentLocked;
+  noteIcon();
 }
 
 /* ---------------- Temporizador MIR (25 s) ---------------- */
@@ -444,6 +461,7 @@ function cronoShow() {
   } else $("cAsig").textContent = "";
 }
 function cronoTick() {
+  if (noteAt != null) { C.last = Date.now(); C.act = Date.now(); return; }
   const now = Date.now(), dt = Math.min((now - C.last) / 1000, 5);   // si el iPhone se bloquea, el hueco no cuenta
   C.last = now;
   if (!S || !current || document.hidden || !$("study").classList.contains("on")) { if (C.out == null) C.out = now; return; }
@@ -478,7 +496,7 @@ document.addEventListener("visibilitychange", () => {
   if (document.hidden) { hiddenAt = Date.now(); if (S) saveSession(); }
   else if (hiddenAt != null) {
     const gap = Date.now() - hiddenAt; hiddenAt = null;
-    if (current) { current.shownAt += gap; if (tInt) tick(); }
+    if (current && noteAt == null) { current.shownAt += gap; if (tInt) tick(); }
     cronoAct();
   }
 });
@@ -568,6 +586,38 @@ async function undo() {
   showNext();
 }
 
+/* ---------------- notas para la auditoría ---------------- */
+const CHIPS = ["No la entiendo", "Muy larga", "Dividir en varias", "Dato dudoso", "Falta imagen", "Mal formato"];
+const noteOf = (cid) => (S.notas && S.notas[cid]) ? S.notas[cid].t : (byId.get(cid).aud || "");
+const numNotes = () => Object.values(S.notas || {}).filter((x) => x.t).length;
+let noteAt = null;   // hora en que se abrió: ese rato no cuenta en el temporizador
+function openNote() {
+  if (!current || noteAt != null) return;
+  noteAt = Date.now(); $("noteText").value = noteOf(current.cid); $("noteBox").classList.add("on");
+}
+function closeNote() {
+  if (noteAt == null) return;
+  if (current) { current.shownAt += Date.now() - noteAt; noteIcon(); }
+  noteAt = null; $("noteText").blur(); $("noteBox").classList.remove("on"); cronoAct();
+}
+function noteIcon() { $("btnNote").disabled = !current; $("btnNote").classList.toggle("has", !!current && !!noteOf(current.cid)); }
+async function saveNote() {
+  if (!current) return closeNote();
+  const t = $("noteText").value.trim(), cid = current.cid;
+  if (t !== noteOf(cid)) {
+    S.notas = S.notas || {}; S.notas[cid] = { t, at: Date.now() }; S.notasDirty = true;
+    await saveSession(); toast(t ? "Nota guardada para la auditoría" : "Nota borrada");
+  }
+  closeNote();
+}
+for (const c of CHIPS) {
+  const b = document.createElement("button"); b.textContent = c;
+  b.onclick = () => { const x = $("noteText"), v = x.value.trimEnd(); x.value = v ? v + "\n" + c + ": " : c + ": "; x.focus(); cronoAct(); };
+  $("chips").append(b);
+}
+$("btnNote").onclick = openNote; $("nSave").onclick = saveNote; $("nCancel").onclick = closeNote;
+$("noteText").oninput = () => cronoAct();
+
 /* ---------------- inicio ---------------- */
 function refreshHome() {
   const has = !!(bundle && S);
@@ -583,7 +633,8 @@ function refreshHome() {
   const pend = S.answers.length - S.sent;
   $("answeredInfo").innerHTML = `Respondidas: <b>${S.answers.length}</b>` +
     (pend > 0 ? ` · <span class="pill">${pend} sin enviar al PC</span>` : (S.answers.length ? " · todo enviado ✓" : "")) +
-    (todayStats() ? `<br>${todayStats()}` : "");
+    (todayStats() ? `<br>${todayStats()}` : "") +
+    (numNotes() ? `<br>📝 ${numNotes()} ${numNotes() === 1 ? "nota" : "notas"} para la auditoría${S.notasDirty ? " · sin enviar" : ""}` : "");
   const left = c.n + c.l + c.r;
   $("btnStudy").textContent = left ? "Estudiar todo seguido" : "Mazo terminado";
   const gs = [...new Set(bundle.cards.map((x) => x.g || ""))], box = $("decks");
@@ -600,7 +651,7 @@ function refreshHome() {
     box.append(row);
   }
   $("btnStudy").disabled = !left;
-  $("btnSend").disabled = !S.answers.length;
+  $("btnSend").disabled = !S.answers.length && !S.notas;
   $("btnCopy").hidden = !S.answers.length;
   $("btnSend").textContent = pend > 0 ? `Enviar repasos al PC (${pend} nuevos)`
     : (S.answers.length ? "Volver a enviar repasos al PC" : "Enviar repasos al PC");
@@ -620,8 +671,8 @@ async function loadFile(file) {
   if (data.format === FORMAT_RESULTS) { await tell("Ese es un archivo de REPASOS (para el PC). Aquí debes cargar el archivo «mazo_…» exportado desde Anki."); return; }
   if (data.format !== FORMAT_DECK || !Array.isArray(data.cards)) { await tell("Ese archivo no es un mazo de Anki Viaje."); return; }
   if (S && data.export_id === S.exportId) { await tell("Ese mazo ya está cargado. Tu progreso sigue aquí."); return; }
-  if (S && S.answers.length > S.sent) {
-    const ok = await ask(`Tienes ${S.answers.length - S.sent} respuestas del mazo actual SIN ENVIAR al PC. Si cargas otro mazo se perderán.\n\n¿Enviarlas primero?`, "Enviar primero", "Cargar igualmente");
+  if (S && (S.answers.length > S.sent || S.notasDirty)) {
+    const ok = await ask(`Tienes ${S.answers.length - S.sent} respuestas${S.notasDirty ? " y notas" : ""} del mazo actual SIN ENVIAR al PC. Si cargas otro mazo se perderán.\n\n¿Enviarlas primero?`, "Enviar primero", "Cargar igualmente");
     if (ok) { await sendResults(); return; }
   }
   const newS = buildSession(data);
@@ -640,7 +691,8 @@ function resultsPayload() {
     crono[k].tarjetas = S.answers.filter((x) => x.at >= t0 && x.at < t0 + 864e5).length;
     crono[k].total_s = Math.round(crono[k].total_s * 10) / 10;
   }
-  return { crono, format: FORMAT_RESULTS, version: 1, export_id: S.exportId, deck: S.deck, created: Date.now(), answers: S.answers };
+  const notas = Object.entries(S.notas || {}).map(([cid, x]) => ({ cid: +cid, t: x.t, at: x.at }));
+  return { crono, notas, format: FORMAT_RESULTS, version: 1, export_id: S.exportId, deck: S.deck, created: Date.now(), answers: S.answers };
 }
 
 function afterSend() {
@@ -649,11 +701,11 @@ function afterSend() {
 }
 
 async function copyResults() {
-  if (!S || !S.answers.length) return;
+  if (!S || (!S.answers.length && !S.notas)) return;
   const total = S.answers.length;
   try {
     await navigator.clipboard.writeText(JSON.stringify(resultsPayload()));
-    S.sent = total; await saveSession();
+    S.sent = total; S.notasDirty = false; await saveSession();
     await tell("Repasos copiados.\n\n1) Pégalos en WhatsApp, en el chat contigo mismo, y envíalos.\n2) En el PC copia ese mensaje y en Anki usa Herramientas → «Anki Viaje: pegar repasos copiados como texto».");
   } catch (e) {
     await tell("No se pudo copiar: " + (e && e.message ? e.message : e));
@@ -662,7 +714,7 @@ async function copyResults() {
 }
 
 async function sendResults() {
-  if (!S || !S.answers.length) return;
+  if (!S || (!S.answers.length && !S.notas)) return;
   const payload = resultsPayload();
   const d = new Date();
   const stamp = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}_${String(d.getHours()).padStart(2, "0")}${String(d.getMinutes()).padStart(2, "0")}`;
@@ -674,7 +726,7 @@ async function sendResults() {
   try {
     if (navigator.canShare && navigator.canShare({ files: [file] })) {
       await navigator.share({ files: [file] });
-      S.sent = total; await saveSession();
+      S.sent = total; S.notasDirty = false; await saveSession();
       toast("Listo. Ahora impórtalo en Anki del PC.", 3500);
     } else problem = "Este navegador no permite compartir archivos.";
   } catch (e) {
@@ -705,7 +757,7 @@ $("night").onchange = () => {
   if (current) renderCard(byId.get(current.cid), current.answerShown ? "a" : "q");
 };
 document.addEventListener("keydown", (e) => {   // por si usas teclado
-  if (!$("study").classList.contains("on")) return;
+  if (!$("study").classList.contains("on") || noteAt != null || $("modal").classList.contains("on")) return;
   if (e.key === " " || e.key === "Enter") { e.preventDefault(); current && !current.answerShown ? showAnswer() : answer(3); }
   else if ("1234".includes(e.key) && e.key.length === 1) answer(+e.key);
   else if (e.key === "z" || e.key === "u") undo();

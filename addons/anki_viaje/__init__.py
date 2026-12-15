@@ -329,13 +329,16 @@ def _import_results(results: dict) -> None:
         )
         return
     pending = core.pending_answers(results, record)
-    if not pending:
+    notas = core.pending_notas(results, record)
+    if not pending and not notas:
         showInfo("Estos repasos ya estaban importados. No hay nada nuevo.", title="Anki Viaje")
         return
     n_cards = len({a["cid"] for a in pending})
     if not askUser(
         f"Se aplicarán {len(pending)} respuestas ({n_cards} tarjetas) del mazo "
-        f"«{record['deck']}».\n\nAntes se hará una copia de seguridad automática. "
+        f"«{record['deck']}»"
+        + (f" y {len(notas)} notas de auditoría" if notas else "")
+        + ".\n\nAntes se hará una copia de seguridad automática. "
         "¿Continuar?",
         title="Anki Viaje",
     ):
@@ -347,12 +350,14 @@ def _import_results(results: dict) -> None:
             backup_folder=mw.pm.backupFolder(), force=True, wait_for_completion=True
         )
         try:
-            return core.apply_results(
+            res = core.apply_results(
                 col,
                 results,
                 record,
                 progress=lambda i, n: _set_progress(f"Aplicando repasos {i}/{n}…", i, n),
             )
+            res["notas"] = core.apply_notas(col, results, record)
+            return res
         finally:
             # guardar siempre el avance, incluso si algo falla a mitad
             core.save_registry(reg_path, reg)
@@ -370,6 +375,8 @@ def _import_results(results: dict) -> None:
             f"<b>✔ {s['applied']} repasos aplicados</b><br>"
             f"Otra vez {r[1]} · Difícil {r[2]} · Bien {r[3]} · Fácil {r[4]}<br><br>"
         )
+        if s["notas"]:
+            msg += f"📝 {s['notas']} notas guardadas para la auditoría.<br><br>"
         if tiempos:
             msg += f"⏱ Tiempos del viaje sumados a: {tiempos}.<br><br>"
         if s["conflict_cards"]:

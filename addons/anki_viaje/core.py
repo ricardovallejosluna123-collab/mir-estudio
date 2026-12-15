@@ -20,6 +20,11 @@ from anki.collection import Collection, SearchNode
 from anki.scheduler.v3 import CardAnswer
 from anki.sound import SoundOrVideoTag
 
+try:
+    from . import nota
+except ImportError:  # pruebas sin Anki
+    import nota
+
 FORMAT_DECK = "anki-viaje-mazo"
 FORMAT_RESULTS = "anki-viaje-repasos"
 VERSION = 1
@@ -343,8 +348,8 @@ def export_deck(
             progress(i, total)
         ro = card.render_output(reload=True, browser=False)
         tags = {"q": ro.question_av_tags, "a": ro.answer_av_tags}
-        q = _TYPE_RE.sub("", ro.question_text)
-        a = _TYPE_RE.sub("", ro.answer_text)
+        q = nota.quitar(_TYPE_RE.sub("", ro.question_text))
+        a = nota.quitar(_TYPE_RE.sub("", ro.answer_text))
         q = _av_to_html(q, "q", tags, media)
         a = _av_to_html(a, "a", tags, media)
         q = media.rewrite(q)
@@ -387,6 +392,9 @@ def export_deck(
                 "step": cur_step,
             }
         )
+        aud = nota.leer(card.note())[0]
+        if aud:
+            out_cards[-1]["aud"] = aud
         expected[str(card.id)] = card.reps
 
     export_id = uuid.uuid4().hex[:12]
@@ -599,3 +607,29 @@ def merge_cronometro(data: dict, results: dict, record: dict) -> float:
                 d["tramos"].append(nuevo)
         seen[day] = c
     return added
+
+
+# ---------------------------------------------------------------------------
+# Notas de auditoría escritas en el iPhone
+# ---------------------------------------------------------------------------
+
+
+def pending_notas(results: dict, record: dict) -> list[dict]:
+    hechas = record.get("notas", {})
+    return [n for n in results.get("notas") or [] if hechas.get(str(n["cid"])) != n["at"]]
+
+
+def apply_notas(col: Collection, results: dict, record: dict) -> int:
+    hechas = record.setdefault("notas", {})
+    n = 0
+    for x in pending_notas(results, record):
+        try:
+            note = col.get_card(int(x["cid"])).note()
+        except Exception:  # noqa: BLE001
+            continue
+        fecha = datetime.date.fromtimestamp(x["at"] / 1000).isoformat()
+        nota.poner(note, x["t"], fecha)
+        col.update_note(note)
+        hechas[str(x["cid"])] = x["at"]
+        n += 1
+    return n

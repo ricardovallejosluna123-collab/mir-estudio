@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 15 dic 12:30 · ✅ NOTAS DE AUDITORÍA: complemento nuevo `addons/auditoria_mir` instalado en la LAPTOP (falta en la PC: `addons/paquetes/auditoria_mir.ankiaddon` + el nuevo `anki_viaje.ankiaddon`); app del iPhone v5 con ✏️ (las notas viajan con los repasos). Detalle en `metodo.md` → «Auditoría de Ankis».
 - 15 dic 12:10 · Anki Viaje v4 publicada: lista de asignaturas con contadores (nuevas/aprendiendo/repasar); se toca una y solo salen las suyas; al acabarla, «Elegir otra asignatura». Conserva el mazo y los repasos ya cargados. El complemento no cambia.
 - 15 dic 12:02 · Mazo MIR exportado al iPhone (registro en addons21/anki_viaje/user_files/exportaciones_Usuario_1.json de la laptop); app v3 instalada desde Safari. No repasar en la laptop hasta importar los repasos.
 - 15 dic · Enviado DG T28 B2 (Hoy 1/4; clave en bloques/2026-12-15/DG_T28_B2_LEEME.md). Lo responde en la terminal (18-19 h). Siguen T28 B3, B4 y T36 B1. Pendientes del día: importar repasos del iPhone, tarjetas que te debo GC T29, test POST GC, mini simulacro 2.
