@@ -11,21 +11,28 @@ import datetime
 import json
 import os
 import re
+import sys
 
 from aqt import mw
 from aqt.operations import QueryOp
 from aqt.qt import (
     QAction,
+    QBuffer,
+    QByteArray,
+    QColor,
     QComboBox,
     QDesktopServices,
     QDialog,
     QDialogButtonBox,
     QFileDialog,
     QFormLayout,
+    QImage,
     QInputDialog,
     QLabel,
+    QPainter,
     QSpinBox,
     QStandardPaths,
+    Qt,
     QUrl,
     QVBoxLayout,
 )
@@ -49,6 +56,57 @@ def _set_progress(label: str, value: int, maximum: int) -> None:
             pass
 
     mw.taskman.run_on_main(upd)
+
+
+def _shrink(data: bytes, mime: str) -> tuple[bytes, str]:
+    """Aligera la imagen para el iPhone (máx. 1600 px). Si no ahorra, va la original."""
+    if len(data) < 120_000:
+        return data, mime
+    img = QImage.fromData(data)
+    if img.isNull():
+        return data, mime
+    if max(img.width(), img.height()) > 1600:
+        img = img.scaled(
+            1600, 1600,
+            Qt.AspectRatioMode.KeepAspectRatio,
+            Qt.TransformationMode.SmoothTransformation,
+        )
+    flat = QImage(img.size(), QImage.Format.Format_RGB32)
+    flat.fill(QColor("white"))  # el JPEG no admite transparencia
+    painter = QPainter(flat)
+    painter.drawImage(0, 0, img)
+    painter.end()
+    raw = QByteArray()
+    buf = QBuffer(raw)
+    buf.open(QBuffer.OpenModeFlag.WriteOnly)
+    flat.save(buf, "JPG", 85)
+    buf.close()
+    out = bytes(raw.data())
+    return (out, "image/jpeg") if 0 < len(out) < len(data) else (data, mime)
+
+
+def _save_times(results: dict, answers: list, record: dict) -> str:
+    """Pasa los tiempos del viaje al Temporizador y al Cronómetro MIR, si están instalados."""
+    msg = []
+    tmod = sys.modules.get("temporizador_mir")
+    if tmod:
+        try:
+            lim, _, tope = tmod._cfg()
+            data = tmod._load()
+            if core.merge_temporizador(data, answers, lim, tope):
+                tmod._save(data)
+                msg.append("Temporizador")
+        except Exception:  # noqa: BLE001
+            pass
+    cmod = sys.modules.get("cronometro_mir")
+    if cmod:
+        try:
+            if core.merge_cronometro(cmod._load(), results, record):
+                cmod._save()
+                msg.append("Cronómetro")
+        except Exception:  # noqa: BLE001
+            pass
+    return " y ".join(msg)
 
 
 def _folder(kind) -> str:
@@ -79,14 +137,15 @@ class ExportDialog(QDialog):
         self.deck = QComboBox()
         names = sorted(d.name for d in mw.col.decks.all_names_and_ids())
         self.deck.addItems(names)
-        current = mw.col.decks.current()["name"]
+        current = "MIR" if "MIR" in names else mw.col.decks.current()["name"]
         if current in names:
             self.deck.setCurrentText(current)
         form.addRow("Mazo (incluye subgrupos):", self.deck)
 
         self.days = QSpinBox()
         self.days.setRange(0, 7)
-        self.days.setValue(1)
+        # por la noche se exporta para mañana; de día, lo de hoy
+        self.days.setValue(1 if datetime.datetime.now().hour >= 20 else 0)
         form.addRow("Incluir tarjetas que vencen hasta dentro de (días):", self.days)
         hint = QLabel(
             "<small>1 = hoy y mañana (si exportas la noche antes del viaje). "
@@ -98,6 +157,12 @@ class ExportDialog(QDialog):
         self.new = QSpinBox()
         self.new.setRange(0, 999)
         form.addRow("Tarjetas nuevas a incluir:", self.new)
+        hint2 = QLabel(
+            "<small>Se reparten por asignatura con tus límites de Anki y salen "
+            "una asignatura tras otra.</small>"
+        )
+        hint2.setWordWrap(True)
+        form.addRow("", hint2)
         lay.addLayout(form)
 
         self.summary = QLabel()
@@ -113,12 +178,13 @@ class ExportDialog(QDialog):
         lay.addWidget(bb)
 
         self.deck.currentTextChanged.connect(self._deck_changed)
-        self.days.valueChanged.connect(self._refresh)
+        self.days.valueChanged.connect(self._deck_changed)
         self.new.valueChanged.connect(self._refresh)
         self._deck_changed()
 
-    def _deck_changed(self) -> None:
-        self.new.setValue(core.default_new_limit(mw.col, self.deck.currentText()))
+    def _deck_changed(self, *_args) -> None:
+        self.quotas = core.new_quotas(mw.col, self.deck.currentText(), self.days.value())
+        self.new.setValue(sum(self.quotas.values()))
         self._refresh()
 
     def _refresh(self) -> None:
@@ -127,7 +193,7 @@ class ExportDialog(QDialog):
         except Exception as e:  # noqa: BLE001
             self.summary.setText(f"No pude contar las tarjetas: {e}")
             return
-        new = min(self.new.value(), c["new_available"])
+        new = min(self.new.value(), c["new_available"], sum(self.quotas.values()))
         total = c["review"] + c["learn"] + new
         self.summary.setText(
             f"Se exportarán <b>{total}</b> tarjetas: {c['review']} de repaso, "
@@ -165,6 +231,7 @@ def on_export() -> None:
             days,
             new,
             progress=lambda i, n: _set_progress(f"Preparando tarjetas {i}/{n}…", i, n),
+            shrink=_shrink,
         )
         _set_progress("Guardando archivo…", 0, 0)
         with open(path, "w", encoding="utf-8") as f:
@@ -177,7 +244,12 @@ def on_export() -> None:
         reg["exports"][export_id] = record
         core.save_registry(_registry_path(), reg)
         mb = size / (1024 * 1024)
+        falta = record.get("missing_media") or []
         aviso = (
+            f"<br><br>⚠️ {len(falta)} imagen(es) no están en la carpeta de Anki: "
+            + ", ".join(falta[:5]) if falta else ""
+        )
+        aviso += (
             "<br><br>⚠️ El archivo es grande. WhatsApp lo envía bien como documento, "
             "pero tardará un poco." if mb > 60 else ""
         )
@@ -286,6 +358,9 @@ def _import_results(results: dict) -> None:
             core.save_registry(reg_path, reg)
 
     def done(s: dict) -> None:
+        tiempos = _save_times(results, pending, record)
+        if tiempos:
+            core.save_registry(reg_path, reg)
         try:
             mw.reset()
         except Exception:  # noqa: BLE001
@@ -295,6 +370,8 @@ def _import_results(results: dict) -> None:
             f"<b>✔ {s['applied']} repasos aplicados</b><br>"
             f"Otra vez {r[1]} · Difícil {r[2]} · Bien {r[3]} · Fácil {r[4]}<br><br>"
         )
+        if tiempos:
+            msg += f"⏱ Tiempos del viaje sumados a: {tiempos}.<br><br>"
         if s["conflict_cards"]:
             msg += (
                 f"⚠️ {s['conflict_cards']} tarjeta(s) omitida(s) porque también las "

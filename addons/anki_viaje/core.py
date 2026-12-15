@@ -6,6 +6,7 @@ No importa aqt, así que se puede probar sin la aplicación de escritorio.
 from __future__ import annotations
 
 import base64
+import datetime
 import json
 import mimetypes
 import os
@@ -116,8 +117,10 @@ _TYPE_RE = re.compile(r"\[\[type:[^\]]*\]\]")
 
 
 class _MediaCollector:
-    def __init__(self, media_dir: str):
+    def __init__(self, media_dir: str, shrink=None):
         self.media_dir = media_dir
+        self.shrink = shrink  # función opcional (bytes, mime) -> (bytes, mime)
+        self.missing: set[str] = set()
         self.by_name: dict[str, str] = {}
         self.items: dict[str, dict] = {}
         self.total_bytes = 0
@@ -131,11 +134,17 @@ class _MediaCollector:
             return self.by_name[name]
         path = os.path.join(self.media_dir, name)
         if not os.path.isfile(path):
+            self.missing.add(name)
             return None
         with open(path, "rb") as f:
             data = f.read()
         key = f"__AVM{len(self.items)}__"
         mime = mimetypes.guess_type(name)[0] or "application/octet-stream"
+        if self.shrink and mime in ("image/png", "image/jpeg", "image/webp", "image/bmp"):
+            try:
+                data, mime = self.shrink(data, mime)
+            except Exception:  # noqa: BLE001  (si falla, va la imagen original)
+                pass
         self.items[key] = {
             "name": name,
             "mime": mime,
@@ -211,16 +220,94 @@ def default_new_limit(col: Collection, deck_name: str) -> int:
     return int(conf["new"].get("perDay", 20))
 
 
+def asignatura(deck_name: str) -> str:
+    """«MIR::06 Neumologia::…» -> «Neumologia» (igual que el Cronómetro MIR)."""
+    p = deck_name.split("::")
+    if p[0] == "MIR" and len(p) > 1:
+        x = p[1].strip()
+        return x.split(" ", 1)[1] if x[:2].isdigit() and " " in x else x
+    return p[0]
+
+
+def _grupo(deck_name: str) -> str:
+    """Clave para estudiar por asignatura, una tras otra, en el orden de Anki."""
+    return "::".join(deck_name.split("::")[:2])
+
+
+def _find_node(node, did: int):
+    if node.deck_id == did:
+        return node
+    for ch in node.children:
+        r = _find_node(ch, did)
+        if r:
+            return r
+    return None
+
+
+def new_quotas(col: Collection, deck_name: str, days_ahead: int) -> dict[str, int]:
+    """Nuevas por asignatura según los límites de Anki («Este mazo» incluido).
+
+    Hoy = lo que aún queda hoy; cada día extra suma el límite diario del mazo.
+    """
+    did = col.decks.id_for_name(deck_name)
+    if not did:
+        return {}
+    node = _find_node(col.sched.deck_due_tree(), did)
+    if node is None:
+        return {}
+    children = list(node.children) or [node]
+    out = {}
+    for ch in children:
+        full = col.decks.name(ch.deck_id)
+        n = ch.new_count
+        if days_ahead > 0:
+            d = col.decks.get(ch.deck_id) or {}
+            per = d.get("newLimit")
+            if per is None:
+                per = col.decks.config_dict_for_deck_id(ch.deck_id)["new"].get("perDay", 20)
+            n += int(per) * days_ahead
+        if n > 0:
+            out[full] = n
+    return out
+
+
+def _pick_new(col: Collection, deck_name: str, days_ahead: int, limit: int) -> list:
+    """Elige las nuevas respetando el reparto por asignatura."""
+    if limit <= 0:
+        return []
+    pools = []
+    for full, quota in new_quotas(col, deck_name, days_ahead).items():
+        cards = [col.get_card(c) for c in _search(col, full, "is:new")]
+        names = {c.did: col.decks.name(c.did) for c in cards}
+        cards.sort(key=lambda c: (names[c.did], c.due, c.ord))
+        if cards:
+            pools.append((min(quota, len(cards)), cards))
+    total = sum(q for q, _ in pools)
+    if not total:
+        return []
+    limit = min(limit, total)
+    # si se piden menos que la suma, se recortan todas en proporción
+    raw = [limit * q / total for q, _ in pools]
+    take = [int(x) for x in raw]
+    for i in sorted(range(len(raw)), key=lambda i: take[i] - raw[i])[: limit - sum(take)]:
+        take[i] += 1
+    out = []
+    for n, (_, cards) in zip(take, pools):
+        out.extend(cards[:n])
+    return out
+
+
 def export_deck(
     col: Collection,
     deck_name: str,
     days_ahead: int,
     new_limit: int,
     progress=None,
+    shrink=None,
 ) -> tuple[dict, dict]:
     """Devuelve (paquete para el iPhone, registro para el PC)."""
     today = col.sched.today
-    media = _MediaCollector(col.media.dir())
+    media = _MediaCollector(col.media.dir(), shrink)
     conf_cache: dict = {}
     styles: dict[str, str] = {}
 
@@ -231,21 +318,17 @@ def export_deck(
         c = col.get_card(cid)
         if c.queue == QUEUE_LRN or c.due <= today + days_ahead:
             lrn_ids.append(cid)
-    new_ids: list[int] = []
-    if new_limit > 0:
-        cands = [col.get_card(cid) for cid in _search(col, deck_name, "is:new")]
-        deck_names = {d.id: d.name for d in col.decks.all_names_and_ids()}
-        cands.sort(key=lambda c: (deck_names.get(c.did, ""), c.due, c.ord))
-        new_ids = [c.id for c in cands[:new_limit]]
+    new_cards = _pick_new(col, deck_name, days_ahead, new_limit)
 
     # reviews: más atrasadas primero, aleatorio dentro del mismo día
     rev_cards = [col.get_card(cid) for cid in rev_ids]
     random.shuffle(rev_cards)
     rev_cards.sort(key=lambda c: c.due)
 
-    ordered = [col.get_card(cid) for cid in lrn_ids] + rev_cards + [
-        col.get_card(cid) for cid in new_ids
-    ]
+    ordered = [col.get_card(cid) for cid in lrn_ids] + rev_cards + new_cards
+    # por asignatura, una tras otra (sort estable: conserva el orden de dentro)
+    deck_of = {c.id: col.decks.name(c.odid or c.did) for c in ordered}
+    ordered.sort(key=lambda c: _grupo(deck_of[c.id]))
     if not ordered:
         raise ViajeError(
             "No hay tarjetas para exportar en ese mazo con esas opciones."
@@ -293,6 +376,7 @@ def export_deck(
             {
                 "cid": card.id,
                 "kind": kind,
+                "g": asignatura(deck_of[card.id]),
                 "q": q,
                 "a": a,
                 "nt": ntid,
@@ -325,6 +409,8 @@ def export_deck(
         "expected_reps": expected,
         "applied": 0,
         "skipped": [],
+        "crono": {},
+        "missing_media": sorted(media.missing),
     }
     if progress:
         progress(total, total)
@@ -447,3 +533,69 @@ def apply_results(col: Collection, results: dict, record: dict, progress=None) -
     if progress:
         progress(len(todo), len(todo))
     return summary
+
+
+# ---------------------------------------------------------------------------
+# Tiempos del viaje -> Temporizador MIR y Cronómetro MIR
+# ---------------------------------------------------------------------------
+
+
+def _dia_anki(ms: int) -> str:
+    # el día de Anki cambia a las 4:00
+    t = datetime.datetime.fromtimestamp(ms / 1000) - datetime.timedelta(hours=4)
+    return t.strftime("%Y-%m-%d")
+
+
+def merge_temporizador(data: dict, answers: list[dict], limite: int = 25, tope: int = 120) -> int:
+    """Suma respuestas del iPhone a estadisticas.json (mismo formato). Devuelve cuántas."""
+    n = 0
+    for a in answers:
+        if not a.get("at"):
+            continue
+        el = min(int(a.get("ms", 0) or 0) / 1000, tope)
+        d = data.setdefault(_dia_anki(int(a["at"])), {})
+        d["n"] = d.get("n", 0) + 1
+        d["t"] = round(d.get("t", 0) + el, 1)
+        if el > limite:
+            d["over"] = d.get("over", 0) + 1
+        if a.get("nw"):
+            d["nuevas"] = d.get("nuevas", 0) + 1
+            d["t_nuevas"] = round(d.get("t_nuevas", 0) + el, 1)
+        elif el > limite:
+            d["over_repasos"] = d.get("over_repasos", 0) + 1
+        if int(a["ease"]) == 1:
+            d["otra_vez"] = d.get("otra_vez", 0) + 1
+        d["viaje"] = d.get("viaje", 0) + 1
+        n += 1
+    return n
+
+
+def merge_cronometro(data: dict, results: dict, record: dict) -> float:
+    """Suma a cronometro.json SOLO lo nuevo desde la última importación. Devuelve segundos."""
+    seen = record.setdefault("crono", {})
+    added = 0.0
+    for day, c in (results.get("crono") or {}).items():
+        old = seen.get(day, {})
+        d = data.setdefault(day, {})
+        d.setdefault("total_s", 0.0)
+        d.setdefault("asignaturas", {})
+        d.setdefault("tramos", [])
+        delta = max(0.0, float(c.get("total_s", 0)) - float(old.get("total_s", 0)))
+        d["total_s"] += delta
+        added += delta
+        for k, v in (c.get("asignaturas") or {}).items():
+            dv = max(0.0, float(v) - float((old.get("asignaturas") or {}).get(k, 0)))
+            d["asignaturas"][k] = d["asignaturas"].get(k, 0.0) + dv
+        for k in ("pausas_inactividad", "avisos_descanso", "tarjetas"):
+            d[k] = d.get(k, 0) + max(0, int(c.get(k, 0)) - int(old.get(k, 0)))
+        for i, t in enumerate(c.get("tramos") or []):
+            tid = f"{results.get('export_id')}-{i}"
+            nuevo = {"inicio": t["inicio"], "fin": t["fin"], "s": t["s"], "viaje": tid}
+            for j, x in enumerate(d["tramos"]):
+                if x.get("viaje") == tid:
+                    d["tramos"][j] = nuevo
+                    break
+            else:
+                d["tramos"].append(nuevo)
+        seen[day] = c
+    return added

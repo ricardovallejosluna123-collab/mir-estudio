@@ -75,6 +75,11 @@
   .timer { font-weight: 800; font-size: 18px; min-width: 46px; text-align: center; padding: 1px 8px; border-radius: 99px; background: var(--bg); font-variant-numeric: tabular-nums; }
   .timer.ok { color: var(--good); } .timer.warn { color: #c99a00; } .timer.over { color: var(--again); }
   .timer.nueva.over { color: #d9822b; } .timer small { display: block; font-size: 9px; font-weight: 600; line-height: 1; margin-top: -2px; }
+  .timer.calma { color: var(--muted); font-size: 15px; } .timer.calma small { font-size: 9px; }
+  /* Cronómetro MIR: tiempo real de repaso */
+  .crono { display: flex; justify-content: space-between; gap: 10px; padding: 4px 14px; font-size: 13px; font-weight: 600; color: var(--muted); background: var(--bg); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .crono.alerta { background: #d66e00; color: #fff; } .crono.pausa { opacity: .65; }
+  #cAsig { overflow: hidden; text-overflow: ellipsis; }
   #frame { flex: 1; width: 100%; border: 0; min-height: 0; background: #fff; display: block; }
   .answerbar { padding: 8px 8px calc(var(--bottom) + 8px); border-top: 1px solid var(--line); background: var(--panel); }
   #show { width: 100%; padding: 16px; border-radius: 14px; background: var(--accent); color: #fff; font-weight: 600; font-size: 18px; }
@@ -101,7 +106,7 @@
 <body>
 
 <section id="home" class="screen on">
-  <div class="brand"><img src="./apple-touch-icon.png" alt=""><h1>Anki Viaje</h1></div>
+  <div class="brand"><img src="./apple-touch-icon.png" alt=""><h1>Anki Viaje</h1><span class="pill">v3 · con temporizador</span></div>
 
   <div id="deckBox" class="card-box" hidden>
     <p class="deck-name" id="deckName"></p>
@@ -151,6 +156,7 @@
     <span class="timer ok" id="timer" aria-label="Segundos restantes">25</span>
     <button id="btnUndo">Deshacer</button>
   </div>
+  <div class="crono" id="crono"><span id="cAsig"></span><span id="cTime"></span></div>
   <iframe id="frame" title="Tarjeta" sandbox="allow-scripts"></iframe>
   <div id="finished">
     <div class="big">🎉</div>
@@ -250,22 +256,26 @@ function buildSession(b) {
     else if (c.kind === "review") rev.push(c.cid);
     else neu.push(c.cid);
   }
-  // mezclar nuevas entre los repasos, como Anki
-  const main = [];
-  const every = neu.length ? Math.max(1, Math.floor(rev.length / (neu.length + 1))) : Infinity;
-  let ni = 0;
-  rev.forEach((cid, i) => {
-    main.push(cid);
-    if ((i + 1) % every === 0 && ni < neu.length) main.push(neu[ni++]);
-  });
-  while (ni < neu.length) main.push(neu[ni++]);
+  // una asignatura tras otra; dentro de cada una, las nuevas mezcladas entre los repasos
+  const main = [], gOf = new Map(b.cards.map((c) => [c.cid, c.g || ""]));
+  const groups = [...new Set(b.cards.map((c) => c.g || ""))];
+  for (const g of groups) {
+    const r = rev.filter((c) => gOf.get(c) === g), nw = neu.filter((c) => gOf.get(c) === g);
+    const every = nw.length ? Math.max(1, Math.floor(r.length / (nw.length + 1))) : Infinity;
+    let ni = 0;
+    r.forEach((cid, i) => {
+      main.push(cid);
+      if ((i + 1) % every === 0 && ni < nw.length) main.push(nw[ni++]);
+    });
+    while (ni < nw.length) main.push(nw[ni++]);
+  }
   const cs = {};
   for (const c of b.cards) cs[c.cid] = { seen: false, phase: null, step: c.step || 0 };
   return {
     exportId: b.export_id, deck: b.deck, created: b.created,
     answers: [], sent: 0, mainQ: main,
     learnQ: lrn.map((cid) => ({ cid, due: 0 })),
-    cs, undo: [], forceNext: null,
+    cs, undo: [], forceNext: null, crono: {},
   };
 }
 
@@ -367,23 +377,102 @@ function updateTopCounts() {
 const TLIMIT = 25, TWARN = 10;
 let tInt = null;
 function stopTimer() { clearInterval(tInt); tInt = null; }
+// como en el PC: sin cuenta atrás en nuevas, en aprendizaje y falladas
+function calmLabel() {
+  const st = S.cs[current.cid], k = byId.get(current.cid).kind;
+  if (!st.seen && k === "new") return "NUEVA";
+  if (st.seen ? st.phase === "relearn" : k === "relearn") return "FALLADA";
+  if (st.seen || k === "learn") return "APRENDIENDO";
+  return "";
+}
 function tick() {
   if (!current) return stopTimer();
+  const el = $("timer"), calm = calmLabel();
+  if (calm) { el.className = "timer calma"; el.innerHTML = "📖<small>" + calm + "</small>"; return; }
   const left = TLIMIT - Math.floor((Date.now() - current.shownAt) / 1000);
-  const nueva = byId.get(current.cid).kind === "new" && !S.cs[current.cid].seen;
-  const el = $("timer");
-  el.className = "timer " + (left > TWARN ? "ok" : left > 0 ? "warn" : "over") + (nueva ? " nueva" : "");
-  el.innerHTML = (left >= 0 ? left : "+" + (-left)) + (nueva ? "<small>nueva</small>" : "");
+  el.className = "timer " + (left > TWARN ? "ok" : left > 0 ? "warn" : "over");
+  el.textContent = left >= 0 ? left : "+" + (-left);
 }
 function startTimer() { stopTimer(); tick(); tInt = setInterval(tick, 250); }
+function dayStart() {   // el día de Anki cambia a las 4:00
+  const d = new Date(); if (d.getHours() < 4) d.setDate(d.getDate() - 1);
+  d.setHours(4, 0, 0, 0); return d;
+}
 function todayStats() {
-  const d0 = new Date(); d0.setHours(d0.getHours() < 4 ? -20 : 4, 0, 0, 0);   // el día de Anki cambia a las 4:00
-  const a = S.answers.filter((x) => x.at >= d0.getTime());
+  const t0 = dayStart().getTime(), a = S.answers.filter((x) => x.at >= t0);
   if (!a.length) return "";
   const avg = a.reduce((s, x) => s + Math.min(x.ms, 120000), 0) / a.length / 1000;
   const over = a.filter((x) => x.ms > TLIMIT * 1000).length;
-  return `Hoy: ${a.length} tarjetas · media ${avg.toFixed(1).replace(".", ",")} s · más de ${TLIMIT} s: ${Math.round(100 * over / a.length)} %`;
+  const d = cDay(false);
+  return `Hoy: ${a.length} tarjetas · media ${avg.toFixed(1).replace(".", ",")} s · más de ${TLIMIT} s: ${Math.round(100 * over / a.length)} %` +
+    (d ? ` · tiempo real ${hms(d.total_s)}` : "");
 }
+
+/* ---------------- Cronómetro MIR (tiempo real) ---------------- */
+const C_IDLE = 120, C_REST = 135 * 60, C_BREAK = 10 * 60;   // pausa sin actividad, aviso de descanso, tramo nuevo
+const C = { last: Date.now(), act: Date.now(), idle: false, sinceAct: 0, ses: 0, sesI: null, sesDay: null, out: null, alert: false, n: 0 };
+const p2 = (n) => String(n).padStart(2, "0");
+const hms = (s) => { s = Math.floor(s); return `${Math.floor(s / 3600)}:${p2(Math.floor(s % 3600 / 60))}:${p2(s % 60)}`; };
+const hhmm = () => { const d = new Date(); return p2(d.getHours()) + ":" + p2(d.getMinutes()); };
+function dayKey() { const d = dayStart(); return `${d.getFullYear()}-${p2(d.getMonth() + 1)}-${p2(d.getDate())}`; }
+function cDay(create = true) {
+  S.crono = S.crono || {};
+  const k = dayKey();
+  if (!S.crono[k] && create) S.crono[k] = { total_s: 0, asignaturas: {}, tramos: [], pausas_inactividad: 0, avisos_descanso: 0 };
+  return S.crono[k];
+}
+const asig = (cid) => byId.get(cid).g || S.deck.split("::").pop();
+function cronoAct() { C.act = Date.now(); C.sinceAct = 0; C.idle = false; cronoShow(); }
+function cronoShow() {
+  if (!S) return;
+  const d = cDay(false), el = $("crono");
+  el.className = "crono" + (C.alert ? " alerta" : C.idle ? " pausa" : "");
+  $("cTime").textContent = `${C.alert ? "☕" : C.idle ? "⏸" : "⏱"} ${hms(d ? d.total_s : 0)} · tramo ${hms(C.ses)}`;
+  if (current) {
+    const g = asig(current.cid);
+    const left = S.mainQ.filter((c) => asig(c) === g).length + S.learnQ.filter((e) => asig(e.cid) === g).length;
+    $("cAsig").textContent = `${g} · quedan ${left}`;
+  } else $("cAsig").textContent = "";
+}
+function cronoTick() {
+  const now = Date.now(), dt = Math.min((now - C.last) / 1000, 5);   // si el iPhone se bloquea, el hueco no cuenta
+  C.last = now;
+  if (!S || !current || document.hidden || !$("study").classList.contains("on")) { if (C.out == null) C.out = now; return; }
+  const d = cDay();
+  if (C.out != null && (now - C.out) / 1000 >= C_BREAK) { C.ses = 0; C.alert = false; C.sesI = null; }
+  C.out = null;
+  if (C.sesI == null || C.sesDay !== dayKey()) { d.tramos.push({ inicio: hhmm(), fin: hhmm(), s: 0 }); C.sesI = d.tramos.length - 1; C.sesDay = dayKey(); }
+  const tr = d.tramos[C.sesI], g = asig(current.cid);
+  if ((now - C.act) / 1000 > C_IDLE) {
+    if (!C.idle) {
+      C.idle = true;
+      const back = Math.min(C.sinceAct, d.total_s);
+      d.total_s -= back; C.ses = Math.max(0, C.ses - back); tr.s = Math.max(0, tr.s - back);
+      d.asignaturas[g] = Math.max(0, (d.asignaturas[g] || 0) - back);
+      d.pausas_inactividad++; C.sinceAct = 0; cronoShow();
+    }
+    return;
+  }
+  d.total_s += dt; C.ses += dt; C.sinceAct += dt; tr.s += dt; tr.fin = hhmm();
+  d.asignaturas[g] = (d.asignaturas[g] || 0) + dt;
+  if (C.ses >= C_REST && !C.alert) {
+    C.alert = true; d.avisos_descanso++; saveSession();
+    tell(`☕ Llevas ${hms(C.ses)} de repaso seguido.\n\nToca descanso. Si dura 10 minutos o más, empieza un tramo nuevo.`);
+  }
+  if (++C.n % 15 === 0) saveSession();
+  cronoShow();
+}
+setInterval(cronoTick, 1000);
+// si cambias de app o bloqueas el iPhone, ese tiempo no cuenta en la tarjeta
+let hiddenAt = null;
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) { hiddenAt = Date.now(); if (S) saveSession(); }
+  else if (hiddenAt != null) {
+    const gap = Date.now() - hiddenAt; hiddenAt = null;
+    if (current) { current.shownAt += gap; if (tInt) tick(); }
+    cronoAct();
+  }
+});
 
 function showNext() {
   const nx = pickNext();
@@ -405,12 +494,14 @@ function showNext() {
   renderCard(byId.get(nx.cid), "q");
   $("show").style.display = ""; $("ease").classList.remove("on");
   startTimer();
+  cronoAct();
   updateTopCounts();
 }
 
 function showAnswer() {
   if (!current || current.answerShown) return;
   current.answerShown = true;
+  cronoAct();
   const card = byId.get(current.cid), st = S.cs[current.cid];
   renderCard(card, "a");
   for (let e = 1; e <= 4; e++) {
@@ -437,7 +528,9 @@ async function answer(ease) {
     const o = outcome(card, st, ease);
     S.cs[cid] = { seen: true, phase: o.phase, step: o.step };
     if (o.delay != null) { rec.inserted = now + o.delay * 1000; S.learnQ.push({ cid, due: rec.inserted }); }
-    S.answers.push({ cid, ease, ms: Math.min(now - current.shownAt, 600000), at: now });
+    const a = { cid, ease, ms: Math.min(now - current.shownAt, 600000), at: now };
+    if (card.kind === "new" && !st.seen) a.nw = 1;
+    S.answers.push(a);
     S.undo.push(rec); if (S.undo.length > 60) S.undo.shift();
     S.forceNext = null;
     await saveSession();
@@ -488,7 +581,7 @@ function refreshHome() {
 
 function go(screen) {
   document.querySelectorAll(".screen").forEach((s) => s.classList.toggle("on", s.id === screen));
-  if (screen === "home") { stopTimer(); refreshHome(); }
+  if (screen === "home") { stopTimer(); current = null; if (S) saveSession(); refreshHome(); }
 }
 
 async function loadFile(file) {
@@ -507,13 +600,20 @@ async function loadFile(file) {
   const newS = buildSession(data);
   await DB.set("bundle", data);
   await DB.set("session", newS);
+  C.ses = 0; C.sesI = null; C.alert = false;
   bundle = data; S = newS; byId = new Map(data.cards.map((c) => [c.cid, c])); mediaCache.clear();
   toast(`Mazo cargado: ${data.cards.length} tarjetas`);
   refreshHome();
 }
 
 function resultsPayload() {
-  return { format: FORMAT_RESULTS, version: 1, export_id: S.exportId, deck: S.deck, created: Date.now(), answers: S.answers };
+  const crono = JSON.parse(JSON.stringify(S.crono || {}));
+  for (const k in crono) {
+    const t0 = new Date(k + "T04:00:00").getTime();
+    crono[k].tarjetas = S.answers.filter((x) => x.at >= t0 && x.at < t0 + 864e5).length;
+    crono[k].total_s = Math.round(crono[k].total_s * 10) / 10;
+  }
+  return { crono, format: FORMAT_RESULTS, version: 1, export_id: S.exportId, deck: S.deck, created: Date.now(), answers: S.answers };
 }
 
 function afterSend() {
