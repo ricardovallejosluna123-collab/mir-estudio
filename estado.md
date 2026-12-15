@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 14 dic 19:30 · ✅ 4/4 BLOQUES HECHOS (T34 B1-B2, GC T31 express, DG T28 B1). Archivo del día /mnt/user-data/outputs/anki/anki_DIA_2026-12-14_MIR.txt: 81 tarjetas, faltan [] (regenerar: build_dia.py 2026-12-14 cards_DG_T34_B1.json cards_DG_T34_B2.json cards_GC_T31_express.json cards_GC_T31_deuda.json cards_DG_T28_B1.json). ⚠️ SIN IMPORTAR (apagón): importar en cuanto vuelva la luz o mañana antes de los Anki. Mini simulacro de hoy: pendiente/mover. Siguiente bloque del Plan: DG T28 B2.
 - 14 dic 19:00 · ✅ Tarjetas que te debo GC T31 hechas (30: B1 7, B2 3, B3 6, B4 6, B5 8) → archivo del día: 70 tarjetas, 20 imágenes, faltan []. Esperando respuestas de DG T28 B1 (Hoy 4/4).
 - 14 dic 18:25 · GC T31 express corregido (casos 3/6; fallos 8, 9, 11: triple negativo / luminal B / BRCA AD) → 12 tarjetas · archivo del día: 40 tarjetas, 19 imágenes, faltan []. ENVIADO DG T28 B1 (Hoy 4/4). En curso: tarjetas que te debo GC T31 (deudas/GC_T31_mama.md).
 - 14 dic 17:40 · T34 B2 corregido (casos 7/7) → 12 tarjetas · archivo del día: 28 tarjetas, 10 imágenes, faltan [] (/mnt/user-data/outputs/anki/anki_DIA_2026-12-14_MIR.txt; regenerar con build_dia.py si se pierde). ENVIADO GC T31 express (Hoy 3/4). Siguiente listo: DG T28 B1 (se envía con la corrección del B3). Sin importar aún (apagón).
