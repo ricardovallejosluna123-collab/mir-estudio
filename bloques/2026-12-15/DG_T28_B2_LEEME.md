@@ -3,3 +3,7 @@
 Siguen: B3 = diagnóstico + tratamiento médico (págs. 117-120; fig 5, 6, 7, 8; LG 2025 #120, 2020 #46 α4β7) · B4 = cirugía (fig 9; LG 2024 #131) · T36 B1.
 Cobertura para tarjetas: marcas (MIR) 26,94 · 16,69 · 13,2 · 26,155 · 15,38 · 17,74 · 18,79 · 12,34 · 20,100 + perianal (MIR), megacolon (MIR), CEP (MIR), eritema nodoso (MIR).
 Artritis periférica paralela / no HLA-B27: manual RM (artritis enteropáticas). Eritema nodoso: fig 1 DM pág. 53.
+
+## Corrección (15 dic, 19:55)
+Casos 7/8 (falló 12: marcó A, correcta C). Teóricas: 5 ✅ · 1 ⚠️ (no puso colonoscopia contraindicada) · 2 ⚠️ (porqué se deja el recto; preguntó qué corticoide i.v. → metilprednisolona 1 mg/kg/día) · 3 ⚠️ (no entendía «seguir al brote») · 4 ⚠️ (1-5 años, no siempre 5) · 6 ⚠️ (faltó epiescleritis/uveítis).
+Tarjetas extra por sus dudas: «¿qué significa que siga al brote?» y «corticoide i.v. de elección y por qué».
