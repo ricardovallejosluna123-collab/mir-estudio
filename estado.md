@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 15 dic 21:00 · ✅ Repasos del iPhone IMPORTADOS en la laptop (19:10): 160 aplicados, 0 saltados, 51 min de cronómetro (todo Neumología, ≈ 20 s/tarjeta). Quedan hoy en MIR: 637 repasos + 53 nuevas + 5 aprendiendo. Sigue valiendo el mismo mazo del iPhone. Tarjetas T28 B2-B4 (45 + 20 imágenes) COPIADAS a importar\ de la laptop, sin importar; falta añadir T36 B1 en archivo aparte.
 - 15 dic 20:56 · T28 B4 corregido (casos 7/7) y tarjetas hechas (12). T28 TERMINADO. ENVIADO T36 B1 (Hoy 4/4). Archivo del día: 45 tarjetas (B2 16 · B3 17 · B4 12), SIN importar.
 - 15 dic 20:27 · T28 B3 corregido (casos 3/7). ENVIADO T28 B4 (Hoy 3/4). Sigue T36 B1 (listo). Tarjetas del B3 en curso.
 - 15 dic 20:05 · ✅ Tarjetas T28 B2 hechas (16, 9 imágenes, faltan []). Archivo del día = 16; se regenera con build_dia.py desde bloques/2026-12-15. SIN importar.
