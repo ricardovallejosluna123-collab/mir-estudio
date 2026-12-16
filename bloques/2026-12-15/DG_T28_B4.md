@@ -95,7 +95,7 @@
 - C) Estricturoplastia.
 - D) Colectomía total con ileostomía terminal.
 
-9) *(propia)* Mujer de 30 años con enfermedad de Crohn en remisión desde hace 10 meses con metotrexato, porque la azatioprina no se había probado. Desea quedarse embarazada este año. ¿Qué le aconsejas?
+9) *(propia)* Mujer de 30 años con enfermedad de Crohn en remisión desde hace 10 meses con metotrexato. Nunca ha probado la azatioprina. Desea quedarse embarazada este año. ¿Qué le aconsejas?
 - A) Seguir con metotrexato, porque lo peor es un brote.
 - B) Cambiar a azatioprina y comprobar que sigue en remisión antes de concebir.
 - C) Suspender todo tratamiento durante el embarazo.

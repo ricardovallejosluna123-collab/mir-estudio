@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 15 dic 20:27 · T28 B3 corregido (casos 3/7). ENVIADO T28 B4 (Hoy 3/4). Sigue T36 B1 (listo). Tarjetas del B3 en curso.
 - 15 dic 20:05 · ✅ Tarjetas T28 B2 hechas (16, 9 imágenes, faltan []). Archivo del día = 16; se regenera con build_dia.py desde bloques/2026-12-15. SIN importar.
 - 15 dic 20:05 · El bus sale 21:30 y Ricardo quiere hacer los 4 bloques. PREPARADOS (sin enviar) T28 B4 (Hoy 3/4) y T36 B1 (Hoy 4/4), con lámina y clave en sus LEEME: enviar cada uno con la corrección del anterior.
 - 15 dic 20:00 · T28 B2 corregido (casos 7/8). ENVIADO T28 B3 (Hoy 2/4; clave en su LEEME). Bus a las 21:00: propuesto hacer hoy solo B3 y pasar B4 y T36 B1 al 16 (pendiente de que él lo confirme → cambiar el Plan). Tarjetas del B2 en curso.
