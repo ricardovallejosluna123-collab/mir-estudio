@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 15 dic 22:52 · ✅ ANKI VIAJE v7 COMPROBADO EN REAL: 2 repasos del iPhone y 3 de la laptop, sin duplicados ni omitidos, sincronizado 22:47; último mazo del iPhone b68a70dff6c4 (692 tarjetas, 22:48). 639 vencidas. Día cerrado.
 - 15 dic 22:50 · ☁️ ANKI VIAJE v7: ahora también laptop → iPhone (botón «Actualizar mazo»). App publicada y complemento copiado a la laptop; falta que Ricardo reinicie Anki y lo pruebe. Detalle: viaje/NUBE_PENDIENTE.md. Ricardo pidió NO gastar el uso de la semana nueva (empieza el 15 a las 23:00) en esto.
 - 15 dic 22:30 · ☁️ NUBE ACTIVADA en laptop e iPhone (repo privado anki-repasos, clave fine-grained hasta dic 2027; la escribe solo Ricardo). Primera recogida real comprobada: ver registro exportaciones_Usuario_1.json (mazo de 695, exportado 21:55). Falta: prueba de estadios (copiar a importar\ tras recoger los repasos del viaje) y decidir si se instala también en la PC de casa.
 - 15 dic 22:20 · ☁️ App v6 PUBLICADA (repo público) y complemento con nube COPIADO a la laptop (addons21/anki_viaje: nube.py, core.py, __init__.py); falta: reiniciar Anki, que Ricardo cree el repo privado `anki-repasos` + clave fine-grained y la escriba en Anki y en el iPhone, y probar con 2-3 tarjetas. La prueba de estadios sigue SIN copiar a importar\ (va después de importar los repasos del viaje).
