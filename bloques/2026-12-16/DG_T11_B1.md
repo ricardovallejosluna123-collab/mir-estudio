@@ -5,7 +5,8 @@
 - **HTP**: hipertensión portal · **GPVH**: gradiente de presión venosa hepática
 - **VHC, VHB, VHD**: virus de las hepatitis C, B y D · **INR**: medida del tiempo de coagulación
 - **MELD**: escala de gravedad que ordena la lista de trasplante · **ADH**: hormona antidiurética
-- **GGT**: gammaglutamil transferasa · **TC**: tomografía computarizada
+- **GGT**: gammaglutamil transferasa 
+- En la lámina: **EP** espacio porta · **TF** tractos fibrosos · **NR** nódulos de regeneración · **BR** bilirrubina · **PSE** presión suprahepática enclavada · **PSL** presión suprahepática libre · **N** normal
 
 **📏 Valores a mano (presión portal)**
 - Normal: **< 6 mmHg** · HTP: **≥ 6**
@@ -31,7 +32,7 @@
 - **Fabrica poco**: **albúmina ↓**, factores ↓ (**INR ↑**, protrombina ↓), **colesterol ↓**.
   - Excepción: en las cirrosis **biliares** el colesterol **sube**, porque no se elimina.
 - **Limpia poco**: **bilirrubina directa ↑**, **gammaglobulinas ↑ policlonal** (los antígenos se saltan el hígado).
-- **Bazo grande**: **pancitopenia**, sobre todo **PLAQUETAS ↓**.
+- **Bazo grande**: **pancitopenia**, sobre todo **PLAQUETAS ↓**. La **anemia** tiene varias causas: sangrado, déficit de vitaminas y destrucción en el bazo.
 - **Riñón engañado**: **sodio ↓** (exceso de ADH, dilución) y **potasio ↓** (exceso de aldosterona, con ascitis).
 - **Azúcar**: al principio diabetes por resistencia a la insulina; en fase final, **hipoglucemia**.
 - 🎯 **Trampa**: las **transaminasas suben POCO**. Si están en miles, es una hepatitis aguda.
@@ -42,7 +43,8 @@
   - Cada una vale 1, 2 o 3. Valor **intermedio = 2 puntos**:
   - **Bilirrubina 2-3** · **Albúmina 2,8-3,5** · **Protrombina 40-70 %** · **Encefalopatía I-II** · **Ascitis leve**.
   - Mejor que eso = 1 punto; peor = 3.
-- **Clases**: **A 5-6** · **B 7-9** · **C 10-15**. Supervivencia al año: **100 · 81 · 45 %**.
+- **Clases**: **A 5-6** · **B 7-9** · **C 10-15**. Supervivencia al año: **100 · 81 · 45 %**; a los 2 años: **85 · 57 · 35 %**.
+- **Pronóstico general**: mortalidad **> 50 % a los 5 años**. La alcohólica va bien si **deja de beber** antes de complicarse.
 - ⭐ **Child B o C → valorar TRASPLANTE**. El **MELD** **ordena** la lista de espera.
 - 🎯 **Trampa**: creatinina y plaquetas **NO** están en el Child-Pugh.
 
@@ -66,7 +68,7 @@
 - **POST**sinusoidal: **Budd-Chiari, corazón, obstrucción sinusoidal**. Enclavada y libre **altas**.
 - 🧠 Regla AMIR: **PrES**inusoidal = **ES**quistosoma · **SI**nusoidal = **SI**rrosis · p**O**stsinusoidal = s**O**s.
 - 🎯 **Trampa**: varices con **GPVH normal** → el tapón está **ANTES** del hígado.
-- **Trombosis portal aguda** (dolor, ascitis, porta sin flujo en el Doppler) → **ANTICOAGULACIÓN** de entrada (MIR 2025 #17).
+- **Trombosis portal aguda** (dolor, ascitis, porta sin flujo en la ecografía Doppler, que mide el flujo) → **ANTICOAGULACIÓN** de entrada (MIR 2025 #17).
 
 > 🔎 **Detección rápida**
 > - Ascitis + **yugulares ingurgitadas** → piensa en el **corazón**
@@ -134,6 +136,3 @@
 - B) Hay hipertensión portal, pero todavía no pueden formarse varices.
 - C) Es clínicamente significativa: pueden aparecer varices y ascitis, aunque no llega al umbral de sangrado.
 - D) Ha superado el umbral de sangrado y necesita una derivación urgente.
-
----
-📊 Recuerda mirar Ajustes > Uso

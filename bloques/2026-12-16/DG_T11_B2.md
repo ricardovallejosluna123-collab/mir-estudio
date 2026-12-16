@@ -38,6 +38,7 @@
    - 💡 Si te pasas de volumen, sube la presión portal y sangra más.
    - Transfundir con **Hb < 7**; con **< 9-10** si sangra mucho, es anciano o tiene cardiopatía.
    - El hemograma tarda **48-72 h** en reflejar la pérdida: guíate por **pulso y tensión**.
+   - **Enemas o laxantes** para prevenir la encefalopatía: la sangre digerida la desencadena (el manual lo da como discutido).
 2️⃣ **A la vez, sin esperar la endoscopia**:
    - **Vasoactivo: SOMATOSTATINA o TERLIPRESINA**, 5 días. Contraen las arterias del intestino y baja el flujo portal.
    - **ANTIBIÓTICO: CEFTRIAXONA i.v.** (o norfloxacino oral), 5 días (MIR). **Reduce la mortalidad**.
@@ -72,6 +73,7 @@
 - **CIANOACRILATO** inyectado (un «pegamento»). Ni ligadura ni escleroterapia.
   - Complicación: **embolia** al pulmón o al cerebro.
 - Si falla **una sola** endoscopia → **TIPS**.
+- Si se ven en una gastroscopia y **nunca han sangrado** → profilaxis primaria con **betabloqueante**, igual que las esofágicas.
 
 > 🧠 **PRIMARIA = 1 cosa** (carvedilol) · **SECUNDARIA = 2 cosas** (carvedilol + bandas) · **FALLA = TIPS**
 
@@ -141,6 +143,3 @@
 - B) Ha vuelto a sangrar por las varices.
 - C) Efecto adverso del carvedilol.
 - D) Embolia de cianoacrilato.
-
----
-📊 Recuerda mirar Ajustes > Uso

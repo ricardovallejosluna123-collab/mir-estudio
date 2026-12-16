@@ -5,6 +5,7 @@
 - **PBE**: peritonitis bacteriana espontánea · **PBS**: peritonitis bacteriana secundaria
 - **PMN**: polimorfonucleares (neutrófilos) · **TC**: tomografía computarizada · **LDH**: lactato deshidrogenasa
 - **TIPS**: derivación portosistémica intrahepática · **AINE**: antiinflamatorios no esteroideos · **i.v.**: intravenoso
+- En la lámina: **LA** líquido ascítico · **ATB** antibiótico · **3G** de tercera generación
 
 **📏 Valores a mano (líquido ascítico)**
 - **PMN ≥ 250/mm³** = peritonitis
@@ -38,7 +39,8 @@
 - **Sospéchala si**: cultivo **POLIMICROBIANO** + **glucosa < 50 mg/dl** (MIR) + **proteínas > 10 g/l** + **LDH > 225**.
   - 💡 Muchas bacterias se comen la glucosa y la víscera rota vierte proteínas y LDH.
 - **Siguiente paso: TC abdominal** → antibiótico + **cirugía**.
-- **Bacteriascitis**: cultivo **positivo con PMN < 250**. Con **fiebre** → tratar como PBE. **Sin síntomas** → **repetir** la paracentesis.
+- **Bacteriascitis**: cultivo **positivo con PMN < 250**. Con **fiebre** → tratar como PBE. **Sin síntomas** → **repetir** la paracentesis. Acaba en PBE el **20-40 %**.
+- **Mortalidad de la PBE**: 20 %. **Complicaciones**: fallo renal (30 %), íleo, hemorragia digestiva y shock.
 
 ## 3. Profilaxis: 3 situaciones ⭐⭐
 - **Ya tuvo PBE** (secundaria) → **NORFLOXACINO indefinido** (MIR 20, 99).
@@ -48,7 +50,7 @@
 
 ## 4. Síndrome hepatorrenal ⭐⭐
 - **Qué es**: el riñón falla **por falta de riego, no por lesión**. El 10 % de las cirrosis avanzadas.
-- **Cadena**: arterias del intestino dilatadas → poco volumen efectivo → renina, simpático y hormona antidiurética → **el riñón se cierra (vasoconstricción)** → baja el filtrado.
+- **Cadena**: arterias del intestino dilatadas → poco volumen efectivo → renina, simpático y hormona antidiurética → **el riñón se cierra (vasoconstricción)** → baja el filtrado. Hoy se sabe que también influye la **inflamación** del túbulo renal.
 - **Desencadenantes**: ⭐ **PBE, el más importante**; diuréticos, hemorragia, diarrea, **paracentesis grande sin albúmina**, hepatitis alcohólica.
 - ⭐ **Diagnóstico de EXCLUSIÓN**:
   - **Prerrenal**: los dos tienen **sodio en orina muy bajo**, pero el prerrenal **mejora con volumen** y el hepatorrenal **NO**.
@@ -128,6 +130,3 @@
 - B) Darle ibuprofeno para el dolor.
 - C) Restringir el agua a 500 ml al día.
 - D) Añadir carvedilol.
-
----
-📊 Recuerda mirar Ajustes > Uso

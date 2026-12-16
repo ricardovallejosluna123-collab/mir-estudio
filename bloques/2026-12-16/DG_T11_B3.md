@@ -5,6 +5,7 @@
 - **HTP**: hipertensión portal · **TBC**: tuberculosis · **PMN**: polimorfonucleares (neutrófilos)
 - **TIPS**: derivación portosistémica intrahepática · **AINE**: antiinflamatorios no esteroideos
 - **PBE**: peritonitis bacteriana espontánea (la verás en el B4)
+- En la lámina: **PG** prostaglandinas · **NO** óxido nítrico · **PNA** péptido natriurético auricular · **SRAA** sistema renina-angiotensina-aldosterona · **ADH** hormona antidiurética · **Na** sodio
 
 **📏 Valores a mano**
 - Gradiente de albúmina: corte en **1,1 g/dl** (= 11 g/l)
@@ -28,6 +29,7 @@
 ## 3. Cómo se detecta
 - **Matidez cambiante**: hace falta **> 1.500 ml**. Boca arriba: **flancos mates**, centro timpánico.
   - 🎯 **Trampa** (MIR): **centro mate y flancos timpánicos NO es ascitis** → piensa en un **tumor ginecológico**.
+- **Signo de la oleada**: aparece si la ascitis está **a tensión**.
 - **Ecografía**: la más sensible, desde **15 ml**.
 
 ## 4. El líquido: paracentesis diagnóstica ⭐⭐
@@ -35,14 +37,14 @@
 
 **Por el aspecto**
 - Amarillo claro: normal · **Turbio**: infección.
-- **Hemático**: punción traumática (**se coagula**) o hepatocarcinoma (**no se coagula**).
+- **Hemático**: punción traumática (**se coagula**) o hepatocarcinoma (**no se coagula**). Es de **mal pronóstico**.
 - **Lechoso (quiloso)**: **triglicéridos > 200** → conducto torácico, linfoma (MIR 16, 12).
-- **Marrón**: perforación biliar · **Gelatinoso**: pseudomixoma o cáncer de **ovario** (MIR 14, 169).
+- **Marrón**: perforación biliar (bilirrubina del líquido **más del doble** que en sangre) · **Gelatinoso**: pseudomixoma o cáncer de **ovario** (MIR 14, 169).
 
 **Por el GRADIENTE DE ALBÚMINA** ⭐⭐⭐ (MIR 17, 80) 📷 [2]
 - **Gradiente = albúmina en SANGRE − albúmina en el LÍQUIDO**.
 - **ALTO (> 1,1) = hipertensión portal**: cirrosis, hepatitis fulminante, trombosis portal, Budd-Chiari, **insuficiencia cardiaca**, metástasis hepáticas.
-- **BAJO (< 1,1) = el problema está en el PERITONEO**: **carcinomatosis, tuberculosis**, páncreas. También el síndrome nefrótico.
+- **BAJO (< 1,1) = el problema está en el PERITONEO**: **carcinomatosis, tuberculosis**, páncreas. También síndrome nefrótico, hipotiroidismo y mesotelioma.
   - 💡 Con HTP se filtra agua casi sin albúmina → diferencia grande. Si el peritoneo está enfermo, rezuma albúmina → diferencia pequeña.
 
 **Y si es ALTO, mira las PROTEÍNAS del líquido**
@@ -50,6 +52,7 @@
 
 **Células**
 - **PMN > 250** → **peritonitis bacteriana** · **LINFOCITOS** → **tuberculosis o carcinomatosis**.
+- **Otras**: **citología** (¿es maligna?) · **amilasa** (ascitis pancreática).
 
 ## 5. Tratamiento, en orden ⭐⭐ 📷 [3]
 1️⃣ **Dieta SIN SAL** (MIR 17, 77). Basta sola en el **10-20 %**.
@@ -136,6 +139,3 @@
 - B) Doblar el carvedilol para bajar más la presión portal.
 - C) Añadir ibuprofeno para reducir las prostaglandinas.
 - D) Sustituir las paracentesis por furosemida en monoterapia.
-
----
-📊 Recuerda mirar Ajustes > Uso
