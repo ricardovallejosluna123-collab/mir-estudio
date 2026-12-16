@@ -1,5 +1,5 @@
 // Anki Viaje: guarda la app en el iPhone para usarla sin internet.
-const CACHE = "anki-viaje-v5";
+const CACHE = "anki-viaje-v6";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {

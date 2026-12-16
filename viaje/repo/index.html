@@ -118,13 +118,18 @@
   #modal p { margin: 0 0 6px; white-space: pre-line; }
   #toast { position: fixed; left: 50%; bottom: calc(var(--bottom) + 96px); transform: translateX(-50%); background: #1d1d1b; color: #fff; padding: 10px 16px; border-radius: 12px; font-size: 15px; opacity: 0; transition: opacity .25s; pointer-events: none; max-width: 90%; text-align: center; z-index: 11; }
   #toast.on { opacity: .94; }
+  .sheet { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; align-items: flex-start; justify-content: center; padding: calc(var(--top) + 40px) 16px 16px; z-index: 9; }
+  .sheet.on { display: flex; }
+  .sheet .card-box { width: 100%; max-width: 440px; margin: 0; }
+  .fld { display: block; margin-top: 12px; font-size: 14px; }
+  .fld input { display: block; width: 100%; margin-top: 4px; font: inherit; font-size: 16px; padding: 11px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--ink); }
   input[type=file] { display: none; }
 </style>
 </head>
 <body>
 
 <section id="home" class="screen on">
-  <div class="brand"><img src="./apple-touch-icon.png" alt=""><h1>Anki Viaje</h1><span class="pill">v5 · con notas</span></div>
+  <div class="brand"><img src="./apple-touch-icon.png" alt=""><h1>Anki Viaje</h1><span class="pill">v6 · con nube</span></div>
 
   <div id="deckBox" class="card-box" hidden>
     <p class="deck-name" id="deckName"></p>
@@ -135,6 +140,7 @@
       <div class="count c-rev"><b id="hRev">0</b><span>Repasar</span></div>
     </div>
     <div class="sub" id="answeredInfo"></div>
+    <div class="sub" id="cloudInfo" hidden></div>
     <div class="decks" id="decks"></div>
     <button class="btn btn-primary" id="btnStudy">Estudiar todo seguido</button>
     <button class="btn btn-secondary" id="btnSend">Enviar repasos al PC</button>
@@ -151,6 +157,7 @@
   <p class="status" id="offline">Comprobando modo sin internet…</p>
 
   <div class="card-box" style="margin-top:14px">
+    <button class="btn btn-quiet" id="btnCloud" style="margin:0 0 10px">☁️ Guardado automático: sin configurar</button>
     <div class="row"><span>Modo noche en las tarjetas</span>
       <label class="switch"><input type="checkbox" id="night"><span></span></label></div>
     <details>
@@ -202,6 +209,15 @@
   <textarea id="noteText" placeholder="Escribe o dicta aquí…"></textarea>
   <button class="btn btn-primary" id="nSave">Guardar nota</button>
   <button class="btn btn-quiet" id="nCancel">Cancelar</button>
+</div></div>
+<div id="cloudBox" class="sheet"><div class="card-box">
+  <p class="deck-name">☁️ Guardado automático</p>
+  <div class="sub">Cuando haya internet, tus repasos se suben solos a tu repositorio privado y Anki los recoge. Se configura una sola vez.</div>
+  <label class="fld">Repositorio<input id="cRepo" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="usuario/anki-repasos"></label>
+  <label class="fld">Clave de GitHub<input id="cKey" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+  <button class="btn btn-primary" id="cSave">Probar y guardar</button>
+  <button class="btn btn-quiet" id="cOff">Desactivar y borrar la clave</button>
+  <button class="btn btn-quiet" id="cCancel">Cerrar</button>
 </div></div>
 <div id="modal"><div class="card-box">
   <p id="mText"></p>
@@ -517,6 +533,7 @@ function showNext() {
       : "Todo enviado. Recuerda importarlo en Anki del PC.";
     const ts = todayStats(); if (ts) $("finishedInfo").textContent += "\n" + ts + ".";
     updateTopCounts();
+    cloudSync();
     return;
   }
   $("finished").classList.remove("on");
@@ -566,11 +583,13 @@ async function answer(ease) {
     S.forceNext = null;
     await saveSession();
     showNext();
+    if (S.answers.length - S.sent > 25) cloudSync(1);   // deja fuera la última, por si la deshaces
   } finally { answering = false; }
 }
 
 async function undo() {
-  if (!S.undo.length || S.answers.length <= S.sent) return;
+  if (!S.undo.length) return;
+  if (S.answers.length <= Math.max(S.sent, S.subidas || 0)) { toast("Esa respuesta ya se guardó en la nube: no se puede deshacer"); return; }
   const rec = S.undo.pop();
   S.answers.pop();
   S.cs[rec.cid] = rec.prev;
@@ -624,6 +643,7 @@ function refreshHome() {
   $("deckBox").hidden = !has; $("emptyBox").hidden = has;
   $("btnLoad").textContent = has ? "Cargar otro mazo" : "Cargar mazo";
   $("btnLoad").className = "btn " + (has ? "btn-quiet" : "btn-primary");
+  cloudShow();
   if (!has) return;
   const c = counts();
   $("deckName").textContent = S.deck.replace(/::/g, " › ");
@@ -632,7 +652,7 @@ function refreshHome() {
   $("hNew").textContent = c.n; $("hLrn").textContent = c.l; $("hRev").textContent = c.r;
   const pend = S.answers.length - S.sent;
   $("answeredInfo").innerHTML = `Respondidas: <b>${S.answers.length}</b>` +
-    (pend > 0 ? ` · <span class="pill">${pend} sin enviar al PC</span>` : (S.answers.length ? " · todo enviado ✓" : "")) +
+    (pend > 0 ? ` · <span class="pill">${pend} sin ${cloud ? "guardar" : "enviar al PC"}</span>` : (S.answers.length ? " · todo enviado ✓" : "")) +
     (todayStats() ? `<br>${todayStats()}` : "") +
     (numNotes() ? `<br>📝 ${numNotes()} ${numNotes() === 1 ? "nota" : "notas"} para la auditoría${S.notasDirty ? " · sin enviar" : ""}` : "");
   const left = c.n + c.l + c.r;
@@ -659,7 +679,7 @@ function refreshHome() {
 
 function go(screen) {
   document.querySelectorAll(".screen").forEach((s) => s.classList.toggle("on", s.id === screen));
-  if (screen === "home") { stopTimer(); current = null; if (S) saveSession(); refreshHome(); }
+  if (screen === "home") { stopTimer(); current = null; if (S) saveSession(); refreshHome(); cloudSync(); }
 }
 
 async function loadFile(file) {
@@ -741,6 +761,73 @@ async function sendResults() {
   afterSend();
 }
 
+/* ---------------- nube: repositorio privado de GitHub ---------------- */
+let cloud = null, cloudBusy = false, cloudMsg = "", cloudRetry = 0;
+const b64 = (t) => { const u = new TextEncoder().encode(t); let s = ""; for (let i = 0; i < u.length; i += 32768) s += String.fromCharCode.apply(null, u.subarray(i, i + 32768)); return btoa(s); };
+async function gh(conf, path, opt = {}) {
+  const ab = new AbortController(), to = setTimeout(() => ab.abort(), 25000);
+  try {
+    return await fetch(`https://api.github.com/repos/${conf.repo}${path}`, { ...opt, cache: "no-store", signal: ab.signal,
+      headers: { Authorization: "Bearer " + conf.key, Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" } });
+  } finally { clearTimeout(to); }
+}
+const cloudErr = (st) => st === 401 ? "la clave no vale o caducó" : st === 403 ? "la clave no tiene permiso de escritura" : st === 404 ? "no encuentro el repositorio con esa clave" : "error " + st;
+const horaCorta = () => new Date().toLocaleTimeString("es", { hour: "2-digit", minute: "2-digit" });
+function cloudShow() {
+  $("btnCloud").textContent = "☁️ Guardado automático: " + (cloud ? "activado" : "sin configurar");
+  const x = $("cloudInfo"); x.hidden = !cloud || !S;
+  if (cloud && S) x.textContent = "☁️ " + (cloudBusy ? "Guardando…" : cloudMsg || (S.nubeAt ? "Guardado en la nube: " + S.nubeAt : "Se guardará cuando haya internet"));
+}
+// deja = cuántas respuestas del final no se suben todavía (para poder deshacerlas)
+async function cloudSync(deja = 0) {
+  if (!cloud || !S || cloudBusy || !bundle) return;
+  const s = S, total = Math.max(s.sent, s.subidas || 0, s.answers.length - deja);
+  if (total <= s.sent && !s.notasDirty) return cloudShow();
+  if (navigator.onLine === false) { cloudMsg = "Sin internet: se guardará después"; return cloudShow(); }
+  cloudBusy = true; cloudMsg = ""; cloudShow();
+  const antes = s.subidas || 0, notas = JSON.stringify(s.notas || {});
+  let rechazado = false;
+  try {
+    const payload = resultsPayload(); payload.answers = s.answers.slice(0, total);
+    const content = b64(JSON.stringify(payload)), path = `/contents/repasos/${s.exportId}.json`;
+    s.subidas = Math.max(antes, total); await DB.set("session", s);   // desde aquí no se pueden deshacer
+    let ok = false;
+    for (let i = 0; i < 3 && !ok; i++) {
+      const g = await gh(cloud, path); let sha;
+      if (g.ok) sha = (await g.json()).sha; else if (g.status !== 404) { rechazado = true; throw new Error(cloudErr(g.status)); }
+      const r = await gh(cloud, path, { method: "PUT", body: JSON.stringify({ message: `Repasos del iPhone: ${total}`, content, ...(sha ? { sha } : {}) }) });
+      if (r.ok) ok = true; else if (r.status !== 409 && r.status !== 422) { rechazado = true; throw new Error(cloudErr(r.status)); }
+    }
+    if (!ok) { rechazado = true; throw new Error("el archivo estaba ocupado"); }
+    s.sent = Math.max(s.sent, total); if (JSON.stringify(s.notas || {}) === notas) s.notasDirty = false;
+    s.nubeAt = horaCorta();
+  } catch (e) {
+    if (rechazado) s.subidas = antes;
+    cloudMsg = rechazado ? "No se pudo guardar: " + e.message : "Sin conexión: se guardará después";
+  }
+  await DB.set("session", s).catch(() => {});
+  cloudBusy = false;
+  if ($("home").classList.contains("on")) refreshHome(); else cloudShow();
+}
+$("btnCloud").onclick = () => { $("cRepo").value = cloud ? cloud.repo : ""; $("cKey").value = ""; $("cKey").placeholder = cloud ? "(guardada) pega otra para cambiarla" : "github_pat_…"; $("cOff").hidden = !cloud; $("cloudBox").classList.add("on"); };
+$("cCancel").onclick = () => { $("cKey").value = ""; $("cloudBox").classList.remove("on"); };
+$("cOff").onclick = async () => { cloud = null; cloudMsg = ""; await DB.set("cloud", null); $("cCancel").onclick(); cloudShow(); toast("Guardado automático desactivado"); };
+$("cSave").onclick = async () => {
+  const conf = { repo: $("cRepo").value.trim().replace(/^https?:\/\/github\.com\//i, "").replace(/(\.git)?\/*$/, ""), key: $("cKey").value.trim() || (cloud && cloud.key) || "" };
+  if (!/^[\w.-]+\/[\w.-]+$/.test(conf.repo) || !conf.key) return tell("Escribe el repositorio como usuario/nombre y pega la clave.");
+  $("cSave").disabled = true;
+  try {
+    const r = await gh(conf, "");
+    if (!r.ok) return await tell("No funcionó: " + cloudErr(r.status) + ".");
+    const d = await r.json();
+    if (!d.private) return await tell("Ese repositorio es PÚBLICO. Cámbialo a privado para que nadie vea tus repasos.");
+    cloud = conf; cloudMsg = ""; await DB.set("cloud", conf); $("cCancel").onclick(); toast("Guardado automático activado", 3000); cloudShow(); cloudSync();
+  } catch (e) { await tell("No hay conexión con GitHub. Inténtalo con internet."); }
+  finally { $("cSave").disabled = false; }
+};
+window.addEventListener("online", () => cloudSync($("study").classList.contains("on") ? 1 : 0));
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") cloudSync(1); else if ($("home").classList.contains("on")) cloudSync(); });
+
 /* ---------------- eventos ---------------- */
 $("btnLoad").onclick = () => $("file").click();
 $("file").onchange = (e) => { const f = e.target.files[0]; e.target.value = ""; loadFile(f); };
@@ -757,7 +844,7 @@ $("night").onchange = () => {
   if (current) renderCard(byId.get(current.cid), current.answerShown ? "a" : "q");
 };
 document.addEventListener("keydown", (e) => {   // por si usas teclado
-  if (!$("study").classList.contains("on") || noteAt != null || $("modal").classList.contains("on")) return;
+  if (!$("study").classList.contains("on") || noteAt != null || $("cloudBox").classList.contains("on") || $("modal").classList.contains("on")) return;
   if (e.key === " " || e.key === "Enter") { e.preventDefault(); current && !current.answerShown ? showAnswer() : answer(3); }
   else if ("1234".includes(e.key) && e.key.length === 1) answer(+e.key);
   else if (e.key === "z" || e.key === "u") undo();
@@ -773,9 +860,10 @@ setInterval(() => { if ($("finished").classList.contains("on") && pickNext()) sh
     bundle = await DB.get("bundle"); S = await DB.get("session");
     if (bundle && S) byId = new Map(bundle.cards.map((c) => [c.cid, c]));
     else { bundle = null; S = null; }
+    cloud = (await DB.get("cloud")) || null;
   } catch (e) { await tell("Este navegador no permite guardar datos (" + e + "). Usa Safari y añade la app a la pantalla de inicio."); }
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
-  refreshHome();
+  refreshHome(); cloudSync();
 
   const st = $("offline");
   if ("serviceWorker" in navigator) {
