@@ -3,7 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
-- 15 dic 22:56 · ✅ PREPARADO TAMBIÉN DG T11 B1 (Hoy 2/4 del 16): bloques/2026-12-16/DG_T11_B1.md + lámina + LEEME. Faltan T11 B2 y B3 (recordar: T11 = págs. 47-58). Ricardo pidió parar antes de las 23:00 (nueva semana de uso).
+- 15 dic 22:56 · ✅ PREPARADOS TAMBIÉN DG T11 B1 (Hoy 2/4) y B2 (Hoy 3/4) del 16: bloques/2026-12-16/DG_T11_B1.md + lámina + LEEME. Falta solo T11 B3 (ascitis, ver LEEME del B2) (recordar: T11 = págs. 47-58). Ricardo pidió parar antes de las 23:00 (nueva semana de uso).
 - 15 dic 22:52 · ✅ ANKI VIAJE v7 COMPROBADO EN REAL: 2 repasos del iPhone y 3 de la laptop, sin duplicados ni omitidos, sincronizado 22:47; último mazo del iPhone b68a70dff6c4 (692 tarjetas, 22:48). 639 vencidas. Día cerrado.
 - 15 dic 22:50 · ☁️ ANKI VIAJE v7: ahora también laptop → iPhone (botón «Actualizar mazo»). App publicada y complemento copiado a la laptop; falta que Ricardo reinicie Anki y lo pruebe. Detalle: viaje/NUBE_PENDIENTE.md. Ricardo pidió NO gastar el uso de la semana nueva (empieza el 15 a las 23:00) en esto.
 - 15 dic 22:30 · ☁️ NUBE ACTIVADA en laptop e iPhone (repo privado anki-repasos, clave fine-grained hasta dic 2027; la escribe solo Ricardo). Primera recogida real comprobada: ver registro exportaciones_Usuario_1.json (mazo de 695, exportado 21:55). Falta: prueba de estadios (copiar a importar\ tras recoger los repasos del viaje) y decidir si se instala también en la PC de casa.
