@@ -7,3 +7,7 @@ Artritis periférica paralela / no HLA-B27: manual RM (artritis enteropáticas).
 ## Corrección (15 dic, 19:55)
 Casos 7/8 (falló 12: marcó A, correcta C). Teóricas: 5 ✅ · 1 ⚠️ (no puso colonoscopia contraindicada) · 2 ⚠️ (porqué se deja el recto; preguntó qué corticoide i.v. → metilprednisolona 1 mg/kg/día) · 3 ⚠️ (no entendía «seguir al brote») · 4 ⚠️ (1-5 años, no siempre 5) · 6 ⚠️ (faltó epiescleritis/uveítis).
 Tarjetas extra por sus dudas: «¿qué significa que siga al brote?» y «corticoide i.v. de elección y por qué».
+
+## Tarjetas: 16 (cards_DG_T28_B2.json, 9 imágenes) · cobertura
+Libro Gordo: 2026 #94 → cirugía urgente (trampa) y tratamiento en orden · 2026 #155 → cribado · 2020 #100 → caso (su fallo) · 2018 #79 → CEP (trampa) · 2017 #74 → displasia/cáncer.
+Marcas (MIR): megacolon → definición · perianal → perianal · 16,69 · 13,2 · 26,155 → cribado · 15,38 · 17,74 → displasia · 18,79 y CEP (MIR) → CEP · 12,34 · 20,100 → «seguir al brote».
