@@ -534,7 +534,7 @@ def apply_results(col: Collection, results: dict, record: dict, progress=None) -
         summary["applied"] += 1
         summary["by_rating"][ease] += 1
 
-    record["applied"] = len(answers)
+    record["applied"] = max(start, len(answers))
     record["skipped"] = sorted(skipped)
     summary["conflict_cards"] = len(newly_skipped_conflict)
     summary["missing_cards"] = len(newly_missing)

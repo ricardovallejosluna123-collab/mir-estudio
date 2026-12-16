@@ -13,7 +13,7 @@ import os
 import re
 import sys
 
-from aqt import mw
+from aqt import gui_hooks, mw
 from aqt.operations import QueryOp
 from aqt.qt import (
     QAction,
@@ -29,16 +29,18 @@ from aqt.qt import (
     QImage,
     QInputDialog,
     QLabel,
+    QLineEdit,
     QPainter,
     QSpinBox,
     QStandardPaths,
+    QTimer,
     Qt,
     QUrl,
     QVBoxLayout,
 )
-from aqt.utils import askUser, showInfo, showWarning
+from aqt.utils import askUser, showInfo, showWarning, tooltip
 
-from . import core
+from . import core, nube
 
 ADDON_DIR = os.path.dirname(__file__)
 
@@ -317,7 +319,7 @@ def on_import_text() -> None:
     _import_results(results)
 
 
-def _import_results(results: dict) -> None:
+def _import_results(results: dict, auto: bool = False, al_terminar=None, al_fallar=None) -> None:
     reg_path = _registry_path()
     reg = core.load_registry(reg_path)
     record = reg["exports"].get(results.get("export_id"))
@@ -331,10 +333,13 @@ def _import_results(results: dict) -> None:
     pending = core.pending_answers(results, record)
     notas = core.pending_notas(results, record)
     if not pending and not notas:
-        showInfo("Estos repasos ya estaban importados. No hay nada nuevo.", title="Anki Viaje")
+        if al_terminar:
+            al_terminar()
+        if not auto:
+            showInfo("Estos repasos ya estaban importados. No hay nada nuevo.", title="Anki Viaje")
         return
     n_cards = len({a["cid"] for a in pending})
-    if not askUser(
+    if not auto and not askUser(
         f"Se aplicarán {len(pending)} respuestas ({n_cards} tarjetas) del mazo "
         f"«{record['deck']}»"
         + (f" y {len(notas)} notas de auditoría" if notas else "")
@@ -387,10 +392,16 @@ def _import_results(results: dict) -> None:
             )
         if s["missing_cards"]:
             msg += f"{s['missing_cards']} tarjeta(s) ya no existen en Anki y se omitieron.<br><br>"
+        if auto:
+            msg = "<b>☁️ Repasos del iPhone recogidos de la nube</b><br><br>" + msg
         msg += "Ahora pulsa <b>Sincronizar</b> para subirlo a AnkiWeb."
         showInfo(msg, textFormat="rich", title="Anki Viaje")
+        if al_terminar:
+            al_terminar()
 
     def failed(e: Exception) -> None:
+        if al_fallar:
+            al_fallar()
         showWarning(
             f"Hubo un error al importar: {e}\n\nLo aplicado hasta ese punto quedó "
             "guardado; puedes volver a importar el mismo archivo y continuará donde "
@@ -409,6 +420,136 @@ def _import_results(results: dict) -> None:
 
 
 # ---------------------------------------------------------------------------
+# Nube: recoger solo los repasos que el iPhone subió al repositorio privado
+# ---------------------------------------------------------------------------
+
+NUBE = os.path.join(ADDON_DIR, "user_files", "nube.json")
+_nube_ocupada = False
+
+
+def on_nube_config() -> None:
+    conf = nube.leer(NUBE)
+    d = QDialog(mw)
+    d.setWindowTitle("Anki Viaje · Guardado automático")
+    v = QVBoxLayout(d)
+    info = QLabel(
+        "Anki recogerá solo los repasos que el iPhone suba a tu repositorio <b>privado</b>.<br>"
+        "La clave se guarda solo en este PC."
+    )
+    info.setTextFormat(Qt.TextFormat.RichText)
+    v.addWidget(info)
+    form = QFormLayout()
+    repo, key = QLineEdit(conf.get("repo", "")), QLineEdit()
+    repo.setPlaceholderText("usuario/anki-repasos")
+    key.setEchoMode(QLineEdit.EchoMode.Password)
+    key.setPlaceholderText("(guardada) pega otra para cambiarla" if conf.get("key") else "github_pat_…")
+    form.addRow("Repositorio:", repo)
+    form.addRow("Clave de GitHub:", key)
+    v.addLayout(form)
+    bb = QDialogButtonBox(QDialogButtonBox.StandardButton.Save | QDialogButtonBox.StandardButton.Cancel)
+    quitar = bb.addButton("Desactivar", QDialogButtonBox.ButtonRole.DestructiveRole)
+    v.addWidget(bb)
+
+    def guardar() -> None:
+        try:
+            nuevo = {"repo": nube.limpiar_repo(repo.text()), "key": key.text().strip() or conf.get("key", "")}
+            if not nuevo["key"]:
+                raise nube.NubeError("Falta la clave de GitHub.")
+            nube.probar(nuevo)
+        except nube.NubeError as e:
+            showWarning(str(e), parent=d, title="Anki Viaje")
+            return
+        nube.guardar(NUBE, nuevo)
+        d.accept()
+        tooltip("Guardado automático activado")
+        revisar_nube(manual=True)
+
+    def desactivar() -> None:
+        nube.guardar(NUBE, {})
+        d.accept()
+        tooltip("Guardado automático desactivado")
+
+    bb.accepted.connect(guardar)
+    bb.rejected.connect(d.reject)
+    quitar.clicked.connect(desactivar)
+    d.exec()
+
+
+def revisar_nube(manual: bool = False) -> None:
+    """Busca repasos nuevos; si los hay, los aplica (con copia de seguridad)."""
+    global _nube_ocupada
+    conf = nube.leer(NUBE)
+    if not mw.col or _nube_ocupada:
+        return
+    if not conf.get("key"):
+        if manual:
+            on_nube_config()
+        return
+    _nube_ocupada = True
+    exports = core.load_registry(_registry_path())["exports"]
+
+    def fin() -> None:
+        global _nube_ocupada
+        _nube_ocupada = False
+
+    def listo(fut) -> None:
+        try:
+            nuevos = fut.result()
+        except Exception as e:  # noqa: BLE001
+            fin()
+            if manual:
+                showWarning(str(e), title="Anki Viaje")
+            elif not isinstance(e, nube.NubeError) or "conexión" not in str(e):
+                tooltip(f"Anki Viaje (nube): {e}", period=6000)
+            return
+        if not nuevos:
+            fin()
+            if manual:
+                tooltip("No hay repasos nuevos del iPhone en la nube")
+            return
+        siguiente(list(nuevos))
+
+    def siguiente(cola: list) -> None:
+        if not cola or not mw.col:
+            fin()
+            return
+        eid, sha, texto = cola.pop(0)
+
+        def visto() -> None:
+            c = nube.leer(NUBE)
+            c.setdefault("vistos", {})[eid] = sha
+            nube.guardar(NUBE, c)
+            siguiente(cola)
+
+        try:
+            results = core.parse_results(texto)
+            if results.get("export_id") != eid:
+                raise core.ViajeError("El archivo de la nube no corresponde a su mazo.")
+        except core.ViajeError as e:
+            fin()
+            showWarning(str(e), title="Anki Viaje")
+            return
+        _import_results(results, auto=True, al_terminar=visto, al_fallar=fin)
+
+    mw.taskman.run_in_background(lambda: nube.novedades(conf, exports), listo)
+
+
+def _nube_al_abrir() -> None:
+    # tras la sincronización de arranque; si no la hay, a los 10 segundos
+    QTimer.singleShot(10000, lambda: _nube_auto())
+
+
+def _nube_auto(*_a) -> None:
+    # nunca en mitad de un repaso ni con otra tarea en marcha
+    if mw.col and mw.state in ("deckBrowser", "overview") and not mw.progress.busy():
+        revisar_nube()
+
+
+gui_hooks.profile_did_open.append(_nube_al_abrir)
+gui_hooks.sync_did_finish.append(lambda: QTimer.singleShot(1500, _nube_auto))
+
+
+# ---------------------------------------------------------------------------
 # Menú
 # ---------------------------------------------------------------------------
 
@@ -424,6 +565,12 @@ def _setup_menu() -> None:
     mw.form.menuTools.addAction(a1)
     mw.form.menuTools.addAction(a2)
     mw.form.menuTools.addAction(a3)
+    a4 = QAction("Anki Viaje: recoger repasos de la nube ahora", mw)
+    a4.triggered.connect(lambda: revisar_nube(manual=True))
+    a5 = QAction("Anki Viaje: configurar la nube…", mw)
+    a5.triggered.connect(on_nube_config)
+    mw.form.menuTools.addAction(a4)
+    mw.form.menuTools.addAction(a5)
 
 
 _setup_menu()
