@@ -491,6 +491,16 @@ def apply_results(col: Collection, results: dict, record: dict, progress=None) -
     newly_skipped_conflict = set()
     newly_missing = set()
 
+    # si acabas de repasar en el PC, Anki guarda la cola de ese mazo y rechaza
+    # respuestas de otras tarjetas («not at top of queue»): guardar una tarjeta
+    # sin cambios la vacía
+    for ans in todo:
+        try:
+            col.update_card(col.get_card(int(ans["cid"])))
+            break
+        except Exception:  # noqa: BLE001
+            continue
+
     for i, ans in enumerate(todo):
         if progress and i % 20 == 0:
             progress(i, len(todo))

@@ -6,6 +6,7 @@ para poder probarlo por separado.
 
 from __future__ import annotations
 
+import base64
 import json
 import os
 import re
@@ -89,3 +90,49 @@ def novedades(conf: dict, exports: dict) -> list[tuple[str, str, str]]:
         if c is not None:
             out.append((eid, f["sha"], c.content.decode("utf-8")))
     return sorted(out, key=lambda x: exports[x[0]].get("created", 0))
+
+
+# --- mazo hacia el iPhone -------------------------------------------------
+# Va en una rama aparte («mazo») con un solo commit, que se sustituye cada vez:
+# así el repositorio no crece con cada envío.
+
+
+def _post(conf: dict, path: str, body: dict, metodo: str = "POST", espera: int = 60) -> requests.Response:
+    try:
+        return requests.request(
+            metodo,
+            API + conf["repo"] + path,
+            headers={
+                "Authorization": "Bearer " + conf["key"],
+                "Accept": "application/vnd.github+json",
+                "X-GitHub-Api-Version": "2022-11-28",
+            },
+            json=body,
+            timeout=(15, espera),
+        )
+    except requests.RequestException as e:
+        raise NubeError("Se cortó la conexión con GitHub.") from e
+
+
+def _crear(conf: dict, path: str, body: dict, espera: int = 60) -> str:
+    r = _post(conf, path, body, espera=espera)
+    if r.status_code == 401:
+        raise NubeError("La clave de GitHub no vale o caducó.")
+    if r.status_code != 201:
+        raise NubeError(f"GitHub no aceptó el mazo (error {r.status_code}).")
+    return r.json()["sha"]
+
+
+def subir_mazo(conf: dict, mazo: str, info: dict) -> None:
+    def blob(texto: str, espera: int) -> str:
+        c = base64.b64encode(texto.encode("utf-8")).decode("ascii")
+        return _crear(conf, "/git/blobs", {"content": c, "encoding": "base64"}, espera)
+
+    archivos = [("mazo.json", blob(mazo, 600)), ("info.json", blob(json.dumps(info, ensure_ascii=False), 60))]
+    tree = _crear(conf, "/git/trees", {"tree": [{"path": n, "mode": "100644", "type": "blob", "sha": h} for n, h in archivos]})
+    commit = _crear(conf, "/git/commits", {"message": f"Mazo para el iPhone: {info['n']} tarjetas", "tree": tree, "parents": []})
+    r = _post(conf, "/git/refs/heads/mazo", {"sha": commit, "force": True}, "PATCH")
+    if r.status_code in (404, 422):
+        r = _post(conf, "/git/refs", {"ref": "refs/heads/mazo", "sha": commit})
+    if r.status_code not in (200, 201):
+        raise NubeError(f"GitHub no aceptó el mazo (error {r.status_code}).")

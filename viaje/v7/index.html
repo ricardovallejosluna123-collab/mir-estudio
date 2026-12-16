@@ -129,7 +129,7 @@
 <body>
 
 <section id="home" class="screen on">
-  <div class="brand"><img src="./apple-touch-icon.png" alt=""><h1>Anki Viaje</h1><span class="pill">v6 · con nube</span></div>
+  <div class="brand"><img src="./apple-touch-icon.png" alt=""><h1>Anki Viaje</h1><span class="pill">v7 · con nube</span></div>
 
   <div id="deckBox" class="card-box" hidden>
     <p class="deck-name" id="deckName"></p>
@@ -146,6 +146,8 @@
     <button class="btn btn-secondary" id="btnSend">Enviar repasos al PC</button>
     <button class="btn btn-quiet" id="btnCopy">Plan B: copiar repasos como texto</button>
   </div>
+
+  <button class="btn btn-primary" id="btnUpd" hidden></button>
 
   <div id="emptyBox" class="card-box">
     <p class="deck-name">Aún no hay ningún mazo cargado</p>
@@ -679,7 +681,7 @@ function refreshHome() {
 
 function go(screen) {
   document.querySelectorAll(".screen").forEach((s) => s.classList.toggle("on", s.id === screen));
-  if (screen === "home") { stopTimer(); current = null; if (S) saveSession(); refreshHome(); cloudSync(); }
+  if (screen === "home") { stopTimer(); current = null; if (S) saveSession(); refreshHome(); cloudSync(); checkDeck(); }
 }
 
 async function loadFile(file) {
@@ -695,6 +697,10 @@ async function loadFile(file) {
     const ok = await ask(`Tienes ${S.answers.length - S.sent} respuestas${S.notasDirty ? " y notas" : ""} del mazo actual SIN ENVIAR al PC. Si cargas otro mazo se perderán.\n\n¿Enviarlas primero?`, "Enviar primero", "Cargar igualmente");
     if (ok) { await sendResults(); return; }
   }
+  await installDeck(data);
+}
+
+async function installDeck(data) {
   const newS = buildSession(data);
   await DB.set("bundle", data);
   await DB.set("session", newS);
@@ -811,7 +817,7 @@ async function cloudSync(deja = 0) {
 }
 $("btnCloud").onclick = () => { $("cRepo").value = cloud ? cloud.repo : ""; $("cKey").value = ""; $("cKey").placeholder = cloud ? "(guardada) pega otra para cambiarla" : "github_pat_…"; $("cOff").hidden = !cloud; $("cloudBox").classList.add("on"); };
 $("cCancel").onclick = () => { $("cKey").value = ""; $("cloudBox").classList.remove("on"); };
-$("cOff").onclick = async () => { cloud = null; cloudMsg = ""; await DB.set("cloud", null); $("cCancel").onclick(); cloudShow(); toast("Guardado automático desactivado"); };
+$("cOff").onclick = async () => { cloud = null; nuevo = null; updShow(); cloudMsg = ""; await DB.set("cloud", null); $("cCancel").onclick(); cloudShow(); toast("Guardado automático desactivado"); };
 $("cSave").onclick = async () => {
   const conf = { repo: $("cRepo").value.trim().replace(/^https?:\/\/github\.com\//i, "").replace(/(\.git)?\/*$/, ""), key: $("cKey").value.trim() || (cloud && cloud.key) || "" };
   if (!/^[\w.-]+\/[\w.-]+$/.test(conf.repo) || !conf.key) return tell("Escribe el repositorio como usuario/nombre y pega la clave.");
@@ -821,12 +827,62 @@ $("cSave").onclick = async () => {
     if (!r.ok) return await tell("No funcionó: " + cloudErr(r.status) + ".");
     const d = await r.json();
     if (!d.private) return await tell("Ese repositorio es PÚBLICO. Cámbialo a privado para que nadie vea tus repasos.");
-    cloud = conf; cloudMsg = ""; await DB.set("cloud", conf); $("cCancel").onclick(); toast("Guardado automático activado", 3000); cloudShow(); cloudSync();
+    cloud = conf; cloudMsg = ""; await DB.set("cloud", conf); $("cCancel").onclick(); toast("Guardado automático activado", 3000); cloudShow(); cloudSync(); checkDeck(true);
   } catch (e) { await tell("No hay conexión con GitHub. Inténtalo con internet."); }
   finally { $("cSave").disabled = false; }
 };
-window.addEventListener("online", () => cloudSync($("study").classList.contains("on") ? 1 : 0));
-document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") cloudSync(1); else if ($("home").classList.contains("on")) cloudSync(); });
+window.addEventListener("online", () => { cloudSync($("study").classList.contains("on") ? 1 : 0); checkDeck(); });
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") cloudSync(1); else if ($("home").classList.contains("on")) { cloudSync(); checkDeck(); } });
+
+/* ---------------- mazo nuevo desde la nube ---------------- */
+let nuevo = null, updBusy = false, updAt = 0;
+async function rawFile(name, ms) {   // rama «mazo» del repositorio privado
+  const ab = new AbortController(), to = setTimeout(() => ab.abort(), ms);
+  try {
+    const r = await fetch(`https://api.github.com/repos/${cloud.repo}/contents/${name}?ref=mazo`, { cache: "no-store", signal: ab.signal,
+      headers: { Authorization: "Bearer " + cloud.key, Accept: "application/vnd.github.raw+json", "X-GitHub-Api-Version": "2022-11-28" } });
+    if (!r.ok) { const e = new Error(cloudErr(r.status)); e.status = r.status; throw e; }
+    return await r.json();
+  } finally { clearTimeout(to); }
+}
+function updShow() {
+  const b = $("btnUpd"); b.hidden = !nuevo || !cloud || (!!S && nuevo.export_id === S.exportId);
+  if (b.hidden) return;
+  b.disabled = updBusy;
+  const d = new Date(nuevo.created);
+  b.textContent = updBusy ? `Descargando el mazo (${nuevo.mb} MB)…`
+    : `⬇️ Actualizar mazo: ${nuevo.n} tarjetas · ${d.toLocaleDateString("es", { weekday: "short", day: "numeric" })} ${d.toLocaleTimeString("es", { hour: "2-digit", minute: "2-digit" })}`;
+}
+async function checkDeck(force = false) {
+  if (!cloud || updBusy || navigator.onLine === false || (!force && Date.now() - updAt < 60000)) return updShow();
+  updAt = Date.now();
+  try { const i = await rawFile("info.json", 20000); nuevo = (!S || i.created > S.created) ? i : null; } catch (e) {}
+  updShow();
+}
+async function updateDeck() {
+  if (updBusy || !cloud) return;
+  updBusy = true; updShow();
+  let msg = ""; const n0 = S ? S.answers.length : 0;
+  try {
+    if (S) {
+      await cloudSync();
+      if (S.answers.length > S.sent || S.notasDirty) throw new Error("antes hay que guardar tus últimos repasos en la nube. Vuelve a intentarlo con mejor señal");
+    }
+    nuevo = await rawFile("info.json", 20000); updShow();
+    if (S && ((nuevo.aplicadas || {})[S.exportId] || 0) < S.answers.length) {
+      const f = S.answers.length - ((nuevo.aplicadas || {})[S.exportId] || 0);
+      msg = `Todavía no: ese mazo se preparó antes de recoger tus últimos ${f} repasos, así que te los volvería a preguntar.\n\nAbre Anki en la laptop con internet, espera el aviso y vuelve a tocar aquí. Mientras, puedes seguir con el mazo actual.`;
+    } else {
+      const data = await rawFile("mazo.json", 600000);
+      if (data.format !== FORMAT_DECK || !Array.isArray(data.cards) || data.export_id !== nuevo.export_id) throw new Error("el mazo cambió mientras se descargaba. Vuelve a intentarlo");
+      if (S && (S.answers.length !== n0 || S.notasDirty)) throw new Error("respondiste tarjetas durante la descarga. Vuelve a intentarlo");
+      await installDeck(data); nuevo = null;
+    }
+  } catch (e) { msg = "No se pudo actualizar: " + (e.name === "AbortError" || e instanceof TypeError ? "se cortó la conexión" : e.message) + ".\n\nTu mazo actual sigue igual."; }
+  updBusy = false; updShow();
+  if (msg) await tell(msg);
+}
+$("btnUpd").onclick = updateDeck;
 
 /* ---------------- eventos ---------------- */
 $("btnLoad").onclick = () => $("file").click();
@@ -863,7 +919,7 @@ setInterval(() => { if ($("finished").classList.contains("on") && pickNext()) sh
     cloud = (await DB.get("cloud")) || null;
   } catch (e) { await tell("Este navegador no permite guardar datos (" + e + "). Usa Safari y añade la app a la pantalla de inicio."); }
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
-  refreshHome(); cloudSync();
+  refreshHome(); cloudSync(); checkDeck();
 
   const st = $("offline");
   if ("serviceWorker" in navigator) {

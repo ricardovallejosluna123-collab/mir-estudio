@@ -12,12 +12,14 @@ import json
 import os
 import re
 import sys
+import time
 
 from aqt import gui_hooks, mw
 from aqt.operations import QueryOp
 from aqt.qt import (
     QAction,
     QBuffer,
+    QCheckBox,
     QByteArray,
     QColor,
     QComboBox,
@@ -122,7 +124,7 @@ def _folder(kind) -> str:
 
 
 class ExportDialog(QDialog):
-    def __init__(self) -> None:
+    def __init__(self, boton: str = "Exportar…") -> None:
         super().__init__(mw)
         self.setWindowTitle("Anki Viaje · Exportar para iPhone")
         self.setMinimumWidth(460)
@@ -174,7 +176,7 @@ class ExportDialog(QDialog):
         bb = QDialogButtonBox(
             QDialogButtonBox.StandardButton.Ok | QDialogButtonBox.StandardButton.Cancel
         )
-        bb.button(QDialogButtonBox.StandardButton.Ok).setText("Exportar…")
+        bb.button(QDialogButtonBox.StandardButton.Ok).setText(boton)
         bb.accepted.connect(self.accept)
         bb.rejected.connect(self.reject)
         lay.addWidget(bb)
@@ -438,6 +440,8 @@ def on_nube_config() -> None:
     )
     info.setTextFormat(Qt.TextFormat.RichText)
     v.addWidget(info)
+    auto = QCheckBox("Mandar también el mazo al iPhone, solo, al abrir Anki o sincronizar")
+    auto.setChecked(conf.get("auto", True))
     form = QFormLayout()
     repo, key = QLineEdit(conf.get("repo", "")), QLineEdit()
     repo.setPlaceholderText("usuario/anki-repasos")
@@ -446,13 +450,19 @@ def on_nube_config() -> None:
     form.addRow("Repositorio:", repo)
     form.addRow("Clave de GitHub:", key)
     v.addLayout(form)
+    v.addWidget(auto)
     bb = QDialogButtonBox(QDialogButtonBox.StandardButton.Save | QDialogButtonBox.StandardButton.Cancel)
     quitar = bb.addButton("Desactivar", QDialogButtonBox.ButtonRole.DestructiveRole)
     v.addWidget(bb)
 
     def guardar() -> None:
         try:
-            nuevo = {"repo": nube.limpiar_repo(repo.text()), "key": key.text().strip() or conf.get("key", "")}
+            nuevo = {
+                **conf,
+                "repo": nube.limpiar_repo(repo.text()),
+                "key": key.text().strip() or conf.get("key", ""),
+                "auto": auto.isChecked(),
+            }
             if not nuevo["key"]:
                 raise nube.NubeError("Falta la clave de GitHub.")
             nube.probar(nuevo)
@@ -475,8 +485,12 @@ def on_nube_config() -> None:
     d.exec()
 
 
-def revisar_nube(manual: bool = False) -> None:
-    """Busca repasos nuevos; si los hay, los aplica (con copia de seguridad)."""
+def revisar_nube(manual: bool = False, despues=None) -> None:
+    """Busca repasos nuevos; si los hay, los aplica (con copia de seguridad).
+
+    `despues` solo se llama si todo fue bien: así el mazo nuevo nunca sale sin
+    los repasos que el iPhone ya había guardado.
+    """
     global _nube_ocupada
     conf = nube.leer(NUBE)
     if not mw.col or _nube_ocupada:
@@ -504,7 +518,9 @@ def revisar_nube(manual: bool = False) -> None:
             return
         if not nuevos:
             fin()
-            if manual:
+            if despues:
+                despues()
+            elif manual:
                 tooltip("No hay repasos nuevos del iPhone en la nube")
             return
         siguiente(list(nuevos))
@@ -512,6 +528,8 @@ def revisar_nube(manual: bool = False) -> None:
     def siguiente(cola: list) -> None:
         if not cola or not mw.col:
             fin()
+            if despues and mw.col:
+                despues()
             return
         eid, sha, texto = cola.pop(0)
 
@@ -534,6 +552,106 @@ def revisar_nube(manual: bool = False) -> None:
     mw.taskman.run_in_background(lambda: nube.novedades(conf, exports), listo)
 
 
+def _mandar_mazo(deck: str, days: int, new: int, auto: bool = False) -> None:
+    """Prepara el mazo y lo deja en la nube para el botón «Actualizar» del iPhone."""
+    global _nube_ocupada
+    if _nube_ocupada or not mw.col:
+        return
+    _nube_ocupada = True
+    conf = nube.leer(NUBE)
+    marca = int(time.time() * 1000)
+    reg_path = _registry_path()
+
+    def op(col):
+        bundle, record = core.export_deck(
+            col, deck, days, new,
+            progress=lambda i, n: _set_progress(f"Preparando el mazo del iPhone {i}/{n}…", i, n),
+            shrink=_shrink,
+        )
+        return bundle, record
+
+    def fallo(e: Exception) -> None:
+        global _nube_ocupada
+        _nube_ocupada = False
+        if auto:
+            if not isinstance(e, core.ViajeError):
+                tooltip(f"Anki Viaje: el mazo no se mandó al iPhone. {e}", period=6000)
+        else:
+            showWarning(str(e), title="Anki Viaje")
+
+    def subir(res) -> None:
+        bundle, record = res
+        reg = core.load_registry(reg_path)
+        reg["exports"][bundle["export_id"]] = record
+        core.save_registry(reg_path, reg)
+        info = {
+            "export_id": bundle["export_id"],
+            "created": bundle["created"],
+            "deck": deck,
+            "n": record["count"],
+            # cuántas respuestas de cada mazo anterior ya están dentro de este
+            "aplicadas": {k: v.get("applied", 0) for k, v in reg["exports"].items()},
+        }
+        texto = json.dumps(bundle, ensure_ascii=False, separators=(",", ":"))
+        info["mb"] = round(len(texto.encode("utf-8")) / 1048576, 1)
+        tooltip(f"Mandando el mazo al iPhone ({info['mb']} MB)… puedes seguir usando Anki", period=5000)
+
+        def listo(fut) -> None:
+            global _nube_ocupada
+            try:
+                fut.result()
+            except Exception as e:  # noqa: BLE001
+                fallo(e)
+                return
+            _nube_ocupada = False
+            c = nube.leer(NUBE)
+            c["enviado"] = {"at": marca, "dia": mw.col.sched.today if mw.col else 0}
+            nube.guardar(NUBE, c)
+            txt = f"☁️ Mazo listo para el iPhone: {record['count']} tarjetas"
+            if auto:
+                tooltip(txt, period=5000)
+            else:
+                showInfo(txt + ".\n\nEn el iPhone abre Anki Viaje con internet y toca «Actualizar mazo».", title="Anki Viaje")
+
+        mw.taskman.run_in_background(lambda: nube.subir_mazo(conf, texto, info), listo, uses_collection=False)
+
+    QueryOp(parent=mw, op=op, success=subir).failure(fallo).with_progress(
+        "Preparando el mazo del iPhone…"
+    ).run_in_background()
+
+
+def on_mandar() -> None:
+    if not mw.col:
+        return
+    if not nube.leer(NUBE).get("key"):
+        on_nube_config()
+        return
+    if _nube_ocupada:
+        tooltip("Anki Viaje ya está trabajando con la nube. Espera un momento.")
+        return
+
+    def elegir() -> None:
+        dlg = ExportDialog("Mandar al iPhone")
+        if dlg.exec():
+            _mandar_mazo(dlg.deck.currentText(), dlg.days.value(), dlg.new.value())
+
+    revisar_nube(manual=True, despues=elegir)
+
+
+def _mandar_auto() -> None:
+    """Solo si hay repasos nuevos desde el último envío o empezó otro día de Anki."""
+    conf = nube.leer(NUBE)
+    if not conf.get("key") or not conf.get("auto", True) or not mw.col.decks.by_name("MIR"):
+        return
+    env = conf.get("enviado") or {}
+    ultimo = mw.col.db.scalar("select max(id) from revlog") or 0
+    if env.get("dia") == mw.col.sched.today and ultimo <= env.get("at", 0):
+        return
+    if mw.state not in ("deckBrowser", "overview") or mw.progress.busy():
+        return
+    _mandar_mazo("MIR", 0, sum(core.new_quotas(mw.col, "MIR", 0).values()), auto=True)
+
+
 def _nube_al_abrir() -> None:
     # tras la sincronización de arranque; si no la hay, a los 10 segundos
     QTimer.singleShot(10000, lambda: _nube_auto())
@@ -542,7 +660,7 @@ def _nube_al_abrir() -> None:
 def _nube_auto(*_a) -> None:
     # nunca en mitad de un repaso ni con otra tarea en marcha
     if mw.col and mw.state in ("deckBrowser", "overview") and not mw.progress.busy():
-        revisar_nube()
+        revisar_nube(despues=_mandar_auto)
 
 
 gui_hooks.profile_did_open.append(_nube_al_abrir)
@@ -570,6 +688,9 @@ def _setup_menu() -> None:
     a5 = QAction("Anki Viaje: configurar la nube…", mw)
     a5.triggered.connect(on_nube_config)
     mw.form.menuTools.addAction(a4)
+    a6 = QAction("Anki Viaje: mandar el mazo al iPhone por la nube…", mw)
+    a6.triggered.connect(on_mandar)
+    mw.form.menuTools.addAction(a6)
     mw.form.menuTools.addAction(a5)
 
 
