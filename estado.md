@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 17 dic 00:50 · CIERRE DEL 16: T36 B2 ✅ · 16 tarjetas ✅ · IMPORTADAS según Ricardo (PC de casa). ⏳ Al empezar el 17: comprobar en su colección que están 16/16 con sus 13 imágenes y que sincronizó. Después, enviar T11 B1 (Hoy 1/5).
 - 17 dic 00:48 · PLAN v98: MINI SIMULACRO 2 FIJO EL VIE 18, sí o sí, ANTES de los bloques (Ricardo: «no lo aplazaremos más»). Si el viernes no alcanza, se mueve un bloque, nunca el mini. El del mar 22 vuelve a ser el suyo de siempre.
 - 17 dic 00:50 · T36 B2 CORREGIDO (casos 4/9; cuenta como bloque del 16) y 16 tarjetas + 13 imágenes copiadas a importar\ de la PC DE CASA (anki_DIA_2026-12-16_T36_MIR.txt): FALTA que las importe y verificar 16/16. T36 TERMINADO. Cuadro [6] → 4 tarjetas de 2 en 2 (le encantó el cuadro).
 - 17 dic 00:50 · ✅ PLAN v97 ACTUALIZADO (aprobado; sustituye a la propuesta de las 22:25): MIÉ 16 = T36 B2 · JUE 17 = T11 B1-B5 (5) · VIE 18 = T15 B1-B2 + T16 + T49 B1-B2 (5) + control · SÁB 19 = T12 B1-B3 + T48 + bloque de clase (5) · DOM 20 = T19 B1-B2 + SM 06 (2) · LUN 21 en adelante sin cambios (4). Mini simulacro 2 → mar 22. Deudas de Claude: CD T13 B1-B2 el 17 y GC T29 B1-B3 el 18. T11 B1-B4 PREPARADOS en bloques/2026-12-17/ (Hoy 1-4/5); FALTA PREPARAR T11 B5 (págs. 56-58: encefalopatía, gastropatía, trombosis portal + cuadro resumen; LG 2026 #208; marca 15,43). Test POST GC: sigue sin fecha.
