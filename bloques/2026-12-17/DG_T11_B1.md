@@ -67,12 +67,12 @@
 - **SI**nusoidal: **cirrosis**. Enclavada alta, libre normal → **GPVH ALTO**.
 - **POST**sinusoidal: **Budd-Chiari, corazón, obstrucción sinusoidal**. Enclavada y libre **altas**.
 - 🧠 Regla AMIR: **PrES**inusoidal = **ES**quistosoma · **SI**nusoidal = **SI**rrosis · p**O**stsinusoidal = s**O**s.
-- 🎯 **Trampa**: varices con **GPVH normal** → el tapón está **ANTES** del hígado.
+- 🎯 **Trampa**: varices + **hígado SANO** (analítica y elastografía normales) + **GPVH normal** → el tapón está **ANTES** del hígado. En las POST el GPVH también puede salir normal, pero el hígado está congestionado y hay ascitis (añadido el 17 dic al corregir).
 - **Trombosis portal aguda** (dolor, ascitis, porta sin flujo en la ecografía Doppler, que mide el flujo) → **ANTICOAGULACIÓN** de entrada (MIR 2025 #17).
 
 > 🔎 **Detección rápida**
 > - Ascitis + **yugulares ingurgitadas** → piensa en el **corazón**
-> - Varices + **GPVH normal** → **trombosis portal** o esquistosomiasis
+> - Varices + **hígado sano** + **GPVH normal** → **trombosis portal** o esquistosomiasis
 > - Plaquetas bajas + bazo grande + INR alto → **cirrosis con HTP**
 > - Child **B o C** → valorar **trasplante**
 

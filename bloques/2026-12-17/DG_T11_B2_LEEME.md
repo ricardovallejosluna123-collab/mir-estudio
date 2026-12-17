@@ -1,5 +1,5 @@
 # DG T11 B2 (varices) — clave
-ESTADO: PREPARADO el 15 dic, SIN enviar. Enviar el 16 como Hoy 3/4 con la corrección del T11 B1.
+ESTADO: ENVIADO el 17 dic 18:50 (Hoy 2/5), esperando respuestas.
 7 D (MIR 2025 #122) · 8 B · 9 A · 10 C (early TIPS) · 11 B · 12 D · 13 A.
 Teóricas: 1 tamaño, puntos rojos, Child, GPVH > 12 · 2 carvedilol, también α1 → baja la resistencia intrahepática · 3 somatostatina/terlipresina + ceftriaxona (o norfloxacino), 5 días · 4 primaria solo betabloqueante; secundaria betabloqueante + ligadura · 5 unión porta-suprahepática; encefalopatía · 6 cianoacrilato; embolia.
 Diferencia: manual = evitar IBP si se sospechan varices; comentario del Libro Gordo 2025 #122 los menciona al inicio (avisado en el bloque).
