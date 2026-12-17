@@ -1,5 +1,6 @@
 # Deuda de tarjetas · CD T13 Cardiopatías congénitas (Top 09 de Cardio) · B1-B2
 
+- ✅ **TARJETAS HECHAS el 17 dic**: 23 (B1 12 + B2 11) en deudas/hechas_2026-12-17/ (cd13b1b2.py). Van en el archivo del día 17.
 - **Estudiado:** lunes 30 nov 2026 (chat grande, turnos 2082-2098).
 - **Mazo:** `MIR::Cardiologia::(Top 09) T13 Cardiopatias congenitas::B1 …` y `::B2 …`
 - **Tarjetas ya generadas de este tema** (Anki, copia del 4 dic): B3 Coartación y TGV (10), B4 Fallot, truncus, DVPAT y Ebstein (9), B5 Ventrículo único y repaso (17) → scripts `herramientas/t13b3.py`, `t13b4.py`, `t13b5.py`. **De B1 y B2 no hay ninguna tarjeta** (es la deuda).
@@ -78,12 +79,12 @@
 **12) ✗** (dudó A o B) → ✅ **B) Cardiopatía congénita cianótica.** Mirar solo la cifra final: **> 150 = pulmonar; < 100 = cardiaca**. Llegó a 70 → la sangre se salta el pulmón por un shunt. A necesitaría > 150; C: un RN sano no está cianótico; D inventada (siempre O₂ al 100 %).
 
 ### Fallos y «no sé» → tarjetas
-- [ ] T1: 2.ª en adultos = CIA; cianótica más frecuente: TGV (neonato) vs Fallot (> 1 año).
-- [ ] T2: «acianótica» = NO azul; clínica completa I→D (infecciones resp., ICC, HTP con 2R aumentado) y D→I (hipoxia, cianosis, crisis hipoxémicas, policitemia, abscesos cerebrales, embolias paradójicas).
-- [ ] T4: cadena hipoxemia → policitemia → sangre espesa → trombosis (Hto > 65 %, evitar deshidratación y corticoides; eritroféresis si grave).
-- [ ] T8: por qué el desdoblamiento del 2R es FIJO en la CIA (mecanismo).
-- [ ] Caso 11 (MIR 2025 #97, dijo «no sé»): CIA → crecen cavidades derechas, NO hipertrofia del VI (truco del ventrículo «más allá»).
-- [ ] Caso 12 (dudó): test de hiperoxia, PaO₂ 40 → 70 = cardiopatía cianótica.
+- [x] T1: 2.ª en adultos = CIA; cianótica más frecuente: TGV (neonato) vs Fallot (> 1 año).
+- [x] T2: «acianótica» = NO azul; clínica completa I→D (infecciones resp., ICC, HTP con 2R aumentado) y D→I (hipoxia, cianosis, crisis hipoxémicas, policitemia, abscesos cerebrales, embolias paradójicas).
+- [x] T4: cadena hipoxemia → policitemia → sangre espesa → trombosis (Hto > 65 %, evitar deshidratación y corticoides; eritroféresis si grave).
+- [x] T8: por qué el desdoblamiento del 2R es FIJO en la CIA (mecanismo).
+- [x] Caso 11 (MIR 2025 #97, dijo «no sé»): CIA → crecen cavidades derechas, NO hipertrofia del VI (truco del ventrículo «más allá»).
+- [x] Caso 12 (dudó): test de hiperoxia, PaO₂ 40 → 70 = cardiopatía cianótica.
 - Además del contenido del bloque (para el resto de tarjetas): lo más frecuente (13.1), shunt I→D / D→I + Eisenmenger, test de hiperoxia, FEA/TDT, FOP (cierre percutáneo si ictus criptogénico), tipos de CIA (secundum 90 %, primum = Down/cleft mitral/canal AV, seno venoso + DVPAP/cimitarra), auscultación, ECG (🧠 secunDum → eje Derecho · prImum → eje Izquierdo), Rx (cavidades derechas, plétora), eco de elección (leer el mosaico de colores del ETE), cateterismo (salto oximétrico en AD, Qp/Qs > 1,5).
 
 ---
@@ -157,11 +158,11 @@
 Casos: 4/5.
 
 ### Fallos y «no sé» → tarjetas
-- [ ] T1: técnica de cierre de la CIA secundum (percutáneo, doble paraguas, guiado por ETE; cirugía si muy grande o bordes insuficientes).
-- [ ] T4: soplo de la CIV (pansistólico, paraesternal izq., áspero; más fuerte cuanto más pequeño el defecto).
-- [ ] T5: no confundir 6-12 meses (CIV con IC) con criterios de cierre de la asintomática (dilatación izquierda o Qp/Qs > 2) · CIA > 1,5 vs CIV > 2.
-- [ ] T6: DAP sobrecarga AI y VI (truco del ventrículo «más allá»).
-- [ ] T7: paracetamol i.v. si el ibuprofeno está contraindicado.
-- [ ] Caso 9 (MIR 2022 #81, dudó B/C): la CIV que más se cierra sola es la MUSCULAR (trampa de frase mitad verdad).
-- [ ] Caso 12 (dudó): CIV + soplo que desaparece + cianosis = Eisenmenger → NO cerrar.
+- [x] T1: técnica de cierre de la CIA secundum (percutáneo, doble paraguas, guiado por ETE; cirugía si muy grande o bordes insuficientes).
+- [x] T4: soplo de la CIV (pansistólico, paraesternal izq., áspero; más fuerte cuanto más pequeño el defecto).
+- [x] T5: no confundir 6-12 meses (CIV con IC) con criterios de cierre de la asintomática (dilatación izquierda o Qp/Qs > 2) · CIA > 1,5 vs CIV > 2.
+- [x] T6: DAP sobrecarga AI y VI (truco del ventrículo «más allá»).
+- [x] T7: paracetamol i.v. si el ibuprofeno está contraindicado.
+- [x] Caso 9 (MIR 2022 #81, dudó B/C): la CIV que más se cierra sola es la MUSCULAR (trampa de frase mitad verdad).
+- [x] Caso 12 (dudó): CIV + soplo que desaparece + cianosis = Eisenmenger → NO cerrar.
 - Además del contenido del bloque: cierre contraindicado en Eisenmenger; 🔑 adulto con desdoblamiento amplio y fijo + BRD = CIA secundum; canal AV común cirugía 4-6 meses; CIV (ECG ambos ventrículos + AI, salto oximétrico en VD, tratamiento diuréticos + IECA, cirugía 6-12 meses si IC); 🔑 soplo pansistólico → CIV o IM; DAP (pulso céler, soplo en maquinaria de Gibson, 🧠 CONducto → soplo CONtinuo, ibuprofeno por bloqueo de prostaglandinas, PGE1 lo mantiene abierto, cianosis diferencial con Eisenmenger MIR 17, 174); fístula coronaria; ALCAPA/ARCAPA; 🔑 soplo CONTINUO → DAP o fístula coronaria.
