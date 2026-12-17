@@ -45,7 +45,7 @@ def c2(deck, tag, front, short, bullets=(), img=(), pista=None, det=None, mnemo=
         bl = [y for x in bullets for y in items(x, frases=False)]
         b += '<ul style="margin:8px 0 4px 18px;padding:0">' + ''.join('<li>%s</li>' % esc(x) for x in bl) + '</ul>'
     if img:
-        b += '<div style="text-align:center">' + ''.join('<img src="%s" style="max-width:48%%;margin:4px">' % i for i in img) + '</div>'
+        b += '<div style="text-align:center">' + ''.join('<img src="%s" style="max-width:%d%%;margin:4px">' % (i, 96 if len(img) == 1 else 48) for i in img) + '</div>'
     for ico, lab, val in (('🔑', 'Pista del examen', pista), ('⚡', 'Detección rápida', det), ('🧠', 'Mnemotecnia', mnemo), ('⚠️', 'Trampa', trampa)):
         if val:
             b += '<div style="margin-top:6px">%s <b>%s:</b> %s</div>' % (ico, lab, esc(val))

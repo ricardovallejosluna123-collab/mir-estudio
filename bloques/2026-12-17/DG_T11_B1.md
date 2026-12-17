@@ -1,4 +1,4 @@
-# DG T11 · Bloque 1/5 (Top 06) · Hoy: 2/4
+# DG T11 · Bloque 1/5 (Top 06) · Hoy: 1/5
 **Cirrosis hepática e hipertensión portal** · Manual DG págs. 47-50 · 2 preguntas del Libro Gordo en este bloque (7 en el tema)
 
 **Siglas del bloque**

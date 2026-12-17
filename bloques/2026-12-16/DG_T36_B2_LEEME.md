@@ -5,3 +5,9 @@ Teóricas: 1 no vómito, no corticoides; 24-48 h · 2 estenosis; epidermoide; cr
 Para corregir/tarjetas: DG_T36_MIR2018_img5_anotada.png y DG_T36_MIR2019_img14_anotada.png (en media/).
 Cobertura marcas: 13,227 · estenosis (MIR) · 23,40 · 16,71 · 16,233 · 14,85 · 20,2 · 24,9 · 19,14 · tabla 2 (MIR). LG del tema 10/10 (B1: 2026 #148 y #149, 2022 #209, 2018 #40, 2017 #12; B2: 2024 #42, 2023 #40 anulada, 2020 #2, 2019 #14, 2018 #5).
 Nota: el manual pone la pila de botón como ácido y los ácidos como más graves; aclarado con el Manual MSD (álcali → esófago, ácido → estómago). Ninguna pregunta depende de ese dato.
+
+## Corrección (17 dic, 00:45; cuenta como bloque del 16)
+Casos 4/9: ✅ 7, 9 (dudó), 10 (dudó), 11 · ❌ 6 (D→C) · ❌ 8 (B→C, acalasia) · ❌ 12 (D→B, Th1 en vez de Th2) · ❌ 13 (A→D) · ❌ 14 (C→A). Teóricas: 1, 3 y 5 bien; 2 sin «epidermoide» y con dudas de si los 20/40 años son edad o plazo; 4 sin dupilumab.
+
+## Tarjetas: 16 (cards_DG_T36_B2.json, 13 imágenes) · cobertura
+LG: 2024 #42 → dieta · 2023 #40 (anulada; fallada: Th1/Th2) → mecanismo · 2020 #2 → caso · 2019 #14 → caso · 2018 #5 → caso. Marcas: 13,227 y estenosis → complicaciones · 23,40 y 16,71 → mecanismo · 16,233, 14,85 y 20,2 → diagnóstico · 24,9 → dieta · 19,14 y tabla 2 → cuadro 1-4/4. Fallos 6, 8, 13 y 14 → casos propios con su descarte.

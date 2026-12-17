@@ -1,4 +1,4 @@
-# DG T11 · Bloque 2/5 (Top 06) · Hoy: 3/4
+# DG T11 · Bloque 2/5 (Top 06) · Hoy: 2/5
 **Hemorragia por varices: evitarla y tratarla** · Manual DG págs. 50-53 · 1 pregunta del Libro Gordo en este bloque (7 en el tema)
 
 **Siglas del bloque**

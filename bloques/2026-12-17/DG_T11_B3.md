@@ -1,4 +1,4 @@
-# DG T11 · Bloque 3/5 (Top 06) · Hoy: 4/4
+# DG T11 · Bloque 3/5 (Top 06) · Hoy: 3/5
 **Ascitis: de dónde viene y cómo se trata** · Manual DG págs. 53-55 · 2 preguntas del Libro Gordo en este bloque (7 en el tema)
 
 **Siglas del bloque**

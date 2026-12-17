@@ -1,4 +1,4 @@
-# DG T11 · Bloque 4/5 (Top 06) · Hoy: 1/4
+# DG T11 · Bloque 4/5 (Top 06) · Hoy: 4/5
 **Peritonitis bacteriana espontánea y síndrome hepatorrenal** · Manual DG págs. 55-56 · 1 pregunta del Libro Gordo en este bloque (7 en el tema)
 
 **Siglas del bloque**

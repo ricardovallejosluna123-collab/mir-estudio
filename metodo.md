@@ -86,3 +86,7 @@ Si la memoria de Claude no cargara, seguir esto. Si ambos existen y difieren, ma
 - Nivel C: sus tarjetas ya hechas se SUSPENDEN (no se borran), con la lista aprobada por Ricardo.
 
 - **Mini resumen del día (15 dic, le gusta)**: al cerrar cada corrección, lista corta con el estado de cada bloque (✅ corregido · ▶️ en curso · 📦 listo) y sus tarjetas, con el TOTAL de tarjetas del día.
+
+## Imagen de la pregunta, DELANTE (17 dic, pedido por Ricardo)
+- En las tarjetas de caso con imagen, la imagen SIN pistas va en el ANVERSO, debajo de las opciones A-D (`case(..., fimg=[...])`); en la respuesta va la versión anotada (`img=[...]`). Nunca solo en la respuesta.
+- Cuadros resumen: tarjetas de 2 en 2, emparejando lo que se confunde, con su recorte del cuadro en la respuesta a todo el ancho (ejemplo: bloques/2026-12-16/pares_cuadro_T36.py).
