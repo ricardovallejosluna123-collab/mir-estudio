@@ -3,7 +3,7 @@ import json,sys,os,re
 fecha=sys.argv[1]; rows=[]
 for f in sys.argv[2:]: rows+=json.load(open(f,encoding='utf-8'))
 # sus mazos están numerados (2 dic): MIR::03 Cardiologia, 06 Neumologia, 08 Ginecologia, 13 Nefrologia, 14 Psiquiatria, 16 Otorrinolaringologia, 17 Dermatologia
-NUM={'Cardiologia':'03 Cardiologia','Neumologia':'06 Neumologia','Ginecologia':'08 Ginecologia','Nefrologia':'13 Nefrologia','Psiquiatria':'14 Psiquiatria','Otorrinolaringologia':'16 Otorrinolaringologia','Dermatologia':'17 Dermatologia'}
+NUM={'Digestivo':'01 Digestivo','Cardiologia':'03 Cardiologia','Neumologia':'06 Neumologia','Ginecologia':'08 Ginecologia','Nefrologia':'13 Nefrologia','Psiquiatria':'14 Psiquiatria','Otorrinolaringologia':'16 Otorrinolaringologia','Dermatologia':'17 Dermatologia'}
 for r in rows:
     p=r[3].split('::')
     if len(p)>1 and p[0]=='MIR' and p[1] in NUM: p[1]=NUM[p[1]]; r[3]='::'.join(p)
