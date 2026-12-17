@@ -21,7 +21,7 @@ Las que siguen activas se crearon desde el chat del 4 dic y **despiertan ese cha
 - **Dom 13 dic, 14:30** — Análisis semanal (informe `Anki2/informes/informe_ultimo.json` del complemento Informe MIR). El lun 14 hay clase de Digestivo; del 14 al 19 nuevas = 35, todas de Digestivo. SM 06 es el dom 20.
 - **Lun 14 dic, 9:40** — Nuevas del mazo MIR a 35, todas de Digestivo hasta el sáb 19 (resto 0 nuevas); todas las vencidas.
 - **Vie 18 dic, 14:30** — Control semanal + auditoría de mazos (Digestivo de la semana).
-- **Dom 20 dic, 14:30** — Análisis semanal; empiezan vacaciones AMIR: nuevas a 120 (20-23 y 26-29 dic, 2-6 ene), sin tope de repasos; recordar pausa (24, 25, 30, 31 dic, 1 ene: sin nuevas).
+- **Dom 20 dic, 14:30** — Análisis semanal; empiezan vacaciones AMIR: **nuevas a 75** (decisión del 17 dic; «Este mazo» MIR 75 y reparto por asignatura con Digestivo y Cardiología primero, Derma y Otorrino al final), sin tope de repasos; 25 dic 0 nuevas y 1 ene 55; desde el 7 ene, 75.
 - **Mié 23 dic, 14:30** — Antes de la pausa: carga de vencidas y plan de vuelta (26-29 media jornada; 2 ene vuelta).
 - **Lun 28 dic, 14:30** — Mitad de la pausa: vencidas acumuladas y cómo recuperarlas.
 - **Sáb 2 ene, 9:40** — Vuelta de la pausa: todas las vencidas primero; hasta 120 nuevas del 2 al 6 ene (si las vencidas pasan de ~5 h, bajar nuevas).
