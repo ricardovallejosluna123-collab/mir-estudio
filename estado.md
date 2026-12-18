@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 17 dic 23:11 · DÍA CERRADO por Ricardo. Bloques 5/5 ✅ · tarjetas 96 ✅ · repo ✅ · ⏳ importación SIN confirmar ni verificar: el VIE 18, lo PRIMERO es preguntarle si importó anki_DIA_2026-12-17_MIR.txt y verificar 96/96 + 37 imágenes.
 - 17 dic 21:30 · BLOQUES 5/5 ✅ (T11 TERMINADO, casos 25/35) · TARJETAS 96 ✅ (T11: 16+14+14+14+15; CD T13: 23) · archivo anki_DIA_2026-12-17_MIR.txt + 37 imágenes COPIADOS a importar\\ de la PC de casa · ⏳ FALTA que Ricardo importe y verificar 96/96. Siguiente (VIE 18): mini simulacro 2 ANTES de los bloques → T15 B1-B2, T16, T49 B1-B2 (SIN preparar) → control semanal + deuda GC T29 B1-B3.
 - 17 dic 20:32 · T11 B4 corregido (casos 5/7 + 2 dudas) y 14 tarjetas hechas. ENVIADO T11 B5 (Hoy 5/5, el último; clave en su LEEME). Archivo del día = 81, SIN importar (misma orden de regenerar). Al corregir el B5: tarjetas + copiar archivo e imágenes a importar\\ de la PC de casa.
 - 17 dic 19:58 · T11 B3 corregido (casos 6/7 + 1 duda) y 14 tarjetas hechas. ENVIADO T11 B4 (Hoy 4/5; clave en su LEEME). Sigue B5, listo. Archivo del día = 67, SIN importar (misma orden de regenerar).
