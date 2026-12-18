@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 17 dic 19:58 · T11 B3 corregido (casos 6/7 + 1 duda) y 14 tarjetas hechas. ENVIADO T11 B4 (Hoy 4/5; clave en su LEEME). Sigue B5, listo. Archivo del día = 67, SIN importar (misma orden de regenerar).
 - 17 dic 19:30 · T11 B2 corregido (casos 5/7 + 1 duda) y 14 tarjetas hechas. ENVIADO T11 B3 (Hoy 3/5; clave en su LEEME). Siguen B4 y B5, listos. Archivo del día = 53, SIN importar (misma orden de regenerar).
 - 17 dic 19:05 · ✅ Tarjetas que te debo CD T13 B1-B2 HECHAS (23, en deudas/hechas_2026-12-17/). Archivo del día = 39 (T11 B1 16 + CD T13 23), SIN importar. Regenerar: cd bloques/2026-12-17 && python3 ../../herramientas/build_dia.py 2026-12-17 cards_DG_T11_B*.json ../../deudas/hechas_2026-12-17/cards_CD_T13_B*.json. Deuda siguiente: GC T29 B1-B3 (vie 18).
 - 17 dic 18:55 · T11 B1 corregido (casos 4/7 + 1 duda) y 16 tarjetas hechas. ENVIADO T11 B2 (Hoy 2/5; clave en su LEEME). Siguen B3, B4 y B5, listos. Archivo del día: 16 tarjetas, SIN importar (regenerar: cd bloques/2026-12-17 && python3 ../../herramientas/build_dia.py 2026-12-17 cards_DG_T11_B*.json).
