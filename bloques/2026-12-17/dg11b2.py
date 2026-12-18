@@ -21,7 +21,7 @@ c2(D, T, "PROFILAXIS de la hemorragia por varices: compara la PRIMARIA y la SECU
    "PRIMARIA (nunca sangró): 1 COSA, CARVEDILOL. SECUNDARIA (ya sangró): 2 COSAS, CARVEDILOL + LIGADURA CON BANDAS. SIN SECUNDARIA: solo si ya lleva un TIPS. NO TOLERA EL BETABLOQUEANTE: solo ligadura. VARICES MUY PEQUEÑAS PARA LIGAR: solo betabloqueante.",
    [], mnemo="PRIMARIA = 1 cosa · SECUNDARIA = 2 cosas · FALLA = TIPS.", pista="Busca en el enunciado si YA SANGRÓ.")
 c2(D, T, "HEMORRAGIA AGUDA POR VARICES, orden de actuación: ¿qué haces primero, qué 2 fármacos pones SIN esperar a la endoscopia, cuántos días y cuándo es la endoscopia? (MIR 25, 122)",
-   "1.º ESTABILIZAR: vía aérea y volumen con cautela. 2.º A LA VEZ, 5 DÍAS LOS DOS: SOMATOSTATINA o TERLIPRESINA + CEFTRIAXONA (o norfloxacino). 3.º EN < 12 HORAS: endoscopia con LIGADURA CON BANDAS.",
+   "1) ESTABILIZAR: vía aérea y volumen con cautela. 2) A LA VEZ, 5 DÍAS LOS DOS: SOMATOSTATINA o TERLIPRESINA + CEFTRIAXONA (o norfloxacino). 3) EN MENOS DE 12 HORAS: endoscopia con LIGADURA CON BANDAS.",
    ["Vasoactivo: cierra las arterias del intestino → menos flujo a la porta", "Antibiótico: REDUCE LA MORTALIDAD (MIR)", "Enemas o laxantes para prevenir la encefalopatía (en discusión)", "Escleroterapia: solo si no se puede ligar; mortalidad 1-5 % (MIR 16, 70)", "Así lo preguntó el MIR 2025 #122: estabilizar + vasoactivo + endoscopia con ligadura"],
    img=["DG_T11_fig5_algoritmo_HDA.png"], trampa="Ni esperar a la endoscopia para el vasoactivo, ni TIPS de entrada.")
 c2(D, T, "HEMORRAGIA POR VARICES, estabilización: ¿con qué hemoglobina se transfunde, por qué hay que tener CAUTELA con el volumen y se dan IBP?",
