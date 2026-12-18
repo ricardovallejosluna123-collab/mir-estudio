@@ -34,6 +34,7 @@
 
 ## 4. El líquido: paracentesis diagnóstica ⭐⭐
 - ⭐ **En todo primer episodio de ascitis**, aunque esté estable y sin fiebre (MIR 17, 77).
+  - Pide también una **ecografía** si la última es antigua: un **hepatocarcinoma** o una **trombosis portal** pueden haberlo descompensado.
 
 **Por el aspecto**
 - Amarillo claro: normal · **Turbio**: infección.
@@ -55,6 +56,7 @@
 - **Otras**: **citología** (¿es maligna?) · **amilasa** (ascitis pancreática).
 
 ## 5. Tratamiento, en orden ⭐⭐ 📷 [3]
+- Una ascitis **no complicada** se trata **sin ingresar**, con controles.
 1️⃣ **Dieta SIN SAL** (MIR 17, 77). Basta sola en el **10-20 %**.
    - **No** se restringe el agua, salvo **sodio < 120**.
 2️⃣ **ESPIRONOLACTONA 100 mg/día** ± **furosemida 40 mg/día**. Se sube hasta **400 y 160**.
