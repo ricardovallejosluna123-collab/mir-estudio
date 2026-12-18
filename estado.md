@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 18 dic · ✅ VERIFICADO en su Anki (PC de casa, copia de las 14:34): 17 dic importado 96/96 con 37/37 imágenes. MIR: 739 vencidas a esa hora, 0 repasos del 18 en la PC. ENVIADO DG T15 B1 (Hoy 1/5; clave en su LEEME) para hacerlo DESPUÉS del mini simulacro 2 (artefacto, sin responder todavía: leer respuestas/mixto-02 cuando avise). Siguen por preparar T15 B2, T16 B1, T49 B1-B2. Avisado: si no alcanza, se mueve T49 B2.
 - Chat del día iniciado: 2026-12-18 18:15 (PC de casa, desktop-t7d57gg). Orden de hoy: mini simulacro 2 → T15 B1-B2 → T16 → T49 B1-B2 → control semanal + deuda GC T29 B1-B3. Preparando T15 B1 mientras hace el mini.
 - 17 dic 23:11 · DÍA CERRADO por Ricardo. Bloques 5/5 ✅ · tarjetas 96 ✅ · repo ✅ · ⏳ importación SIN confirmar ni verificar: el VIE 18, lo PRIMERO es preguntarle si importó anki_DIA_2026-12-17_MIR.txt y verificar 96/96 + 37 imágenes.
 - 17 dic 21:30 · BLOQUES 5/5 ✅ (T11 TERMINADO, casos 25/35) · TARJETAS 96 ✅ (T11: 16+14+14+14+15; CD T13: 23) · archivo anki_DIA_2026-12-17_MIR.txt + 37 imágenes COPIADOS a importar\\ de la PC de casa · ⏳ FALTA que Ricardo importe y verificar 96/96. Siguiente (VIE 18): mini simulacro 2 ANTES de los bloques → T15 B1-B2, T16, T49 B1-B2 (SIN preparar) → control semanal + deuda GC T29 B1-B3.

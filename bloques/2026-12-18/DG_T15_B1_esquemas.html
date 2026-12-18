@@ -1,0 +1,47 @@
+<html><body style="margin:0;background:#fff;width:1340px;font-family:'DejaVu Sans',Arial">
+<svg id="a" width="1340" height="800" viewBox="0 0 1340 800" xmlns="http://www.w3.org/2000/svg">
+<rect width="1340" height="800" fill="#fff"/>
+<text x="30" y="46" font-size="32" font-weight="700" fill="#13201f">¿Dónde está la piedra? Eso decide la enfermedad</text>
+<!-- conductos -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#4d7c0f" stroke-width="38"><path d="M330 110 L390 200"/><path d="M470 110 L390 200"/><path d="M390 200 L390 330"/><path d="M390 330 C390 450 400 540 470 620"/><path d="M240 345 C290 290 330 330 390 330"/></g>
+<g stroke="#d9f0a3" stroke-width="28"><path d="M330 110 L390 200"/><path d="M470 110 L390 200"/><path d="M390 200 L390 330"/><path d="M390 330 C390 450 400 540 470 620"/><path d="M240 345 C290 290 330 330 390 330"/></g>
+<path d="M640 560 C590 585 530 600 478 622" stroke="#b45309" stroke-width="30"/><path d="M640 560 C590 585 530 600 478 622" stroke="#fde68a" stroke-width="20"/>
+</g>
+<path d="M245 322 C195 330 80 400 75 500 C72 580 160 600 205 530 C235 480 235 420 262 366 Z" fill="#d9f0a3" stroke="#4d7c0f" stroke-width="5"/>
+<path d="M430 590 C420 660 430 740 480 770 L570 770 C520 730 515 670 525 600 C500 615 480 625 470 625 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="4"/>
+<g font-size="19" fill="#334155"><text x="93" y="620">Vesícula</text><text x="250" y="285">Cístico</text><text x="412" y="260">Hepático común</text><text x="425" y="440">Colédoco</text><text x="535" y="530">C. pancreático</text><text x="440" y="792">Duodeno → íleon</text><text x="368" y="100">Hígado</text></g>
+<g stroke="#422006" stroke-width="3" fill="#a16207"><circle cx="125" cy="520" r="17"/><circle cx="160" cy="545" r="15"/><circle cx="300" cy="316" r="15"/><circle cx="393" cy="430" r="15"/><circle cx="462" cy="610" r="14"/><circle cx="492" cy="735" r="17"/></g>
+<g font-size="21" font-weight="700" text-anchor="middle"><g fill="#0d5c55"><circle cx="112" cy="470" r="17"/><circle cx="318" cy="362" r="17"/><circle cx="352" cy="440" r="17"/><circle cx="425" cy="640" r="17"/><circle cx="545" cy="745" r="17"/></g><g fill="#fff"><text x="112" y="477">1</text><text x="318" y="369">2</text><text x="352" y="447">3</text><text x="425" y="647">4</text><text x="545" y="752">5</text></g></g>
+<!-- tarjetas -->
+<g id="t"></g>
+</svg>
+<svg id="b" width="1340" height="770" viewBox="0 0 1340 770" xmlns="http://www.w3.org/2000/svg"><rect width="1340" height="770" fill="#fff"/><g id="f"></g></svg>
+<script>
+const N='http://www.w3.org/2000/svg';
+function T(g,x,y,s,o={}){const t=document.createElementNS(N,'text');t.setAttribute('x',x);t.setAttribute('y',y);t.setAttribute('font-size',o.f||20);t.setAttribute('fill',o.c||'#13201f');if(o.b)t.setAttribute('font-weight',700);if(o.m)t.setAttribute('text-anchor','middle');t.textContent=s;g.appendChild(t)}
+function R(g,x,y,w,h,f,s){const r=document.createElementNS(N,'rect');for(const[k,v]of Object.entries({x,y,width:w,height:h,rx:12,fill:f,stroke:s,'stroke-width':3}))r.setAttribute(k,v);g.appendChild(r)}
+const t=document.getElementById('t');
+[['1','Quieta en la vesícula','ASINTOMÁTICA → no se opera','#ecfdf5','#059669'],
+['2','Cístico, un rato (< 5 h)','CÓLICO BILIAR: solo dolor','#fefce8','#ca8a04'],
+['2','Cístico, se queda (> 5 h)','COLECISTITIS: dolor + fiebre + Murphy','#fff7ed','#ea580c'],
+['3','Colédoco','COLEDOCOLITIASIS: dolor + ictericia','#fef2f2','#dc2626'],
+['3','Colédoco + bilis infectada','COLANGITIS: dolor + fiebre + ictericia','#fef2f2','#dc2626'],
+['4','Papila (tapa el páncreas)','PANCREATITIS: dolor + lipasa alta','#faf5ff','#9333ea'],
+['5','Íleon (pasa por una fístula)','ÍLEO BILIAR: obstrucción + aire biliar','#eff6ff','#2563eb']].forEach((r,i)=>{const y=80+i*100;R(t,700,y,615,86,r[3],r[4]);T(t,730,y+54,r[0],{f:34,b:1,c:r[4]});T(t,775,y+34,r[1],{f:20});T(t,775,y+66,r[2],{f:22,b:1,c:r[4]})});
+const g=document.getElementById('f');
+function B(x,y,w,h,ls,f,s){R(g,x,y,w,h,f,s);const n=ls.length,lh=27;ls.forEach((l,i)=>T(g,x+w/2,y+h/2+8+(i-(n-1)/2)*lh,l.replace('*',''),{f:20,m:1,b:l[0]=='*',c:l[0]=='*'?s:'#13201f'}))}
+function A(x1,y1,x2,y2){const p=document.createElementNS(N,'path');p.setAttribute('d',`M${x1} ${y1} V${(y1+y2)/2} H${x2} V${y2-10}`);p.setAttribute('stroke','#475569');p.setAttribute('stroke-width',3);p.setAttribute('fill','none');g.appendChild(p);const a=document.createElementNS(N,'path');a.setAttribute('d',`M${x2-8} ${y2-12} L${x2+8} ${y2-12} L${x2} ${y2} Z`);a.setAttribute('fill','#475569');g.appendChild(a)}
+T(g,30,46,'Cálculos en la vesícula: ¿se opera?',{f:32,b:1});
+B(470,75,400,62,['*Colelitiasis en la ecografía'],'#e6f4f2','#0d5c55');
+A(670,137,220,200);A(670,137,670,200);A(670,137,1110,200);
+B(40,200,360,62,['*Sin síntomas'],'#ecfdf5','#059669');B(490,200,360,62,['*Cólico biliar (ya pasó)'],'#fefce8','#a16207');B(930,200,370,62,['*Colecistitis aguda'],'#fff7ed','#ea580c');
+A(220,262,220,320);A(670,262,670,320);A(1110,262,1110,320);
+B(40,320,360,90,['*NO se opera','aunque sean grandes o muchas'],'#ecfdf5','#059669');B(490,320,360,90,['*Colecistectomía','*laparoscópica programada'],'#fefce8','#a16207');B(930,320,370,90,['Dieta absoluta + suero','*+ ANTIBIÓTICO'],'#fff7ed','#ea580c');
+A(220,410,220,470);B(40,470,360,150,['*Excepciones (sí se opera):','Vesícula en porcelana','Malformación congénita','Pólipo de riesgo (Bloque 2)'],'#fef2f2','#dc2626');
+A(1110,410,600,470);A(1110,410,870,470);A(1110,410,1170,470);
+B(475,470,250,150,['*Se puede operar','Colecistectomía','laparoscópica urgente,','en este ingreso'],'#eff6ff','#2563eb');
+B(745,470,260,150,['*Gangrena,','*perforación o gas','Cirugía','EMERGENTE'],'#fef2f2','#dc2626');
+B(1025,470,290,150,['*Demasiado grave','*para operarse','COLECISTOSTOMÍA','percutánea (drenaje)'],'#faf5ff','#9333ea');
+R(g,40,655,1275,80,'#f8fafc','#94a3b8');T(g,60,690,'Regla: la piedra que calla se deja; la que dio guerra una vez (cólico o complicación) se opera.',{f:21,b:1});T(g,60,720,'Esperar 8 semanas con antibiótico («enfriar») está desaconsejado: más del 20 % fracasa.',{f:20});
+</script></body></html>
