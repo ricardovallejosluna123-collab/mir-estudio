@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 18 dic 20:15 · T15 B2 corregido (casos 4/8) y 17 tarjetas hechas. T15 TERMINADO. ENVIADO T16 B1 (Hoy 3/5). Archivo del día = 31, SIN importar. Faltan por preparar T49 B1-B2. Lámina del T16: 8.946 px de alto, llega reducida al chat (límite 8.000).
 - 18 dic · PREPARADO sin enviar: DG T16 B1 (Hoy 3/5; bloque, lámina y clave en bloques/2026-12-18/). Se envía con la corrección del T15 B2. Faltan por preparar T49 B1-B2 (págs. 199-203; LG: 2026 #4 img 4, 2026 #98, 2025 #117, 2025 #125, 2024 #15 img 15, 2024 #136, 2019 #75, 2017 #73).
 - 18 dic 19:27 · DECISIÓN DE RICARDO: hoy el mini simulacro 2 va AL FINALIZAR los 5 bloques, sí o sí (cambia lo de «antes de los bloques»). Tarjetas T15 B1 HECHAS (14; archivo del día = 14, SIN importar; regenerar: cd bloques/2026-12-18 && python3 ../../herramientas/build_dia.py 2026-12-18 cards_DG_T*.json).
 - 18 dic 19:50 · T15 B1 corregido (casos 7/8 + 1 duda). ENVIADO T15 B2 (Hoy 2/5; clave en su LEEME). Mini simulacro 2 SIN EMPEZAR (respuestas/mixto-02 no existe a las 19:45); recordado. Tarjetas del T15 B1 en curso.
