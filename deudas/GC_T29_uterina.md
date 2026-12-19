@@ -68,9 +68,9 @@
 - 7)-12) ✅
 
 ### Fallos y «no sé» → tarjetas
-- [ ] T6: mioma previo → cesárea; no miomectomía en la cesárea.
-- [ ] T2: subserosos = 5, 6 y 7 (7 pediculado).
-- [ ] «Sorpresa»: MIR 2024 #64 (anulada).
+- [x] T6: mioma previo → cesárea; no miomectomía en la cesárea.
+- [x] T2: subserosos = 5, 6 y 7 (7 pediculado).
+- [x] «Sorpresa»: MIR 2024 #64 (anulada).
 - Contenido: epidemiología (estrógeno-dependientes; menos en fumadoras, multíparas y usuarias de ACO; hipotiroidismo y déficit de vitamina D); clasificación FIGO con figura (🧠 «0-1-2 sangran dentro · 3-4 callan en la pared · 5-6-7 aprietan fuera»; mioma parido; tipo 8); degeneraciones (hialina la más frecuente, roja en el embarazo, maligna muy rara); clínica (50 % asintomáticos, hemorragia, dolor, compresión, anemia); diagnóstico (eco: nódulo hipoecoico con Doppler periférico; histeroscopia); mioma y embarazo (MIR 24; NO leiomiosarcoma); tratamiento con la Fig. 5 (solo sintomáticos + excepciones; DIU-LNG salvo cavidad deformada, ACO, tranexámico/AINE, agonistas GnRH 3-6 meses puente, antagonistas GnRH con add-back, ⚠️ ulipristal NO por fallo hepático; miomectomía histeroscópica en 0-1-2 (MIR 24), laparoscópica/laparotómica si quiere hijos, histerectomía si deseo cumplido; embolización, radiofrecuencia, HIFU); ⚡ detección rápida y 🔑 pistas.
 
 ---
@@ -141,15 +141,15 @@
 - **11) ❌** (dudó D/C) → ✅ **C**. Tamoxifeno = estrógeno en el endometrio; sangra + 12 mm → descartar hiperplasia/cáncer; añadir estrógenos sería echar gasolina.
 
 ### Fallos y «no sé» → tarjetas
-- [ ] T1: síntoma más frecuente del pólipo = metrorragia; extirpar todos por histeroscopia (0,5-5 % carcinoma, MIR 12).
-- [ ] T3: hiperplasia sin atipias 1-2 % vs con atipias hasta 40 % con carcinoma coexistente.
-- [ ] T4: tabla de grosores para biopsiar (partida en 2-3 tarjetas) + 🧠 «la que sangra, 4; la que tiene regla y no sangra, 14».
-- [ ] T5 + caso 10: hiperplasia con atipias → histerectomía total + doble anexectomía.
-- [ ] Caso 7 (MIR 2022 #73): posmenopáusica que sangra con 7 mm → engrosado → biopsia con Cornier.
-- [ ] Caso 8 (MIR 2021 #64): gestágenos (implante) protegen; menopausia tardía, SOP aumentan.
-- [ ] Caso 9: hiperplasia sin atipias + deseo genésico → gestágenos 6 meses o DIU-LNG (nunca estrógenos solos).
-- [ ] Caso 11: tamoxifeno + metrorragia + endometrio engrosado → histeroscopia y biopsia.
-- [ ] Tarjeta de concepto: «estrógenos = gasolina, gestágenos = freno».
+- [x] T1: síntoma más frecuente del pólipo = metrorragia; extirpar todos por histeroscopia (0,5-5 % carcinoma, MIR 12).
+- [x] T3: hiperplasia sin atipias 1-2 % vs con atipias hasta 40 % con carcinoma coexistente.
+- [x] T4: tabla de grosores para biopsiar (partida en 2-3 tarjetas) + 🧠 «la que sangra, 4; la que tiene regla y no sangra, 14».
+- [x] T5 + caso 10: hiperplasia con atipias → histerectomía total + doble anexectomía.
+- [x] Caso 7 (MIR 2022 #73): posmenopáusica que sangra con 7 mm → engrosado → biopsia con Cornier.
+- [x] Caso 8 (MIR 2021 #64): gestágenos (implante) protegen; menopausia tardía, SOP aumentan.
+- [x] Caso 9: hiperplasia sin atipias + deseo genésico → gestágenos 6 meses o DIU-LNG (nunca estrógenos solos).
+- [x] Caso 11: tamoxifeno + metrorragia + endometrio engrosado → histeroscopia y biopsia.
+- [x] Tarjeta de concepto: «estrógenos = gasolina, gestágenos = freno».
 - Contenido: pólipo (sésil/pediculado, ~50 años, eco + histeroscopia); hiperplasia (precursor del adenocarcinoma); factores de riesgo 🧠 «Una regla ENDOMETRICA» (imagen `GC_T29_mnemo_ENDOMETRICA.png`) y protectores (ACO, gestágenos, tabaco MIR 21); clínica; cuándo y con qué biopsiar (histeroscopia en posmenopáusica; Cornier en premenopáusica con eco normal; 🔑 «más eficiente» = eco + Cornier; «elección/gold standard» en menopausia = histeroscopia); tratamiento; ⚡ detección rápida; 🔑 «atipias = útero fuera · sin atipias + quiere hijos = gestágenos».
 
 ---
@@ -211,13 +211,13 @@
 - **9) ✅ · 10) ✅** (Lynch).
 
 ### Fallos y «no sé» → tarjetas
-- [ ] T1: presentación = metrorragia posmenopáusica «en agua de lavar carne».
-- [ ] T2: orden diagnóstico: eco TV primero → biopsia si > 4 mm.
-- [ ] T3: POLE bueno / p53 malo / MSI → Lynch (+ NSMP el más frecuente; MMRd responde a inmunoterapia).
-- [ ] T4: por qué el estadio es quirúrgico; RM pélvica + TAC para la extensión.
-- [ ] T5: endometrioide G1 IA sin ILV → HT + DA + ganglio centinela, sin adyuvancia.
-- [ ] Caso 7 (MIR 2019 #166): «más eficiente» = eco + toma con Cornier.
-- [ ] Caso 8 (MIR 2025 #63): el perfil molecular decide la adyuvancia; células tumorales aisladas no cuentan.
+- [x] T1: presentación = metrorragia posmenopáusica «en agua de lavar carne».
+- [x] T2: orden diagnóstico: eco TV primero → biopsia si > 4 mm.
+- [x] T3: POLE bueno / p53 malo / MSI → Lynch (+ NSMP el más frecuente; MMRd responde a inmunoterapia).
+- [x] T4: por qué el estadio es quirúrgico; RM pélvica + TAC para la extensión.
+- [x] T5: endometrioide G1 IA sin ILV → HT + DA + ganglio centinela, sin adyuvancia.
+- [x] Caso 7 (MIR 2019 #166): «más eficiente» = eco + toma con Cornier.
+- [x] Caso 8 (MIR 2025 #63): el perfil molecular decide la adyuvancia; células tumorales aisladas no cuentan.
 - Contenido: epidemiología (2.º ginecológico; > 50, pico 70; Lynch 40-60 % de riesgo, más joven; 🔑 si no dicen el tipo, endometrioide de bajo grado); tipos OMS (no agresivos G1-2 vs agresivos G3, seroso, células claras, carcinosarcoma; imagen `GC_T29_recuerda_endometrioide.png`); clasificación molecular (imagen `GC_T29_tabla2_molecular_endometrio.png`); diagnóstico en orden; estadios FIGO 2023 versión simple (imagen `GC_T29_tabla1_FIGO2023_endometrio.png`, partir en tarjetas pequeñas); factores de mal pronóstico; tratamiento por estadios (braquiterapia, omentectomía en tipos agresivos, citorreducción + QT platino-taxanos en III-IV, gestágenos en IA1 joven o inoperable); ⚡ detección rápida y 🔑 pistas.
 
 ---
