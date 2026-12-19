@@ -95,3 +95,7 @@ Si la memoria de Claude no cargara, seguir esto. Si ambos existen y difieren, ma
 ## Imágenes anotadas (18 dic)
 - En la corrección de cada caso con imagen: versión con flechas numeradas y leyenda (`herramientas/anotar.py`), y en el texto, justo en esa pregunta, «👁️ Abre ahora: [nombre]». Se miran al corregir, nunca antes de responder.
 - En la tarjeta: imagen limpia en la cara de la pregunta y anotada en la respuesta.
+
+
+## Repesca de fallos de los minis (19 dic)
+- Mazo filtrado temporal, con reprogramación; nunca un mazo fijo ni duplicados. En diciembre, al día siguiente de cada mini. Desde enero, una por semana, el sábado, máximo 30. Claude da la búsqueda hecha y señala los conceptos fallados dos veces.
