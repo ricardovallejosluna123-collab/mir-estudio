@@ -90,3 +90,8 @@ Si la memoria de Claude no cargara, seguir esto. Si ambos existen y difieren, ma
 ## Imagen de la pregunta, DELANTE (17 dic, pedido por Ricardo)
 - En las tarjetas de caso con imagen, la imagen SIN pistas va en el ANVERSO, debajo de las opciones A-D (`case(..., fimg=[...])`); en la respuesta va la versión anotada (`img=[...]`). Nunca solo en la respuesta.
 - Cuadros resumen: tarjetas de 2 en 2, emparejando lo que se confunde, con su recorte del cuadro en la respuesta a todo el ancho (ejemplo: bloques/2026-12-16/pares_cuadro_T36.py).
+
+
+## Imágenes anotadas (18 dic)
+- En la corrección de cada caso con imagen: versión con flechas numeradas y leyenda (`herramientas/anotar.py`), y en el texto, justo en esa pregunta, «👁️ Abre ahora: [nombre]». Se miran al corregir, nunca antes de responder.
+- En la tarjeta: imagen limpia en la cara de la pregunta y anotada en la respuesta.

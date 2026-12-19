@@ -3,6 +3,8 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 18 dic · PREPARADOS sin enviar: DG T49 B1 (Hoy 4/5) y B2 (Hoy 5/5), con láminas y claves en DG_T49_LEEME.md. Se envían con la corrección del anterior. Hoy ya no queda nada por preparar; siguiente: SÁB 19 = T12 B1-B3 + T48 + bloque de clase DG 2.
+- 18 dic 20:00 · IMÁGENES ANOTADAS: a Ricardo le parecen muy útiles, pero no sabía cuándo mirarlas. DESDE AHORA, en cada corrección: «👁️ Abre ahora: [nombre]» en la pregunta que toca. En Anki: imagen limpia en la pregunta y anotada en la respuesta. Herramienta: herramientas/anotar.py.
 - 18 dic 20:15 · T15 B2 corregido (casos 4/8) y 17 tarjetas hechas. T15 TERMINADO. ENVIADO T16 B1 (Hoy 3/5). Archivo del día = 31, SIN importar. Faltan por preparar T49 B1-B2. Lámina del T16: 8.946 px de alto, llega reducida al chat (límite 8.000).
 - 18 dic · PREPARADO sin enviar: DG T16 B1 (Hoy 3/5; bloque, lámina y clave en bloques/2026-12-18/). Se envía con la corrección del T15 B2. Faltan por preparar T49 B1-B2 (págs. 199-203; LG: 2026 #4 img 4, 2026 #98, 2025 #117, 2025 #125, 2024 #15 img 15, 2024 #136, 2019 #75, 2017 #73).
 - 18 dic 19:27 · DECISIÓN DE RICARDO: hoy el mini simulacro 2 va AL FINALIZAR los 5 bloques, sí o sí (cambia lo de «antes de los bloques»). Tarjetas T15 B1 HECHAS (14; archivo del día = 14, SIN importar; regenerar: cd bloques/2026-12-18 && python3 ../../herramientas/build_dia.py 2026-12-18 cards_DG_T*.json).
