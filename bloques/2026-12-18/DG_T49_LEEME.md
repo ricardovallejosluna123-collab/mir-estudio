@@ -1,5 +1,5 @@
 # DG T49 B1 y B2 — claves
-B1 ESTADO: PREPARADO, SIN ENVIAR (Hoy 4/5; va con la corrección del T16). Clave: 7 D · 8 B · 9 A · 10 C · 11 B · 12 A · 13 C · 14 D. LG: 2026 #98 · 2024 #15 (img 15) · 2024 #136 · 2019 #75.
+B1 ESTADO: ENVIADO el 18 dic 20:45 (Hoy 4/5). Sin corregir. Clave: 7 D · 8 B · 9 A · 10 C · 11 B · 12 A · 13 C · 14 D. LG: 2026 #98 · 2024 #15 (img 15) · 2024 #136 · 2019 #75.
 B2 ESTADO: PREPARADO, SIN ENVIAR (Hoy 5/5). Clave: 7 C · 8 B · 9 D · 10 A · 11 B · 12 C · 13 A. LG: 2017 #73 · 2025 #117 · 2025 #125 · 2026 #4 (img 4). T49 completo: 8/8.
 Marcas: 10,41 · 12,43 · 13,48 · 15,36 (crural por debajo del ligamento) · 17,73 · 19,75 · 24,15 · 24,136 · 25,117 · 25,125 · 26,4 · 26,98.
 Datos que no están en el manual: evisceración → cubrir con gasas húmedas; Gardner (viene del T30); Richter sin obstrucción.
