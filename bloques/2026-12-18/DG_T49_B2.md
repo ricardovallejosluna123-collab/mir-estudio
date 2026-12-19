@@ -35,7 +35,7 @@ Mira el **rectángulo** de la derecha. El **ligamento inguinal** lo corta en dia
 - **CON malla, por detrás**: **Nyhus** (abierta), **TEP y TAPP** (laparoscópicas).
 
 ## 3. Hernia CRURAL (femoral) ⭐⭐⭐ (MIR 25, 125)
-- Por **DEBAJO** del ligamento inguinal. **Más típica de la MUJER**.
+- Por **DEBAJO** del ligamento inguinal. **Más típica de la MUJER** que del hombre (pero en ella gana la inguinal).
 - ⭐ **La que MÁS SE COMPLICA**. A menudo se descubre ya incarcerada. 💡 Sale por un anillo estrecho y rígido.
 - ⭐ **Incarcerada: NO se intenta reducir → cirugía URGENTE**.
 - 🎯 **Cómo lo pregunta el MIR**: **mujer mayor + bulto inguinocrural que no entra + obstrucción** → marca **CRURAL**.

@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 18 dic 21:30 · T49 B1 corregido (casos 6/8 + 1 duda) y 11 tarjetas hechas; comprobación CPRE/colangio-RM 3/3. ENVIADO T49 B2 (Hoy 5/5, el último). Archivo del día = 59, SIN importar. Después: mini simulacro 2 (leer respuestas/mixto-02), tarjetas, copiar archivo + imágenes a importar\\ de la PC de casa, control semanal. Deuda GC T29 B1-B3 sin hacer.
 - 18 dic 20:50 · T16 B1 corregido (casos 3/8) y 17 tarjetas hechas. T16 TERMINADO. ENVIADO T49 B1 (Hoy 4/5). Archivo del día = 48, SIN importar. PUNTO DÉBIL: CPRE directa vs colangio-RM, coluria = ictericia (comprobación a-b-c enviada; volver a preguntarlo en un mini simulacro). Sugerido descanso a las 21 h. Queda T49 B2, preparado.
 - 18 dic · PREPARADOS sin enviar: DG T49 B1 (Hoy 4/5) y B2 (Hoy 5/5), con láminas y claves en DG_T49_LEEME.md. Se envían con la corrección del anterior. Hoy ya no queda nada por preparar; siguiente: SÁB 19 = T12 B1-B3 + T48 + bloque de clase DG 2.
 - 18 dic 20:00 · IMÁGENES ANOTADAS: a Ricardo le parecen muy útiles, pero no sabía cuándo mirarlas. DESDE AHORA, en cada corrección: «👁️ Abre ahora: [nombre]» en la pregunta que toca. En Anki: imagen limpia en la pregunta y anotada en la respuesta. Herramienta: herramientas/anotar.py.
