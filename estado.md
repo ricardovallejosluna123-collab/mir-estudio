@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 18 dic 19:27 · DECISIÓN DE RICARDO: hoy el mini simulacro 2 va AL FINALIZAR los 5 bloques, sí o sí (cambia lo de «antes de los bloques»). Tarjetas T15 B1 HECHAS (14; archivo del día = 14, SIN importar; regenerar: cd bloques/2026-12-18 && python3 ../../herramientas/build_dia.py 2026-12-18 cards_DG_T*.json).
 - 18 dic 19:50 · T15 B1 corregido (casos 7/8 + 1 duda). ENVIADO T15 B2 (Hoy 2/5; clave en su LEEME). Mini simulacro 2 SIN EMPEZAR (respuestas/mixto-02 no existe a las 19:45); recordado. Tarjetas del T15 B1 en curso.
 - 18 dic · ✅ VERIFICADO en su Anki (PC de casa, copia de las 14:34): 17 dic importado 96/96 con 37/37 imágenes. MIR: 739 vencidas a esa hora, 0 repasos del 18 en la PC. ENVIADO DG T15 B1 (Hoy 1/5; clave en su LEEME) para hacerlo DESPUÉS del mini simulacro 2 (artefacto, sin responder todavía: leer respuestas/mixto-02 cuando avise). Siguen por preparar T15 B2, T16 B1, T49 B1-B2. Avisado: si no alcanza, se mueve T49 B2.
 - Chat del día iniciado: 2026-12-18 18:15 (PC de casa, desktop-t7d57gg). Orden de hoy: mini simulacro 2 → T15 B1-B2 → T16 → T49 B1-B2 → control semanal + deuda GC T29 B1-B3. Preparando T15 B1 mientras hace el mini.

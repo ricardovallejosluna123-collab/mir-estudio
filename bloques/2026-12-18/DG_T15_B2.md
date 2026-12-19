@@ -105,7 +105,7 @@
 - C) Antibiótico y colecistectomía emergente, por gas en la pared.
 - D) Colecistostomía percutánea.
 
-8) **MIR 2024 #14 (reescrita, ver imagen [7])** Varón de 54 años con enfermedad de Crohn. Nunca ha tenido cólicos biliares. En una ecografía de control se ve esta vesícula (izquierda, normal; derecha, con contraste intravenoso). ¿Cuál es la actitud correcta?
+8) **MIR 2024 #14 (reescrita, ver imagen [7])** Varón de 54 años con enfermedad de Crohn. Nunca ha tenido cólicos biliares. En una ecografía de control se ve esta vesícula (izquierda, sin contraste; derecha, con contraste intravenoso). ¿Cuál es la actitud correcta?
 - A) Es un cálculo sin síntomas: no precisa tratamiento ni seguimiento.
 - B) No está indicado operar, pero sí repetir la ecografía cada 6 meses.
 - C) Colecistectomía, para prevenir un cáncer de vesícula.
