@@ -28,3 +28,5 @@ Ya no hay tareas que salten solas: mira `tareas_programadas.md` → «Con fecha�
 
 ## Desde el 8 dic: chat del día abierto por Ricardo cada mañana (Opus 5.5 · Alto)
 Ya NO hay tarea de las 15:25 (Ricardo la desactiva; nunca borrarla). Cada mañana, antes de sus Anki, Ricardo abre un chat nuevo en nivel Alto y dice «empezamos el día». Ese chat: clona el repo (add_repo con access push), marca «Chat del día iniciado» en estado.md, muestra el Plan y lo que toca hoy, PREPARA el Bloque 1 (o lo carga si ya está en `bloques/<fecha>/`), envía la lámina (SendUserFile render) y el bloque (SendUserMessage) y sigue el día según este archivo. Ya no se cierra con «Ajustes > Uso» (8 dic: él lo mira solo).
+
+> **Desde el 20 dic 2026 (aprobado por Ricardo):** por bloque, 7 tarjetas activas y el resto con etiqueta `reserva`, suspendidas hasta la fase de repaso (junio). Retención 80 %. Nuevas 20 → 40 (27 dic) → 50 (7 ene). Cualquier cambio en Anki o en el Plan: avisarle antes y esperar su OK.
