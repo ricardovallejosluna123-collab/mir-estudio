@@ -1,0 +1,25 @@
+<html><head><style>*{box-sizing:border-box}body{margin:0;width:1340px;background:#fff;font-family:'DejaVu Sans',Arial;color:#13201f}h2{font-size:30px;margin:14px 24px}.x{padding:4px 0 20px;width:1340px;background:#fff}
+table{border-collapse:collapse;width:1292px;margin:0 24px;font-size:20px}th{background:#13201f;color:#fff;padding:11px;text-align:left}td{border:2px solid #cbd5e1;padding:10px 12px;line-height:1.34;vertical-align:middle}td svg{display:block;margin:auto}td b{color:#b91c1c}.n{font-weight:700;width:230px;font-size:21px}p{margin:8px 24px;font-size:19px;color:#475569}</style></head><body>
+<div class="x" id="lavado"><h2>La huella del hepatocarcinoma: BRILLA y luego se APAGA</h2><table><tr><th>Lesión</th><th>Fase arterial (al inicio)</th><th>Fase venosa o tardía</th><th>Por qué</th></tr>
+<tr><td class="n">Hepatocarcinoma</td><td>@C1</td><td>@C2</td><td>Vive de la <b>ARTERIA</b>: se llena primero (<b>brilla</b>) y se vacía antes que el hígado (<b>lavado</b>, se ve oscuro)</td></tr>
+<tr><td class="n">Hemangioma</td><td>@H1</td><td>@H2</td><td>Sangre lenta: se llena <b>poco a poco</b> y <b>NO se lava</b></td></tr></table><p>Gris = hígado · Blanco = capta contraste · Oscuro = ya no tiene contraste. El hígado normal vive sobre todo de la porta: por eso brilla más tarde.</p></div>
+<div class="x" id="escalera"><h2>Hepatocarcinoma: estadio BCLC → tratamiento</h2><table><tr><th>Estadio</th><th>Cómo es el tumor</th><th>Qué haces</th></tr>
+<tr style="background:#ecfdf5"><td class="n">0 · Muy inicial</td><td><b>Único &lt; 2 cm</b></td><td>¿Candidato a trasplante? NO → <b>ablación</b> · SÍ → mira la presión portal, como en el A</td></tr>
+<tr style="background:#ecfdf5"><td class="n">A · Inicial, ÚNICO</td><td>Único, función buena</td><td>Sin hipertensión portal y bilirrubina normal → <b>RESECCIÓN</b><br>Con hipertensión portal o bilirrubina alta → <b>trasplante</b> (o ablación si no se puede)</td></tr>
+<tr style="background:#ecfdf5"><td class="n">A · Inicial, VARIOS</td><td><b>Hasta 3 y todos &lt; 3 cm</b></td><td><b>TRASPLANTE</b> (o ablación si está contraindicado)</td></tr>
+<tr style="background:#fff7ed"><td class="n">B · Intermedio</td><td><b>Se pasa de Milán</b>, sin invadir la porta</td><td><b>TACE</b> (quimioembolización)<br>Si es difuso o infiltrativo → sistémico</td></tr>
+<tr style="background:#fef2f2"><td class="n">C · Avanzado</td><td><b>Invade la PORTA</b>, ganglios o metástasis</td><td><b>SISTÉMICO</b>: atezolizumab + bevacizumab. Si no está en las opciones → sorafenib</td></tr>
+<tr style="background:#f1f5f9"><td class="n">D · Terminal</td><td><b>Da igual el tumor</b>: Child C no trasplantable o estado general 3-4</td><td><b>Solo síntomas</b></td></tr></table><p>Verde = intención curativa · Naranja y rojo = paliativo</p></div>
+<div class="x" id="cuadro"><h2>Cuadro resumen · T12 Abscesos y tumores del hígado · Datos clave</h2><table><tr><th>Entidad</th><th>Dato llave</th><th>Qué haces</th></tr>
+<tr style="background:#fff7ed"><td class="n">Absceso</td><td><b>Fiebre + escalofríos</b>. Lesión oscura. Origen biliar, <i>E. coli</i></td><td><b>Drenaje + antibiótico</b></td></tr>
+<tr style="background:#eff6ff"><td class="n">Hemangioma</td><td>El benigno <b>más frecuente</b>. <b>Hiperecoico</b>. Gigante → Kasabach-Merritt</td><td><b>Nada</b>, ni seguimiento</td></tr>
+<tr style="background:#eff6ff"><td class="n">Adenoma</td><td><b>Anticonceptivos o anabolizantes</b>. <b>Sangra y maligniza</b> (10 %)</td><td>Suspender. <b>Varón: operar siempre</b>. Mujer: síntomas, &gt; 5 cm, embarazo</td></tr>
+<tr style="background:#eff6ff"><td class="n">Hiperplasia nodular focal</td><td><b>Cicatriz central</b></td><td><b>Nada</b></td></tr>
+<tr style="background:#faf5ff"><td class="n">Metástasis</td><td>El maligno <b>más frecuente</b>. Origen <b>colorrectal</b></td><td>Paliativo, salvo <b>colorrectal, germinal y melanoma coroideo</b></td></tr>
+<tr style="background:#fef2f2"><td class="n">Hepatocarcinoma</td><td><b>Cirrosis</b>. Brilla en arterial + <b>lavado</b> venoso. Cribado: <b>ecografía cada 6 meses</b></td><td>Según el <b>BCLC</b></td></tr></table></div>
+<script>
+const liv='<ellipse cx="130" cy="75" rx="122" ry="68" fill="#8c8c8c" stroke="#333" stroke-width="3"/>',liv2=liv.replace('#8c8c8c','#b4b4b4'),S=(l,s)=>`<svg width="260" height="150" viewBox="0 0 260 150">${l}${s}</svg>`,c=(x,y,r,f,e='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${e}/>`;
+const isl=Array.from({length:8},(_,i)=>c(130+38*Math.cos(i*Math.PI/4),75+38*Math.sin(i*Math.PI/4),9,'#fff')).join('');
+const P={C1:S(liv,c(130,75,42,'#fafafa')),C2:S(liv2,c(130,75,42,'#5a5a5a')),H1:S(liv,c(130,75,46,'#4a4a4a')+isl),H2:S(liv2,c(130,75,46,'#f8f8f8'))};
+document.querySelectorAll('td').forEach(t=>{const k=t.textContent.trim();if(k[0]=='@')t.innerHTML=P[k.slice(1)]});
+</script></body></html>
