@@ -145,6 +145,6 @@
 
 13) *(propia)* Varón de 64 años operado hace un año de un adenocarcinoma de colon. En el control aparecen 2 lesiones hipodensas en el lóbulo hepático derecho, de 2 y 3 cm, compatibles con metástasis. No hay enfermedad en ningún otro sitio, las lesiones son resecables y su hígado funciona bien. ¿Cuál es el planteamiento más adecuado?
 - A) Tratamiento solo paliativo, porque tener metástasis excluye la cirugía.
-- B) Trasplante hepático, porque cumple los criterios de Milán.
+- B) Trasplante hepático, porque son pocas lesiones y pequeñas.
 - C) Valorar la resección quirúrgica de las metástasis con intención curativa.
 - D) Biopsiar las lesiones para buscar el tumor primario.
