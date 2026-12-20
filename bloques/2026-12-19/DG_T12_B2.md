@@ -1,4 +1,4 @@
-# DG T12 · Bloque 2/3 (Top 10) · Hoy: 2/4
+# DG T12 · Bloque 2/3 (Top 10) · Hoy: 2/2
 **Hepatocarcinoma: quién lo tiene, cribado y diagnóstico** · Manual DG (Digestivo) págs. 60-62 · 3 preguntas del Libro Gordo en este bloque (7 en el tema)
 
 **Siglas del bloque**

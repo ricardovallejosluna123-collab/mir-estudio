@@ -1,4 +1,4 @@
-# DG T12 · Bloque 1/3 (Top 10) · Hoy: 1/4
+# DG T12 · Bloque 1/3 (Top 10) · Hoy: 1/2
 **Absceso hepático, tumores benignos y metástasis** · Manual DG (Digestivo) págs. 59-60 + Infecciosas pág. 76 · 1 pregunta del Libro Gordo en este bloque (7 en el tema; las otras 6 son del hepatocarcinoma, Bloques 2 y 3)
 
 **Siglas del bloque**
