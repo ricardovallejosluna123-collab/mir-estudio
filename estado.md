@@ -1,8 +1,11 @@
 # Estado del estudio MIR (actualizar al cerrar cada día)
 
-Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
+Última actualización: **lunes 21 dic 2026, 13:00** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 21 dic 13:00 · (Pedido de Ricardo: usar el margen del plan semanal, 39 % a las 12:44.) ✅ LOS 19 BLOQUES del 21 al 27 dic están PREPARADOS en bloques/<fecha>/ (texto, _LEEME con clave, lámina): 21→5 · 22→4 · 23→4 · 25→2 · 26→2 · 27→2. PQ T4 sale en 3 bloques (el Plan tenía 4: el B4 del lun 28 sobra; proponérselo). CD T4 Repaso 1 (Hoy 1/5) ENVIADO a las 13:00, esperando respuestas; al corregir, enviar con él CD_T4_R2.
+- 21 dic 13:00 · NUEVO: Pizarra MIR (pizarra/README.md), revisor herramientas/revisa.py, predictor (predictor/README.md; predicción 2027 congelada). HALLAZGO del Plan: Infecciosas 88 bloques para ≈ 14 preguntas (6,3 por pregunta; Digestivo 2,8). PROPUESTA PENDIENTE DE SU OK (no aplicada): recortar 8 temas = 37 bloques ≈ 9 días.
+- 21 dic · PENDIENTE al cerrar: recordar repo en PRIVADO y verificarlo; 24 ene: corregir el predictor.
 - 21 dic 12:20 · ✅ VERIFICADO en su colección (PC de casa): las 52 del 20 dic están importadas (28 activas, 24 de reserva suspendidas) y sus 25 imágenes. A las 12:15 llevaba 23 repasos y 643 vencidas: NM 206, CD 171, NF 90, DM 69, PQ 37, GC 28, OR 21, DG 21.
 - 21 dic 12:20 · MANDO PS5 v2 (pedido de Ricardo): touchpad = ratón, hundirlo = clic izquierdo (mantenido arrastra); palanca izquierda L3 = desplaza la tarjeta en las 4 direcciones. Archivo nuevo addons/mando_ps5/movimiento.py; probado en Anki 26.09.4 con mando simulado; instalado en la PC de casa (falta reiniciar Anki y su prueba con el mando real). Laptop: addons/paquetes/mando_ps5.ankiaddon.  Repo en privado: lo deja para después.
 - ⏰ LUN 21, AL EMPEZAR (lo pidió Ricardo): recordarle poner el repositorio mir-estudio en PRIVADO (GitHub → Settings → General → Danger Zone → Change visibility → Private) y verificarlo: el 20 dic se pudo clonar sin su cuenta. Comprobar después que Claude sigue pudiendo clonar y subir. Preguntar también si importó las 52 del 20 dic (24 suspendidas) y verificarlas.

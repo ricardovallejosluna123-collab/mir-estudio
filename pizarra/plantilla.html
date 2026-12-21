@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pizarra MIR</title>
+<style>
+:root{--bg:#eef1f0;--card:#fff;--tx:#14201f;--mu:#566463;--ln:#d3dbd9;--ac:#0b6b5e;--act:#fff;--ok:#157a3c;--okb:#e2f4e7;--no:#b3261e;--nob:#fbe6e4;--wa:#8a5a00;--wab:#fdf0d5}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1514;--card:#182120;--tx:#e8efee;--mu:#9db0ad;--ln:#2d3a38;--ac:#4cc0ae;--act:#07211d;--ok:#6fd590;--okb:#12301d;--no:#ff9d94;--nob:#3a1715;--wa:#f2c266;--wab:#33260c}}
+:root[data-theme=dark]{--bg:#0f1514;--card:#182120;--tx:#e8efee;--mu:#9db0ad;--ln:#2d3a38;--ac:#4cc0ae;--act:#07211d;--ok:#6fd590;--okb:#12301d;--no:#ff9d94;--nob:#3a1715;--wa:#f2c266;--wab:#33260c}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.5 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:14px 14px 60px}
+header{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin-bottom:10px}
+h1{font-size:21px;margin:0}header p{margin:0;color:var(--mu);font-size:15px}
+#g{display:grid;gap:14px}@media(min-width:900px){#g{grid-template-columns:minmax(0,1.65fr) minmax(300px,1fr);align-items:start}}
+.neg{background:#0a0d0d;border-radius:10px;padding:8px}
+#ven{overflow:auto;max-height:78vh;border-radius:6px}#lz{position:relative;margin:auto}
+#lz img,#lz canvas{display:block;width:100%;height:auto}#lz canvas{position:absolute;inset:0;height:100%}
+#lz.dib canvas{cursor:crosshair;touch-action:none}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:center}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--ln);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--ac);outline-offset:2px}button:disabled{opacity:.45;cursor:default}
+.pri{background:var(--ac);color:var(--act);border-color:var(--ac);font-weight:600}
+.neg button{background:#1b2423;color:#e8efee;border-color:#3a4846;padding:7px 12px}.neg button[aria-pressed=true]{background:#e8efee;color:#0a0d0d}
+.pan{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:16px}
+.paso{color:var(--mu);font-size:14px;margin:0 0 6px}.caso{margin:0 0 14px}
+#ops{display:grid;gap:8px}#ops button{text-align:left;width:100%}
+.bien{background:var(--okb)!important;border-color:var(--ok)!important;color:var(--ok)}.mal{background:var(--nob)!important;border-color:var(--no)!important;color:var(--no)}
+#ops button:disabled{opacity:1}
+.ver{border-radius:8px;padding:9px 12px;margin:12px 0 0;font-weight:600}.v1{background:var(--okb);color:var(--ok)}.v2{background:var(--wab);color:var(--wa)}.v0{background:var(--nob);color:var(--no)}
+ul{padding-left:20px;margin:10px 0}li{margin:5px 0}
+#an{margin-top:14px}#an img{width:100%;border-radius:8px;background:#fff;display:block}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;padding:6px 8px;border-bottom:1px solid var(--ln)}
+.tira{display:flex;gap:4px;margin:0 0 12px}.tira i{flex:1;height:6px;border-radius:3px;background:var(--ln)}.tira .a{background:var(--ok)}.tira .b{background:var(--wa)}.tira .c{background:var(--no)}.tira .h{background:var(--ac)}
+</style></head><body><main>
+<header><h1>Pizarra MIR</h1><p id="sub">Reconoce la imagen y señala la lesión</p></header>
+<div class="tira" id="tira"></div>
+<div id="g"><div><div class="neg"><div id="ven"><div id="lz"><img id="im" alt="Imagen del caso"><canvas id="cv"></canvas></div></div>
+<div class="bar"><button id="zm">Ampliar</button><button id="mv" aria-pressed="false" hidden>Mover la imagen</button><button id="bo" hidden>Borrar</button></div></div>
+<div id="an" hidden><img id="ima" alt="Imagen anotada con la explicación"></div></div>
+<section class="pan" aria-live="polite"><p class="paso" id="ps"></p><p class="caso" id="ca"></p><div id="ops"></div><div id="z"></div>
+<div class="bar" style="margin-top:14px"><button class="pri" id="sg" hidden></button><button id="ns" hidden>No sé dónde está</button></div></section></div>
+<section class="pan" id="fin" hidden></section>
+<p id="av" class="paso" style="margin-top:14px"></p>
+</main>
+<script id="datos" type="application/json">/*CASOS*/</script>
+<script>
+(function(){
+const $=i=>document.getElementById(i),TODOS=JSON.parse($('datos').textContent),N=8;
+const hoy=new Date(),dia=new Date(hoy-hoy.getTimezoneOffset()*6e4).toISOString().slice(0,10),T0=Date.parse(dia);
+let db=null,H={},cola=[],k=0,res=[],c,fase,tr=[],pin=false,zoom=1,mover=false,op,dx;
+const mez=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const col=()=>db.collection('imagenes');
+const dias=x=>H[x.id]?(T0-Date.parse(H[x.id].dia))/864e5:1e9;
+function prio(x){const h=H[x.id];if(!h)return 1;if(h.nota===2)return dias(x)>=(h.racha>=2?30:12)?2:9;return dias(x)>=2?0:8}
+function tanda(){const v=TODOS.filter(x=>x.desde<=dia);let a=mez(v.slice()).sort((x,y)=>prio(x)-prio(y)).slice(0,N);cola=mez(a);k=0;res=[];$('fin').hidden=true;$('g').hidden=false;$('sub').textContent=v.length+' imágenes disponibles, mezcladas';pon()}
+function tira(){$('tira').replaceChildren(...cola.map((x,i)=>{const e=document.createElement('i');e.className=i<res.length?['c','b','a'][res[i].nota]:i===k?'h':'';return e}))}
+function tam(){const cv=$('cv'),r=$('lz').getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);cv.width=Math.max(1,r.width*d);cv.height=Math.max(1,r.height*d);pinta()}
+function ancho(){const v=$('ven').clientWidth,b=Math.min(v,innerHeight*.72*c.w/c.h);$('lz').style.width=Math.round(b*zoom)+'px';$('ven').style.maxHeight=zoom>1?'78vh':'none';$('zm').textContent=zoom>1?'Tamaño normal':'Ampliar';$('mv').hidden=!(zoom>1&&fase===2);tam()}
+function pon(){c=cola[k];fase=1;tr=[];zoom=1;mover=false;$('mv').setAttribute('aria-pressed','false');$('lz').classList.remove('dib');$('im').src='img/'+c.id+'.jpg';$('an').hidden=true;$('bo').hidden=true;$('z').replaceChildren();$('sg').hidden=$('ns').hidden=true;
+ $('ps').textContent='Imagen '+(k+1)+' de '+cola.length+' · Paso 1: ¿qué es?';$('ca').textContent=c.caso;
+ op=mez(c.ops.map((t,i)=>({t,i})));$('ops').replaceChildren(...op.map((o,j)=>{const b=document.createElement('button');b.textContent='ABCD'[j]+') '+o.t;b.onclick=()=>elige(o.i);return b}));tira();ancho()}
+function elige(i){if(fase!==1)return;dx=i===c.ok;[...$('ops').children].forEach((b,j)=>{b.disabled=true;if(c.zonas.length===0||0){if(op[j].i===c.ok)b.classList.add('bien');else if(op[j].i===i)b.classList.add('mal')}else if(op[j].i===i)b.style.borderColor='var(--ac)'});c._e=i;
+ if(!c.zonas.length)return acaba(dx?2:0,null);
+ fase=2;$('ps').textContent='Imagen '+(k+1)+' de '+cola.length+' · Paso 2: ¿dónde lo ves?';const p=document.createElement('p');p.style.cssText='font-weight:600;margin:14px 0 4px';p.textContent=c.pide;const q=document.createElement('p');q.className='paso';q.textContent='Dibuja un círculo sobre la imagen con el dedo o el ratón.';$('z').replaceChildren(p,q);
+ $('lz').classList.add('dib');$('bo').hidden=false;$('sg').hidden=false;$('sg').textContent='Comprobar';$('sg').disabled=true;$('sg').onclick=()=>corrige();$('ns').hidden=false;ancho();if(innerWidth<900)$('ven').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+const pt=e=>{const r=$('cv').getBoundingClientRect();return[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height]};
+$('cv').addEventListener('pointerdown',e=>{if(fase!==2||mover)return;e.preventDefault();$('cv').setPointerCapture(e.pointerId);tr=[pt(e)];pin=true;pinta()});
+$('cv').addEventListener('pointermove',e=>{if(pin){tr.push(pt(e));pinta()}});
+const suelta=()=>{if(pin){pin=false;$('sg').disabled=!tr.length;pinta()}};$('cv').addEventListener('pointerup',suelta);$('cv').addEventListener('pointercancel',suelta);
+function pinta(){const cv=$('cv'),g=cv.getContext('2d'),W=cv.width,Hh=cv.height,u=Math.max(2.5,W/280);g.clearRect(0,0,W,Hh);
+ if(fase===3)c.zonas.forEach(z=>{g.beginPath();g.ellipse(z[0]*W,z[1]*Hh,z[2]*W,z[3]*Hh,0,0,7);g.strokeStyle='#04251a';g.lineWidth=u*2;g.stroke();g.strokeStyle='#35e08a';g.lineWidth=u;g.setLineDash([u*4,u*2.5]);g.stroke();g.setLineDash([])});
+ if(tr.length){g.beginPath();tr.forEach((p,i)=>i?g.lineTo(p[0]*W,p[1]*Hh):g.moveTo(p[0]*W,p[1]*Hh));if(!pin&&tr.length>8)g.closePath();if(tr.length<3)g.arc(tr[0][0]*W,tr[0][1]*Hh,u*3,0,7);g.lineJoin='round';g.strokeStyle='#2b1c00';g.lineWidth=u*2;g.stroke();g.strokeStyle='#ffd21f';g.lineWidth=u;g.stroke()}}
+/* 2 = zona correcta, 1 = cerca o círculo demasiado grande, 0 = fuera */
+function mide(t,Z,w,h){const A=t.map(p=>[p[0]*w,p[1]*h]),xs=A.map(p=>p[0]),ys=A.map(p=>p[1]),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),L=Math.hypot(w,h),toque=Math.max(x1-x0,y1-y0)<L*.015;
+ const cx=(x0+x1)/2,cy=(y0+y1)/2;let m=0;const den=p=>{let s=false;for(let i=0,j=A.length-1;i<A.length;j=i++){const a=A[i],b=A[j];if((a[1]>p[1])!==(b[1]>p[1])&&p[0]<(b[0]-a[0])*(p[1]-a[1])/(b[1]-a[1])+a[0])s=!s}return s};
+ for(const z of Z){const zx=z[0]*w,zy=z[1]*h,rx=z[2]*w,ry=z[3]*h,el=(x,y,f)=>((x-zx)/(rx*f))**2+((y-zy)/(ry*f))**2<=1;
+  if(toque){m=Math.max(m,el(cx,cy,1)?2:el(cx,cy,1.7)?1:0);continue}
+  const X0=Math.min(x0,zx-rx),X1=Math.max(x1,zx+rx),Y0=Math.min(y0,zy-ry),Y1=Math.max(y1,zy+ry);let I=0,D=0,E=0;const n=90;
+  for(let i=0;i<n;i++)for(let j=0;j<n;j++){const x=X0+(X1-X0)*(i+.5)/n,y=Y0+(Y1-Y0)*(j+.5)/n,d=den([x,y]),e=el(x,y,1);D+=d;E+=e;I+=d&&e}
+  if(!D)D=1;const q=I/Math.min(D,E);if(q>=.5&&D<=E*4.5)m=2;else if(I>0&&(q>=.15||D>E*4.5)||el(cx,cy,1.7))m=Math.max(m,1)}return m}
+window.__mide=mide;
+function corrige(){acaba(null,mide(tr,c.zonas,c.w,c.h))}
+function acaba(sinZona,z){fase=3;const nota=z===null?sinZona:(dx&&z===2?2:dx||z===2?1:0);$('lz').classList.remove('dib');mover=false;$('bo').hidden=true;$('mv').hidden=true;$('ns').hidden=true;
+ [...$('ops').children].forEach((b,j)=>{if(op[j].i===c.ok)b.classList.add('bien');else if(op[j].i===c._e)b.classList.add('mal')});
+ const f=[],v=(t,n)=>{const p=document.createElement('p');p.className='ver v'+n;p.textContent=t;f.push(p)};
+ v(dx?'Diagnóstico: correcto':'Diagnóstico: era «'+c.ops[c.ok]+'»',dx?1:0);
+ if(z!==null)v(z===2?'Zona: la encontraste':z===1?'Zona: cerca. Ajusta más el círculo a la lesión':'Zona: no estaba ahí. Mírala en verde',z===2?1:z===1?2:0);
+ const u=document.createElement('ul');c.expl.forEach(t=>{const l=document.createElement('li');l.textContent=t;u.append(l)});f.push(u);$('z').replaceChildren(...f);
+ $('ps').textContent='Imagen '+(k+1)+' de '+cola.length+' · Paso 3: así se lee';$('ima').src='img/'+c.id+'_a.jpg';$('an').hidden=false;res.push({c,dx,z,nota});tira();pinta();guarda(dx,z,nota);
+ $('sg').hidden=false;$('sg').disabled=false;$('sg').textContent=k+1<cola.length?'Siguiente imagen':'Ver resultado';$('sg').onclick=()=>{k++;if(k<cola.length){pon();scrollTo(0,0)}else final()}}
+function guarda(d,z,nota){const h=H[c.id]||{veces:0,racha:0,hist:[]},n={dia,veces:h.veces+1,nota,racha:nota===2?h.racha+1:0,hist:h.hist.concat([{dia,dx:d,zona:z,marco:c.ops[c._e]}]).slice(-20),asig:c.asig};H[c.id]=n;
+ try{localStorage.setItem('pizarra',JSON.stringify(H))}catch(e){}
+ if(db)db.doc('imagenes/'+c.id).set(n).then(()=>{$('av').textContent=''},()=>{$('av').textContent='No se pudo guardar este resultado en la nube. Queda en este dispositivo.'})}
+function final(){$('g').hidden=true;const F=$('fin');F.hidden=false;const a=res.filter(r=>r.dx).length,zs=res.filter(r=>r.z!==null),b=zs.filter(r=>r.z===2).length;
+ const h=document.createElement('h2');h.style.margin='0 0 6px';h.textContent='Diagnóstico '+a+' de '+res.length+' · Zona '+b+' de '+zs.length;const p=document.createElement('p');p.textContent='Las que no salieron completas vuelven en 2 días. Las acertadas, más adelante.';
+ const t=document.createElement('table'),fila=(x,e)=>{const r=document.createElement('tr');x.forEach(s=>{const d=document.createElement(e);d.textContent=s;r.append(d)});t.append(r)};fila(['Imagen','Diagnóstico','Zona'],'th');res.forEach(r=>fila([r.c.ops[r.c.ok],r.dx?'Bien':'Fallo',r.z===null?'—':['Fuera','Cerca','Bien'][r.z]],'td'));
+ const bt=document.createElement('button');bt.className='pri';bt.style.marginTop='16px';bt.textContent='Otra tanda';bt.onclick=tanda;F.replaceChildren(h,p,t,bt);tira();scrollTo(0,0)}
+$('bo').onclick=()=>{tr=[];$('sg').disabled=true;pinta()};$('ns').onclick=()=>{tr=[];acaba(null,0)};
+$('zm').onclick=()=>{zoom=zoom>1?1:2.2;if(zoom===1){mover=false;$('mv').setAttribute('aria-pressed','false')}$('lz').classList.toggle('dib',fase===2&&!mover);ancho()};
+$('mv').onclick=()=>{mover=!mover;$('mv').setAttribute('aria-pressed',mover);$('lz').classList.toggle('dib',!mover)};
+addEventListener('resize',()=>{if(c&&!$('g').hidden)ancho()});$('im').addEventListener('load',()=>tam());
+let ya=false;const empieza=()=>{if(!ya){ya=true;tanda()}};
+try{H=JSON.parse(localStorage.getItem('pizarra')||'{}')}catch(e){H={}}
+setTimeout(empieza,4000);
+(async()=>{try{db=window.claude&&await claude.use('db');if(db){const s=await col().get();s.docs.forEach(d=>{const x=d.data(),l=H[d.id];if(!l||x.veces>=l.veces)H[d.id]=JSON.parse(JSON.stringify(x))})}else $('av').textContent='Tus resultados se guardan solo en este dispositivo.'}catch(e){db=null;$('av').textContent='Tus resultados se guardan solo en este dispositivo.'}empieza()})();
+})();
+</script></body></html>

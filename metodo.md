@@ -99,3 +99,10 @@ Si la memoria de Claude no cargara, seguir esto. Si ambos existen y difieren, ma
 
 ## Repesca de fallos de los minis (19 dic)
 - Mazo filtrado temporal, con reprogramación; nunca un mazo fijo ni duplicados. En diciembre, al día siguiente de cada mini. Desde enero, una por semana, el sábado, máximo 30. Claude da la búsqueda hecha y señala los conceptos fallados dos veces.
+
+## Desde el 21 dic 2026
+- **Antes de enviar un bloque: `python3 herramientas/revisa.py bloques/<fecha>`** (máx. 14 preguntas, teóricas primero, 4 opciones, clave, siglas, figuras citadas, y que la correcta NO sea la opción más larga). Ricardo confirmó que se apoyaba en la longitud y en las MAYÚSCULAS: en las opciones A-D, nada resaltado (solo siglas) y longitudes parecidas.
+- **Toda pregunta con imagen se corrige con la imagen anotada**, acierte o falle, y la imagen entra en la Pizarra MIR (`pizarra/README.md`) con fecha del día siguiente.
+- Sin imagen a mano: dibujar el esquema con `herramientas/esquemas.py` (tabla, flujo, tarjetas, svg). Figuras del manual: `herramientas/figs.py`.
+- Imágenes de internet: Ricardo las autoriza para su estudio personal. El entorno no deja descargar de la web salvo que él permita el dominio en Ajustes > Capacidades (sugeridos: commons.wikimedia.org y upload.wikimedia.org); preferir licencia libre y anotar autor y enlace.
+- Cifras del Libro Gordo («N en el tema»): sacarlas de `predictor/preguntas.json`, no contarlas a ojo.
