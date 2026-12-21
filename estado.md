@@ -3,6 +3,7 @@
 Última actualización: **viernes 11 dic 2026, 02:20** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- ⏰ LUN 21, AL EMPEZAR (lo pidió Ricardo): recordarle poner el repositorio mir-estudio en PRIVADO (GitHub → Settings → General → Danger Zone → Change visibility → Private) y verificarlo: el 20 dic se pudo clonar sin su cuenta. Comprobar después que Claude sigue pudiendo clonar y subir. Preguntar también si importó las 52 del 20 dic (24 suspendidas) y verificarlas.
 - 20 dic 23:38 · PLAN v103 (pedido de Ricardo; plan/plan_v103_live.html): lun 21→5 (Cardio T4 ≈2, express T1+T2, T43 B2 y B3 = T43 cerrado) · mar 22→4 (T48, Cardio T5 ≈2, express T15+T16) · mié 23→4 (T19 B1, Cardio T10, T6 ≈2). El T48 se queda el martes.
 - 20 dic 23:30 · DG T43 B1 CORREGIDO (teóricas 7/7, casos 3/7 + 1 duda; fallos 8 gas portal, 9 no sabía leer la TC, 12 ingles; duda 14). HOY 4/4 ✅ · 52 tarjetas (28 activas + 24 reserva). Archivo anki_DIA_2026-12-20_MIR.txt + 25 imágenes en importar\\ de la PC de casa. ⏳ FALTA que importe y verificar 52/52.
   Las 24 de reserva llevan también la etiqueta `suspender_claude`: el importador las suspende solo (debe decir «Suspendidas: 24»). ⚠️ En junio, al activarlas, QUITAR esa etiqueta, o cada importación las volverá a suspender.
