@@ -5,6 +5,9 @@ Funciona aunque Windows no lo muestre como "joystick" clásico. Un hilo en segun
 lee los informes del mando y deja el estado de los botones en ESTADO["bits"] con el
 mismo orden que usa el complemento: 0 cuadrado, 1 X, 2 círculo, 3 triángulo,
 4 L1, 5 R1, 6 L2, 7 R2, 8 Create/Share, 9 Options, 10 L3, 11 R3.
+
+v2 (21 dic 2026): además deja la palanca izquierda en ESTADO["palanca"] (x, y de -1 a 1), el clic del
+touchpad en ESTADO["pad_clic"] y el recorrido del dedo, que se recoge con tomar_movimiento().
 """
 import sys, time, threading, ctypes
 from ctypes import wintypes
@@ -12,7 +15,8 @@ from ctypes import wintypes
 SONY = 0x054C
 MANDOS = {0x0CE6: "DualSense (PS5)", 0x0DF2: "DualSense Edge", 0x05C4: "DualShock 4", 0x09CC: "DualShock 4 v2", 0x0BA0: "Adaptador DS4"}
 
-ESTADO = {"bits": None, "nombre": None, "ruta": None, "bt": None, "error": "", "sony_vistos": 0, "informes": 0, "ultimo_id": None}
+ESTADO = {"bits": None, "nombre": None, "ruta": None, "bt": None, "error": "", "sony_vistos": 0, "informes": 0, "ultimo_id": None,
+          "palanca": (0.0, 0.0), "pad_clic": False, "pad_dedo": False, "pad_disponible": False}
 
 if sys.platform.startswith("win"):
     _hid = ctypes.WinDLL("hid")
@@ -106,25 +110,100 @@ def _bits(b1, b2):
     return ((b1 >> 4) & 0x0F) | (b2 << 4)
 
 
+# (posición de la palanca izquierda, de los botones, del clic del touchpad y del primer dedo) en cada informe
+_PS5_BT, _PS5_USB, _PS5_BT_SIMPLE = (2, 9, 11, 34), (1, 8, 10, 33), (1, 5, None, None)
+_DS4_BT, _DS4_USB = (3, 7, 9, 37), (1, 5, 7, 35)
+
+
+def _formato(rid, n, bt, ps5):
+    if ps5:
+        if rid == 0x31 and n >= 12:              # Bluetooth, informe completo
+            return _PS5_BT
+        if rid == 0x01:                          # Bluetooth simple (sin touchpad) o cable USB
+            return _PS5_BT_SIMPLE if bt else _PS5_USB
+    else:                                        # DualShock 4
+        if rid == 0x11 and n >= 10:
+            return _DS4_BT
+        if rid == 0x01:
+            return _PS5_BT_SIMPLE if bt else _DS4_USB
+    return None
+
+
+# ---------- touchpad ----------
+UMBRAL_INICIO = 8      # el dedo debe recorrer esto (de 1920) antes de mover el ratón: evita el temblor
+UMBRAL_CLIC = 45       # al hundir el touchpad, el ratón no se mueve hasta pasar esto: el clic cae donde apuntas
+SALTO_MAX = 500        # un salto así entre dos lecturas no es un dedo que se desliza
+
+_candado = threading.Lock()
+_dedo = {"id": None, "x": 0, "y": 0, "libre": False, "ax": 0, "ay": 0}
+_acum = [0, 0]
+
+
+def _soltar_dedo():
+    _dedo.update(id=None, libre=False)
+    ESTADO["pad_dedo"] = False
+
+
+def _procesar_dedo(contacto, x, y, clic):
+    if contacto & 0x80:                          # bit 7 = no hay dedo
+        _soltar_dedo()
+        return
+    ESTADO["pad_dedo"] = True
+    cid = contacto & 0x7F
+    if _dedo["id"] != cid:                       # dedo nuevo: solo se toma como referencia
+        _dedo.update(id=cid, x=x, y=y, ax=x, ay=y, libre=False)
+        return
+    if clic and not ESTADO["pad_clic"]:          # se acaba de hundir: fijar el puntero
+        _dedo.update(x=x, y=y, ax=x, ay=y, libre=False)
+        return
+    dx, dy = x - _dedo["x"], y - _dedo["y"]
+    _dedo.update(x=x, y=y)
+    if not _dedo["libre"]:
+        if max(abs(x - _dedo["ax"]), abs(y - _dedo["ay"])) < (UMBRAL_CLIC if clic else UMBRAL_INICIO):
+            return
+        _dedo["libre"] = True
+        return
+    if max(abs(dx), abs(dy)) > SALTO_MAX:
+        return
+    with _candado:
+        _acum[0] += dx
+        _acum[1] += dy
+
+
+def tomar_movimiento():
+    """Recorrido del dedo desde la última vez que se preguntó."""
+    with _candado:
+        m = (_acum[0], _acum[1])
+        _acum[0] = _acum[1] = 0
+    return m
+
+
+def _reposo():
+    _soltar_dedo()
+    tomar_movimiento()
+    ESTADO.update(palanca=(0.0, 0.0), pad_clic=False, pad_disponible=False)
+
+
+def _eje(v):
+    return max(-1.0, min(1.0, (v - 127.5) / 127.5))
+
+
 def _decodificar(r, n, bt, ps5):
     rid = r[0]
     ESTADO["ultimo_id"] = rid
-    try:
-        if ps5:
-            if rid == 0x31 and n >= 12:          # Bluetooth, informe completo
-                return _bits(r[9], r[10])
-            if rid == 0x01:
-                if bt:                           # Bluetooth, informe simple
-                    return _bits(r[5], r[6])
-                return _bits(r[8], r[9])         # cable USB
-        else:                                    # DualShock 4
-            if rid == 0x11 and n >= 9:
-                return _bits(r[7], r[8])
-            if rid == 0x01:
-                return _bits(r[5], r[6])
-    except IndexError:
-        pass
-    return None
+    f = _formato(rid, n, bt, ps5)
+    if f is None:
+        return None
+    pal, bot, clic, dedo = f
+    if n < bot + 2:
+        return None
+    ESTADO["palanca"] = (_eje(r[pal]), _eje(r[pal + 1]))
+    if dedo is not None and n >= dedo + 4:
+        c = bool(r[clic] & 0x02)
+        _procesar_dedo(r[dedo], r[dedo + 1] | ((r[dedo + 2] & 0x0F) << 8), (r[dedo + 2] >> 4) | (r[dedo + 3] << 4), c)
+        ESTADO["pad_clic"] = c
+        ESTADO["pad_disponible"] = True
+    return _bits(r[bot], r[bot + 1])
 
 
 def _bucle():
@@ -169,6 +248,7 @@ def _bucle():
                 ESTADO["bits"] = b
         _k32.CloseHandle(h)
         ESTADO.update(bits=None, nombre=None)
+        _reposo()
         time.sleep(1)
 
 

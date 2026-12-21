@@ -25,5 +25,10 @@
     "create": "nada",
     "R2": "deshacer",
     "L2": "nada"
-  }
+  },
+  "touchpad_mueve_raton": true,
+  "sensibilidad_touchpad": 1.0,
+  "palanca_desplaza_tarjeta": true,
+  "velocidad_palanca": 1500,
+  "zona_muerta_palanca": 0.18
 }

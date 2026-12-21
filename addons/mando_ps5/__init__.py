@@ -3,6 +3,8 @@
 
 X = mostrar respuesta / Bien · O = Otra vez · Cuadrado = Difícil · Triángulo = Fácil
 R2 (u Options) = deshacer (Ctrl+Z) · L1 = marcar (*) · R1 = bandera roja
+Palanca izquierda (L3) = desplazar la tarjeta en las 4 direcciones
+Touchpad = mover el ratón · hundir el touchpad = clic izquierdo (mantenido = arrastrar)
 
 Lee el mando con la API de joystick de Windows (winmm.joyGetPosEx) mediante ctypes:
 no necesita instalar nada más (ni Steam, ni DS4Windows, ni pygame).
@@ -11,7 +13,7 @@ import sys, time, ctypes
 from aqt import mw, gui_hooks
 from aqt.qt import QTimer, QAction, QApplication, QDialog, QVBoxLayout, QLabel, QPushButton
 from aqt.utils import tooltip, showInfo
-from . import hid_sony
+from . import hid_sony, movimiento
 
 ES_WINDOWS = sys.platform.startswith("win")
 
@@ -217,6 +219,19 @@ def _tick():
             break   # una acción por lectura
 
 
+# ---------- palanca y touchpad ----------
+
+def _anki_activo(c):
+    return not c.get("solo_con_anki_en_primer_plano", True) or QApplication.activeWindow() is not None
+
+
+def _tick_movimiento():
+    try:
+        movimiento.tick(mw, _cfg, _anki_activo, QApplication.activeWindow)
+    except Exception as e:
+        hid_sony.ESTADO["error"] = "movimiento: %r" % (e,)
+
+
 # ---------- menú: probar botones ----------
 
 def _probar():
@@ -242,8 +257,11 @@ def _probar():
             como = "%s por %s (lectura directa)" % (e["nombre"], "Bluetooth" if e["bt"] else "cable")
         else:
             como = "joystick de Windows nº %s" % _st["joy"]
-        info.setText("Mando detectado: %s\n\nPulsa cada botón: aquí sale su número.\n\nPulsado ahora: %s"
-                     % (como, ", ".join(pulsados) or "—"))
+        info.setText("Mando detectado: %s\n\nPulsa cada botón: aquí sale su número.\n\nPulsado ahora: %s\n\n"
+                     "Palanca izquierda: %+.2f, %+.2f\nTouchpad: %s"
+                     % (como, ", ".join(pulsados) or "—", e["palanca"][0], e["palanca"][1],
+                        "no disponible" if not e["pad_disponible"] else
+                        ("hundido (clic)" if e["pad_clic"] else ("dedo apoyado" if e["pad_dedo"] else "libre"))))
 
     if _st["joy"] is None:
         _st["ultimo_scan"] = 0
@@ -261,7 +279,7 @@ def _probar():
     QTimer.singleShot(1500, sin_mando)
     _st["probe"] = ver
     d.finished.connect(lambda *_: _st.__setitem__("probe", None))
-    d.resize(380, 200)
+    d.resize(400, 280)
     d.show()
 
 
@@ -269,6 +287,7 @@ def _alternar():
     c = mw.addonManager.getConfig(__name__) or {}
     c["activado"] = not c.get("activado", True)
     mw.addonManager.writeConfig(__name__, c)
+    movimiento.olvidar_config()
     tooltip("🎮 Mando " + ("activado" if c["activado"] else "desactivado"))
 
 
@@ -283,6 +302,10 @@ def _iniciar():
     t.timeout.connect(_tick)
     t.start(max(10, int(_cfg()["milisegundos_entre_lecturas"])))
     _st["timer"] = t
+    t2 = QTimer(mw)                      # aparte y más rápido, para que el ratón vaya fluido
+    t2.timeout.connect(_tick_movimiento)
+    t2.start(10)
+    _st["timer_mov"] = t2
     a = QAction("Mando PS5: probar botones", mw)
     a.triggered.connect(_probar)
     mw.form.menuTools.addAction(a)
