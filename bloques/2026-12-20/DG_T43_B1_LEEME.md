@@ -1,0 +1,5 @@
+# DG T43 B1 — clave. PREPARADO el 20 dic, se envía con la corrección del T12 B3 (es del lun 21, adelantado por decisión de Ricardo)
+8 C · 9 B · 10 D · 11 A · 12 B · 13 C · 14 D.
+Teóricas: 1 vómitos, distensión, sin gases/heces; no, es clínico · 2 vómitos / distensión y falta de gases · 3 bridas > hernias > tumores; cáncer de colon · 4 aumentados y metálicos (lucha) / disminuidos (no lucha); se fatiga y bajan · 5 presión → isquemia → traslocación → neumatosis → gas portal · 6 central y líneas completas, sin gas rectal / marco y haustras incompletas · 7 leucocitosis marcada, PCR, fiebre, dolor intenso, Blumberg, abdomen en tabla, neumoperitoneo.
+Cobertura LG: 2025 #18, 2024 #9, 2017 #11. Quedan: B2 = tratamiento de delgado y colon, Wilkie (2021 #159), fig. 3 (flujograma), marcas 13,47 · 11,2. B3 = íleo paralítico, Ogilvie (15,13), pseudoobstrucción crónica (2017 #83) + cuadro resumen.
+Imagen [6]: el gas llega al borde del hígado; estómago muy dilatado con gas en la pared. Imagen [7]: marco cólico y asas de delgado dilatados (válvula incompetente), estenosis en colon izquierdo.
