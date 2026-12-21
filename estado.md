@@ -327,3 +327,10 @@
 - ✅ **Complemento «Modo concentración»** `addons/modo_concentracion` (paquete en `addons/paquetes/`; prueba en `addons/pruebas/`). Enviado para que lo instale él. Probado con ventanas simuladas; FALTA la prueba en su Windows (opción «Prueba de 5 minutos»). Guarda cada sesión en `user_files/sesiones.json`: usarlo el domingo para saber las horas reales.
 - **PENDIENTE de su respuesta**: test de método (explicado otra vez), Endocrino T8 11→9 y quitar PQ T4 B4 del 28 dic, simulacro extra en el hueco del 7 mar al 11 abr y empezar los simulacros a las 08:00 de Lima.
 - **PENDIENTE de Claude**: corregir CD T4 R1 cuando responda y enviar R2; tarjetas de hoy; 467 atascadas; más casos de hospital para la Pizarra (buscador de Open-i caído hoy; ECG de Utah funciona); recordarle esta noche poner el repo en privado y verificarlo.
+
+## 21 dic, ~15 h · tras el mensaje de las 14:39
+- ✅ **Plan v105** (`plan/rol_21dic_b.py`; versión viva 1797882017-b802): Endocrino T8 11 → 9 (15 mar 3, 16 mar 3, 18 mar cierra); fuera PQ T4 B4 (tema en 3 bloques); express DG T5+T7 pasa del dom 27 (simulacro) al lun 28. 27 dic = 1 bloque; 28 dic = 4. Total 621. Bloque ya movido a `bloques/2026-12-28/`.
+- NO añadir simulacro extra (ya los tiene en AMIR).
+- Atascadas: primero él revisa las 27 del artefacto (lleva 1) y luego se sigue con las 467. No adelantar.
+- Test de método: preguntó otra vez qué es; explicado como «cambiar 3 tarjetas por un minitest a la semana». Falta su OK.
+- **Perfil de estudio con sus datos** (`analisis/2026-12-21/perfil.py`, `perfil2.py`): 1 cosa por tarjeta (≈ +6 puntos); la MISMA tarjeta sale 4,8 puntos peor pasadas las 300 primeras del día (IC 3,6-6,1); mini simulacros: seguras 13/13, dudosas 18/28, al azar 3/12; casos de los bloques del 13 al 20 dic: antes de medianoche 107/147 (73 %), después 9/23 (39 %, solo 3 bloques: pista, no prueba).

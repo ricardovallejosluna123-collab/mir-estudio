@@ -1,4 +1,4 @@
-# PQ T4 · Bloque 3/3 (Top 03) · Hoy: 1/2
+# PQ T4 · Bloque 3/3 (Top 03) · Hoy: 1/1
 **Benzodiacepinas y repaso de todo el tema** · Manual PQ (Psiquiatría) págs. 44-45 · 1 pregunta del Libro Gordo + 3 marcas MIR + repaso del tema · **Cierra el T4**
 
 **Siglas del bloque**

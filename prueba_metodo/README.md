@@ -9,7 +9,7 @@ El método de cada bloque se eligió por sorteo dentro de cada pareja (temas par
 | Pareja | Método A | Método B | Casos de B |
 |---|---|---|---|
 | 1 | Digestivo T43 B3 (21 dic) | Digestivo T43 B2 (21 dic) | 28 dic |
-| 2 | express T5+T7 (27 dic) | Digestivo T48 B1 (22 dic) | 29 dic |
+| 2 | express T5+T7 (28 dic) | Digestivo T48 B1 (22 dic) | 29 dic |
 | 3 | Digestivo T19 B1 (23 dic) | Digestivo T19 B2 (25 dic) | 2 ene (el 1 es pausa) |
 | 4 | Psiquiatría T4 B2 (26 dic) | Psiquiatría T4 B1 (26 dic) | 2 ene |
 

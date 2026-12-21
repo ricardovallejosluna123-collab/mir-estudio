@@ -1,4 +1,4 @@
-# DG T5 + T7 · Bloque 1/1 express (poco preguntados: 1 pregunta cada uno) · Hoy: 2/2
+# DG T5 + T7 · Bloque 1/1 express (poco preguntados: 1 pregunta cada uno) · Hoy: 1/4
 **Hepatitis crónica B, C y D + fallo hepático fulminante** · Manual DG (Digestivo) págs. 31-34 y 37-38 · 2 preguntas del Libro Gordo + 6 marcas MIR
 
 **Siglas del bloque**
