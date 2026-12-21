@@ -338,3 +338,8 @@
 ## 21 dic, ~15:40 · Modo concentración v2 (pedido de Ricardo tras probar la v1)
 - Dos modos: «Tarjetas: solo Anki» (si minimiza o se va, a los 4 s vuelve a Anki maximizado) y «Bloques: Anki y Claude». Botón WhatsApp: ventanita de WhatsApp para Windows abajo a la derecha (460×560), 3 min, 10 de espera, «Es del trabajo» +5. Sin la aplicación: se abre en el navegador.
 - Probado con ventanas simuladas; lo de Windows (ventanita, volver al frente) FALTA que lo confirme él. Prueba: `addons/pruebas/probar_concentracion.py`.
+
+## 21 dic 18:33 · CD T4 R1 CORREGIDO
+- Casos 6/8 (fallos 13 → marcó B, era D vasoespástica; 14 → marcó D, era C calcioantagonistas). Teóricas: 1 ✅ 2 ✅ 3 casi (añadió IECA para todos) 4 sin el injerto (mamaria) 5 ❌ (dijo ticagrelor; es prasugrel 12 m, no en ictus/AIT ni ≥ 75) 6 sin el objetivo (< 55). No puso S/D/A.
+- 6 tarjetas (4 activas + 2 reserva) en `cards_CD_T4_R1.json` y archivo del día. SIN importar.
+- Pidió revisar que todos los bloques preparados cumplan las reglas nuevas: `revisa.py` en los 19 → ninguno tiene la correcta como la más larga. Enviado CD T4 R2 (Hoy 2/5).
