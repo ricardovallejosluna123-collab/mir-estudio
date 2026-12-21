@@ -1,0 +1,674 @@
+{
+ "repaso_7_dias": {
+  "DG_T43_B2": [
+   {
+    "tema": "Digestivo · Obstrucción",
+    "origen": "propia",
+    "enunciado": "Hombre de 58 años, operado de una úlcera perforada hace 12 años. Lleva 10 horas con vómitos y dolor cólico. Está afebril, con abdomen blando y distendido, y 9.800 leucocitos (normal 4.000-11.000). Radiografía: asas de delgado dilatadas, sin gas en el colon. ¿Qué haces?",
+    "opciones": [
+     "Sonda nasogástrica, dieta absoluta y sueros",
+     "Colonoscopia para descomprimir el intestino",
+     "Gastrografin por la sonda desde el primer momento",
+     "TC abdominal urgente y quirófano"
+    ],
+    "correcta": "A",
+    "explicacion": "Delgado + cirugía previa + sin alarma = bridas: conservador. La TC y el quirófano son para la alarma o las 48 horas. La colonoscopia es para el colon. El Gastrografin, a las 24 horas.",
+    "id": "q01",
+    "bloque": "DG_T43_B2"
+   },
+   {
+    "tema": "Digestivo · Obstrucción",
+    "origen": "propia",
+    "enunciado": "Mujer de 77 años sin cirugías previas. Tiene vómitos y distensión. En la ingle derecha hay un bulto duro, muy doloroso y enrojecido, que no se reduce. ¿Cuál es la conducta correcta?",
+    "opciones": [
+     "Stent en el íleon terminal",
+     "Cirugía urgente de la hernia",
+     "Conservador 48 horas y luego TC",
+     "Insistir en reducirla con analgesia y calor"
+    ],
+    "correcta": "B",
+    "explicacion": "Hernia que no se reduce y con signos de sufrimiento = cirugía urgente. Forzar la reducción de un asa que sufre puede devolver al abdomen intestino necrosado. Las 48 horas son para bridas sin alarma.",
+    "id": "q02",
+    "bloque": "DG_T43_B2"
+   },
+   {
+    "tema": "Digestivo · Obstrucción",
+    "origen": "propia",
+    "enunciado": "Hombre de 73 años que lleva 4 días sin expulsar gases. Abdomen muy distendido y blando, sin fiebre. Radiografía: colon derecho y transverso dilatados, sin gas en el recto. ¿Cuál es el siguiente paso?",
+    "opciones": [
+     "Neostigmina con monitorización",
+     "Enemas de limpieza y alta con laxantes",
+     "TC abdominal urgente",
+     "Conservador 48 horas con Gastrografin"
+    ],
+    "correcta": "C",
+    "explicacion": "Colon dilatado = TC urgente siempre: lo más probable es un cáncer. Las 48 horas solo valen en el delgado. La neostigmina exige haber descartado antes un tapón.",
+    "id": "q03",
+    "bloque": "DG_T43_B2"
+   },
+   {
+    "tema": "Digestivo · Obstrucción",
+    "origen": "propia",
+    "enunciado": "Mujer de 60 años con obstrucción de delgado por bridas, en tratamiento conservador desde hace 26 horas. Sigue igual, sin fiebre ni peritonismo. ¿Qué haces ahora?",
+    "opciones": [
+     "Gastrografin por la sonda nasogástrica",
+     "Colonoscopia descompresiva",
+     "Retirar la sonda y empezar la dieta",
+     "Laparotomía exploradora sin más pruebas"
+    ],
+    "correcta": "A",
+    "explicacion": "A las 24 horas sin mejoría: Gastrografin. A las 48: TC y cirugía. No hay alarma que obligue a operar ya.",
+    "id": "q04",
+    "bloque": "DG_T43_B2"
+   },
+   {
+    "tema": "Digestivo · Obstrucción",
+    "origen": "propia",
+    "enunciado": "Chico de 19 años que ha adelgazado 15 kg tras un politraumatismo. Vomita bilis después de comer y mejora boca abajo. La TC muestra la 3.ª porción del duodeno comprimida. ¿Cuál es el primer tratamiento?",
+    "opciones": [
+     "Bridectomía por laparoscopia",
+     "Duodenoyeyunostomía urgente",
+     "Dilatación endoscópica del píloro",
+     "Recuperar peso con soporte nutricional"
+    ],
+    "correcta": "D",
+    "explicacion": "Síndrome de Wilkie: el duodeno queda pisado entre la aorta y la mesentérica superior al perderse la grasa. Primero, recuperar peso. La duodenoyeyunostomía, si eso falla.",
+    "id": "q05",
+    "bloque": "DG_T43_B2"
+   }
+  ],
+  "DG_T48_B1": [
+   {
+    "tema": "Digestivo · Complicaciones quirúrgicas",
+    "origen": "propia",
+    "enunciado": "Mujer de 49 años operada ayer de una eventración. Tiene 37,8 °C, respira de forma superficial por el dolor y satura 93 % (normal ≥ 95). La herida está limpia y no le duelen las piernas. ¿Cuál es la causa más probable?",
+    "opciones": [
+     "Infección de la herida",
+     "Atelectasia",
+     "Neumonía nosocomial",
+     "Fuga de una anastomosis"
+    ],
+    "correcta": "B",
+    "explicacion": "Primer día + dolor que impide respirar hondo = atelectasia. La herida se infecta desde el día 3-4. No hay anastomosis. La neumonía aparece desde el día 2-3.",
+    "id": "q01",
+    "bloque": "DG_T48_B1"
+   },
+   {
+    "tema": "Digestivo · Complicaciones quirúrgicas",
+    "origen": "propia",
+    "enunciado": "Hombre de 63 años con una obstrucción de delgado por bridas. En quirófano se abre el intestino de forma controlada para vaciarlo. No hay pus ni salida de heces. ¿Cómo clasificas la herida?",
+    "opciones": [
+     "Contaminada",
+     "Limpia",
+     "Sucia",
+     "Limpia-contaminada"
+    ],
+    "correcta": "A",
+    "explicacion": "En la obstrucción, todo el intestino dilatado está inflamado: contaminada, aunque se abra con cuidado. Sucia exige pus o heces.",
+    "id": "q02",
+    "bloque": "DG_T48_B1"
+   },
+   {
+    "tema": "Digestivo · Complicaciones quirúrgicas",
+    "origen": "propia",
+    "enunciado": "Hombre de 68 años al que se le va a colocar una malla por una hernia inguinal. No tiene factores de riesgo. ¿Qué haces con el antibiótico profiláctico?",
+    "opciones": [
+     "Darlo al terminar y mantenerlo 5 días",
+     "Darlo solo si aparece fiebre",
+     "Darlo, con la dosis 30-60 minutos antes de la incisión",
+     "No darlo, porque es una cirugía limpia"
+    ],
+    "correcta": "C",
+    "explicacion": "La cirugía limpia no lleva profilaxis, salvo que se ponga una prótesis, como una malla. Tiene que estar en los tejidos al cortar.",
+    "id": "q03",
+    "bloque": "DG_T48_B1"
+   },
+   {
+    "tema": "Digestivo · Complicaciones quirúrgicas",
+    "origen": "propia",
+    "enunciado": "Mujer de 71 años en el 6.º día tras una resección anterior de recto. Tiene 38,1 °C, dolor pélvico leve, 84 lpm y 126/74 mmHg. La TC muestra una colección mínima junto a la anastomosis. ¿Qué opción es razonable?",
+    "opciones": [
+     "Alta con antiinflamatorios",
+     "Reoperar de inmediato en todos los casos",
+     "Enema opaco con bario a presión",
+     "Antibiótico y vigilancia estrecha"
+    ],
+    "correcta": "D",
+    "explicacion": "Fuga pequeña, sin taquicardia ni hipotensión: puede tratarse con antibiótico. Si aparece taquicardia, hipotensión o peritonitis: reoperar.",
+    "id": "q04",
+    "bloque": "DG_T48_B1"
+   },
+   {
+    "tema": "Digestivo · Complicaciones quirúrgicas",
+    "origen": "propia",
+    "enunciado": "Chica de 23 años con una cicatriz en el hombro que crece más allá de la herida original, pica y ya volvió a salir tras extirparla. ¿Cuál es el tratamiento inicial?",
+    "opciones": [
+     "Corticoide dentro de la lesión",
+     "Nueva extirpación con más margen",
+     "Antibiótico tópico durante un mes",
+     "Observación, porque desaparece sola"
+    ],
+    "correcta": "A",
+    "explicacion": "Rebasa la herida y recidiva = queloide: corticoide local. La hipertrófica no rebasa los bordes y sí se puede extirpar.",
+    "id": "q05",
+    "bloque": "DG_T48_B1"
+   }
+  ],
+  "DG_T19_B2": [
+   {
+    "tema": "Digestivo · Úlcera péptica",
+    "origen": "propia",
+    "enunciado": "Hombre de 47 años, fumador, que toma ibuprofeno a diario. Tiene un dolor epigástrico brusco, como una puñalada, y no quiere moverse. No puede ponerse de pie. ¿Qué radiografía buscarías para confirmar tu sospecha?",
+    "opciones": [
+     "Tumbado boca arriba, con rayo vertical",
+     "Tumbado sobre el lado izquierdo, con rayo horizontal",
+     "Lateral de columna lumbar",
+     "Tránsito con bario"
+    ],
+    "correcta": "B",
+    "explicacion": "Sospecha de perforación: el aire libre sube al punto más alto. Sobre el lado izquierdo se ve entre el hígado y la pared. El bario está contraindicado si hay perforación.",
+    "id": "q01",
+    "bloque": "DG_T19_B2"
+   },
+   {
+    "tema": "Digestivo · Úlcera péptica",
+    "origen": "propia",
+    "enunciado": "Mujer de 66 años con úlcera duodenal que ingresa por hematemesis masiva. La endoscopia muestra un vaso que sangra en la cara posterior del bulbo. ¿Qué arteria está sangrando?",
+    "opciones": [
+     "Gástrica izquierda",
+     "Mesentérica superior",
+     "Esplénica",
+     "Gastroduodenal"
+    ],
+    "correcta": "D",
+    "explicacion": "La cara posterior del bulbo está pegada a la gastroduodenal. La gástrica izquierda es la de las úlceras de la curvatura menor.",
+    "id": "q02",
+    "bloque": "DG_T19_B2"
+   },
+   {
+    "tema": "Digestivo · Úlcera péptica",
+    "origen": "propia",
+    "enunciado": "Mujer de 50 años con una gastrectomía Billroth II. A los 30 minutos de comer tiene retortijones, diarrea, mareo y sudor. La glucemia en ese momento es 96 mg/dl (normal 70-100). ¿Qué le recomiendas primero?",
+    "opciones": [
+     "Comidas pequeñas, frecuentes y con pocos azúcares",
+     "Tomar zumo en cuanto note los síntomas",
+     "Reconvertir la cirugía de entrada",
+     "Beber mucho líquido durante las comidas"
+    ],
+    "correcta": "A",
+    "explicacion": "Menos de una hora, con diarrea y glucemia normal = dumping precoz. Dieta fraccionada y pobre en azúcares. El zumo empeora la llegada de agua al intestino. La cirugía es el último paso.",
+    "id": "q03",
+    "bloque": "DG_T19_B2"
+   },
+   {
+    "tema": "Digestivo · Úlcera péptica",
+    "origen": "propia",
+    "enunciado": "Hombre de 54 años con úlceras que vuelven tras una gastrectomía. Gastrina basal alta. Al inyectar secretina, la gastrina sube mucho. ¿Cuál es la causa?",
+    "opciones": [
+     "Gastrinoma",
+     "Reflujo alcalino",
+     "Toma de omeprazol",
+     "Antro retenido"
+    ],
+    "correcta": "A",
+    "explicacion": "Con secretina, el gastrinoma sube y el antro retenido no.",
+    "id": "q04",
+    "bloque": "DG_T19_B2"
+   },
+   {
+    "tema": "Digestivo · Úlcera péptica",
+    "origen": "propia",
+    "enunciado": "Hombre de 61 años con ulcus duodenal antiguo. Vomita comida del día anterior, sin bilis, y ha perdido 6 kg. Ya recibió sueros, sonda e IBP una semana, sin mejoría. La endoscopia muestra una estenosis pilórica y las biopsias son benignas. ¿Cuál es el siguiente paso?",
+    "opciones": [
+     "Fundoplicatura",
+     "Gastrectomía total",
+     "Dilatación endoscópica con balón",
+     "Otra semana de dieta líquida en casa"
+    ],
+    "correcta": "C",
+    "explicacion": "Escalera de la obstrucción pilórica: IBP y sonda, después balón, y por último cirugía.",
+    "id": "q05",
+    "bloque": "DG_T19_B2"
+   }
+  ],
+  "PQ_T4_B1": [
+   {
+    "tema": "Psiquiatría · Ansiedad",
+    "origen": "propia",
+    "enunciado": "Hombre de 31 años con tres episodios este mes de palpitaciones, ahogo y miedo a morir, de 20 minutos, sin motivo. Ha dejado de conducir por si le repite. Análisis y electrocardiograma normales. ¿Cuál es el diagnóstico?",
+    "opciones": [
+     "Trastorno de pánico",
+     "Trastorno adaptativo",
+     "Fobia específica a conducir",
+     "Ansiedad generalizada"
+    ],
+    "correcta": "A",
+    "explicacion": "Crisis inesperadas y repetidas + cambio de conducta por miedo a otra = pánico. No teme el coche en sí, sino la crisis.",
+    "id": "q01",
+    "bloque": "PQ_T4_B1"
+   },
+   {
+    "tema": "Psiquiatría · Ansiedad",
+    "origen": "propia",
+    "enunciado": "El paciente anterior llega a urgencias en plena crisis. Ya se ha descartado una causa orgánica. ¿Qué fármaco actúa en ese momento?",
+    "opciones": [
+     "Alprazolam",
+     "Buspirona",
+     "Haloperidol",
+     "Sertralina"
+    ],
+    "correcta": "A",
+    "explicacion": "La benzodiacepina actúa en minutos. La sertralina es el tratamiento de fondo y tarda semanas. No hay psicosis.",
+    "id": "q02",
+    "bloque": "PQ_T4_B1"
+   },
+   {
+    "tema": "Psiquiatría · Ansiedad",
+    "origen": "propia",
+    "enunciado": "Mujer de 27 años que evita las reuniones porque teme ponerse roja y decir una tontería. Sola en un centro comercial está tranquila. ¿Qué tiene?",
+    "opciones": [
+     "Trastorno de pánico",
+     "Trastorno de la personalidad esquizoide",
+     "Agorafobia",
+     "Fobia social"
+    ],
+    "correcta": "D",
+    "explicacion": "Teme el juicio de los demás = fobia social. En la agorafobia le costaría el centro comercial. El esquizoide no desea el contacto ni le angustia.",
+    "id": "q03",
+    "bloque": "PQ_T4_B1"
+   },
+   {
+    "tema": "Psiquiatría · Ansiedad",
+    "origen": "propia",
+    "enunciado": "Mujer de 44 años que desde hace 9 meses se preocupa por el dinero, los hijos y la salud. Tiene contracturas, se cansa y duerme mal. Conserva las ganas de hacer cosas. ¿Qué tratamiento de fondo es el adecuado?",
+    "opciones": [
+     "Exposición progresiva a un objeto temido",
+     "Terapia cognitivo-conductual y un ISRS",
+     "Litio",
+     "Lorazepam todas las noches sin fecha de fin"
+    ],
+    "correcta": "B",
+    "explicacion": "Muchos temas y más de 6 meses = ansiedad generalizada. La benzodiacepina, solo un tiempo corto. La exposición es para las fobias.",
+    "id": "q04",
+    "bloque": "PQ_T4_B1"
+   },
+   {
+    "tema": "Psiquiatría · Ansiedad",
+    "origen": "propia",
+    "enunciado": "Niño de 8 años que se desmaya cada vez que le ponen una vacuna y se recupera enseguida. A su madre le pasa igual. ¿Qué tipo de reacción explica el desmayo?",
+    "opciones": [
+     "Crisis de ausencia",
+     "Hipoglucemia por ayuno",
+     "Vagal, propia de la fobia a la sangre y las heridas",
+     "Reacción alérgica a la vacuna"
+    ],
+    "correcta": "C",
+    "explicacion": "La fobia a la sangre es la única que desmaya, por reacción vagal, y es familiar.",
+    "id": "q05",
+    "bloque": "PQ_T4_B1"
+   }
+  ]
+ },
+ "examen_final": [
+  {
+   "tema": "Digestivo · Hepatitis",
+   "origen": "propia",
+   "enunciado": "Mujer de 55 años con artritis que va a recibir rituximab. Nunca se ha hecho una serología. ¿Qué debes pedir antes?",
+   "opciones": [
+    "Anti-VHA IgM",
+    "Solo transaminasas",
+    "HBsAg y anti-HBc",
+    "Biopsia hepática"
+   ],
+   "correcta": "C",
+   "explicacion": "El virus B puede despertar con rituximab. Si HBsAg es positivo: antiviral profiláctico.",
+   "id": "q01",
+   "bloque": "DG_T5T7_express"
+  },
+  {
+   "tema": "Digestivo · Úlcera péptica",
+   "origen": "propia",
+   "enunciado": "Mujer de 64 años con una úlcera gástrica en la curvatura menor. Las biopsias son benignas y H. pylori es negativo. ¿Qué haces después de 8 semanas de omeprazol?",
+   "opciones": [
+    "Dar el alta si no tiene dolor",
+    "Cambiar a famotidina de por vida",
+    "Test del aliento cada mes",
+    "Repetir la endoscopia con biopsias"
+   ],
+   "correcta": "D",
+   "explicacion": "La úlcera gástrica se controla siempre: un 5 % son cáncer.",
+   "id": "q02",
+   "bloque": "DG_T19_B1"
+  },
+  {
+   "tema": "Digestivo · Complicaciones quirúrgicas",
+   "origen": "propia",
+   "enunciado": "Hombre de 74 años en el 5.º día tras una colectomía izquierda. Tiene 38,5 °C, 116 lpm, 88/52 mmHg y defensa. ¿Cuál es el tratamiento?",
+   "opciones": [
+    "Antibiótico oral y dieta",
+    "Fisioterapia respiratoria",
+    "Reoperar",
+    "Abrir solo la herida de la piel"
+   ],
+   "correcta": "C",
+   "explicacion": "Fuga con taquicardia, hipotensión y peritonitis: reoperar.",
+   "id": "q03",
+   "bloque": "DG_T48_B1"
+  },
+  {
+   "tema": "Digestivo · Obstrucción",
+   "origen": "propia",
+   "enunciado": "Mujer de 80 años, frágil y estable, con un cáncer estenosante de sigma, sin perforación. ¿Qué opción convierte una cirugía urgente en una programada?",
+   "opciones": [
+    "Administrar neostigmina",
+    "Dar Gastrografin por la sonda",
+    "Colocar un stent en el sigma",
+    "Mantener enemas durante una semana"
+   ],
+   "correcta": "C",
+   "explicacion": "El stent abre la luz y permite operar después, en mejores condiciones.",
+   "id": "q04",
+   "bloque": "DG_T43_B2"
+  },
+  {
+   "tema": "Digestivo · Obstrucción funcional",
+   "origen": "propia",
+   "enunciado": "Hombre de 79 años ingresado por un infarto, que toma amitriptilina. Colon enorme en la TC, sin punto de corte. Lleva 48 horas con tratamiento conservador, sin cambios ni peritonismo. ¿Qué fármaco es el siguiente escalón?",
+   "opciones": [
+    "Atropina intravenosa",
+    "Metronidazol intravenoso",
+    "Neostigmina con monitorización",
+    "Loperamida oral"
+   ],
+   "correcta": "C",
+   "explicacion": "Ogilvie: conservador, neostigmina, colonoscopia, cirugía. La atropina y la loperamida lo empeoran.",
+   "id": "q05",
+   "bloque": "DG_T43_B3"
+  },
+  {
+   "tema": "Digestivo · Hepatitis",
+   "origen": "propia",
+   "enunciado": "Hombre de 36 años, sano, con ictericia de 10 días, INR 1,9 (normal 0,8-1,2) y transaminasas de 3.000 UI/l. Está despierto y orientado. ¿Qué dato lo convertiría en un fallo hepático fulminante?",
+   "opciones": [
+    "La aparición de encefalopatía",
+    "Que las transaminasas pasen de 5.000",
+    "Que la bilirrubina llegue a 10 mg/dl",
+    "La aparición de prurito"
+   ],
+   "correcta": "A",
+   "explicacion": "Lo que separa la hepatitis grave del fallo fulminante es la encefalopatía.",
+   "id": "q06",
+   "bloque": "DG_T5T7_express"
+  },
+  {
+   "tema": "Psiquiatría · Ansiedad",
+   "origen": "propia",
+   "enunciado": "Hombre de 38 años que no puede subir al metro ni hacer cola en el banco: teme encontrarse mal y no poder salir. ¿Qué tiene?",
+   "opciones": [
+    "Agorafobia",
+    "Ansiedad generalizada",
+    "Fobia social",
+    "Trastorno obsesivo-compulsivo"
+   ],
+   "correcta": "A",
+   "explicacion": "Teme no poder escapar ni recibir ayuda.",
+   "id": "q07",
+   "bloque": "PQ_T4_B1"
+  },
+  {
+   "tema": "Digestivo · Obstrucción funcional",
+   "origen": "propia",
+   "enunciado": "Mujer de 48 años con esclerodermia. Tiene episodios repetidos de distensión y vómitos sin obstáculo en la TC, y entre ellos diarrea con grasa. ¿Qué explica la diarrea?",
+   "opciones": [
+    "Colitis ulcerosa",
+    "Sobrecrecimiento bacteriano",
+    "Exceso de laxantes",
+    "Insuficiencia del páncreas"
+   ],
+   "correcta": "B",
+   "explicacion": "Pseudoobstrucción crónica: lo que no se mueve, fermenta. Sobrecrecimiento y malabsorción.",
+   "id": "q08",
+   "bloque": "DG_T43_B3"
+  },
+  {
+   "tema": "Digestivo · Obstrucción",
+   "origen": "propia",
+   "enunciado": "Hombre de 65 años con obstrucción de delgado y una cicatriz antigua. Tiene dolor continuo, 38,6 °C, defensa y 21.000 leucocitos (normal 4.000-11.000). ¿Qué haces?",
+   "opciones": [
+    "Gastrografin a las 24 horas",
+    "Sonda, sueros y nueva valoración en 48 horas",
+    "Enema opaco",
+    "TC inmediata y cirugía"
+   ],
+   "correcta": "D",
+   "explicacion": "Hay alarma: posible estrangulación. No se espera.",
+   "id": "q09",
+   "bloque": "DG_T43_B2"
+  },
+  {
+   "tema": "Psiquiatría · Trauma y obsesiones",
+   "origen": "propia",
+   "enunciado": "Hombre de 24 años que se lava las manos 60 veces al día. Reconoce que es absurdo. ¿Qué psicoterapia es la más eficaz?",
+   "opciones": [
+    "Terapia de grupo de apoyo",
+    "Exposición con prevención de respuesta",
+    "Hipnosis",
+    "Psicoanálisis"
+   ],
+   "correcta": "B",
+   "explicacion": "Toca lo sucio y no se lava: la angustia baja sola.",
+   "id": "q10",
+   "bloque": "PQ_T4_B2"
+  },
+  {
+   "tema": "Digestivo · Hepatitis",
+   "origen": "propia",
+   "enunciado": "Médico de 30 años: HBsAg negativo, anti-HBc IgG positivo y anti-HBs positivo. ¿Qué significa?",
+   "opciones": [
+    "Es portador inactivo",
+    "Está vacunado y nunca la pasó",
+    "Está en el periodo ventana",
+    "Pasó la hepatitis B y está protegido"
+   ],
+   "correcta": "D",
+   "explicacion": "Anti-HBc = contacto real. Con anti-HBs: curado. El vacunado solo tiene anti-HBs.",
+   "id": "q11",
+   "bloque": "DG_T5T7_express"
+  },
+  {
+   "tema": "Psiquiatría · Trauma y obsesiones",
+   "origen": "propia",
+   "enunciado": "Niña de 9 años con rituales y tics que empezaron de golpe tras una faringitis. ¿Qué germen se relaciona?",
+   "opciones": [
+    "Estafilococo aureus",
+    "Neumococo",
+    "Estreptococo beta-hemolítico del grupo A",
+    "Virus de Epstein-Barr"
+   ],
+   "correcta": "C",
+   "explicacion": "Es el cuadro llamado PANDAS.",
+   "id": "q12",
+   "bloque": "PQ_T4_B2"
+  },
+  {
+   "tema": "Digestivo · Obstrucción",
+   "origen": "propia",
+   "enunciado": "Hombre de 52 años con obstrucción de delgado por bridas. A las 48 horas sigue igual, y el Gastrografin no ha llegado al colon. ¿Qué toca?",
+   "opciones": [
+    "Colonoscopia con biopsias",
+    "Dieta blanda y observación",
+    "Repetir el Gastrografin 3 días más",
+    "TC y valorar cirugía"
+   ],
+   "correcta": "D",
+   "explicacion": "48 horas sin mejorar: TC y probablemente cirugía.",
+   "id": "q13",
+   "bloque": "DG_T43_B2"
+  },
+  {
+   "tema": "Digestivo · Úlcera péptica",
+   "origen": "propia",
+   "enunciado": "Hombre de 51 años con abdomen en tabla y aire bajo el diafragma. ¿Cuál es el tratamiento?",
+   "opciones": [
+    "Sonda y Gastrografin",
+    "Sutura quirúrgica urgente",
+    "IBP y antibiótico durante 72 horas",
+    "Endoscopia para poner clips"
+   ],
+   "correcta": "B",
+   "explicacion": "Perforación: cirugía urgente.",
+   "id": "q14",
+   "bloque": "DG_T19_B2"
+  },
+  {
+   "tema": "Digestivo · Úlcera péptica",
+   "origen": "propia",
+   "enunciado": "Hombre de 40 años con úlcera duodenal y H. pylori, alérgico a la penicilina. ¿Qué pauta eliges?",
+   "opciones": [
+    "Omeprazol, claritromicina, amoxicilina y metronidazol",
+    "Solo omeprazol 8 semanas",
+    "Omeprazol, bismuto, tetraciclina y metronidazol",
+    "Omeprazol y amoxicilina a dosis altas"
+   ],
+   "correcta": "C",
+   "explicacion": "Sin amoxicilina: la cuádruple con bismuto.",
+   "id": "q15",
+   "bloque": "DG_T19_B1"
+  },
+  {
+   "tema": "Psiquiatría · Ansiedad",
+   "origen": "propia",
+   "enunciado": "Mujer de 36 años con «ataques de pánico», pérdida de peso, temblor fino y 118 lpm en reposo. ¿Qué pides?",
+   "opciones": [
+    "Resonancia cerebral",
+    "Escala de ansiedad y sertralina",
+    "Prueba con alprazolam",
+    "Tirotropina (TSH)"
+   ],
+   "correcta": "D",
+   "explicacion": "Antes de llamarlo pánico, descarta el hipertiroidismo.",
+   "id": "q16",
+   "bloque": "PQ_T4_B1"
+  },
+  {
+   "tema": "Digestivo · Úlcera péptica",
+   "origen": "propia",
+   "enunciado": "Mujer de 62 años con una gastrectomía. A las 3 horas de comer tiene sudor, temblor y hambre, sin diarrea. Glucemia 50 mg/dl (normal 70-100). ¿Por qué ocurre?",
+   "opciones": [
+    "Paso rápido de agua al intestino",
+    "Obstrucción del asa aferente",
+    "Falta de vitamina B12",
+    "Exceso de insulina tras una subida brusca de glucosa"
+   ],
+   "correcta": "D",
+   "explicacion": "Dumping tardío: 2-4 horas, hipoglucemia y sin diarrea.",
+   "id": "q17",
+   "bloque": "DG_T19_B2"
+  },
+  {
+   "tema": "Psiquiatría · Ansiedad",
+   "origen": "propia",
+   "enunciado": "¿Cuál es el tratamiento de elección de una fobia específica a los perros?",
+   "opciones": [
+    "Exposición progresiva",
+    "Clonazepam diario",
+    "Paroxetina a dosis altas",
+    "Psicoanálisis"
+   ],
+   "correcta": "A",
+   "explicacion": "Las fobias específicas se tratan con exposición, no con fármacos.",
+   "id": "q18",
+   "bloque": "PQ_T4_B1"
+  },
+  {
+   "tema": "Psiquiatría · Trauma y obsesiones",
+   "origen": "propia",
+   "enunciado": "Mujer de 29 años que hace 3 meses sufrió un atraco. Revive la escena, evita la calle y se sobresalta. ¿Cuál es el diagnóstico?",
+   "opciones": [
+    "Trastorno de estrés postraumático",
+    "Trastorno de estrés agudo",
+    "Agorafobia",
+    "Trastorno adaptativo"
+   ],
+   "correcta": "A",
+   "explicacion": "Trauma + revive + evita + alerta, más de un mes.",
+   "id": "q19",
+   "bloque": "PQ_T4_B2"
+  },
+  {
+   "tema": "Digestivo · Obstrucción funcional",
+   "origen": "propia",
+   "enunciado": "Mujer de 59 años en el 5.º día tras una colectomía. No expulsa gases. Afebril, abdomen blando y sin ruidos, con gas en el recto en la radiografía. Potasio 2,8 mEq/l (normal 3,5-5). ¿Cuál es la causa que debes corregir?",
+   "opciones": [
+    "Una fuga de la anastomosis",
+    "La hipopotasemia",
+    "Un vólvulo de sigma",
+    "Una brida precoz"
+   ],
+   "correcta": "B",
+   "explicacion": "Íleo que se alarga, con gas en el recto y sin fiebre: falta de potasio. La fuga daría fiebre y proteína C reactiva alta.",
+   "id": "q20",
+   "bloque": "DG_T43_B3"
+  },
+  {
+   "tema": "Digestivo · Úlcera péptica",
+   "origen": "propia",
+   "enunciado": "Hombre de 57 años con úlcera duodenal. El dolor, que antes calmaba al comer, ahora es continuo y va a la espalda. La lipasa está algo alta y no hay aire libre. ¿Qué ha ocurrido?",
+   "opciones": [
+    "Penetración en el páncreas",
+    "Perforación a la cavidad abdominal",
+    "Dumping",
+    "Obstrucción del píloro"
+   ],
+   "correcta": "A",
+   "explicacion": "Cambio del dolor hacia la espalda = penetración.",
+   "id": "q21",
+   "bloque": "DG_T19_B2"
+  },
+  {
+   "tema": "Digestivo · Complicaciones quirúrgicas",
+   "origen": "propia",
+   "enunciado": "¿Qué medida reduce la infección de la herida antes de una laparotomía?",
+   "opciones": [
+    "Antibiótico 6 horas antes de la incisión",
+    "Clorhexidina alcohólica al 2 % en la piel",
+    "Afeitar el vello con cuchilla la noche anterior",
+    "Mantener la temperatura en 34 °C"
+   ],
+   "correcta": "B",
+   "explicacion": "La cuchilla hace microheridas. El antibiótico, 30-60 minutos antes. Hay que mantener la normotermia.",
+   "id": "q22",
+   "bloque": "DG_T48_B1"
+  },
+  {
+   "tema": "Digestivo · Úlcera péptica",
+   "origen": "propia",
+   "enunciado": "A un paciente le hacen el test del aliento 5 días después de terminar el antibiótico, tomando omeprazol. Sale negativo. ¿Cómo lo interpretas?",
+   "opciones": [
+    "Hay que pasar a la serología",
+    "Puede ser un falso negativo: hay que repetirlo",
+    "Está curado y no necesita más",
+    "Es un falso positivo"
+   ],
+   "correcta": "B",
+   "explicacion": "Hay que esperar 4 semanas sin antibiótico y 2 sin omeprazol. La serología queda positiva mucho tiempo.",
+   "id": "q23",
+   "bloque": "DG_T19_B1"
+  },
+  {
+   "tema": "Digestivo · Complicaciones quirúrgicas",
+   "origen": "propia",
+   "enunciado": "En una cirugía por peritonitis fecal, ¿cómo se clasifica la herida?",
+   "opciones": [
+    "Sucia",
+    "Limpia",
+    "Contaminada",
+    "Limpia-contaminada"
+   ],
+   "correcta": "A",
+   "explicacion": "Hay heces: sucia.",
+   "id": "q24",
+   "bloque": "DG_T48_B1"
+  }
+ ]
+}

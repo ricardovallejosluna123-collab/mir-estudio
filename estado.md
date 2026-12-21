@@ -301,3 +301,10 @@
 - Ricardo: la pausa (24, 25, 30, 31 dic y 1 ene) también con nuevas → 90 como el resto de vacaciones. Proyección final (colección real tras importar y suspender: 1.381 nuevas MIR + 36 bloques de deudas × 12): **atraso a 0 ≈ 19 feb** (si la pausa fuera 55: ≈ 28 feb). Desde el 22 feb el Plan pone «las nuevas del día anterior». Tiempo previsto: dic ~3 h 20, ene ~4 h (pico), feb ~3 h 55, mar ~3 h, abr ~2 h 50, may ~3 h 05.
 - **Pendiente: reparto de las 55 por asignatura** (límites propios: CD 10, NM 18, PQ 35 —sin nuevas—, NF 2, GC 20, OR 5, DM 0). Propuesto esta semana: GC 15, CD 12, NM 12, DG 8 (cuando exista su mazo, 10 dic), NF 4, OR 2, DM 2, PQ 0. Hacerlo con el control del equipo o él mismo.
 - Deudas que quedan (programadas): tarjetas de 36 bloques (8, 9 y 10 dic). Auditoría: 45 ★ + 15 rojas (dom 13). Decisión pendiente: tests PRE.
+
+## 21 dic, 14 h · respuesta al mensaje de las 13:26
+- **Tarjetas atascadas (aprobado)**: `rescate/muestra1.py` → `rescate/anki_RESCATE_1_30_tarjetas.txt` (30 tarjetas, etiqueta `rescate1`). Actualiza la MISMA tarjeta (columna guid): 1 sola pregunta; lo de antes queda debajo y con sus imágenes. Probado en una copia de su colección: 30 actualizadas, 0 nuevas, progreso intacto. NO copiar a `importar` hasta que vea la muestra. Quedan 467.
+- **Infecciosas, 2.ª revisión con el predictor**: 43 bloques en vez de 59 (Virus 8, VIH 8, Parásitos 8, Generalidades 5, Micobacterias 5, Endocrino T8 9). Calendario en `plan/propuesta_v104.py` y `media/PLAN_propuesta_IF_v104.png`. El 28 dic pierde el B4 de Psiquiatría T4. Plan SIN tocar: falta su OK.
+- **Prueba de método** lista en `prueba_metodo/` (empieza con los bloques de esta semana, si da el OK).
+- **PREGUNTAR**: estado de la homologación del título (para el MIR 2028 debe estar concedida al cerrar la inscripción, hacia septiembre de 2027).
+- **Imágenes**: la búsqueda de openi.nlm.nih.gov dio error a las 14 h (la página abre, el buscador no): reintentar otro día. ecg.utah.edu abre. phil.cdc.gov necesita permitir wwwn.cdc.gov.
