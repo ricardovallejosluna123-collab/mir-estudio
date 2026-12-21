@@ -6,6 +6,7 @@
 **Siglas del bloque**
 - **SCC / SCA**: síndrome coronario crónico / agudo
 - **SCASEST / SCACEST**: SCA sin / con elevación del ST
+- **ECG**: electrocardiograma · **COX**: enzima que activa la plaqueta
 - **IAM**: infarto agudo de miocardio · **DA**: arteria descendente anterior
 - **ACTP**: angioplastia (abrir la arteria con balón y stent)
 - **AAS**: ácido acetilsalicílico · **AIT**: accidente isquémico transitorio

@@ -44,7 +44,7 @@ El cuerpo cree que falta sangre y responde (MIR 18, 70):
 
 **Lo más específico**: **3.er ruido**, yugulares y ortopnea.
 
-🧠 **Criterios MAYORES de Framingham, del manual**: tienen que ver con el **3**: empiezan por **C** (cardiomegalia, crepitantes), llevan un **3** (R3) o son siglas de **3 letras** (DPN, EAP, IVY, RHY).
+🧠 **Criterios MAYORES de Framingham, del manual**: tienen que ver con el **3**: empiezan por **C** (cardiomegalia, crepitantes), llevan un **3** (R3) o son siglas de **3 letras** (**DPN** = disnea paroxística nocturna, **EAP** = edema agudo de pulmón, **IVY** = ingurgitación venosa yugular, **RHY** = reflujo hepatoyugular).
 
 🎯 **EPOC frente a IC** (MIR 19, 21): el fumador con disnea que **duerme con 2 almohadas** y se levanta a orinar → **IC**.
 

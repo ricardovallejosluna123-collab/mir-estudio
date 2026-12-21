@@ -23,7 +23,7 @@
 - Quien no es sanitario **no busca el pulso** (MIR 16, 63).
 - **30 compresiones : 2 ventilaciones** (MIR 20, 172). Si no quieres ventilar, solo compresiones.
 
-## 2. La pregunta que decide todo: ¿se DESFIBRILA? ⭐⭐⭐ 📷 [2]
+## 2. La pregunta que decide todo: ¿se DESFIBRILA? ⭐⭐⭐ 📷 [2] [5]
 - **SÍ**: **FV** y **TV SIN PULSO** (también la torsión de puntas).
   → **DESCARGA** ya (MIR 26, 25; MIR 18, 30) → **2 minutos de RCP sin mirar el pulso** → reevaluar.
 - **NO**: **ASISTOLIA** y **AESP** → **RCP + ADRENALINA desde el principio**.
@@ -54,7 +54,7 @@
 **Pérdida de conciencia brusca, corta y con recuperación completa y espontánea**, porque llega **poca sangre al cerebro**.
 - Convulsionar o mearse **no** lo distingue de la epilepsia. Lo que orienta a **epilepsia**: **confusión** larga después y **morderse el lado de la lengua**.
 
-## 4. Benigno o peligroso ⭐⭐⭐ (MIR 26, 119; MIR 23, 119) 📷 [3]
+## 4. Benigno o peligroso ⭐⭐⭐ (MIR 26, 119; MIR 23, 119) 📷 [3] [6]
 **REFLEJO o VASOVAGAL (benigno)**: el más frecuente. **Joven**, de pie mucho rato, calor, dolor, ver sangre. **Avisa** antes: sudor, náuseas, visión borrosa.
 
 **CARDIACO (peligroso)** → **ingresar y monitorizar**:

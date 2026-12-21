@@ -92,20 +92,20 @@
 7) **MIR 2017 #75 (reescrita)** Hombre de 59 años con artritis reumatoide, en tratamiento con prednisona. Tiene epigastralgia y menos apetito. La endoscopia muestra una úlcera de 1 cm en el antro, con bordes elevados y regulares. La biopsia muestra inflamación aguda y metaplasia intestinal, sin H. pylori. La TC es normal. ¿Qué haces?
 - A) Pauta erradicadora de H. pylori.
 - B) Gastrectomía parcial.
-- C) Suspender la prednisona y control clínico.
+- C) Suspender la prednisona y control clínico, sin repetir la endoscopia.
 - D) IBP y endoscopia de control con biopsia a las 8 semanas.
 
 8) **MIR 2026 #147 (reescrita)** Mujer de 74 años con artrosis, que toma naproxeno a diario y AAS a dosis baja. Ingresa por melenas. La endoscopia muestra una úlcera gástrica Forrest III en la curvatura menor. Biopsias sin cáncer ni H. pylori. ¿Qué conducta es la más adecuada a medio plazo?
 - A) Reiniciar los dos fármacos con IBP durante 2 semanas.
 - B) IBP a dosis plenas, revisar si necesita el naproxeno y endoscopia de control.
 - C) Cambiar el IBP por famotidina.
-- D) Cambiar el naproxeno por paracetamol e IBP solo si tiene molestias.
+- D) Cambiar el naproxeno por paracetamol, e IBP solo si vuelve a tener molestias.
 
 9) **MIR 2022 #54 (reescrita)** ¿Qué afirmación sobre el omeprazol es correcta?
 - A) Neutraliza el ácido que ya hay en el estómago.
 - B) Bloquea la bomba de protones de forma reversible.
 - C) Necesita un medio ácido para convertirse en su forma activa.
-- D) Bloquea el receptor H2 de la histamina.
+- D) Bloquea el receptor H2 de la histamina en la célula parietal.
 
 10) *(propia)* Hombre de 34 años con ardor y pesadez después de comer desde hace 2 meses. No ha perdido peso, no vomita ni tiene anemia. ¿Cuál es el siguiente paso?
 - A) Endoscopia digestiva alta.
@@ -122,7 +122,7 @@
 12) *(propia)* El mismo caso, ya tratado. ¿Cómo y cuándo compruebas la erradicación?
 - A) Serología, al acabar el antibiótico.
 - B) Endoscopia con ureasa, a las 8 semanas.
-- C) No hace falta si está asintomática.
+- C) No hace falta si está asintomática y terminó los 10 días de tratamiento.
 - D) Test del aliento, 4 semanas después del antibiótico y 2 sin omeprazol.
 
 13) *(propia)* Hombre de 66 años con epigastralgia. La endoscopia muestra una lesión del cuerpo gástrico y la biopsia, un linfoma MALT de bajo grado localizado, con H. pylori positivo. ¿Cuál es el primer tratamiento?

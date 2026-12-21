@@ -8,6 +8,7 @@
 - **DA**: descendente anterior · **CD**: coronaria derecha · **CX**: circunfleja
 - **VD / VI**: ventrículo derecho / izquierdo
 - **CIV**: comunicación interventricular · **BAV**: bloqueo auriculoventricular
+- **GRACE**: escala de riesgo del síndrome coronario · **TAC**: tomografía
 - **MIR** entre paréntesis = año y número de pregunta
 
 **📏 Valores a mano**

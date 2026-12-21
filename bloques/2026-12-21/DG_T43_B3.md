@@ -88,19 +88,19 @@ Repásalo antes de responder. Fíjate en la columna **«La pista»**.
 **Casos**
 
 7) *(propia)* Hombre de 64 años, en el 4.º día tras una gastrectomía abierta. Tiene náuseas, distensión y no expulsa gases. Está afebril, con abdomen blando y sin ruidos. Potasio 2,9 mEq/l (normal 3,5-5), leucocitos y PCR normales. La radiografía muestra asas de delgado y colon dilatadas, con gas en el recto. ¿Qué haces?
-- A) Laparotomía urgente.
+- A) Laparotomía urgente para buscar una brida o una hernia interna.
 - B) Reponer potasio, con sonda, dieta absoluta y sueros.
 - C) Neostigmina intravenosa.
 - D) Colonoscopia descompresiva.
 
 8) *(propia)* Mujer de 70 años, en el 6.º día tras una hemicolectomía derecha. Había empezado a tolerar líquidos, pero hoy tiene distensión, vómitos, 38,4 °C y 112 lpm. La PCR ha subido de 60 a 245 mg/l (normal < 5). ¿Cuál es el siguiente paso?
 - A) Esperar: es el íleo normal tras la cirugía.
-- B) Gastrografin por la sonda.
-- C) Procinéticos y deambulación.
+- B) Gastrografin por la sonda, y dieta si pasa al colon en 24 horas.
+- C) Procinéticos, deambulación y retirar los opioides.
 - D) TC abdominal, por sospecha de fuga de la anastomosis.
 
 9) **MIR 15, 13 (caso propio sobre esa marca)** Hombre de 82 años con demencia, en tratamiento con quetiapina y amitriptilina. Hace 4 días lo operaron de una fractura de cadera. Tiene mucha distensión y no expulsa gases. El abdomen está blando y sin ruidos. La TC muestra todo el colon dilatado, con ciego de 9 cm (normal ≤ 9) y sin punto de obstrucción. Está estable. ¿Cuál es el primer tratamiento?
-- A) Colectomía subtotal.
+- A) Colectomía subtotal urgente, por el riesgo de perforación del ciego.
 - B) Stent en el sigma.
 - C) Sonda, dieta absoluta, sueros y retirar los fármacos anticolinérgicos.
 - D) Colonoscopia descompresiva.
@@ -132,5 +132,5 @@ Repásalo antes de responder. Fíjate en la columna **«La pista»**.
 14) *(propia)* Mujer de 52 años con dedos fríos que cambian de color, piel tirante en las manos y reflujo. En 2 años ha tenido 5 ingresos por vómitos y distensión que ceden con sonda y sueros. Las TC nunca muestran obstáculo. Entre los episodios tiene diarrea y pérdida de peso. ¿Cuál es la explicación más probable?
 - A) Bridas de repetición.
 - B) Enfermedad de Crohn estenosante.
-- C) Síndrome de Ogilvie.
+- C) Síndrome de Ogilvie de repetición, provocado por los fármacos que toma.
 - D) Pseudoobstrucción crónica por esclerodermia, con sobrecrecimiento bacteriano.

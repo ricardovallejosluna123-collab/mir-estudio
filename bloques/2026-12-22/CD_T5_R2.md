@@ -9,6 +9,7 @@
 - **DAI**: desfibrilador implantable · **TRC**: resincronizador
 - **PAS**: presión arterial sistólica · **FA**: fibrilación auricular
 - **NYHA**: grado de limitación, de I a IV
+- **ECG**: electrocardiograma
 - **MIR** entre paréntesis = año y número de pregunta
 
 **📏 Valores a mano**

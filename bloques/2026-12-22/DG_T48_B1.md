@@ -27,7 +27,7 @@
 
 🎯 El **TEP es el gran simulador**: piénsalo siempre que haya fiebre o disnea sin otra causa.
 
-## 2. ¿Cómo de sucia es la HERIDA? ⭐⭐⭐ (MIR 24, 134; MIR 22, 140) 📷 [2]
+## 2. ¿Cómo de sucia es la HERIDA? ⭐⭐⭐ (MIR 24, 134; MIR 22, 140) 📷 [2] [6]
 Hazte **3 preguntas**, en este orden:
 1️⃣ **¿Hay PUS o HECES?** → **SUCIA (IV)**.
 2️⃣ **¿La víscera está INFLAMADA o se abrió sin control?** → **CONTAMINADA (III)**.
@@ -118,14 +118,14 @@ Hazte **3 preguntas**, en este orden:
 - D) Agua oxigenada.
 
 11) *(propia)* Hombre de 58 años, fumador, operado ayer de una colecistectomía abierta. Tiene 37,9 °C, dolor al respirar hondo y menos ruidos en la base derecha. Satura 94 % (normal ≥ 95) y está tranquilo. La herida está limpia. ¿Qué haces?
-- A) Antibiótico de amplio espectro.
+- A) Antibiótico de amplio espectro por neumonía nosocomial.
 - B) TC abdominal urgente.
 - C) Abrir la herida.
 - D) Mejorar la analgesia y fisioterapia respiratoria.
 
 12) *(propia)* Mujer de 66 años, en el 5.º día tras una hernioplastia. Tiene 38,2 °C y la herida roja, caliente, dolorosa y con una zona blanda que fluctúa. El abdomen es normal. ¿Cuál es la medida principal?
 - A) Abrir la herida, drenar y lavar.
-- B) Paracetamol y observar 48 horas.
+- B) Paracetamol, antibiótico oral y observar 48 horas.
 - C) TC de tórax.
 - D) Corticoides locales.
 
@@ -138,5 +138,5 @@ Hazte **3 preguntas**, en este orden:
 14) *(propia)* Hombre de 78 años, desnutrido, en tratamiento con prednisona. Se opera de urgencia por un cáncer de sigma perforado, con peritonitis fecal. En quirófano necesita noradrenalina. Tras quitar el sigma, ¿qué es lo más prudente?
 - A) Anastomosis inmediata, para no dejarle una bolsa.
 - B) Anastomosis y antibiótico oral.
-- C) Cerrar el abdomen y reoperar en 6 meses.
+- C) Anastomosis protegida con un drenaje y nutrición parenteral.
 - D) Cerrar el recto y hacer un estoma terminal (colostomía).

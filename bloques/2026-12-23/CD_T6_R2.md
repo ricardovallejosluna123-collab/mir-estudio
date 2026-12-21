@@ -101,7 +101,7 @@ Hombre joven, síncope **en reposo, de noche o con FIEBRE**. ST elevado que baja
 - D) Desfibrilador implantable.
 
 9) **MIR 2017 #6 (reescrita)** Hombre de 76 años con un infarto anterior antiguo y FEVI de 38 % (normal ≥ 50 %). Tiene una taquicardia regular de QRS ancho a 170 lpm. Tensión 125/75 mmHg, consciente y sin dolor. Troponina normal. ¿Diagnóstico y tratamiento?
-- A) TPSV con aberrancia; verapamilo.
+- A) TPSV conducida con bloqueo de rama; verapamilo intravenoso.
 - B) Taquicardia ventricular; procainamida.
 - C) Flúter 2:1; betabloqueante.
 - D) Taquicardia ventricular; vigilar sin tratar.
@@ -113,7 +113,7 @@ Hombre joven, síncope **en reposo, de noche o con FIEBRE**. ST elevado que baja
 - D) Una taquicardia ventricular en torsades de pointes.
 
 11) **MIR 2019 #6 (caso propio sobre esa pregunta, ver imagen [5])** En la paciente anterior aparece en el monitor el ritmo de la imagen [5]. Tiene pulso y tensión 115/70 mmHg. Potasio 3 mEq/l (normal 3,5-5). ¿Qué le das primero?
-- A) Más amiodarona.
+- A) Más amiodarona, en bolo y luego en perfusión de 24 horas.
 - B) Sulfato de magnesio, potasio y retirar los fármacos.
 - C) Procainamida.
 - D) Verapamilo.
@@ -133,5 +133,5 @@ Hombre joven, síncope **en reposo, de noche o con FIEBRE**. ST elevado que baja
 14) *(propia)* Niña de 13 años que se desmaya nadando. QTc 510 ms (normal ≤ 460). Su madre tiene el QT largo. No toma fármacos y sus iones son normales. ¿Cuál es el primer tratamiento?
 - A) Amiodarona.
 - B) Betabloqueante y evitar la natación de competición.
-- C) DAI inmediato.
+- C) Desfibrilador implantable como primera medida, por el síncope.
 - D) Ablación de una vía accesoria.

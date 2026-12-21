@@ -6,6 +6,7 @@
 - **ECG**: electrocardiograma · **PA**: presión arterial
 - **FA**: fibrilación auricular · **BAV**: bloqueo auriculoventricular
 - **IP3**: trifosfato de inositol (mensajero dentro de la célula)
+- **ATP**: energía de la célula · **EPOC**: enfermedad pulmonar obstructiva crónica
 - **MIR** entre paréntesis = año y número de pregunta
 
 **📏 Valores a mano**
