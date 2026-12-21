@@ -71,7 +71,7 @@ El cuerpo cree que falta sangre y responde (MIR 18, 70):
 
 ---
 
-## Preguntas (13)
+## Preguntas (13) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* Di los cortes de FEVI (fracción de eyección) para IC (insuficiencia cardiaca) reducida, levemente reducida y preservada.

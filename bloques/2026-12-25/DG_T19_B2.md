@@ -62,7 +62,7 @@ Más frecuentes con **Billroth II**. Solución general: pasar a **Y de Roux**.
 
 ---
 
-## Preguntas (13)
+## Preguntas (13) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* Nombra las 4 complicaciones de la úlcera péptica. ¿Cuál es la más frecuente?

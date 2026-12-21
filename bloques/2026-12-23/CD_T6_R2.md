@@ -71,7 +71,7 @@ Hombre joven, síncope **en reposo, de noche o con FIEBRE**. ST elevado que baja
 
 ---
 
-## Preguntas (14)
+## Preguntas (14) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* Escribe la escalera de tratamiento de una taquicardia paroxística supraventricular estable.

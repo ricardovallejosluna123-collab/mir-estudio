@@ -64,7 +64,7 @@ Míralo antes de los casos: **miedo o síntoma clave · tiempo · tratamiento** 
 
 ---
 
-## Preguntas (14)
+## Preguntas (14) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* ¿Sobre qué receptor actúan las benzodiacepinas y qué ion entra en la neurona?

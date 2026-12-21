@@ -67,7 +67,7 @@ Con la radiografía y la analítica en la mano, te haces **2 preguntas**:
 
 ---
 
-## Preguntas (14)
+## Preguntas (14) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* ¿Cuáles son las 3 medidas conservadoras de una obstrucción intestinal y para qué sirve la SNG (sonda nasogástrica)?

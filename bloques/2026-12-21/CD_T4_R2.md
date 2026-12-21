@@ -90,7 +90,7 @@
 
 ---
 
-## Preguntas (14)
+## Preguntas (14) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* Di qué arteria está cerrada si el ST sube en: a) V1-V4; b) II, III y aVF; c) I, aVL, V5 y V6.

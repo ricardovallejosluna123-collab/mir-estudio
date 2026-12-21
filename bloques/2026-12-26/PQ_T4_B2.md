@@ -66,7 +66,7 @@
 
 ---
 
-## Preguntas (14)
+## Preguntas (14) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* ¿Cuáles son los 4 grupos de síntomas del estrés postraumático?

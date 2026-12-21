@@ -76,7 +76,7 @@ Hazte **3 preguntas**, en este orden:
 
 ---
 
-## Preguntas (14)
+## Preguntas (14) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* Fiebre posoperatoria: di la causa típica del día 1, 3 causas de los días 2-3 y la más grave a partir del día 4.

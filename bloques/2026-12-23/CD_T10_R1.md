@@ -68,7 +68,7 @@ La complicación más frecuente del AAA es la **ROTURA** (MIR 22, 204): **dolor 
 
 ---
 
-## Preguntas (14)
+## Preguntas (14) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* ¿Con qué diámetro se opera un aneurisma de aorta ascendente en una persona sin riesgos, en un Marfan y cuando ya se va a operar la válvula aórtica?

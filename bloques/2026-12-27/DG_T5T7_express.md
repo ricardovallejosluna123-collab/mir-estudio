@@ -80,7 +80,7 @@ Virus incompleto: **solo infecta si hay B**. Si llega **encima** de una B cróni
 
 ---
 
-## Preguntas (14)
+## Preguntas (14) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* ¿Qué significan HBsAg, anti-HBc y anti-HBs? Una frase para cada uno.

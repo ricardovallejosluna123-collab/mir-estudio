@@ -62,7 +62,7 @@
 
 ---
 
-## Preguntas (13)
+## Preguntas (13) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* ¿Cuándo pides primero el dímero D y cuándo vas directo a la ecografía doppler en una sospecha de trombosis venosa profunda?

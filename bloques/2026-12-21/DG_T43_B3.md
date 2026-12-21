@@ -70,7 +70,7 @@ Repásalo antes de responder. Fíjate en la columna **«La pista»**.
 
 ---
 
-## Preguntas (14)
+## Preguntas (14) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* ¿Cuál es la causa más frecuente de íleo paralítico? Si se alarga, ¿qué 2 causas buscas?

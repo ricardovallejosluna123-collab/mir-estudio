@@ -60,7 +60,7 @@ Tres decisiones, **separadas**:
 
 ---
 
-## Preguntas (13)
+## Preguntas (13) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* ¿Cuáles son las 3 preguntas, en orden, ante cualquier taquicardia?

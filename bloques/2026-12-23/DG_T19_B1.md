@@ -72,7 +72,7 @@
 
 ---
 
-## Preguntas (14)
+## Preguntas (14) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* Di 3 diferencias entre la úlcera duodenal y la gástrica.

@@ -87,7 +87,7 @@
 
 ---
 
-## Preguntas (13)
+## Preguntas (13) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* ¿Qué ion dispara el potencial de acción de una célula ventricular y cuál el de una célula del nodo sinusal?

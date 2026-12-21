@@ -106,3 +106,8 @@ Si la memoria de Claude no cargara, seguir esto. Si ambos existen y difieren, ma
 - Sin imagen a mano: dibujar el esquema con `herramientas/esquemas.py` (tabla, flujo, tarjetas, svg). Figuras del manual: `herramientas/figs.py`.
 - Imágenes de internet: Ricardo las autoriza para su estudio personal. El entorno no deja descargar de la web salvo que él permita el dominio en Ajustes > Capacidades (sugeridos: commons.wikimedia.org y upload.wikimedia.org); preferir licencia libre y anotar autor y enlace.
 - Cifras del Libro Gordo («N en el tema»): sacarlas de `predictor/preguntas.json`, no contarlas a ojo.
+- **S / D / A**: el título de las preguntas de cada bloque lleva «✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra». Al corregir: S + fallo = lo primero que se re-explica y tarjeta activa; D o A + acierto = duda, también se explica.
+- **Imágenes**: se practican en la Pizarra MIR, no en un mazo aparte de Anki. Solo pasa a Anki (1 tarjeta) la que falle 2 veces en la Pizarra.
+- **Datos de su Anki (21 dic, 40.059 repasos MIR)**: retención 79 % si la tarjeta pide 1 cosa o es un caso A-D, 75 % con 2, 70 % con 3, 60 % con 4 o más. 497 tarjetas (15 %) se llevan el 30 % del tiempo. Tras contestar en < 2 s, acierta la siguiente vez el 74 %; leyéndola, 78-81 %. → PROPUESTA (falta su OK): tarjetas nuevas con UNA sola pregunta, y rehacer las atascadas.
+- Fuentes del MIR 2026 (bibliografía oficial del Ministerio): Sabiston, Harrison y Farreras son las más citadas; ninguna web como fuente. No dice de dónde salen las imágenes.
+- Wikimedia ya funciona (`herramientas/commons.py`), pero limita las fotos: pocas y despacio.

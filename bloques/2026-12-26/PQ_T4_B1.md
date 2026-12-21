@@ -69,7 +69,7 @@
 
 ---
 
-## Preguntas (14)
+## Preguntas (14) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* ¿Qué diferencia hay entre una crisis de angustia y un trastorno de pánico?

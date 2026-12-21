@@ -92,7 +92,7 @@ Depende de la **probabilidad** antes de la prueba:
 
 ---
 
-## Preguntas (14)
+## Preguntas (14) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* ¿Qué significa «RRPP» en la angina inestable?
