@@ -308,3 +308,14 @@
 - **Prueba de método** lista en `prueba_metodo/` (empieza con los bloques de esta semana, si da el OK).
 - **PREGUNTAR**: estado de la homologación del título (para el MIR 2028 debe estar concedida al cerrar la inscripción, hacia septiembre de 2027).
 - **Imágenes**: la búsqueda de openi.nlm.nih.gov dio error a las 14 h (la página abre, el buscador no): reintentar otro día. ecg.utah.edu abre. phil.cdc.gov necesita permitir wwwn.cdc.gov.
+
+## 21 dic, 13:49 · mensaje de Ricardo (respuestas a lo de arriba)
+- **Homologación: YA LA TIENE desde octubre.** Riesgo cerrado; no volver a preguntarlo.
+- **Recorte de Infecciosas: APROBADO → aplicar en el Plan.** Endocrino (T8 11→9) y quitar PQ T4 B4 del 28 dic: aún sin OK explícito.
+- **Quiere ver las 30 tarjetas en un artefacto antes de importarlas.** Le preocupa: que salgan muchas más tarjetas y que lo que ya no se pregunta quede flojo (temporizador de 25 s por tarjeta, no da tiempo a leer el detalle).
+- Pide que le explique otra vez el test de método (no lo entendió). No empezado.
+- Simulacros completos: sí quiere hacerlos.
+- Su mayor problema hoy: pasó de 5 h de estudio al día a 2-3 h, por temas en casa.
+- Su mayor defecto, dicho por él: olvida rápido lo memorizado; lo que de verdad aprende le dura mucho. En Infecciosas: menos memoria y más comprensión.
+- Pide: un complemento de Anki que bloquee distracciones unas 2 h (X, YouTube…), con música jazz/lofi de videojuegos y acceso a WhatsApp cuando le escriban o llamen del trabajo.
+- Pide revisar TODO lo pedido hoy y comprobar que no quede nada.
