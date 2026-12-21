@@ -52,10 +52,32 @@ def fila(o,n):
     assert im(p+b)==im(img+nuevo),(o['preg'][:40],im(p+b),im(nuevo)); nuevo+='</div>' if nuevo.count('<div')>nuevo.count('</div>') else ''
     assert nuevo.count('<div')==nuevo.count('</div>'),(o['preg'][:50],nuevo.count('<div'),nuevo.count('</div>'))
     tg=' '.join([x for x in t.split() if x!='leech']+['rescate1']);return [n[0]+img,nuevo.replace('\n',' ').replace('\t',' '),tg,o['mazo'],g]
-R=[fila(o,n) for o,n in zip(T[:30],N)]
+# 21 dic (pedido de Ricardo: que no crezca la carga ni quede flojo lo demás): se comprobó en su colección qué otra tarjeta activa pregunta ya lo mismo
+RESERVA={5:'«Melanoma: ¿cuál es el más frecuente, el peor, el de mejor pronóstico y el de razas oriental y negra?» (la aciertas casi siempre) y el caso del agricultor con la mancha en la mejilla',
+11:'«ABPA: mecanismo, paciente y clínica», «ABPA: radiología» y «ABPA: tratamiento»',
+15:'«NID: perfil del paciente y pronóstico» y el caso del fumador de 35 años con macrófagos en el lavado',
+18:'«Síndrome de Löfgren: regla FAENA» y el caso de la mujer de 25 años',
+29:'«Síndrome de Löfgren: regla FAENA» y «Confirmación diagnóstica de la sarcoidosis»',
+19:'«Cambios mínimos: qué es, edad, qué se ve al microscopio y por qué se llama así» y dos casos del MIR',
+25:'«Condroma de pared torácica», que ya incluye que se extirpa con márgenes'}
+R=[fila(o,n) for k,(o,n) in enumerate(zip(T[:30],N)) if k not in RESERVA]
+mz={k:T[k]['mazo'] for k in range(30)}
+def nueva(q,r,cl,det,maz,tag,sig): return [q,'<div style="text-align:left">'+S%(r,cl)+'<hr><ul style="margin:8px 0 4px 18px;padding:0">'+''.join(f'<li>{x}</li>' for x in det)+'</ul><div style="font-size:0.8em;color:#777;border-top:1px dashed #ccc;margin-top:8px;padding-top:4px">Siglas: '+sig+'</div></div>',tag+' rescate1 rescate_hueco',maz,'']
+H=[nueva('Paciente que toma un ANTIDEPRESIVO sedante y tiene una erección dolorosa de 5 horas. ¿Qué fármaco es?','TRAZODONA','«TRAzodona TRAba»: el priapismo es su efecto típico.',['Priapismo = erección mantenida y dolorosa: es una urgencia','Es un antidepresivo atípico, poco potente y muy sedante','Tiramina → IMAO · QRS ancho → tricíclicos · disfunción sexual → ISRS'],mz[6],'PQ_farmacos','<b>IMAO</b> = inhibidores de la monoaminooxidasa · <b>ISRS</b> = inhibidores selectivos de la recaptación de serotonina · <b>QRS</b> = parte del electrocardiograma que muestra la contracción de los ventrículos'),
+nueva('Cáncer de pulmón con un ganglio SUPRACLAVICULAR enfermo del mismo lado. ¿Qué N es?','N3','Sube al cuello = N3, aunque sea del mismo lado.',['N1: hilio, mismo lado','N2: mediastino del mismo lado o subcarinal','N3: otro lado del tórax, escalenos o supraclaviculares, sean del lado que sean'],mz[0],'NM_ganglios','<b>N</b> = afectación de los ganglios en la clasificación TNM'),
+nueva('SCASEST (infarto o angina sin elevación del ST) con EDEMA AGUDO DE PULMÓN. ¿Cuándo haces la coronariografía?','En MENOS DE 2 HORAS (muy alto riesgo)','Muy alto = se está muriendo ahora: tensión, pulmón, ritmo o dolor que no cede.',['Tensión: inestabilidad hemodinámica','Pulmón: insuficiencia cardiaca aguda','Ritmo: arritmias malignas','Dolor: angina refractaria'],mz[26],'CD_SCASEST','<b>SCASEST</b> = síndrome coronario agudo sin elevación del ST'),
+nueva('¿El TERCER RUIDO (galope) es un criterio MAYOR o MENOR de Framingham?','MAYOR','Izquierdo = pulmón: crepita, despierta, encharca y GALOPA. Los cuatro son mayores.',['Crepitantes · disnea paroxística nocturna · edema agudo de pulmón · tercer ruido','También es mayor la cardiomegalia','Menores típicos: disnea de esfuerzo, tos nocturna, edema de miembros'],mz[20],'CD_Framingham','<b>Framingham</b> = criterios clínicos para diagnosticar la insuficiencia cardiaca')]
 if __name__=='__main__':
-    q='"'
-    with open('anki_RESCATE_1_30_tarjetas.txt','w',encoding='utf-8') as w:
+    with open('anki_RESCATE_1.txt','w',encoding='utf-8') as w:
         w.write('#separator:tab\n#html:true\n#notetype:Basic\n#deck column:4\n#tags column:3\n#guid column:5\n')
         for r in R: w.write('\t'.join('"'+x.replace('"','""')+'"' for x in r)+'\n')
-    print(len(N),len(R))
+    with open('anki_RESCATE_1_nuevas.txt','w',encoding='utf-8') as w:
+        w.write('#separator:tab\n#html:true\n#notetype:Basic\n#deck column:4\n#tags column:3\n')
+        for r in H: w.write('\t'.join('"'+x.replace('"','""')+'"' for x in r[:4])+'\n')
+    # las repetidas: mismo texto, solo se etiquetan para que el importador las suspenda (reserva, no se borran)
+    with open('anki_RESCATE_1_a_reserva.txt','w',encoding='utf-8') as w:
+        w.write('#separator:tab\n#html:true\n#notetype:Basic\n#deck column:4\n#tags column:3\n#guid column:5\n')
+        for k in RESERVA:
+            f,g,t=c.execute('select flds,guid,tags from notes where id=?',(T[k]['nid'],)).fetchone();p,b=f.split('\x1f')
+            w.write('\t'.join('"'+x.replace('"','""')+'"' for x in [p,b,' '.join([x for x in t.split() if x!='leech']+['reserva','rescate1_repetida','suspender_claude']),T[k]['mazo'],g])+'\n')
+    print(len(R),'rescatadas ·',len(H),'nuevas ·',len(RESERVA),'a reserva')

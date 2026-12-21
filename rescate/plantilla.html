@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Revisa tus tarjetas</title>
+<style>
+:root{--bg:#eef1f0;--card:#fff;--tx:#14201f;--mu:#566463;--ln:#d3dbd9;--ac:#0b6b5e;--act:#fff;--ok:#157a3c;--okb:#e2f4e7;--wa:#8a5a00;--wab:#fdf0d5}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1514;--card:#182120;--tx:#e8efee;--mu:#9db0ad;--ln:#2d3a38;--ac:#4cc0ae;--act:#07211d;--ok:#6fd590;--okb:#12301d;--wa:#f2c266;--wab:#33260c}}
+:root[data-theme=dark]{--bg:#0f1514;--card:#182120;--tx:#e8efee;--mu:#9db0ad;--ln:#2d3a38;--ac:#4cc0ae;--act:#07211d;--ok:#6fd590;--okb:#12301d;--wa:#f2c266;--wab:#33260c}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.5 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:18px 16px 70px}
+h1{font-size:23px;margin:0 0 4px}h2{font-size:19px;margin:34px 0 8px}p{margin:0 0 10px}.mu{color:var(--mu);font-size:15px}
+.tira{display:grid;grid-template-columns:repeat(auto-fit,minmax(22px,1fr));gap:4px;margin:14px 0}
+.tira button{min-height:30px;padding:0;border-radius:5px;font-size:12px;background:var(--card)}
+.tira .a{background:var(--okb);color:var(--ok);border-color:var(--ok)}.tira .c{background:var(--wab);color:var(--wa);border-color:var(--wa)}.tira .h{outline:3px solid var(--ac);outline-offset:1px}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--ln);border-radius:8px;padding:9px 16px;min-height:44px;cursor:pointer}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--ac);outline-offset:2px}.pri{background:var(--ac);color:var(--act);border-color:var(--ac);font-weight:600}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.anki{background:#fff;color:#141614;border:1px solid var(--ln);border-radius:10px;padding:22px;margin:8px 0;overflow-wrap:anywhere}
+.anki .q{font-size:20px;text-align:center;text-wrap:balance}.anki hr{border:0;border-top:1px solid #d5dbd9;margin:16px 0}.anki img{max-width:100%;height:auto}
+textarea{width:100%;min-height:84px;font:inherit;color:inherit;background:var(--card);border:1px solid var(--ln);border-radius:8px;padding:10px;margin-top:12px}
+.ok{color:var(--ok);font-weight:600}.ca{color:var(--wa);font-weight:600}
+li{margin:0 0 12px}ol{padding-left:22px}
+</style></head><body><main>
+<h1>Revisa tus tarjetas</h1><p class="mu">Responde como en Anki. Luego di si te sirve así o qué cambiarías. En tu Anki todavía no se ha cambiado nada.</p>
+<div class="tira" id="ti"></div><p class="mu" id="in" aria-live="polite"></p>
+<div class="anki"><div class="q" id="q"></div><div id="r" hidden><hr><div id="b"></div></div></div>
+<div class="bar"><button class="pri" id="mo">Mostrar respuesta</button><button class="pri" id="si" hidden>Me sirve</button><button id="ca" hidden>Quiero un cambio</button><button id="sg" hidden>Siguiente</button></div>
+<div id="cj" hidden><label for="tx" class="mu">¿Qué cambiarías?</label><textarea id="tx"></textarea><div class="bar" style="margin-top:8px"><button class="pri" id="gu">Guardar el comentario</button></div></div>
+<p class="mu" id="an" style="margin-top:14px"></p><p id="av" class="mu" role="status"></p>
+<h2>7 que pasarían a reserva</h2><p class="mu">Las fallabas mucho y ya tienes otras tarjetas que preguntan lo mismo. No se borran.</p><ol id="re"></ol>
+<script>
+const D=/*DATOS*/,$=x=>document.getElementById(x);let V={},k=0,db=null;
+try{V=JSON.parse(localStorage.rescate1||'{}')}catch(e){}
+function tira(){$('ti').textContent='';D.c.forEach((c,i)=>{const b=document.createElement('button');b.textContent=i+1;const v=V[c.id];b.className=(v?(v.voto=='si'?'a':'c'):'')+(i==k?' h':'');b.setAttribute('aria-label','Tarjeta '+(i+1)+(v?(v.voto=='si'?', te sirve':', pide un cambio'):''));b.onclick=()=>{k=i;pinta()};$('ti').append(b)});
+ const s=D.c.filter(c=>V[c.id]).length;$('in').textContent='Tarjeta '+(k+1)+' de '+D.c.length+' · '+D.c[k].mazo+' · '+D.c[k].tipo+(D.c[k].fallos?' (la fallaste '+D.c[k].fallos+' veces)':'')+' · revisadas '+s}
+function pinta(){const c=D.c[k];$('q').innerHTML=c.f;$('b').innerHTML=c.b;$('r').hidden=true;$('mo').hidden=false;['si','ca','sg','cj'].forEach(x=>$(x).hidden=true);$('an').textContent='';$('av').textContent='';tira()}
+$('mo').onclick=()=>{const c=D.c[k],v=V[c.id];$('r').hidden=false;$('mo').hidden=true;['si','ca','sg'].forEach(x=>$(x).hidden=false);$('an').textContent=c.antes?'Antes te preguntaba: '+c.antes:'Es nueva: cubre un dato que ninguna otra tarjeta te preguntaba.';if(v&&v.voto=='cambio'){$('cj').hidden=false;$('tx').value=v.nota||''}else $('tx').value=''};
+function guarda(voto,nota){const c=D.c[k],n={voto,nota:nota||'',hora:new Date().toISOString()};V[c.id]=n;try{localStorage.rescate1=JSON.stringify(V)}catch(e){}
+ if(db)db.doc('votos/'+c.id).set(n).catch(()=>{$('av').textContent='No se pudo guardar en la nube. Vuelve a pulsar el botón, o dímelo en el chat.'});
+ else $('av').textContent='Guardado solo en este dispositivo. Cuando acabes, dímelo en el chat.'}
+function sig(){const f=D.c.findIndex((c,i)=>i>k&&!V[c.id]),g=D.c.findIndex(c=>!V[c.id]);if(g<0){tira();const s=D.c.filter(c=>V[c.id].voto=='si').length;$('av').textContent='Terminaste: '+s+' te sirven y '+(D.c.length-s)+' piden un cambio. Escríbeme «ya revisé las tarjetas» en el chat.';return}k=f<0?g:f;pinta()}
+$('si').onclick=()=>{guarda('si');const a=$('av').textContent;sig();if(a)$('av').textContent=a};$('ca').onclick=()=>{$('cj').hidden=false;$('tx').focus()};
+$('gu').onclick=()=>{const t=$('tx').value.trim();if(!t){$('av').textContent='Escribe qué cambiarías.';$('tx').focus();return}guarda('cambio',t);sig()};
+$('sg').onclick=()=>{k=(k+1)%D.c.length;pinta()};
+D.r.forEach(x=>{const l=document.createElement('li'),a=document.createElement('div'),b=document.createElement('div');a.textContent=x.q;b.textContent='Ya lo preguntan: '+x.por;b.className='mu';l.append(a,b);$('re').append(l)});
+pinta();
+(async()=>{try{db=window.claude&&await claude.use('db');if(db){const s=await db.collection('votos').get();s.docs.forEach(d=>{const x=d.data(),l=V[d.id];if(!l||x.hora>l.hora)V[d.id]=JSON.parse(JSON.stringify(x))});tira()}}catch(e){db=null}})();
+</script></main></body></html>
