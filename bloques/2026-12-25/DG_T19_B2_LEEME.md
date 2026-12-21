@@ -1,0 +1,12 @@
+# DG T19 B2 — clave (preparado 21 dic). Cierra el T19.
+**7 C · 8 D · 9 A · 10 B · 11 C · 12 D · 13 B**
+Teóricas: 1 hemorragia (la más frecuente), perforación, penetración, obstrucción pilórica · 2 anterior perfora, posterior sangra; gastroduodenal · 3 tórax de pie; decúbito lateral izquierdo con rayo horizontal, o TC · 4 alimentarios, retrasados, sin bilis; IBP y sonda → balón → cirugía · 5 precoz < 1 h, agua hacia el intestino, con diarrea; tardío 2-4 h, exceso de insulina, sin diarrea · 6 secretina: gastrinoma sube, antro retenido no.
+## Descarte
+7 C: abdomen en tabla + aire libre. A), B) y D) no dan peritonitis brusca ni aire fuera del tubo.
+8 D. A) la endoscopia insufla aire y empeora · B) y C) retrasan.
+9 A. B) la gastrina subiría con secretina · C) no da úlceras, sino dolor que cede al vomitar · D) aparece muchos años después.
+10 B: cambia el patrón y va a la espalda. A) sería brusca, con peritonitis · C) vómitos · D) la duodenal casi nunca es cáncer.
+11 C: 2-4 h, hipoglucemia, sin diarrea. A) < 1 h y con diarrea · B) cede al vomitar · D) hipoglucemia en ayunas.
+12 D. A) el vómito no alivia · B) mareo y diarrea · C) vómito sin bilis.
+13 B: alcalosis hipoclorémica; primero corregir y ver si es edema. A) último paso · C) está deshidratado · D) empeora la alcalosis.
+## Imagen [5] explicada: media/DG_T19_MIR2026_23_Rx_anotada.png → enviarla al corregir.
