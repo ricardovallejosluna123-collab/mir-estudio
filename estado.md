@@ -319,3 +319,11 @@
 - Su mayor defecto, dicho por él: olvida rápido lo memorizado; lo que de verdad aprende le dura mucho. En Infecciosas: menos memoria y más comprensión.
 - Pide: un complemento de Anki que bloquee distracciones unas 2 h (X, YouTube…), con música jazz/lofi de videojuegos y acceso a WhatsApp cuando le escriban o llamen del trabajo.
 - Pide revisar TODO lo pedido hoy y comprobar que no quede nada.
+
+## 21 dic, ~14:30 · hecho tras el mensaje de las 13:49
+- ✅ **Plan v104 aplicado** (`plan/rol_21dic.py`; versión viva 1797879169-f007): Infecciosas 88 → 74 bloques, del 13 ene al 6 feb. Endocrino y el 28 dic SIN tocar (falta su OK).
+- ✅ **Artefacto «Revisa tus tarjetas»**: https://claude.ai/artifact/8B9iMmhe1dTAtczxn7ahKi (slug 3a1ac727-1eee-4520-bdd9-0b36ca019fc5; colección `votos`, id tNN / nN, {voto: si|cambio, nota}). Cuando diga que terminó: leer con db_list, aplicar cambios en `rescate/muestra1.py`, regenerar los 3 archivos `rescate/anki_RESCATE_1*.txt`, `prueba_import.py`, y pedir OK para copiarlos a `importar`.
+- La cifra cambió: de las 30, 23 rescatadas + 4 nuevas + 7 a reserva por repetidas. Quedan 467 por revisar igual.
+- ✅ **Complemento «Modo concentración»** `addons/modo_concentracion` (paquete en `addons/paquetes/`; prueba en `addons/pruebas/`). Enviado para que lo instale él. Probado con ventanas simuladas; FALTA la prueba en su Windows (opción «Prueba de 5 minutos»). Guarda cada sesión en `user_files/sesiones.json`: usarlo el domingo para saber las horas reales.
+- **PENDIENTE de su respuesta**: test de método (explicado otra vez), Endocrino T8 11→9 y quitar PQ T4 B4 del 28 dic, simulacro extra en el hueco del 7 mar al 11 abr y empezar los simulacros a las 08:00 de Lima.
+- **PENDIENTE de Claude**: corregir CD T4 R1 cuando responda y enviar R2; tarjetas de hoy; 467 atascadas; más casos de hospital para la Pizarra (buscador de Open-i caído hoy; ECG de Utah funciona); recordarle esta noche poner el repo en privado y verificarlo.

@@ -1,0 +1,112 @@
+# -*- coding: utf-8 -*-
+"""Reglas del modo concentración, sin Qt ni Windows (así se pueden probar con un reloj simulado)."""
+import re
+
+OK, WHATSAPP, DISTRACCION = "ok", "whatsapp", "distraccion"
+
+
+def _hay(palabra, titulo):
+    return re.search(r"(?<!\w)" + re.escape(palabra.lower()) + r"(?!\w)", titulo) is not None
+
+
+def clasificar(exe, titulo, cfg):
+    exe, t = (exe or "").lower(), (titulo or "").lower()
+    if "whatsapp" in exe:
+        return WHATSAPP
+    if exe in [x.lower() for x in cfg["navegadores"]]:
+        if any(_hay(p, t) for p in cfg["paginas_bloqueadas"]):
+            return DISTRACCION
+        if _hay("whatsapp", t):
+            return WHATSAPP
+        return OK if any(_hay(p, t) for p in cfg["paginas_permitidas"]) else DISTRACCION
+    if exe == "applicationframehost.exe" and _hay("whatsapp", t):
+        return WHATSAPP
+    if exe in [x.lower() for x in cfg["programas_bloqueados"]]:
+        return DISTRACCION
+    return OK      # todo lo demás (Anki, Claude, explorador, llamadas…) se deja en paz
+
+
+class Sesion:
+    """estado: estudio | descanso | fin"""
+
+    def __init__(self, cfg, ahora, minutos, con_descanso=True):
+        self.cfg, self.inicio = cfg, ahora
+        self.d = cfg["descanso_minutos"] * 60 if con_descanso and minutos >= 60 else 0
+        self.total = minutos * 60
+        self.fin = ahora + self.total
+        m = ahora + (self.total - self.d) / 2.0
+        self.desc = (m, m + self.d) if self.d else None
+        self.mal_desde = None
+        self.ultimo = ahora
+        self.wa_hasta = None        # visita en curso
+        self.wa_libre = ahora       # desde cuándo se puede volver a entrar
+        self.pase_hasta = 0         # música
+        self.r = {"fugas": 0, "seg_fuera": 0.0, "seg_whatsapp": 0.0, "visitas_whatsapp": 0, "seg_estudio": 0.0}
+
+    def estado(self, ahora):
+        if ahora >= self.fin:
+            return "fin"
+        if self.desc and self.desc[0] <= ahora < self.desc[1]:
+            return "descanso"
+        return "estudio"
+
+    def queda(self, ahora):
+        """segundos hasta el próximo cambio"""
+        e = self.estado(ahora)
+        if e == "descanso":
+            return self.desc[1] - ahora
+        if self.desc and ahora < self.desc[0]:
+            return self.desc[0] - ahora
+        return max(0, self.fin - ahora)
+
+    def pase_musica(self, ahora):
+        self.pase_hasta = ahora + self.cfg["musica_segundos"]
+
+    def ampliar_whatsapp(self, ahora):
+        base = self.wa_hasta if self.wa_hasta and self.wa_hasta > ahora else ahora
+        self.wa_hasta = base + self.cfg["whatsapp_ampliacion_minutos"] * 60
+
+    def acabar_descanso(self, ahora):
+        """vuelve antes: el tiempo que sobra se quita del final"""
+        if self.estado(ahora) == "descanso":
+            sobra = self.desc[1] - ahora
+            self.desc = (self.desc[0], ahora)
+            self.fin -= sobra
+
+    def paso(self, ahora, clase):
+        """Devuelve (orden, segundos): nada | aviso | volver | whatsapp"""
+        dt = min(5.0, max(0.0, ahora - self.ultimo))
+        self.ultimo = ahora
+        if self.estado(ahora) != "estudio":
+            self.mal_desde = None
+            return "nada", 0
+        # visita de WhatsApp caducada: empieza la espera
+        if self.wa_hasta is not None and ahora >= self.wa_hasta:
+            self.wa_hasta = None
+            self.wa_libre = ahora + self.cfg["whatsapp_espera_minutos"] * 60
+        if clase == WHATSAPP:
+            if self.wa_hasta is None and ahora >= self.wa_libre:
+                self.wa_hasta = ahora + self.cfg["whatsapp_minutos"] * 60
+                self.r["visitas_whatsapp"] += 1
+            if self.wa_hasta is not None:
+                self.r["seg_whatsapp"] += dt
+                self.mal_desde = None
+                return "whatsapp", self.wa_hasta - ahora
+        elif clase == OK or ahora < self.pase_hasta:
+            self.mal_desde = None
+            self.r["seg_estudio"] += dt if clase == OK else 0
+            return "nada", 0
+        self.r["seg_fuera"] += dt
+        if self.mal_desde is None:
+            self.mal_desde = ahora
+        g = self.cfg["segundos_de_aviso"] - (ahora - self.mal_desde)
+        if g > 0:
+            return "aviso", g
+        self.mal_desde = None
+        self.r["fugas"] += 1
+        return "volver", 0
+
+
+def mmss(s):
+    s = int(round(max(0, s)))
+    return "%d:%02d:%02d" % (s // 3600, s % 3600 // 60, s % 60) if s >= 3600 else "%d:%02d" % (s // 60, s % 60)

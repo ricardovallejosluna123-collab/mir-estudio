@@ -1,0 +1,20 @@
+{
+ "minutos": 120,
+ "descanso_minutos": 10,
+ "segundos_de_aviso": 4,
+ "whatsapp_minutos": 3,
+ "whatsapp_espera_minutos": 10,
+ "whatsapp_ampliacion_minutos": 5,
+ "musica_segundos": 90,
+ "navegadores": ["chrome.exe", "msedge.exe", "firefox.exe", "brave.exe", "opera.exe", "opera_gx.exe", "vivaldi.exe", "arc.exe"],
+ "programas_bloqueados": ["steam.exe", "steamwebhelper.exe", "discord.exe", "tiktok.exe", "netflix.exe", "epicgameslauncher.exe"],
+ "paginas_permitidas": ["claude", "amir"],
+ "paginas_bloqueadas": ["youtube", "/ x", "twitter", "instagram", "facebook", "tiktok", "twitch", "netflix", "reddit"],
+ "musica": [
+  ["Zelda & Jazz", "https://gamechops.com/zelda-jazz/"],
+  ["Zelda & Jazz II", "https://gamechops.com/zelda-jazz-ii/"],
+  ["Zelda & Jazz III", "https://gamechops.com/zelda-jazz-iii/"],
+  ["GameChops en Spotify (lofi de videojuegos)", "https://open.spotify.com/playlist/5bj3H2UNZTLkAXx1ZbdDE1"],
+  ["Canal de GameChops en YouTube", "https://youtube.com/gamechops"]
+ ]
+}

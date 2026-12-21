@@ -111,3 +111,18 @@ Si la memoria de Claude no cargara, seguir esto. Si ambos existen y difieren, ma
 - **Datos de su Anki (21 dic, 24.480 repasos de tarjetas activas del mazo MIR)**: retención 79 % si la tarjeta pide 1 cosa o es un caso A-D, 75 % con 2, 70 % con 3, 60 % con 4 o más. 497 tarjetas (15 %) se llevan el 30 % del tiempo. Tras contestar en < 2 s, acierta la siguiente vez el 74 %; leyéndola, 78-81 %. → PROPUESTA (falta su OK): tarjetas nuevas con UNA sola pregunta, y rehacer las atascadas.
 - Fuentes del MIR 2026 (bibliografía oficial del Ministerio): Sabiston, Harrison y Farreras son las más citadas; ninguna web como fuente. No dice de dónde salen las imágenes.
 - Wikimedia ya funciona (`herramientas/commons.py`), pero limita las fotos: pocas y despacio.
+
+## 21 dic · Tarjetas: una pregunta, sin aumentar la carga
+- Cada tarjeta pide UNA cosa; el detalle queda debajo y solo se lee al fallar (el temporizador de 25 s es para responder, no para leer; en nuevas, en aprendizaje y falladas ya no hay cuenta atrás).
+- **No se parte una tarjeta de 4 respuestas en 4 tarjetas.** Antes de tocar una atascada: buscar en su colección qué otras tarjetas ACTIVAS preguntan lo mismo. Si ya está cubierta → a reserva. Si no → se deja la pregunta que más falla. Si queda un dato preguntable sin cubrir → tarjeta nueva. El total de activas nunca debe subir.
+- Muestra 1: 30 → 27 activas (23 rescatadas + 4 nuevas; 7 repetidas a reserva).
+- Sus datos: una tarjeta le cuesta unos 2,7 minutos en total, pida 1 cosa o varias; y a los 15-30 días recuerda lo mismo que a los 1-3 (78 % y 77 %).
+
+## 21 dic · Infecciosas (y lo muy memorístico): comprender en vez de memorizar
+Cada bloque, en este orden:
+1. **Un caso ANTES de explicar** (intenta responder, aunque falle).
+2. **La razón que explica varios datos a la vez** (p. ej. neumococo: tiene cápsula → el bazo es quien la limpia → sin bazo, sepsis → por eso se vacuna).
+3. **Los dos que se confunden, uno al lado del otro**, con el dato que los separa.
+4. **Un minuto sin mirar**: Ricardo cuenta con sus palabras lo entendido; Claude completa.
+5. Casos A-D y tarjetas de una sola pregunta.
+Listas puras sin razón detrás: mnemotecnia y pocas tarjetas.
