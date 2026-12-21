@@ -1,5 +1,5 @@
 # CD T5 · Repaso 1/2 (Top 02) · Hoy: 1/4
-**Insuficiencia cardiaca: qué es, cómo se reconoce y cómo se diagnostica** · Manual CD (Cardiología) págs. 59-67 · 8 preguntas del Libro Gordo aquí (23 en el tema)
+**Insuficiencia cardiaca: qué es, cómo se reconoce y cómo se diagnostica** · Manual CD (Cardiología) págs. 59-67 · 7 preguntas del Libro Gordo aquí (20 en el tema)
 
 *Repaso híbrido: 15 minutos de recuerdo y luego preguntas. Solo te re-explico lo que falles.*
 

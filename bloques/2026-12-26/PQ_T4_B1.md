@@ -1,5 +1,5 @@
 # PQ T4 · Bloque 1/3 (Top 03) · Hoy: 1/2
-**Trastornos de ansiedad: pánico, agorafobia, fobias y ansiedad generalizada** · Manual PQ (Psiquiatría) págs. 39-41 · 7 preguntas del Libro Gordo aquí (12 en el tema)
+**Trastornos de ansiedad: pánico, agorafobia, fobias y ansiedad generalizada** · Manual PQ (Psiquiatría) págs. 39-41 · 7 preguntas del Libro Gordo aquí (13 en el tema)
 
 **Siglas del bloque**
 - **DSM-5**: manual que clasifica las enfermedades psiquiátricas

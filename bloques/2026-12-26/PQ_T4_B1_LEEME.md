@@ -10,4 +10,4 @@ Teóricas: 1 la crisis es un episodio aislado de 15-30 min; el trastorno, crisis
 12 A. B) tarda semanas · C) y D) no tienen indicación.
 13 D: grupo propio.
 14 B: feocromocitoma (cefalea + sudor + palpitaciones + tensión alta a golpes). A), C) y D) dejarían pasar el tumor.
-Libro Gordo: 2024 #89, 2023 #91, 2022 #95, 2019 #232, 2018 #204, 2018 #205, 2017 #187 (7/12).
+Libro Gordo: 2024 #89, 2023 #91, 2022 #95, 2019 #232, 2018 #204, 2018 #205, 2017 #187 (7/13).

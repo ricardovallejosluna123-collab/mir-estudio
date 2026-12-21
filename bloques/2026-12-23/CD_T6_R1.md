@@ -1,5 +1,5 @@
 # CD T6 · Repaso 1/2 (Top 04) · Hoy: 2/4
-**Taquicardias: leer el ECG, fibrilación auricular y flúter** · Manual CD (Cardiología) págs. 75-83 · 6 preguntas del Libro Gordo aquí (17 en el tema)
+**Taquicardias: leer el ECG, fibrilación auricular y flúter** · Manual CD (Cardiología) págs. 75-83 · 6 preguntas del Libro Gordo aquí (15 en el tema)
 
 *Repaso híbrido: 15 minutos de recuerdo y luego preguntas. Solo te re-explico lo que falles.*
 

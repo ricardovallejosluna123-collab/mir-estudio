@@ -1,5 +1,5 @@
 # CD T5 · Repaso 2/2 (Top 02) · Hoy: 2/4
-**Insuficiencia cardiaca: tratamiento crónico y agudo** · Manual CD (Cardiología) págs. 67-73 · 13 preguntas del Libro Gordo aquí (23 en el tema): **lo más rentable del tema**
+**Insuficiencia cardiaca: tratamiento crónico y agudo** · Manual CD (Cardiología) págs. 67-73 · 13 preguntas del Libro Gordo aquí (20 en el tema): **lo más rentable del tema**
 
 **Siglas del bloque**
 - **IC**: insuficiencia cardiaca · **FEVI**: fracción de eyección del ventrículo izquierdo

@@ -1,0 +1,2261 @@
+{
+ "hecha": "2026-12-21",
+ "examen": "2027-01-23",
+ "apuesta": "Los 93 temas del tercio alto se llevarán entre el 58% y el 67% de las preguntas (azar: 33 %)",
+ "asignaturas": {
+  "Cardiología y Cirugía Cardiovascular": 16.8,
+  "Dermatología": 5.6,
+  "Digestivo y Cirugía General": 20.8,
+  "Endocrinología": 13.3,
+  "Estadística y Epidemiología": 7.8,
+  "Ginecología y Obstetricia": 11.7,
+  "Hematología": 7.3,
+  "Infecciosas y Microbiología": 14.0,
+  "Inmunología": 4.4,
+  "Miscelánea y Ciencias Básicas": 19.7,
+  "Nefrología": 8.9,
+  "Neumología y Cirugía Torácica": 12.5,
+  "Neurología y Neurocirugía": 14.3,
+  "Oftalmología": 3.5,
+  "Otorrinolaringología": 6.3,
+  "Pediatría": 9.3,
+  "Psiquiatría": 8.9,
+  "Reumatología": 9.5,
+  "Traumatología y Cirugía Ortopédica": 10.2,
+  "Urología": 5.2
+ },
+ "temas": [
+  {
+   "asig": "Miscelánea y Ciencias Básicas",
+   "tema": 4,
+   "nombre": "Geriatría",
+   "esperadas": 4.12,
+   "puesto": 1,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Miscelánea y Ciencias Básicas",
+   "tema": 6,
+   "nombre": "Paciente terminal y cuidados paliativos",
+   "esperadas": 3.64,
+   "puesto": 2,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Miscelánea y Ciencias Básicas",
+   "tema": 7,
+   "nombre": "Medicina legal y bioética",
+   "esperadas": 3.61,
+   "puesto": 3,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Neurología y Neurocirugía",
+   "tema": 3,
+   "nombre": "Neurocirugía",
+   "esperadas": 3.32,
+   "puesto": 4,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Estadística y Epidemiología",
+   "tema": 7,
+   "nombre": "Tipos de estudios epidemiológicos",
+   "esperadas": 3.24,
+   "puesto": 5,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Endocrinología",
+   "tema": 5,
+   "nombre": "Diabetes mellitus",
+   "esperadas": 2.6,
+   "puesto": 6,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Psiquiatría",
+   "tema": 3,
+   "nombre": "Trastornos del estado de ánimo",
+   "esperadas": 2.44,
+   "puesto": 7,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Otorrinolaringología",
+   "tema": 1,
+   "nombre": "Oído",
+   "esperadas": 2.24,
+   "puesto": 8,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Miscelánea y Ciencias Básicas",
+   "tema": 3,
+   "nombre": "Genética",
+   "esperadas": 2.24,
+   "puesto": 9,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Cardiología y Cirugía Cardiovascular",
+   "tema": 4,
+   "nombre": "Cardiopatía isquémica",
+   "esperadas": 2.06,
+   "puesto": 10,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Nefrología",
+   "tema": 1,
+   "nombre": "Introducción.",
+   "esperadas": 2.04,
+   "puesto": 11,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Endocrinología",
+   "tema": 3,
+   "nombre": "Tiroides",
+   "esperadas": 2.01,
+   "puesto": 12,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Pediatría",
+   "tema": 1,
+   "nombre": "Neonatología",
+   "esperadas": 1.99,
+   "puesto": 13,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Miscelánea y Ciencias Básicas",
+   "tema": 2,
+   "nombre": "Farmacología",
+   "esperadas": 1.96,
+   "puesto": 14,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Miscelánea y Ciencias Básicas",
+   "tema": 1,
+   "nombre": "Anestesiología y cuidados críticos",
+   "esperadas": 1.94,
+   "puesto": 15,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 30,
+   "nombre": "Tumores del intestino delgado y grueso",
+   "esperadas": 1.94,
+   "puesto": 16,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Infecciosas y Microbiología",
+   "tema": 8,
+   "nombre": "Problemas especiales en Infecciosas",
+   "esperadas": 1.9,
+   "puesto": 17,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Reumatología",
+   "tema": 3,
+   "nombre": "Vasculitis",
+   "esperadas": 1.86,
+   "puesto": 18,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Cardiología y Cirugía Cardiovascular",
+   "tema": 10,
+   "nombre": "Enfermedades de la aorta",
+   "esperadas": 1.83,
+   "puesto": 19,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Cardiología y Cirugía Cardiovascular",
+   "tema": 5,
+   "nombre": "Insuficiencia cardiaca",
+   "esperadas": 1.82,
+   "puesto": 20,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 1,
+   "nombre": "Fisiología y fisiopatología",
+   "esperadas": 1.71,
+   "puesto": 21,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Estadística y Epidemiología",
+   "tema": 6,
+   "nombre": "Variables de medidas epidemiológicas",
+   "esperadas": 1.66,
+   "puesto": 22,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 52,
+   "nombre": "Cirugía plástica",
+   "esperadas": 1.65,
+   "puesto": 23,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Neurología y Neurocirugía",
+   "tema": 1,
+   "nombre": "Semiología",
+   "esperadas": 1.63,
+   "puesto": 24,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 31,
+   "nombre": "Patología mamaria",
+   "esperadas": 1.61,
+   "puesto": 25,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Nefrología",
+   "tema": 9,
+   "nombre": "Trastornos tubulointersticiales",
+   "esperadas": 1.58,
+   "puesto": 26,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Traumatología y Cirugía Ortopédica",
+   "tema": 6,
+   "nombre": "Lesiones de partes blandas",
+   "esperadas": 1.55,
+   "puesto": 27,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Endocrinología",
+   "tema": 9,
+   "nombre": "Trastornos del metabolismo lipídico",
+   "esperadas": 1.53,
+   "puesto": 28,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Cardiología y Cirugía Cardiovascular",
+   "tema": 8,
+   "nombre": "Valvulopatías",
+   "esperadas": 1.51,
+   "puesto": 29,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Psiquiatría",
+   "tema": 2,
+   "nombre": "Trastornos psicóticos",
+   "esperadas": 1.51,
+   "puesto": 30,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Endocrinología",
+   "tema": 2,
+   "nombre": "Hipotálamo-hipófisis",
+   "esperadas": 1.51,
+   "puesto": 31,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Endocrinología",
+   "tema": 8,
+   "nombre": "Metabolismo y errores congénitos",
+   "esperadas": 1.49,
+   "puesto": 32,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Neurología y Neurocirugía",
+   "tema": 2,
+   "nombre": "Enfermedad cerebrovascular",
+   "esperadas": 1.48,
+   "puesto": 33,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Neurología y Neurocirugía",
+   "tema": 4,
+   "nombre": "Trastornos del movimiento",
+   "esperadas": 1.47,
+   "puesto": 34,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Cardiología y Cirugía Cardiovascular",
+   "tema": 6,
+   "nombre": "Taquicardias",
+   "esperadas": 1.46,
+   "puesto": 35,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Traumatología y Cirugía Ortopédica",
+   "tema": 5,
+   "nombre": "Tumores musculoesqueléticos",
+   "esperadas": 1.46,
+   "puesto": 36,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Infecciosas y Microbiología",
+   "tema": 4,
+   "nombre": "Infecciones respiratorias",
+   "esperadas": 1.43,
+   "puesto": 37,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 2,
+   "nombre": "Neoplasias pulmonares",
+   "esperadas": 1.42,
+   "puesto": 38,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 4,
+   "nombre": "Enfermedad pulmonar",
+   "esperadas": 1.41,
+   "puesto": 39,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Inmunología",
+   "tema": 6,
+   "nombre": "Inmunoterapia",
+   "esperadas": 1.4,
+   "puesto": 40,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Dermatología",
+   "tema": 8,
+   "nombre": "Neoplasias cutáneas",
+   "esperadas": 1.37,
+   "puesto": 41,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Pediatría",
+   "tema": 12,
+   "nombre": "Inmunizaciones y vacunas",
+   "esperadas": 1.37,
+   "puesto": 42,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Infecciosas y Microbiología",
+   "tema": 11,
+   "nombre": "Infecciones por virus",
+   "esperadas": 1.36,
+   "puesto": 43,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Inmunología",
+   "tema": 4,
+   "nombre": "Patología del sistema inmunitario",
+   "esperadas": 1.36,
+   "puesto": 44,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Miscelánea y Ciencias Básicas",
+   "tema": 8,
+   "nombre": "Planificación y gestión sanitaria.",
+   "esperadas": 1.31,
+   "puesto": 45,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Infecciosas y Microbiología",
+   "tema": 12,
+   "nombre": "VIH-SIDA",
+   "esperadas": 1.3,
+   "puesto": 46,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Oftalmología",
+   "tema": 1,
+   "nombre": "Patología de la retina",
+   "esperadas": 1.3,
+   "puesto": 47,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 3,
+   "nombre": "Enfermedades de la pleura",
+   "esperadas": 1.27,
+   "puesto": 48,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Endocrinología",
+   "tema": 4,
+   "nombre": "Glándulas suprarrenales",
+   "esperadas": 1.24,
+   "puesto": 49,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Pediatría",
+   "tema": 10,
+   "nombre": "Enfermedades infecciosas",
+   "esperadas": 1.22,
+   "puesto": 50,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Neurología y Neurocirugía",
+   "tema": 9,
+   "nombre": "Epilepsia",
+   "esperadas": 1.2,
+   "puesto": 51,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Neurología y Neurocirugía",
+   "tema": 5,
+   "nombre": "Enfermedades autoinmunes",
+   "esperadas": 1.18,
+   "puesto": 52,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Cardiología y Cirugía Cardiovascular",
+   "tema": 11,
+   "nombre": "Enfermedades del miocardio",
+   "esperadas": 1.18,
+   "puesto": 53,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Traumatología y Cirugía Ortopédica",
+   "tema": 4,
+   "nombre": "Traumatología y ortopedia infantil",
+   "esperadas": 1.16,
+   "puesto": 54,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Nefrología",
+   "tema": 2,
+   "nombre": "Glomerulonefritis",
+   "esperadas": 1.16,
+   "puesto": 55,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Traumatología y Cirugía Ortopédica",
+   "tema": 10,
+   "nombre": "Manejo del paciente politraumatizado",
+   "esperadas": 1.13,
+   "puesto": 56,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Cardiología y Cirugía Cardiovascular",
+   "tema": 12,
+   "nombre": "Enfermedades del pericardio",
+   "esperadas": 1.13,
+   "puesto": 57,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Infecciosas y Microbiología",
+   "tema": 2,
+   "nombre": "Cocos gram positivos y endocarditis",
+   "esperadas": 1.13,
+   "puesto": 58,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Otorrinolaringología",
+   "tema": 4,
+   "nombre": "Faringe",
+   "esperadas": 1.13,
+   "puesto": 59,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Traumatología y Cirugía Ortopédica",
+   "tema": 7,
+   "nombre": "Lesiones del sistema nervioso periférico",
+   "esperadas": 1.12,
+   "puesto": 60,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Pediatría",
+   "tema": 6,
+   "nombre": "Aparato digestivo",
+   "esperadas": 1.12,
+   "puesto": 61,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 34,
+   "nombre": "Tumores pancreáticos",
+   "esperadas": 1.09,
+   "puesto": 62,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Infecciosas y Microbiología",
+   "tema": 14,
+   "nombre": "Infecciones por parásitos",
+   "esperadas": 1.09,
+   "puesto": 63,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Traumatología y Cirugía Ortopédica",
+   "tema": 3,
+   "nombre": "Fracturas y luxaciones",
+   "esperadas": 1.08,
+   "puesto": 64,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Psiquiatría",
+   "tema": 4,
+   "nombre": "Trastornos de ansiedad",
+   "esperadas": 1.08,
+   "puesto": 65,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 28,
+   "nombre": "Enfermedad inflamatoria intestinal (EII)",
+   "esperadas": 1.06,
+   "puesto": 66,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Otorrinolaringología",
+   "tema": 6,
+   "nombre": "Patología maxilofacial",
+   "esperadas": 1.06,
+   "puesto": 67,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Hematología",
+   "tema": 8,
+   "nombre": "Anemias hemolíticas",
+   "esperadas": 1.05,
+   "puesto": 68,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Infecciosas y Microbiología",
+   "tema": 10,
+   "nombre": "Infecciones por micobacterias",
+   "esperadas": 1.03,
+   "puesto": 69,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Estadística y Epidemiología",
+   "tema": 5,
+   "nombre": "Estudios de validación",
+   "esperadas": 0.99,
+   "puesto": 70,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Reumatología",
+   "tema": 7,
+   "nombre": "Espondiloartritis axial y periférica",
+   "esperadas": 0.99,
+   "puesto": 71,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Nefrología",
+   "tema": 3,
+   "nombre": "Glomerulopatías secundarias",
+   "esperadas": 0.98,
+   "puesto": 72,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Dermatología",
+   "tema": 6,
+   "nombre": "Enfermedades infecciosas",
+   "esperadas": 0.97,
+   "puesto": 73,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Pediatría",
+   "tema": 5,
+   "nombre": "Enfermedades del aparato respiratorio",
+   "esperadas": 0.96,
+   "puesto": 74,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Infecciosas y Microbiología",
+   "tema": 1,
+   "nombre": "Generalidades",
+   "esperadas": 0.94,
+   "puesto": 75,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Reumatología",
+   "tema": 6,
+   "nombre": "Lupus eritematoso sistémico",
+   "esperadas": 0.92,
+   "puesto": 76,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 49,
+   "nombre": "Patología quirúrgica",
+   "esperadas": 0.92,
+   "puesto": 77,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Endocrinología",
+   "tema": 7,
+   "nombre": "Nutrición y obesidad",
+   "esperadas": 0.91,
+   "puesto": 78,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Miscelánea y Ciencias Básicas",
+   "tema": 5,
+   "nombre": "Medicina preventiva y salud pública",
+   "esperadas": 0.91,
+   "puesto": 79,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Neurología y Neurocirugía",
+   "tema": 10,
+   "nombre": "Cefalea",
+   "esperadas": 0.91,
+   "puesto": 80,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Neurología y Neurocirugía",
+   "tema": 11,
+   "nombre": "Trastornos de la memoria y demencias",
+   "esperadas": 0.9,
+   "puesto": 81,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Urología",
+   "tema": 9,
+   "nombre": "Cáncer de próstata",
+   "esperadas": 0.9,
+   "puesto": 82,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 36,
+   "nombre": "Enfermedades inflamatorias",
+   "esperadas": 0.89,
+   "puesto": 83,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 29,
+   "nombre": "Patología uterina",
+   "esperadas": 0.86,
+   "puesto": 84,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Psiquiatría",
+   "tema": 10,
+   "nombre": "Trastornos relacionados",
+   "esperadas": 0.86,
+   "puesto": 85,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 6,
+   "nombre": "Tromboembolismo pulmonar",
+   "esperadas": 0.85,
+   "puesto": 86,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Infecciosas y Microbiología",
+   "tema": 3,
+   "nombre": "Infecciones del sistema nervioso central",
+   "esperadas": 0.85,
+   "puesto": 87,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Traumatología y Cirugía Ortopédica",
+   "tema": 2,
+   "nombre": "Fracturas y luxaciones",
+   "esperadas": 0.84,
+   "puesto": 88,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Reumatología",
+   "tema": 9,
+   "nombre": "Esclerosis sistémica",
+   "esperadas": 0.84,
+   "puesto": 89,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Nefrología",
+   "tema": 8,
+   "nombre": "Microangiopatía trombótica:",
+   "esperadas": 0.83,
+   "puesto": 90,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Infecciosas y Microbiología",
+   "tema": 9,
+   "nombre": "Zoonosis",
+   "esperadas": 0.81,
+   "puesto": 91,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Cardiología y Cirugía Cardiovascular",
+   "tema": 1,
+   "nombre": "Anatomía y fisiología cardiaca",
+   "esperadas": 0.8,
+   "puesto": 92,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Reumatología",
+   "tema": 16,
+   "nombre": "Miopatías inflamatorias idiopáticas",
+   "esperadas": 0.8,
+   "puesto": 93,
+   "tercio_alto": true
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 16,
+   "nombre": "Patología de la vía biliar",
+   "esperadas": 0.79,
+   "puesto": 94,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 18,
+   "nombre": "Alteraciones de la coagulación",
+   "esperadas": 0.78,
+   "puesto": 95,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 19,
+   "nombre": "Amenorreas y trastornos",
+   "esperadas": 0.78,
+   "puesto": 96,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Psiquiatría",
+   "tema": 11,
+   "nombre": "Trastornos mentales orgánicos",
+   "esperadas": 0.78,
+   "puesto": 97,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Otorrinolaringología",
+   "tema": 2,
+   "nombre": "Nariz y senos paranasales",
+   "esperadas": 0.77,
+   "puesto": 98,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Estadística y Epidemiología",
+   "tema": 8,
+   "nombre": "Errores en los estudios epidemiológicos",
+   "esperadas": 0.77,
+   "puesto": 99,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 9,
+   "nombre": "Enfermedades intersticiales 1:",
+   "esperadas": 0.76,
+   "puesto": 100,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 12,
+   "nombre": "Síndromes linfoproliferativos",
+   "esperadas": 0.75,
+   "puesto": 101,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 5,
+   "nombre": "Asma",
+   "esperadas": 0.75,
+   "puesto": 102,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Psiquiatría",
+   "tema": 9,
+   "nombre": "Trastornos de la conducta alimentaria",
+   "esperadas": 0.75,
+   "puesto": 103,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 19,
+   "nombre": "Anticoagulantes",
+   "esperadas": 0.75,
+   "puesto": 104,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Cardiología y Cirugía Cardiovascular",
+   "tema": 7,
+   "nombre": "Bradicardias",
+   "esperadas": 0.74,
+   "puesto": 105,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Inmunología",
+   "tema": 2,
+   "nombre": "Inmunidad celular",
+   "esperadas": 0.73,
+   "puesto": 106,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Cardiología y Cirugía Cardiovascular",
+   "tema": 9,
+   "nombre": "Hipertensión arterial",
+   "esperadas": 0.73,
+   "puesto": 107,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Traumatología y Cirugía Ortopédica",
+   "tema": 9,
+   "nombre": "Ortopedia del adulto",
+   "esperadas": 0.73,
+   "puesto": 108,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Urología",
+   "tema": 5,
+   "nombre": "Infecciones urinarias",
+   "esperadas": 0.73,
+   "puesto": 109,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 50,
+   "nombre": "Patología anal y perianal",
+   "esperadas": 0.72,
+   "puesto": 110,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Urología",
+   "tema": 10,
+   "nombre": "Tumores de las vías urinarias",
+   "esperadas": 0.72,
+   "puesto": 111,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 15,
+   "nombre": "Enfermedades de la vesícula biliar",
+   "esperadas": 0.72,
+   "puesto": 112,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Reumatología",
+   "tema": 8,
+   "nombre": "Enfermedades metabólicas óseas",
+   "esperadas": 0.71,
+   "puesto": 113,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Dermatología",
+   "tema": 2,
+   "nombre": "Manifestaciones dermatológicas",
+   "esperadas": 0.71,
+   "puesto": 114,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 8,
+   "nombre": "Síndrome de",
+   "esperadas": 0.7,
+   "puesto": 115,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 48,
+   "nombre": "Complicaciones en Cirugía General",
+   "esperadas": 0.7,
+   "puesto": 116,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Reumatología",
+   "tema": 12,
+   "nombre": "Otras enfermedades reumatológicas",
+   "esperadas": 0.7,
+   "puesto": 117,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 10,
+   "nombre": "Estados hipertensivos del embarazo",
+   "esperadas": 0.7,
+   "puesto": 118,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Dermatología",
+   "tema": 11,
+   "nombre": "Eccemas",
+   "esperadas": 0.69,
+   "puesto": 119,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Nefrología",
+   "tema": 4,
+   "nombre": "Fracaso renal agudo",
+   "esperadas": 0.69,
+   "puesto": 120,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Nefrología",
+   "tema": 5,
+   "nombre": "Insuficiencia renal crónica",
+   "esperadas": 0.68,
+   "puesto": 121,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 11,
+   "nombre": "Enfermedades intersticiales 3:",
+   "esperadas": 0.67,
+   "puesto": 122,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Infecciosas y Microbiología",
+   "tema": 5,
+   "nombre": "Infecciones de transmisión sexual (ITS)",
+   "esperadas": 0.67,
+   "puesto": 123,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 12,
+   "nombre": "Parto pretérmino",
+   "esperadas": 0.67,
+   "puesto": 124,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 11,
+   "nombre": "Cirrosis hepática y sus complicaciones",
+   "esperadas": 0.66,
+   "puesto": 125,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Cardiología y Cirugía Cardiovascular",
+   "tema": 13,
+   "nombre": "Cardiopatías congénitas",
+   "esperadas": 0.65,
+   "puesto": 126,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 7,
+   "nombre": "Trastornos de la ventilación",
+   "esperadas": 0.64,
+   "puesto": 127,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Otorrinolaringología",
+   "tema": 3,
+   "nombre": "Laringe",
+   "esperadas": 0.64,
+   "puesto": 128,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Traumatología y Cirugía Ortopédica",
+   "tema": 8,
+   "nombre": "Traumatología y ortopedia del raquis",
+   "esperadas": 0.64,
+   "puesto": 129,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Reumatología",
+   "tema": 2,
+   "nombre": "Artritis por microcristales",
+   "esperadas": 0.63,
+   "puesto": 130,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Urología",
+   "tema": 3,
+   "nombre": "Incontinencia urinaria",
+   "esperadas": 0.62,
+   "puesto": 131,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Infecciosas y Microbiología",
+   "tema": 13,
+   "nombre": "Infecciones por hongos",
+   "esperadas": 0.61,
+   "puesto": 132,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Endocrinología",
+   "tema": 6,
+   "nombre": "Metabolismo del calcio",
+   "esperadas": 0.61,
+   "puesto": 133,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Cardiología y Cirugía Cardiovascular",
+   "tema": 14,
+   "nombre": "Enfermedades de las venas y linfáticos",
+   "esperadas": 0.6,
+   "puesto": 134,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Urología",
+   "tema": 7,
+   "nombre": "Litiasis urinaria",
+   "esperadas": 0.6,
+   "puesto": 135,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Cardiología y Cirugía Cardiovascular",
+   "tema": 3,
+   "nombre": "Fármacos en Cardiología",
+   "esperadas": 0.6,
+   "puesto": 136,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 19,
+   "nombre": "Úlcera péptica",
+   "esperadas": 0.57,
+   "puesto": 137,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 12,
+   "nombre": "Abscesos y tumores hepáticos",
+   "esperadas": 0.56,
+   "puesto": 138,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Cardiología y Cirugía Cardiovascular",
+   "tema": 16,
+   "nombre": "Síncope",
+   "esperadas": 0.56,
+   "puesto": 139,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Cardiología y Cirugía Cardiovascular",
+   "tema": 15,
+   "nombre": "Reanimación cardiopulmonar (RCP)",
+   "esperadas": 0.54,
+   "puesto": 140,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neurología y Neurocirugía",
+   "tema": 14,
+   "nombre": "Miopatías",
+   "esperadas": 0.53,
+   "puesto": 141,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 32,
+   "nombre": "Climaterio y menopausia",
+   "esperadas": 0.52,
+   "puesto": 142,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Inmunología",
+   "tema": 3,
+   "nombre": "Inmunidad humoral",
+   "esperadas": 0.52,
+   "puesto": 143,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 9,
+   "nombre": "Diabetes gestacional",
+   "esperadas": 0.52,
+   "puesto": 144,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Traumatología y Cirugía Ortopédica",
+   "tema": 1,
+   "nombre": "Generalidades de las",
+   "esperadas": 0.52,
+   "puesto": 145,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Reumatología",
+   "tema": 13,
+   "nombre": "Enfermedades",
+   "esperadas": 0.52,
+   "puesto": 146,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 39,
+   "nombre": "Otras enfermedades esofágicas",
+   "esperadas": 0.51,
+   "puesto": 147,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 2,
+   "nombre": "Diagnóstico prenatal",
+   "esperadas": 0.49,
+   "puesto": 148,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 21,
+   "nombre": "Control de la fertilidad",
+   "esperadas": 0.49,
+   "puesto": 149,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Infecciosas y Microbiología",
+   "tema": 7,
+   "nombre": "Infecciones abdominales",
+   "esperadas": 0.49,
+   "puesto": 150,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Endocrinología",
+   "tema": 10,
+   "nombre": "Trastornos endocrinos múltiples",
+   "esperadas": 0.48,
+   "puesto": 151,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 16,
+   "nombre": "Trombocitopenias",
+   "esperadas": 0.48,
+   "puesto": 152,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Otorrinolaringología",
+   "tema": 5,
+   "nombre": "Glándulas salivales y masas cervicales",
+   "esperadas": 0.48,
+   "puesto": 153,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Pediatría",
+   "tema": 13,
+   "nombre": "Maltrato infantil",
+   "esperadas": 0.48,
+   "puesto": 154,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Pediatría",
+   "tema": 7,
+   "nombre": "Nefrourología",
+   "esperadas": 0.48,
+   "puesto": 155,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 5,
+   "nombre": "Hemorragias del primer trimestre",
+   "esperadas": 0.48,
+   "puesto": 156,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 33,
+   "nombre": "Pancreatitis crónica",
+   "esperadas": 0.48,
+   "puesto": 157,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Estadística y Epidemiología",
+   "tema": 3,
+   "nombre": "Contraste de hipótesis",
+   "esperadas": 0.48,
+   "puesto": 158,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 30,
+   "nombre": "Cáncer de ovario",
+   "esperadas": 0.48,
+   "puesto": 159,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Oftalmología",
+   "tema": 4,
+   "nombre": "Glaucoma",
+   "esperadas": 0.47,
+   "puesto": 160,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 43,
+   "nombre": "Obstrucción intestinal",
+   "esperadas": 0.47,
+   "puesto": 161,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Reumatología",
+   "tema": 4,
+   "nombre": "Artritis reumatoide",
+   "esperadas": 0.47,
+   "puesto": 162,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Pediatría",
+   "tema": 3,
+   "nombre": "Nutrición",
+   "esperadas": 0.47,
+   "puesto": 163,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 22,
+   "nombre": "Esterilidad",
+   "esperadas": 0.47,
+   "puesto": 164,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 23,
+   "nombre": "Endometriosis",
+   "esperadas": 0.46,
+   "puesto": 165,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Oftalmología",
+   "tema": 2,
+   "nombre": "Neurooftalmología",
+   "esperadas": 0.46,
+   "puesto": 166,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Dermatología",
+   "tema": 4,
+   "nombre": "Dermatosis ampollares",
+   "esperadas": 0.46,
+   "puesto": 167,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Oftalmología",
+   "tema": 3,
+   "nombre": "Uveítis",
+   "esperadas": 0.45,
+   "puesto": 168,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Dermatología",
+   "tema": 3,
+   "nombre": "Dermatosis eritematoescamosas",
+   "esperadas": 0.45,
+   "puesto": 169,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 11,
+   "nombre": "Neoplasias mieloproliferativas crónicas",
+   "esperadas": 0.45,
+   "puesto": 170,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Estadística y Epidemiología",
+   "tema": 2,
+   "nombre": "Estadística inferencial",
+   "esperadas": 0.43,
+   "puesto": 171,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 20,
+   "nombre": "Trasplante de progenitores",
+   "esperadas": 0.43,
+   "puesto": 172,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Dermatología",
+   "tema": 16,
+   "nombre": "Toxicodermias",
+   "esperadas": 0.43,
+   "puesto": 173,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neurología y Neurocirugía",
+   "tema": 6,
+   "nombre": "Enfermedades de la placa motora",
+   "esperadas": 0.42,
+   "puesto": 174,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 2,
+   "nombre": "Anemia ferropénica",
+   "esperadas": 0.41,
+   "puesto": 175,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 22,
+   "nombre": "Semiología respiratoria",
+   "esperadas": 0.41,
+   "puesto": 176,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 14,
+   "nombre": "Hepatopatías",
+   "esperadas": 0.4,
+   "puesto": 177,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Psiquiatría",
+   "tema": 13,
+   "nombre": "Trastornos de la personalidad",
+   "esperadas": 0.4,
+   "puesto": 178,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 37,
+   "nombre": "Disfagia y trastornos motores",
+   "esperadas": 0.4,
+   "puesto": 179,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 25,
+   "nombre": "Anatomía y fisiología del intestino",
+   "esperadas": 0.4,
+   "puesto": 180,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Reumatología",
+   "tema": 14,
+   "nombre": "Síndrome de Sjögren",
+   "esperadas": 0.39,
+   "puesto": 181,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 41,
+   "nombre": "Apendicitis aguda",
+   "esperadas": 0.39,
+   "puesto": 182,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Infecciosas y Microbiología",
+   "tema": 6,
+   "nombre": "Infección de piel",
+   "esperadas": 0.39,
+   "puesto": 183,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Urología",
+   "tema": 11,
+   "nombre": "Cáncer renal",
+   "esperadas": 0.38,
+   "puesto": 184,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 42,
+   "nombre": "Enfermedad diverticular",
+   "esperadas": 0.38,
+   "puesto": 185,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neurología y Neurocirugía",
+   "tema": 15,
+   "nombre": "Coma y muerte encefálica",
+   "esperadas": 0.38,
+   "puesto": 186,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 45,
+   "nombre": "Patología vascular intestinal",
+   "esperadas": 0.37,
+   "puesto": 187,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Psiquiatría",
+   "tema": 14,
+   "nombre": "Trastornos de la infancia y adolescencia",
+   "esperadas": 0.37,
+   "puesto": 188,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Inmunología",
+   "tema": 1,
+   "nombre": "Generalidades",
+   "esperadas": 0.37,
+   "puesto": 189,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neurología y Neurocirugía",
+   "tema": 8,
+   "nombre": "Neuropatías",
+   "esperadas": 0.37,
+   "puesto": 190,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Endocrinología",
+   "tema": 12,
+   "nombre": "Hipoglucemias",
+   "esperadas": 0.37,
+   "puesto": 191,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Psiquiatría",
+   "tema": 12,
+   "nombre": "Trastornos del sueño",
+   "esperadas": 0.37,
+   "puesto": 192,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 24,
+   "nombre": "Tumores de estómago",
+   "esperadas": 0.36,
+   "puesto": 193,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 3,
+   "nombre": "Crecimiento intrauterino retardado (CIR)",
+   "esperadas": 0.36,
+   "puesto": 194,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Pediatría",
+   "tema": 11,
+   "nombre": "Muerte súbita del lactante",
+   "esperadas": 0.36,
+   "puesto": 195,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 10,
+   "nombre": "Enfermedades intersticiales 2:",
+   "esperadas": 0.35,
+   "puesto": 196,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 6,
+   "nombre": "Aplasia medular",
+   "esperadas": 0.35,
+   "puesto": 197,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 27,
+   "nombre": "Diarrea",
+   "esperadas": 0.35,
+   "puesto": 198,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 13,
+   "nombre": "Hipertensión pulmonar (HTP)",
+   "esperadas": 0.34,
+   "puesto": 199,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Urología",
+   "tema": 8,
+   "nombre": "Hiperplasia benigna de próstata",
+   "esperadas": 0.34,
+   "puesto": 200,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 14,
+   "nombre": "Bronquiectasias",
+   "esperadas": 0.34,
+   "puesto": 201,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Pediatría",
+   "tema": 2,
+   "nombre": "Crecimiento y desarrollo",
+   "esperadas": 0.33,
+   "puesto": 202,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 32,
+   "nombre": "Pancreatitis aguda",
+   "esperadas": 0.33,
+   "puesto": 203,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Psiquiatría",
+   "tema": 1,
+   "nombre": "Introducción",
+   "esperadas": 0.33,
+   "puesto": 204,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 20,
+   "nombre": "Síndrome de ovario poliquístico (SOP)",
+   "esperadas": 0.32,
+   "puesto": 205,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 25,
+   "nombre": "Infecciones genitales",
+   "esperadas": 0.32,
+   "puesto": 206,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 44,
+   "nombre": "Vólvulos",
+   "esperadas": 0.31,
+   "puesto": 207,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Endocrinología",
+   "tema": 11,
+   "nombre": "Tumores neuroendocrinos",
+   "esperadas": 0.3,
+   "puesto": 208,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 11,
+   "nombre": "Mecanismos del parto normal",
+   "esperadas": 0.29,
+   "puesto": 209,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 2,
+   "nombre": "Técnicas diagnósticas",
+   "esperadas": 0.29,
+   "puesto": 210,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Cardiología y Cirugía Cardiovascular",
+   "tema": 17,
+   "nombre": "Tumores cardiacos",
+   "esperadas": 0.29,
+   "puesto": 211,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 15,
+   "nombre": "Hemostasia. Generalidades.",
+   "esperadas": 0.29,
+   "puesto": 212,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Cardiología y Cirugía Cardiovascular",
+   "tema": 2,
+   "nombre": "Semiología cardiovascular",
+   "esperadas": 0.28,
+   "puesto": 213,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 28,
+   "nombre": "Patología del cuello",
+   "esperadas": 0.28,
+   "puesto": 214,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Oftalmología",
+   "tema": 8,
+   "nombre": "Conjuntiva",
+   "esperadas": 0.28,
+   "puesto": 215,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Pediatría",
+   "tema": 4,
+   "nombre": "Deshidratación",
+   "esperadas": 0.28,
+   "puesto": 216,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Endocrinología",
+   "tema": 13,
+   "nombre": "Síndrome metabólico",
+   "esperadas": 0.28,
+   "puesto": 217,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 9,
+   "nombre": "Enfermedad hepática esteatósica",
+   "esperadas": 0.27,
+   "puesto": 218,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 46,
+   "nombre": "Trasplante hepático",
+   "esperadas": 0.27,
+   "puesto": 219,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 16,
+   "nombre": "Postparto y puerperio",
+   "esperadas": 0.27,
+   "puesto": 220,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Nefrología",
+   "tema": 7,
+   "nombre": "Síndrome nefrótico",
+   "esperadas": 0.27,
+   "puesto": 221,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 6,
+   "nombre": "Hemorragias del tercer trimestre",
+   "esperadas": 0.27,
+   "puesto": 222,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neurología y Neurocirugía",
+   "tema": 7,
+   "nombre": "Enfermedades nutricionales y metábolicas",
+   "esperadas": 0.26,
+   "puesto": 223,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Nefrología",
+   "tema": 6,
+   "nombre": "Tubulopatías hereditarias",
+   "esperadas": 0.25,
+   "puesto": 224,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Urología",
+   "tema": 4,
+   "nombre": "Andrología",
+   "esperadas": 0.25,
+   "puesto": 225,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 13,
+   "nombre": "Mieloma múltiple",
+   "esperadas": 0.24,
+   "puesto": 226,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 15,
+   "nombre": "Bronquiolitis",
+   "esperadas": 0.24,
+   "puesto": 227,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 21,
+   "nombre": "Oxigenoterapia y ventilación mecánica",
+   "esperadas": 0.24,
+   "puesto": 228,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Reumatología",
+   "tema": 11,
+   "nombre": "Artritis sépticas",
+   "esperadas": 0.23,
+   "puesto": 229,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Dermatología",
+   "tema": 1,
+   "nombre": "Generalidades",
+   "esperadas": 0.22,
+   "puesto": 230,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Estadística y Epidemiología",
+   "tema": 1,
+   "nombre": "Estadística descriptiva",
+   "esperadas": 0.22,
+   "puesto": 231,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Nefrología",
+   "tema": 13,
+   "nombre": "Trasplante renal",
+   "esperadas": 0.22,
+   "puesto": 232,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 27,
+   "nombre": "Enfermedades vulvares y vaginales",
+   "esperadas": 0.22,
+   "puesto": 233,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 9,
+   "nombre": "Leucemias agudas",
+   "esperadas": 0.22,
+   "puesto": 234,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 20,
+   "nombre": "Anatomía",
+   "esperadas": 0.21,
+   "puesto": 235,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neurología y Neurocirugía",
+   "tema": 12,
+   "nombre": "Enfermedades de motoneurona",
+   "esperadas": 0.21,
+   "puesto": 236,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Pediatría",
+   "tema": 9,
+   "nombre": "Hemato-oncología pediátrica",
+   "esperadas": 0.21,
+   "puesto": 237,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 10,
+   "nombre": "Síndromes mielodisplásicos",
+   "esperadas": 0.21,
+   "puesto": 238,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 10,
+   "nombre": "Otras causas de cirrosis",
+   "esperadas": 0.21,
+   "puesto": 239,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 13,
+   "nombre": "Lesiones hepáticas",
+   "esperadas": 0.21,
+   "puesto": 240,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 4,
+   "nombre": "Anemia de tipo inflamatorio",
+   "esperadas": 0.21,
+   "puesto": 241,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 23,
+   "nombre": "Gastroparesia",
+   "esperadas": 0.2,
+   "puesto": 242,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 29,
+   "nombre": "Síndrome de intestino irritable",
+   "esperadas": 0.2,
+   "puesto": 243,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Oftalmología",
+   "tema": 5,
+   "nombre": "Patología del cristalino",
+   "esperadas": 0.2,
+   "puesto": 244,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 14,
+   "nombre": "Gestación gemelar",
+   "esperadas": 0.2,
+   "puesto": 245,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Urología",
+   "tema": 14,
+   "nombre": "Lesiones traumáticas",
+   "esperadas": 0.2,
+   "puesto": 246,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Neumología y Cirugía Torácica",
+   "tema": 12,
+   "nombre": "Enfermedades del mediastino",
+   "esperadas": 0.2,
+   "puesto": 247,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 26,
+   "nombre": "Malabsorción",
+   "esperadas": 0.2,
+   "puesto": 248,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 38,
+   "nombre": "Cáncer de esófago",
+   "esperadas": 0.19,
+   "puesto": 249,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Dermatología",
+   "tema": 10,
+   "nombre": "Alopecias",
+   "esperadas": 0.19,
+   "puesto": 250,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 6,
+   "nombre": "Hepatitis autoinmune (HAI)",
+   "esperadas": 0.19,
+   "puesto": 251,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 8,
+   "nombre": "Patología médica durante la gestación",
+   "esperadas": 0.19,
+   "puesto": 252,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Urología",
+   "tema": 12,
+   "nombre": "Tumores testiculares",
+   "esperadas": 0.19,
+   "puesto": 253,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Oftalmología",
+   "tema": 9,
+   "nombre": "Refracción",
+   "esperadas": 0.18,
+   "puesto": 254,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 14,
+   "nombre": "Linfoma de Hodgkin",
+   "esperadas": 0.17,
+   "puesto": 255,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Nefrología",
+   "tema": 12,
+   "nombre": "Síndrome nefrítico",
+   "esperadas": 0.17,
+   "puesto": 256,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Oftalmología",
+   "tema": 7,
+   "nombre": "Córnea y esclera",
+   "esperadas": 0.17,
+   "puesto": 257,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 17,
+   "nombre": "Anatomía y fisiología gástrica",
+   "esperadas": 0.16,
+   "puesto": 258,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 18,
+   "nombre": "Hemorragia digestiva",
+   "esperadas": 0.16,
+   "puesto": 259,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 4,
+   "nombre": "Hepatitis aguda viral",
+   "esperadas": 0.16,
+   "puesto": 260,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Urología",
+   "tema": 1,
+   "nombre": "Anatomía",
+   "esperadas": 0.15,
+   "puesto": 261,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Reumatología",
+   "tema": 1,
+   "nombre": "Introducción",
+   "esperadas": 0.15,
+   "puesto": 262,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 26,
+   "nombre": "Prolapso genital",
+   "esperadas": 0.15,
+   "puesto": 263,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 7,
+   "nombre": "Anemias megaloblásticas",
+   "esperadas": 0.14,
+   "puesto": 264,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Reumatología",
+   "tema": 5,
+   "nombre": "Enfermedad de Still y",
+   "esperadas": 0.14,
+   "puesto": 265,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Reumatología",
+   "tema": 15,
+   "nombre": "Artrosis",
+   "esperadas": 0.14,
+   "puesto": 266,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Dermatología",
+   "tema": 5,
+   "nombre": "Paniculitis",
+   "esperadas": 0.14,
+   "puesto": 267,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 1,
+   "nombre": "Anatomía y fisiología hepática",
+   "esperadas": 0.13,
+   "puesto": 268,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 7,
+   "nombre": "Insuficiencia hepática aguda y grave",
+   "esperadas": 0.13,
+   "puesto": 269,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 5,
+   "nombre": "Hepatitis viral crónica",
+   "esperadas": 0.12,
+   "puesto": 270,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 51,
+   "nombre": "Cirugía mínimamente invasiva",
+   "esperadas": 0.12,
+   "puesto": 271,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Digestivo y Cirugía General",
+   "tema": 22,
+   "nombre": "Gastritis crónica",
+   "esperadas": 0.12,
+   "puesto": 272,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 24,
+   "nombre": "Metrorragias",
+   "esperadas": 0.11,
+   "puesto": 273,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 17,
+   "nombre": "Fármacos y embarazo",
+   "esperadas": 0.11,
+   "puesto": 274,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Urología",
+   "tema": 13,
+   "nombre": "Trasplante renal. Aspectos quirúrgicos",
+   "esperadas": 0.11,
+   "puesto": 275,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 1,
+   "nombre": "Anemias. Generalidades",
+   "esperadas": 0.11,
+   "puesto": 276,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 21,
+   "nombre": "Terapia transfusional",
+   "esperadas": 0.11,
+   "puesto": 277,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Ginecología y Obstetricia",
+   "tema": 13,
+   "nombre": "Parto postérmino",
+   "esperadas": 0.11,
+   "puesto": 278,
+   "tercio_alto": false
+  },
+  {
+   "asig": "Hematología",
+   "tema": 17,
+   "nombre": "Trombocitopatías",
+   "esperadas": 0.11,
+   "puesto": 279,
+   "tercio_alto": false
+  }
+ ]
+}

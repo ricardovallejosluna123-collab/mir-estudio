@@ -1,5 +1,5 @@
 # CD T6 · Repaso 2/2 (Top 04) · Hoy: 3/4
-**Taquicardia paroxística, WPW, taquicardia ventricular, QT largo y desfibrilador** · Manual CD (Cardiología) págs. 83-90 · 10 preguntas del Libro Gordo aquí · **Cierra el repaso de taquicardias**
+**Taquicardia paroxística, WPW, taquicardia ventricular, QT largo y desfibrilador** · Manual CD (Cardiología) págs. 83-90 · 9 preguntas del Libro Gordo aquí · **Cierra el repaso de taquicardias**
 
 **Siglas del bloque**
 - **ECG**: electrocardiograma · **FA**: fibrilación auricular · **AV**: auriculoventricular

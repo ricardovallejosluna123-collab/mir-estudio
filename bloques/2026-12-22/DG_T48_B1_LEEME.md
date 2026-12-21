@@ -9,5 +9,5 @@ Teóricas: 1 atelectasia; ITU, neumonía, flebitis (y TEP); fuga · 2 ¿pus o he
 11 D: día 1, base con hipoventilación, estable = atelectasia. A) no es infección · B) demasiado pronto para fuga · C) herida limpia.
 12 A: absceso de herida: lo que cura es drenar. B) retrasa · C) nada apunta al TEP · D) son para el queloide.
 13 C: fuga con sepsis. A) solo si es pequeña y sin taquicardia ni hipotensión · B) no controla el foco · D) retrasa.
-14 D: colon izquierdo + peritonitis + aminas + desnutrido + corticoides = estoma (Hartmann). A) y B) alta probabilidad de fuga · C) dejaría el tránsito cortado.
+14 D: colon izquierdo + peritonitis + aminas + desnutrido + corticoides = estoma (Hartmann). A) y B) alta probabilidad de fuga · C) el drenaje no evita la fuga en un paciente así.
 Libro Gordo: 6/6 (2025 #129 y #171, 2024 #134 y #140, 2022 #140 → sorpresa, 2020 #130 → sorpresa).

@@ -10,4 +10,4 @@ Teóricas: 1 revive, evita, ánimo y cognición negativos, alerta · 2 un mes; e
 12 B. A) no queda satisfecha · C) come bien y peso normal · D) sufre y tiene tratamiento.
 13 A: < 3 meses tras un problema cotidiano. B) no hay trauma ni flashbacks · C) no llega a 6 meses · D) conserva el disfrute.
 14 D: egosintónico, sin obsesiones. A) habría angustia y rituales · B) no hay preocupación por todo · C) no acumula.
-Libro Gordo: 2025 #72, 2021 #88, 2020 #87, 2019 #184, 2019 #190 (5) → 12/12 con el B1; 2023 #92 va en el B3.
+Libro Gordo: 2025 #72, 2021 #88, 2020 #87, 2019 #184, 2019 #190 (5) → 12/13 con el B1; la 13.ª, 2023 #92, va en el B3.

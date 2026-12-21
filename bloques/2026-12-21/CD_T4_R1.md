@@ -1,5 +1,5 @@
 # CD T4 · Repaso 1/2 (Top 01) · Hoy: 1/5
-**Cardiopatía isquémica: angina, síndrome coronario crónico, revascularización y prevención** · Manual CD (Cardiología) págs. 39-48 y 54-55 · 11 preguntas del Libro Gordo aquí (27 en el tema)
+**Cardiopatía isquémica: angina, síndrome coronario crónico, revascularización y prevención** · Manual CD (Cardiología) págs. 39-48 y 54-55 · 11 preguntas del Libro Gordo aquí (24 en el tema)
 
 *Repaso híbrido: 15 minutos de recuerdo y luego preguntas. Solo te re-explico lo que falles.*
 

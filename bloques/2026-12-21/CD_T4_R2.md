@@ -1,5 +1,5 @@
 # CD T4 · Repaso 2/2 (Top 01) · Hoy: 2/5
-**Síndrome coronario agudo: ECG, reperfusión y complicaciones del infarto** · Manual CD (Cardiología) págs. 48-57 · 12 preguntas del Libro Gordo aquí (27 en el tema)
+**Síndrome coronario agudo: ECG, reperfusión y complicaciones del infarto** · Manual CD (Cardiología) págs. 48-57 · 12 preguntas del Libro Gordo aquí (24 en el tema)
 
 **Siglas del bloque**
 - **SCA**: síndrome coronario agudo · **SCASEST / SCACEST**: sin / con elevación del ST

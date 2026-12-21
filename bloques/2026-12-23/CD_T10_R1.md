@@ -1,5 +1,5 @@
 # CD T10 · Repaso 1/1 (Top 03) · Hoy: 1/4
-**Aorta y arterias: aneurisma, disección, embolia y claudicación** · Manual CD (Cardiología) págs. 121-133 · 11 preguntas del Libro Gordo aquí (18 en el tema)
+**Aorta y arterias: aneurisma, disección, embolia y claudicación** · Manual CD (Cardiología) págs. 121-133 · 11 preguntas del Libro Gordo aquí (20 en el tema)
 
 *Repaso híbrido: 15 minutos de recuerdo y luego preguntas. Solo te re-explico lo que falles.*
 
