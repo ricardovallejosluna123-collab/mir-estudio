@@ -8,8 +8,9 @@ sp=util.spec_from_file_location('nuc',A+'/modo_concentracion/nucleo.py');n=util.
 K=lambda e,t:n.clasificar(e,t,cfg)
 for e,t,r in [('chrome.exe','Inicio / X - Google Chrome','distraccion'),('chrome.exe','Zelda lofi - YouTube - Google Chrome','distraccion'),('msedge.exe','Claude AI review - YouTube','distraccion'),
  ('chrome.exe','Estudio MIR: bloques del día - Claude - Google Chrome','ok'),('chrome.exe','(3) WhatsApp - Google Chrome','whatsapp'),('WhatsApp.exe','WhatsApp','whatsapp'),('WhatsApp.Root.exe','','whatsapp'),
- ('ApplicationFrameHost.exe','WhatsApp','whatsapp'),('claude.exe','Claude','ok'),('explorer.exe','','ok'),('chrome.exe','El Comercio - Noticias','distraccion'),('chrome.exe','Campus AMIR','ok'),('chrome.exe','Pilates en Miramar','distraccion'),('steam.exe','Steam','distraccion'),('Spotify.exe','Jazz','ok')]:
+ ('ApplicationFrameHost.exe','WhatsApp','whatsapp'),('claude.exe','Claude','ok'),('explorer.exe','','distraccion'),('explorer.exe','Program Manager','distraccion'),('explorer.exe','Descargas','ok'),('Taskmgr.exe','Administrador de tareas','ok'),('chrome.exe','El Comercio - Noticias','distraccion'),('chrome.exe','Campus AMIR','ok'),('chrome.exe','Pilates en Miramar','distraccion'),('steam.exe','Steam','distraccion'),('Spotify.exe','Jazz','ok')]:
     assert K(e,t)==r,(e,t,K(e,t))
+assert n.clasificar('claude.exe','Claude',cfg,True)=='distraccion' and n.clasificar('chrome.exe','x - Claude',cfg,True)=='distraccion' and n.clasificar('WhatsApp.exe','',cfg,True)=='whatsapp' and n.clasificar('Taskmgr.exe','',cfg,True)=='ok'
 def corre(s,t,clase,seg):
     o=[]
     for _ in range(seg): t+=1;o.append(s.paso(t,clase)[0])
@@ -35,12 +36,24 @@ F=[None,'anki','Anki',True];mini=[];mc.ventanas.delante=lambda:tuple(F);mc.venta
 R=[1000.0];mc.time=types.SimpleNamespace(time=lambda:R[0])
 def av(k):
     for _ in range(k): R[0]+=1;mc._tick()
-mc.empezar(120,True,cfg['musica'][0][1]);assert ab;R[0]+=100;mc._cuenta();av(3);assert mc._S['barra'].m.text()=='1 tarjetas'
+mc._S['pos']=None;mc.empezar(120,True,cfg['musica'][0][1],False);assert ab;R[0]+=100;mc._cuenta();av(3);assert mc._S['barra'].m.text()=='1 tarjetas'
 F[:]=[7,'claude.exe','Claude',False];av(2);F[:]=[9,'chrome.exe','Inicio / X - Google Chrome',False];av(3)
-b=mc._S['barra'];print('barra:',b.t.text(),b.m.text());b.grab().save('/tmp/w/barra1.png');av(3);assert mini==[9] and tr==[7]
-F[:]=[11,'WhatsApp.exe','WhatsApp',False];av(2);assert b.w.isVisible();b.grab().save('/tmp/w/barra2.png')
+b=mc._S['barra'];print('barra:',b.t.text(),b.m.text());b.grab().save('/tmp/w/barra1.png');av(3);assert mini==[9] and tr==[7],(mini,tr)
+F[:]=[11,'WhatsApp.exe','Llamada',False];av(2);assert b.w.isVisible();b.grab().save('/tmp/w/barra2.png')
 F[:]=[7,'claude.exe','Claude',False];R[0]=1000+3310;av(1);assert b.d.isVisible();b.grab().save('/tmp/w/barra3.png')
 R[0]=1000+7201;av(1);assert mc._S['s'] is None and inf;print(inf[-1])
+# --- versión 2: solo Anki + ventanita de WhatsApp
+V=[];mc.ventanas.buscar_whatsapp=lambda:33;mc.ventanas.ventanita=lambda h,a,x,y,z:V.append((h,x,y));sol=[];mc.ventanas.soltar=sol.append;P=[];mc.askUser=lambda *a,**k:(P.append(a[0]),True)[1]
+F[:]=[None,'anki','Anki',True];mini.clear();tr.clear();mc.empezar(25,True,None,True);av(2);assert w.isMaximized()
+F[:]=[7,'claude.exe','Claude',False];av(6);assert mini==[7] and tr==[int(w.winId())],(mini,tr)          # Claude también vuelve en «solo Anki»
+F[:]=[5,'explorer.exe','Program Manager',False];w.showMinimized();mini.clear();av(6);assert mini==[] and w.isMaximized()   # minimizar Anki → vuelve
+F[:]=[None,'anki','Anki',True];mc._S['barra'].a.click();assert V[-1]==(33,460,560) and mc._S['wa_h']==33;av(2);b=mc._S['barra'];print(b.a.text(),'|',b.m.text());b.grab().save('/tmp/w/b4.png')
+F[:]=[33,'WhatsApp.exe','WhatsApp',False];av(181);assert sol==[33] and mc._S['wa_h'] is None               # a los 3 min se cierra sola
+F[:]=[None,'anki','Anki',True];av(1);print(b.a.text());b.grab().save('/tmp/w/b5.png');nv=len(V);b.a.click();assert P and len(V)==nv+1;av(290);assert mc._S['wa_h']==33;av(15);assert mc._S['wa_h'] is None
+av(620);F[:]=[33,'WhatsApp.exe','WhatsApp',False];nv=len(V);av(2);assert len(V)==nv+1;b.a.click();assert mc._S['wa_h'] is None     # desde una notificación
+F[:]=[None,'anki','Anki',True];av(1);mc._terminar(False)
+# sin la aplicación: navegador
+mc.ventanas.buscar_whatsapp=lambda:None;mc.ventanas.hay_whatsapp=lambda:False;mc.empezar(25,True,None,True);mc._S['barra'].a.click();assert ab[-1]=='https://web.whatsapp.com';mc._terminar(False);print('versión 2 bien')
 # error interno → se apaga solo
 mc.empezar(25,True);mc.ventanas.delante=lambda:1/0;av(6);assert mc._S['s'] is None and 'apagado por un error' in inf[-1]
 mc.ventanas.delante=lambda:tuple(F);mc.empezar(25,True);mc._cierre();assert mc._S['s'] is None

@@ -9,21 +9,36 @@ def _hay(palabra, titulo):
     return re.search(r"(?<!\w)" + re.escape(palabra.lower()) + r"(?!\w)", titulo) is not None
 
 
-def clasificar(exe, titulo, cfg):
+SISTEMA = ("taskmgr.exe", "consent.exe", "lockapp.exe", "logonui.exe", "searchhost.exe", "startmenuexperiencehost.exe",
+           "shellexperiencehost.exe", "shellhost.exe", "textinputhost.exe")
+
+
+def es_escritorio(exe, titulo):
+    return (exe or "").lower() == "explorer.exe" and (titulo or "").strip().lower() in ("", "program manager")
+
+
+def clasificar(exe, titulo, cfg, solo_anki=False):
+    """Anki no pasa por aquí. solo_anki: solo se permiten Anki y WhatsApp (y lo propio de Windows)."""
     exe, t = (exe or "").lower(), (titulo or "").lower()
     if "whatsapp" in exe:
         return WHATSAPP
+    if exe in SISTEMA:
+        return OK
+    if es_escritorio(exe, titulo):
+        return DISTRACCION      # quedarse en el escritorio también cuenta: se vuelve a Anki
     if exe in [x.lower() for x in cfg["navegadores"]]:
         if any(_hay(p, t) for p in cfg["paginas_bloqueadas"]):
             return DISTRACCION
         if _hay("whatsapp", t):
             return WHATSAPP
-        return OK if any(_hay(p, t) for p in cfg["paginas_permitidas"]) else DISTRACCION
+        return OK if not solo_anki and any(_hay(p, t) for p in cfg["paginas_permitidas"]) else DISTRACCION
     if exe == "applicationframehost.exe" and _hay("whatsapp", t):
         return WHATSAPP
     if exe in [x.lower() for x in cfg["programas_bloqueados"]]:
         return DISTRACCION
-    return OK      # todo lo demás (Anki, Claude, explorador, llamadas…) se deja en paz
+    if not exe:
+        return OK      # no se pudo saber qué es: se deja en paz
+    return DISTRACCION if solo_anki else OK
 
 
 class Sesion:
@@ -65,6 +80,24 @@ class Sesion:
     def ampliar_whatsapp(self, ahora):
         base = self.wa_hasta if self.wa_hasta and self.wa_hasta > ahora else ahora
         self.wa_hasta = base + self.cfg["whatsapp_ampliacion_minutos"] * 60
+
+    def abrir_whatsapp(self, ahora):
+        """True si se puede entrar ya; False si hay que esperar"""
+        if self.wa_hasta is not None and self.wa_hasta > ahora:
+            return True
+        if ahora < self.wa_libre:
+            return False
+        self.wa_hasta = ahora + self.cfg["whatsapp_minutos"] * 60
+        self.r["visitas_whatsapp"] += 1
+        return True
+
+    def cerrar_whatsapp(self, ahora):
+        if self.wa_hasta is not None:
+            self.wa_hasta = None
+            self.wa_libre = ahora + self.cfg["whatsapp_espera_minutos"] * 60
+
+    def espera_whatsapp(self, ahora):
+        return 0 if self.wa_hasta is not None else max(0, self.wa_libre - ahora)
 
     def acabar_descanso(self, ahora):
         """vuelve antes: el tiempo que sobra se quita del final"""

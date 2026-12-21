@@ -16,10 +16,39 @@ if ES_WINDOWS:
     u.IsWindow.argtypes = [w.HWND]
     u.IsIconic.argtypes = [w.HWND]
     u.SetForegroundWindow.argtypes = [w.HWND]
+    u.SetWindowPos.argtypes = [w.HWND, w.HWND, ctypes.c_int, ctypes.c_int, ctypes.c_int, ctypes.c_int, w.UINT]
+    u.GetWindowRect.argtypes = [w.HWND, ctypes.POINTER(w.RECT)]
+    u.IsWindowVisible.argtypes = [w.HWND]
+    u.MonitorFromWindow.argtypes = [w.HWND, w.DWORD]
+    u.MonitorFromWindow.restype = w.HANDLE
+    u.keybd_event.argtypes = [w.BYTE, w.BYTE, w.DWORD, ctypes.c_size_t]
+
+    class _MI(ctypes.Structure):
+        _fields_ = [("cbSize", w.DWORD), ("rcMonitor", w.RECT), ("rcWork", w.RECT), ("dwFlags", w.DWORD)]
+    u.GetMonitorInfoW.argtypes = [w.HANDLE, ctypes.POINTER(_MI)]
+    _ENUM = ctypes.WINFUNCTYPE(w.BOOL, w.HWND, w.LPARAM)
+    u.EnumWindows.argtypes = [_ENUM, w.LPARAM]
     k.OpenProcess.argtypes = [w.DWORD, w.BOOL, w.DWORD]
     k.OpenProcess.restype = w.HANDLE
     k.CloseHandle.argtypes = [w.HANDLE]
     k.QueryFullProcessImageNameW.argtypes = [w.HANDLE, w.DWORD, w.LPWSTR, ctypes.POINTER(w.DWORD)]
+
+
+def _datos(h):
+    """(exe, titulo, es_anki) de una ventana"""
+    t = ctypes.create_unicode_buffer(512)
+    u.GetWindowTextW(h, t, 512)
+    pid = w.DWORD()
+    u.GetWindowThreadProcessId(h, ctypes.byref(pid))
+    if pid.value == os.getpid():
+        return "anki", t.value, True
+    exe, p = "", k.OpenProcess(0x1000, False, pid.value)
+    if p:
+        b, n = ctypes.create_unicode_buffer(1024), w.DWORD(1024)
+        if k.QueryFullProcessImageNameW(p, 0, b, ctypes.byref(n)):
+            exe = os.path.basename(b.value)
+        k.CloseHandle(p)
+    return exe, t.value, False
 
 
 def delante():
@@ -29,19 +58,65 @@ def delante():
     h = u.GetForegroundWindow()
     if not h:
         return None, "", "", False
-    t = ctypes.create_unicode_buffer(512)
-    u.GetWindowTextW(h, t, 512)
-    pid = w.DWORD()
-    u.GetWindowThreadProcessId(h, ctypes.byref(pid))
-    if pid.value == os.getpid():
-        return h, "anki", t.value, True
-    exe, p = "", k.OpenProcess(0x1000, False, pid.value)
-    if p:
-        b, n = ctypes.create_unicode_buffer(1024), w.DWORD(1024)
-        if k.QueryFullProcessImageNameW(p, 0, b, ctypes.byref(n)):
-            exe = os.path.basename(b.value)
-        k.CloseHandle(p)
-    return h, exe, t.value, False
+    return (h,) + _datos(h)
+
+
+def buscar_whatsapp():
+    """Ventana de la aplicación de WhatsApp (no la del navegador), o None"""
+    if not ES_WINDOWS:
+        return None
+    r = []
+
+    def f(h, _):
+        if u.IsWindowVisible(h):
+            exe, t, mia = _datos(h)
+            exe = exe.lower()
+            if t and not mia and ("whatsapp" in exe or (exe == "applicationframehost.exe" and "whatsapp" in t.lower())):
+                r.append(h)
+        return True
+    u.EnumWindows(_ENUM(f), 0)
+    return r[0] if r else None
+
+
+def hay_whatsapp():
+    """¿Está instalada la aplicación? (el enlace whatsapp: está registrado en Windows)"""
+    if not ES_WINDOWS:
+        return False
+    import winreg
+    for raiz, ruta in ((winreg.HKEY_CLASSES_ROOT, "whatsapp"), (winreg.HKEY_CURRENT_USER, r"Software\Classes\whatsapp")):
+        try:
+            winreg.CloseKey(winreg.OpenKey(raiz, ruta))
+            return True
+        except OSError:
+            pass
+    return False
+
+
+def abrir_whatsapp():
+    os.startfile("whatsapp:")
+
+
+def ventanita(h, h_anki, ancho, alto, hueco):
+    """Pone la ventana pequeña abajo a la derecha, por encima de las demás"""
+    if not (ES_WINDOWS and h and u.IsWindow(h)):
+        return
+    mi = _MI()
+    mi.cbSize = ctypes.sizeof(_MI)
+    u.GetMonitorInfoW(u.MonitorFromWindow(h_anki, 2), ctypes.byref(mi))
+    a = mi.rcWork
+    u.ShowWindow(h, 9)
+    u.SetWindowPos(h, w.HWND(-1), a.right - ancho, a.top, ancho, alto, 0x40)
+    r = w.RECT()          # WhatsApp puede imponer un tamaño mínimo: se coloca con el que haya quedado
+    u.GetWindowRect(h, ctypes.byref(r))
+    u.SetWindowPos(h, w.HWND(-1), a.right - (r.right - r.left), max(a.top, a.bottom - (r.bottom - r.top) - hueco), 0, 0, 0x41)
+    traer(h)
+
+
+def soltar(h):
+    """Deja la ventana como una normal y la minimiza"""
+    if ES_WINDOWS and h and u.IsWindow(h):
+        u.SetWindowPos(h, w.HWND(-2), 0, 0, 0, 0, 0x13)
+        u.ShowWindow(h, 6)
 
 
 def minimizar(h):
@@ -54,5 +129,9 @@ def traer(h):
         if u.IsIconic(h):
             u.ShowWindow(h, 9)
         u.SetForegroundWindow(h)
+        if u.GetForegroundWindow() != h:      # Windows a veces no deja cambiar de ventana: con Alt sí
+            u.keybd_event(0x12, 0, 0, 0)
+            u.keybd_event(0x12, 0, 2, 0)
+            u.SetForegroundWindow(h)
         return True
     return False

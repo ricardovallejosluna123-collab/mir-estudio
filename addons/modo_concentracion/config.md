@@ -6,3 +6,5 @@
 **paginas_permitidas**: palabras del título de la pestaña que se permiten en el navegador (p. ej. añade "pubmed").
 **paginas_bloqueadas**: mandan sobre las permitidas.
 **musica**: lista de ["nombre", "enlace"]. Cambia los enlaces por los tuyos.
+
+**whatsapp_ancho** y **whatsapp_alto**: tamaño de la ventanita de WhatsApp.

@@ -334,3 +334,7 @@
 - Atascadas: primero él revisa las 27 del artefacto (lleva 1) y luego se sigue con las 467. No adelantar.
 - Test de método: preguntó otra vez qué es; explicado como «cambiar 3 tarjetas por un minitest a la semana». Falta su OK.
 - **Perfil de estudio con sus datos** (`analisis/2026-12-21/perfil.py`, `perfil2.py`): 1 cosa por tarjeta (≈ +6 puntos); la MISMA tarjeta sale 4,8 puntos peor pasadas las 300 primeras del día (IC 3,6-6,1); mini simulacros: seguras 13/13, dudosas 18/28, al azar 3/12; casos de los bloques del 13 al 20 dic: antes de medianoche 107/147 (73 %), después 9/23 (39 %, solo 3 bloques: pista, no prueba).
+
+## 21 dic, ~15:40 · Modo concentración v2 (pedido de Ricardo tras probar la v1)
+- Dos modos: «Tarjetas: solo Anki» (si minimiza o se va, a los 4 s vuelve a Anki maximizado) y «Bloques: Anki y Claude». Botón WhatsApp: ventanita de WhatsApp para Windows abajo a la derecha (460×560), 3 min, 10 de espera, «Es del trabajo» +5. Sin la aplicación: se abre en el navegador.
+- Probado con ventanas simuladas; lo de Windows (ventanita, volver al frente) FALTA que lo confirme él. Prueba: `addons/pruebas/probar_concentracion.py`.

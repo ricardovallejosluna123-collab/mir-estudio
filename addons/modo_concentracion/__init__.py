@@ -4,12 +4,12 @@ Se permiten Anki, Claude y WhatsApp (con tiempo). No cierra programas ni toca tu
 import os, json, time, datetime
 from aqt import mw, gui_hooks
 from aqt.qt import *
-from aqt.utils import openLink, showInfo, tooltip
+from aqt.utils import askUser, openLink, showInfo, tooltip
 from . import nucleo, ventanas
 
 _dir = os.path.dirname(__file__)
 _uf = os.path.join(_dir, "user_files")
-_S = {"s": None, "barra": None, "timer": None, "ultima_ok": None, "tarjetas": 0, "errores": 0, "estado": None, "avisado": False}
+_S = {"s": None, "barra": None, "timer": None, "ultima_ok": None, "tarjetas": 0, "errores": 0, "estado": None, "solo": True, "wa_h": None, "pos": None}
 
 
 def _cfg():
@@ -37,6 +37,7 @@ class Barra(QWidget):
         self.m.setMinimumWidth(170)
         l.addWidget(self.t)
         l.addWidget(self.m)
+        self.a = self._b(l, "WhatsApp", _whatsapp)
         self.w = self._b(l, "Es del trabajo", _ampliar)
         self.d = self._b(l, "Volver ya", _acabar_descanso)
         self.u = self._b(l, "Música", _menu_musica)
@@ -56,16 +57,71 @@ class Barra(QWidget):
     def mouseMoveEvent(self, e):
         if self._p is not None:
             self.move(e.globalPosition().toPoint() - self._p)
+            _S["pos"] = self.pos()
 
     def mouseReleaseEvent(self, e):
         self._p = None
 
-    def pon(self, tiempo, mensaje, estado, wa):
+    def pon(self, tiempo, mensaje, estado, wa, abierta=False, espera=0):
+        self.a.setText("Cerrar WhatsApp" if abierta else "WhatsApp en %s" % nucleo.mmss(espera) if espera and estado == "estudio" else "WhatsApp")
+        if self._p is None and _S["pos"] is None:
+            QTimer.singleShot(0, self.colocar)
         self.t.setText(tiempo)
         self.m.setText(mensaje)
         self.w.setVisible(wa)
         self.d.setVisible(estado == "descanso")
         self.adjustSize()
+
+
+    def colocar(self):
+        """abajo a la derecha, por encima de los botones de Anki"""
+        if _S["pos"] is None:
+            g = mw.screen().availableGeometry()
+            self.move(g.right() - self.width() - 12, g.bottom() - self.height() - 64)
+
+
+def _abrir_ventanita(intentos=0):
+    """WhatsApp de escritorio, pequeño y abajo. Si no está instalado, en el navegador."""
+    if not _S["s"]:
+        return
+    h = ventanas.buscar_whatsapp()
+    if h:
+        c = _cfg()
+        r = mw.devicePixelRatioF()
+        ventanas.ventanita(h, int(mw.winId()), int(c["whatsapp_ancho"] * r), int(c["whatsapp_alto"] * r), int(125 * r))
+        _S["wa_h"] = h
+    elif intentos == 0 and not ventanas.hay_whatsapp():
+        _S["s"].pase_hasta = time.time() + 15
+        openLink("https://web.whatsapp.com")
+        tooltip("No encuentro WhatsApp para Windows: lo abro en el navegador. Con la aplicación instalada saldría en pequeño, abajo.", period=7000)
+    elif intentos < 20:
+        if intentos == 0:
+            _S["s"].pase_hasta = time.time() + 15
+            ventanas.abrir_whatsapp()
+        QTimer.singleShot(500, lambda: _abrir_ventanita(intentos + 1))
+
+
+def _cerrar_ventanita():
+    h, _S["wa_h"] = _S["wa_h"], None
+    if h:
+        ventanas.soltar(h)
+        _traer_estudio()
+
+
+def _whatsapp():
+    s = _S["s"]
+    if not s:
+        return
+    ahora = time.time()
+    if _S["wa_h"]:
+        s.cerrar_whatsapp(ahora)
+        return _cerrar_ventanita()
+    if s.estado(ahora) == "estudio" and not s.abrir_whatsapp(ahora):
+        mw.activateWindow()
+        if not askUser("Te quedan %s de espera para WhatsApp.\n\n¿Es del trabajo?" % nucleo.mmss(s.espera_whatsapp(ahora)), parent=mw, defaultno=True):
+            return
+        s.ampliar_whatsapp(time.time())
+    _abrir_ventanita()
 
 
 def _ampliar():
@@ -102,14 +158,23 @@ def _salir():
         _terminar(False)
 
 
-def _volver(h_mal):
-    ventanas.minimizar(h_mal)
-    h = _S["ultima_ok"]
-    if not (h and ventanas.traer(h)):
-        if mw.isMinimized():
-            mw.showNormal()
-        mw.raise_()
-        mw.activateWindow()
+def _traer_estudio():
+    h = None if _S["solo"] else _S["ultima_ok"]
+    if h and ventanas.traer(h):
+        return
+    if _S["solo"]:
+        mw.showMaximized()
+    elif mw.isMinimized():
+        mw.showNormal()
+    ventanas.traer(int(mw.winId()))
+    mw.raise_()
+    mw.activateWindow()
+
+
+def _volver(h_mal, escritorio):
+    if not escritorio:
+        ventanas.minimizar(h_mal)
+    _traer_estudio()
 
 
 def _tick():
@@ -126,18 +191,30 @@ def _tick():
                 QApplication.beep()
             _S["estado"] = e
         h, exe, titulo, es_anki = ventanas.delante()
-        clase = nucleo.OK if es_anki or h is None else nucleo.clasificar(exe, titulo, s.cfg)
-        if clase == nucleo.OK and h and exe.lower() not in ("explorer.exe", "searchhost.exe", "startmenuexperiencehost.exe", "shellexperiencehost.exe"):
+        escritorio = nucleo.es_escritorio(exe, titulo) or h is None
+        if h is None:
+            clase = nucleo.DISTRACCION if mw.isMinimized() else nucleo.OK
+        else:
+            clase = nucleo.OK if es_anki else nucleo.clasificar(exe, titulo, s.cfg, _S["solo"])
+        if clase == nucleo.OK and h and exe.lower() not in nucleo.SISTEMA and exe.lower() != "explorer.exe":
             _S["ultima_ok"] = h
         orden, seg = s.paso(ahora, clase)
+        if orden == "whatsapp" and not _S["wa_h"] and "whatsapp" in exe.lower() and titulo.strip().lower() == "whatsapp":
+            _abrir_ventanita(1)      # entró desde una notificación: también en pequeño (las llamadas no se tocan)
+        if _S["wa_h"] and s.wa_hasta is None and e == "estudio":      # se acabó el tiempo de WhatsApp
+            _cerrar_ventanita()
+            orden = "nada"
         msg = "Descanso: todo libre" if e == "descanso" else "%d tarjetas" % _S["tarjetas"]
         if orden == "aviso":
             msg = "Vuelve al estudio: %d" % (int(seg) + 1)
         elif orden == "whatsapp":
             msg = "WhatsApp: quedan %s" % nucleo.mmss(seg)
         elif orden == "volver":
-            _volver(h)
-        _S["barra"].pon(nucleo.mmss(s.queda(ahora)), msg, e, clase == nucleo.WHATSAPP and e == "estudio")
+            _volver(h, escritorio)
+        if _S["wa_h"] and s.wa_hasta:
+            msg = "WhatsApp: quedan %s" % nucleo.mmss(s.wa_hasta - ahora)
+        _S["barra"].pon(nucleo.mmss(s.queda(ahora)), msg, e, e == "estudio" and (clase == nucleo.WHATSAPP or bool(_S["wa_h"])),
+                        bool(_S["wa_h"]), s.espera_whatsapp(ahora))
         _S["errores"] = 0
     except Exception as ex:
         _S["errores"] += 1
@@ -167,6 +244,9 @@ def _terminar(completa):
     _S["s"] = None
     if _S["timer"]:
         _S["timer"].stop()
+    if _S["wa_h"]:                       # deja WhatsApp como estaba
+        ventanas.soltar(_S["wa_h"])
+        _S["wa_h"] = None
     if _S["barra"]:
         _S["barra"].hide()
         _S["barra"].deleteLater()
@@ -182,13 +262,15 @@ def _terminar(completa):
         r["visitas_whatsapp"], round(r["seg_whatsapp"] / 60)), title="Modo concentración")
 
 
-def empezar(minutos, descanso, musica=None):
+def empezar(minutos, descanso, musica=None, solo=True):
     c = _cfg()
-    _S.update(s=nucleo.Sesion(c, time.time(), minutos, descanso), tarjetas=0, errores=0, estado=None, ultima_ok=None)
+    _S.update(s=nucleo.Sesion(c, time.time(), minutos, descanso), tarjetas=0, errores=0, estado=None, ultima_ok=None, solo=solo, wa_h=None)
     b = _S["barra"] = Barra()
     b.pon("", "", "estudio", False)
-    g = mw.screen().availableGeometry()
-    b.move(g.center().x() - b.width() // 2, g.top() + 4)
+    if solo:
+        mw.showMaximized()
+    if _S["pos"] is not None:
+        b.move(_S["pos"])
     b.show()
     if _S["timer"] is None:
         _S["timer"] = QTimer(mw)
@@ -219,10 +301,14 @@ def _dialogo():
     mu.addItem("Sin música o ya la tengo puesta", "")
     for n, url in c["musica"]:
         mu.addItem(n, url)
+    q = QComboBox()
+    q.addItem("Tarjetas: solo Anki", True)
+    q.addItem("Bloques: Anki y Claude", False)
+    l.addRow("Voy a hacer", q)
     l.addRow("Duración", t)
     l.addRow("", de)
     l.addRow("Música", mu)
-    x = QLabel("Permitido: Anki, Claude, AMIR y WhatsApp (%d min por visita).\nSe minimiza el resto del navegador. Siempre puedes salir." % c["whatsapp_minutos"])
+    x = QLabel("Si minimizas o te vas a otra ventana, en unos segundos vuelves.\nWhatsApp: %d min por visita, en pequeño y abajo. Siempre puedes salir." % c["whatsapp_minutos"])
     l.addRow(x)
     b = QDialogButtonBox(QDialogButtonBox.StandardButton.Ok | QDialogButtonBox.StandardButton.Cancel)
     b.button(QDialogButtonBox.StandardButton.Ok).setText("Empezar")
@@ -231,7 +317,7 @@ def _dialogo():
     b.rejected.connect(d.reject)
     l.addRow(b)
     if d.exec():
-        empezar(t.currentData(), de.isChecked(), mu.currentData())
+        empezar(t.currentData(), de.isChecked(), mu.currentData(), q.currentData())
 
 
 def _cuenta(*_):
@@ -242,6 +328,9 @@ def _cuenta(*_):
 def _cierre(*_):
     if _S["s"]:
         _S["timer"].stop()
+        if _S["wa_h"]:
+            ventanas.soltar(_S["wa_h"])
+            _S["wa_h"] = None
         if _S["barra"]:
             _S["barra"].close()
         try:
