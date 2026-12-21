@@ -125,13 +125,22 @@ def minimizar(h):
 
 
 def traer(h):
-    if ES_WINDOWS and h and u.IsWindow(h):
-        if u.IsIconic(h):
-            u.ShowWindow(h, 9)
+    """La pone delante. Devuelve True si de verdad ha quedado delante."""
+    if not (ES_WINDOWS and h and u.IsWindow(h)):
+        return False
+    if u.IsIconic(h):
+        u.ShowWindow(h, 9)
+    u.SetForegroundWindow(h)
+    if u.GetForegroundWindow() != h:      # Windows a veces no deja cambiar de ventana: con Alt sí
+        u.keybd_event(0x12, 0, 0, 0)
+        u.keybd_event(0x12, 0, 2, 0)
         u.SetForegroundWindow(h)
-        if u.GetForegroundWindow() != h:      # Windows a veces no deja cambiar de ventana: con Alt sí
-            u.keybd_event(0x12, 0, 0, 0)
-            u.keybd_event(0x12, 0, 2, 0)
-            u.SetForegroundWindow(h)
-        return True
-    return False
+    if u.GetForegroundWindow() != h:      # último recurso: ponerla por encima de todas un instante
+        u.SetWindowPos(h, w.HWND(-1), 0, 0, 0, 0, 0x43)
+        u.SetWindowPos(h, w.HWND(-2), 0, 0, 0, 0, 0x43)
+        u.SetForegroundWindow(h)
+    return u.GetForegroundWindow() == h
+
+
+def existe(h):
+    return bool(ES_WINDOWS and h and u.IsWindow(h))

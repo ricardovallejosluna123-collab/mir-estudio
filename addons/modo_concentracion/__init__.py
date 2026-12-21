@@ -9,6 +9,7 @@ from . import nucleo, ventanas
 
 _dir = os.path.dirname(__file__)
 _uf = os.path.join(_dir, "user_files")
+VERSION = 3
 _S = {"s": None, "barra": None, "timer": None, "ultima_ok": None, "tarjetas": 0, "errores": 0, "estado": None, "solo": True, "wa_h": None, "pos": None}
 
 
@@ -124,6 +125,16 @@ def _whatsapp():
     _abrir_ventanita()
 
 
+def _log(txt):
+    """registro.txt: solo programa y orden (nunca el título de tus ventanas), para poder arreglar fallos"""
+    try:
+        os.makedirs(_uf, exist_ok=True)
+        with open(os.path.join(_uf, "registro.txt"), "a", encoding="utf-8") as f:
+            f.write(datetime.datetime.now().strftime("%H:%M:%S ") + txt + "\n")
+    except Exception:
+        pass
+
+
 def _ampliar():
     s = _S["s"]
     if s:
@@ -160,15 +171,17 @@ def _salir():
 
 def _traer_estudio():
     h = None if _S["solo"] else _S["ultima_ok"]
-    if h and ventanas.traer(h):
+    if h and ventanas.existe(h):
+        _log("volver a %s: %s" % (h, "bien" if ventanas.traer(h) else "NO quedó delante"))
         return
     if _S["solo"]:
         mw.showMaximized()
     elif mw.isMinimized():
         mw.showNormal()
-    ventanas.traer(int(mw.winId()))
+    ok = ventanas.traer(int(mw.winId()))
     mw.raise_()
     mw.activateWindow()
+    _log("volver a Anki: %s, minimizado=%s" % ("bien" if ok else "NO quedó delante", mw.isMinimized()))
 
 
 def _volver(h_mal, escritorio):
@@ -196,9 +209,15 @@ def _tick():
             clase = nucleo.DISTRACCION if mw.isMinimized() else nucleo.OK
         else:
             clase = nucleo.OK if es_anki else nucleo.clasificar(exe, titulo, s.cfg, _S["solo"])
+        if _S["solo"] and mw.isMinimized() and clase == nucleo.OK and exe.lower() not in nucleo.SISTEMA:
+            clase, escritorio = nucleo.DISTRACCION, True      # Anki minimizado: siempre se vuelve
         if clase == nucleo.OK and h and exe.lower() not in nucleo.SISTEMA and exe.lower() != "explorer.exe":
             _S["ultima_ok"] = h
         orden, seg = s.paso(ahora, clase)
+        linea = "%s · %s · %s%s" % (exe or "nada", clase, orden, " · Anki minimizado" if mw.isMinimized() else "")
+        if linea != _S.get("linea"):
+            _S["linea"] = linea
+            _log(linea)
         if orden == "whatsapp" and not _S["wa_h"] and "whatsapp" in exe.lower() and titulo.strip().lower() == "whatsapp":
             _abrir_ventanita(1)      # entró desde una notificación: también en pequeño (las llamadas no se tocan)
         if _S["wa_h"] and s.wa_hasta is None and e == "estudio":      # se acabó el tiempo de WhatsApp
@@ -218,6 +237,7 @@ def _tick():
         _S["errores"] = 0
     except Exception as ex:
         _S["errores"] += 1
+        _log("ERROR %r" % (ex,))
         if _S["errores"] >= 5:      # ante cualquier problema, se apaga solo y te deja libre
             _terminar(False)
             showInfo("El modo concentración se ha apagado por un error. Mándale esto a Claude:\n%r" % (ex,))
@@ -264,6 +284,11 @@ def _terminar(completa):
 
 def empezar(minutos, descanso, musica=None, solo=True):
     c = _cfg()
+    try:
+        os.remove(os.path.join(_uf, "registro.txt"))
+    except OSError:
+        pass
+    _log("versión %d · %d min · %s" % (VERSION, minutos, "solo Anki" if solo else "Anki y Claude"))
     _S.update(s=nucleo.Sesion(c, time.time(), minutos, descanso), tarjetas=0, errores=0, estado=None, ultima_ok=None, solo=solo, wa_h=None)
     b = _S["barra"] = Barra()
     b.pon("", "", "estudio", False)
@@ -288,7 +313,7 @@ def _dialogo():
         return showInfo("Este complemento solo funciona en Windows.")
     c = _cfg()
     d = QDialog(mw)
-    d.setWindowTitle("Modo concentración")
+    d.setWindowTitle("Modo concentración · versión %d" % VERSION)
     l = QFormLayout(d)
     t = QComboBox()
     for n, m in (("Prueba de 5 minutos", 5), ("25 minutos", 25), ("1 hora", 60), ("1 hora y media", 90), ("2 horas", 120)):

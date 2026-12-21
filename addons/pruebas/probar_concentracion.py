@@ -32,7 +32,7 @@ app=QApplication([]);w=QMainWindow();menu=w.menuBar().addMenu('Herramientas');w.
 w.addonManager=types.SimpleNamespace(addonConfigDefaults=lambda m:json.load(open(A+'/modo_concentracion/config.json')),getConfig=lambda m:None);aqt.mw=w;w.resize(900,600);w.show()
 import modo_concentracion as mc
 inf=[];mc.showInfo=lambda x,**k:inf.append(x);mc.tooltip=lambda *a,**k:None;ab=[];mc.openLink=ab.append
-F=[None,'anki','Anki',True];mini=[];mc.ventanas.delante=lambda:tuple(F);mc.ventanas.minimizar=mini.append;tr=[];mc.ventanas.traer=lambda h:(tr.append(h),True)[1]
+F=[None,'anki','Anki',True];mini=[];mc.ventanas.delante=lambda:tuple(F);mc.ventanas.minimizar=mini.append;tr=[];mc.ventanas.existe=bool;mc.ventanas.traer=lambda h:(tr.append(h),True)[1]
 R=[1000.0];mc.time=types.SimpleNamespace(time=lambda:R[0])
 def av(k):
     for _ in range(k): R[0]+=1;mc._tick()
@@ -46,7 +46,9 @@ R[0]=1000+7201;av(1);assert mc._S['s'] is None and inf;print(inf[-1])
 V=[];mc.ventanas.buscar_whatsapp=lambda:33;mc.ventanas.ventanita=lambda h,a,x,y,z:V.append((h,x,y));sol=[];mc.ventanas.soltar=sol.append;P=[];mc.askUser=lambda *a,**k:(P.append(a[0]),True)[1]
 F[:]=[None,'anki','Anki',True];mini.clear();tr.clear();mc.empezar(25,True,None,True);av(2);assert w.isMaximized()
 F[:]=[7,'claude.exe','Claude',False];av(6);assert mini==[7] and tr==[int(w.winId())],(mini,tr)          # Claude también vuelve en «solo Anki»
-F[:]=[5,'explorer.exe','Program Manager',False];w.showMinimized();mini.clear();av(6);assert mini==[] and w.isMaximized()   # minimizar Anki → vuelve
+F[:]=[5,'explorer.exe','Program Manager',False];w.showMinimized();mini.clear();av(6);assert mini==[] and w.isMaximized()
+F[:]=[1,'anki','Anki',True];w.showMinimized();av(6);assert mini==[] and w.isMaximized()   # Windows dice que Anki sigue delante, pero está minimizado
+   # minimizar Anki → vuelve
 F[:]=[None,'anki','Anki',True];mc._S['barra'].a.click();assert V[-1]==(33,460,560) and mc._S['wa_h']==33;av(2);b=mc._S['barra'];print(b.a.text(),'|',b.m.text());b.grab().save('/tmp/w/b4.png')
 F[:]=[33,'WhatsApp.exe','WhatsApp',False];av(181);assert sol==[33] and mc._S['wa_h'] is None               # a los 3 min se cierra sola
 F[:]=[None,'anki','Anki',True];av(1);print(b.a.text());b.grab().save('/tmp/w/b5.png');nv=len(V);b.a.click();assert P and len(V)==nv+1;av(290);assert mc._S['wa_h']==33;av(15);assert mc._S['wa_h'] is None
