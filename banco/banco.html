@@ -83,6 +83,16 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .tag.segura{background:var(--ok-soft);color:var(--ok)} .tag.dudosa{background:var(--doubt-soft);color:var(--doubt)} .tag.azar{background:var(--luck-soft);color:var(--luck)}
 .note{font-size:.88rem;color:var(--muted)}
 .empty{text-align:center;color:var(--muted);padding:28px 16px}
+/* Preguntas con imagen: rodear el hallazgo */
+.fig{display:flex;flex-direction:column;gap:8px}
+.ven{overflow:auto;border-radius:10px;border:1px solid var(--line);background:#000}
+.lz{position:relative;margin:0 auto}
+.lz img{display:block;width:100%;height:auto}
+.lz canvas{position:absolute;inset:0;width:100%;height:100%}
+.lz.dib canvas{cursor:crosshair;touch-action:none}
+.pide{margin:0;font-weight:600}
+.fig button{padding:5px 11px;font-size:.82rem;font-weight:500}
+.anot{max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}
 @media (prefers-reduced-motion:no-preference){.opt,.conf button{transition:background .15s,border-color .15s}}
 </style>
 
@@ -103,6 +113,33 @@ const CONF=[['segura','Segura'],['dudosa','Dudosa'],['azar','Al azar']];
 const L=['A','B','C','D'];
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=s=>{s=Math.max(0,Math.floor(s));const m=Math.floor(s/60),x=s%60;return String(m).padStart(2,'0')+':'+String(x).padStart(2,'0')};
+
+/* --- imagen con zona: q.img, q.imgA (anotada), q.w, q.h, q.pide, q.zonas=[{x,y,rx,ry}] en fracciones. El trazo se guarda como texto en it.t --- */
+const zonasDe=q=>(q.zonas||[]).map(z=>Array.isArray(z)?z:[z.x,z.y,z.rx,z.ry]);
+const trazo=it=>{try{return it&&it.t?JSON.parse(it.t):[]}catch(e){return []}};
+function figHtml(q,ro){if(!q.img)return '';return '<div class="fig"><div class="ven"><div class="lz'+(ro||!q.pide?'':' dib')+'" data-fig="'+esc(q.id)+'"><img src="'+esc(q.img)+'" alt="Imagen de la pregunta"><canvas></canvas></div></div>'+(q.pide&&!ro?'<p class="pide">✏️ '+esc(q.pide)+'</p>':'')+'<div class="row"><button data-zoom="'+esc(q.id)+'">Ampliar</button>'+(q.pide&&!ro?'<button data-borra="'+esc(q.id)+'">Borrar círculo</button><span class="note">Dibuja sobre la imagen con el ratón o el dedo.</span>':'')+'</div></div>'}
+function pintaFig(cv,q,t,ver){const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);cv.width=Math.max(1,r.width*d);cv.height=Math.max(1,r.height*d);const g=cv.getContext('2d'),W=cv.width,H=cv.height,u=Math.max(2.5,W/280);
+  if(ver)zonasDe(q).forEach(z=>{g.beginPath();g.ellipse(z[0]*W,z[1]*H,z[2]*W,z[3]*H,0,0,7);g.strokeStyle='#04251a';g.lineWidth=u*2;g.stroke();g.strokeStyle='#35e08a';g.lineWidth=u;g.setLineDash([u*4,u*2.5]);g.stroke();g.setLineDash([])});
+  if(t.length){g.beginPath();t.forEach((p,i)=>i?g.lineTo(p[0]*W,p[1]*H):g.moveTo(p[0]*W,p[1]*H));if(t.length>8)g.closePath();else if(t.length<3)g.arc(t[0][0]*W,t[0][1]*H,u*3,0,7);g.lineJoin='round';g.strokeStyle='#2b1c00';g.lineWidth=u*2;g.stroke();g.strokeStyle='#ffd21f';g.lineWidth=u;g.stroke()}}
+function montaFigs(ro){$view.querySelectorAll('[data-fig]').forEach(lz=>{const q=cur.preguntas.find(x=>x.id===lz.dataset.fig),cv=lz.querySelector('canvas'),im=lz.querySelector('img');let t=trazo(draft.items[q.id]),pin=false;
+  const pon=()=>pintaFig(cv,q,t,ro);im.addEventListener('load',pon);if(window.ResizeObserver)new ResizeObserver(pon).observe(lz);pon();
+  const zb=$view.querySelector('[data-zoom="'+CSS.escape(q.id)+'"]');if(zb)zb.onclick=()=>{const z=lz.style.width!=='220%';lz.style.width=z?'220%':'';zb.textContent=z?'Tamaño normal':'Ampliar';pon()};
+  if(ro||!q.pide)return;
+  const pt=e=>{const r=cv.getBoundingClientRect();return[Math.round((e.clientX-r.left)/r.width*1e3)/1e3,Math.round((e.clientY-r.top)/r.height*1e3)/1e3]};
+  const guarda=()=>{const it=draft.items[q.id]=draft.items[q.id]||{};const k=Math.ceil(t.length/150);it.t=t.length?JSON.stringify(t.filter((_,i)=>i%k===0)):null;queueSave()};
+  cv.addEventListener('pointerdown',e=>{e.preventDefault();cv.setPointerCapture(e.pointerId);t=[pt(e)];pin=true;pon()});
+  cv.addEventListener('pointermove',e=>{if(pin){t.push(pt(e));pon()}});
+  const fin=()=>{if(pin){pin=false;guarda();pon()}};cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+  $view.querySelector('[data-borra="'+CSS.escape(q.id)+'"]').onclick=()=>{t=[];guarda();pon()}})}
+/* 2 = zona correcta, 1 = cerca o círculo demasiado grande, 0 = fuera, null = sin marcar (misma medida que la Pizarra MIR) */
+function mide(t,Z,w,h){const A=t.map(p=>[p[0]*w,p[1]*h]),xs=A.map(p=>p[0]),ys=A.map(p=>p[1]),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),L=Math.hypot(w,h),toque=Math.max(x1-x0,y1-y0)<L*.015;
+ const cx=(x0+x1)/2,cy=(y0+y1)/2;let m=0;const den=p=>{let s=false;for(let i=0,j=A.length-1;i<A.length;j=i++){const a=A[i],b=A[j];if((a[1]>p[1])!==(b[1]>p[1])&&p[0]<(b[0]-a[0])*(p[1]-a[1])/(b[1]-a[1])+a[0])s=!s}return s};
+ for(const z of Z){const zx=z[0]*w,zy=z[1]*h,rx=z[2]*w,ry=z[3]*h,el=(x,y,f)=>((x-zx)/(rx*f))**2+((y-zy)/(ry*f))**2<=1;
+  if(toque){m=Math.max(m,el(cx,cy,1)?2:el(cx,cy,1.7)?1:0);continue}
+  const X0=Math.min(x0,zx-rx),X1=Math.max(x1,zx+rx),Y0=Math.min(y0,zy-ry),Y1=Math.max(y1,zy+ry);let I=0,D=0,E=0;const n=90;
+  for(let i=0;i<n;i++)for(let j=0;j<n;j++){const x=X0+(X1-X0)*(i+.5)/n,y=Y0+(Y1-Y0)*(j+.5)/n,d=den([x,y]),e=el(x,y,1);D+=d;E+=e;I+=d&&e}
+  if(!D)D=1;const q=I/Math.min(D,E);if(q>=.5&&D<=E*4.5)m=2;else if(I>0&&(q>=.15||D>E*4.5)||el(cx,cy,1.7))m=Math.max(m,1)}return m}
+function zonaDe(q,it){const Z=zonasDe(q),t=trazo(it);return Z.length&&q.pide?(t.length?mide(t,Z,q.w||1,q.h||1):null):undefined}
 
 function msg(html){$view.innerHTML='<div class="card empty">'+html+'</div>'}
 
@@ -164,7 +201,7 @@ function renderQuiz(){
   cur.preguntas.forEach((q,i)=>{
     const it=draft.items[q.id]||{};
     h+='<section class="card q" aria-label="Pregunta '+(i+1)+'"><div class="qhead"><span class="qnum">'+(i+1)+')</span><span class="origin">'+esc(q.tema)+' · '+esc(q.origen)+'</span></div>';
-    h+='<p class="stem">'+esc(q.enunciado)+'</p><div class="opts" role="radiogroup">';
+    h+='<p class="stem">'+esc(q.enunciado)+'</p>'+figHtml(q)+'<div class="opts" role="radiogroup">';
     q.opciones.forEach((o,k)=>{const sel=it.r===L[k];h+='<div class="opt'+(sel?' sel':'')+'" role="radio" tabindex="0" aria-checked="'+sel+'" data-q="'+esc(q.id)+'" data-l="'+L[k]+'"><span class="bub">'+L[k]+'</span><span class="txt">'+esc(o)+'</span></div>'});
     h+='</div><div class="conf"><span>¿Cómo la contestaste?</span>';
     CONF.forEach(([k,t])=>h+='<button class="'+k+'" aria-pressed="'+(it.c===k)+'" data-cq="'+esc(q.id)+'" data-c="'+k+'">'+t+'</button>');
@@ -173,6 +210,7 @@ function renderQuiz(){
   h+='<div class="card" id="sendbox"><div class="row"><button class="primary" id="send">Enviar a Claude</button><span class="note" id="savenote">Puedes dejar alguna en blanco, como en el MIR (vale 0).</span></div></div>';
   $view.innerHTML=h;
   document.getElementById('back').onclick=()=>{cur=null;renderList()};
+  montaFigs(false);
   $view.querySelectorAll('.opt').forEach(el=>{
     const pick=()=>{const q=el.dataset.q,l=el.dataset.l;const it=draft.items[q]=draft.items[q]||{};it.r=(it.r===l)?null:l;
       el.parentNode.querySelectorAll('.opt').forEach(o=>{const s=o.dataset.l===it.r;o.classList.toggle('sel',s);o.setAttribute('aria-checked',s)});updProg();queueSave()};
@@ -194,7 +232,8 @@ function askSend(){
   const blank=cur.preguntas.map((q,i)=>draft.items[q.id]?.r?null:(i+1)).filter(Boolean);
   const noconf=cur.preguntas.map((q,i)=>(draft.items[q.id]?.r&&!draft.items[q.id]?.c)?(i+1):null).filter(Boolean);
   box.classList.add('confirm');
-  box.innerHTML='<p style="margin:0 0 10px"><b>¿Enviar ya?</b> '+(blank.length?'En blanco: '+blank.join(', ')+'. ':'Todas contestadas. ')+(noconf.length?'Sin marcar seguridad: '+noconf.join(', ')+'.':'')+'</p><div class="row"><button class="primary" id="yes">Sí, enviar</button><button id="no">Seguir revisando</button></div>';
+  const sinz=cur.preguntas.map((q,i)=>zonaDe(q,draft.items[q.id])===null?(i+1):null).filter(Boolean);
+  box.innerHTML='<p style="margin:0 0 10px"><b>¿Enviar ya?</b> '+(sinz.length?'Sin rodear el hallazgo: '+sinz.join(', ')+'. ':'')+(blank.length?'En blanco: '+blank.join(', ')+'. ':'Todas contestadas. ')+(noconf.length?'Sin marcar seguridad: '+noconf.join(', ')+'.':'')+'</p><div class="row"><button class="primary" id="yes">Sí, enviar</button><button id="no">Seguir revisando</button></div>';
   document.getElementById('no').onclick=()=>{box.classList.remove('confirm');box.innerHTML='<div class="row"><button class="primary" id="send">Enviar a Claude</button><span class="note" id="savenote">Puedes dejar alguna en blanco, como en el MIR (vale 0).</span></div>';document.getElementById('send').onclick=askSend};
   document.getElementById('yes').onclick=doSend;
 }
@@ -205,7 +244,8 @@ function grade(){
     if(!it.r){b++;continue}
     if(it.r===q.correcta){a++; if(it.c==='azar'||it.c==='dudosa')suerte++}
     else {f++; if(it.c==='segura')segFallo++}}
-  return {aciertos:a,fallos:f,blancos:b,neta:a*3-f,maxima:cur.preguntas.length*3,acertadasConDuda:suerte,fallosSeguros:segFallo};
+  const zs=cur.preguntas.map(q=>zonaDe(q,draft.items[q.id])).filter(x=>x!==undefined);
+  return {zonas:zs.length,zonasBien:zs.filter(x=>x===2).length,aciertos:a,fallos:f,blancos:b,neta:a*3-f,maxima:cur.preguntas.length*3,acertadasConDuda:suerte,fallosSeguros:segFallo};
 }
 
 async function doSend(){
@@ -226,17 +266,20 @@ function renderResult(){
     '<div class="stat"><b>'+r.neta+'</b><small>puntos netos MIR (+3 / −1) de '+r.maxima+'</small></div>'+
     '<div class="stat"><b>'+r.acertadasConDuda+'</b><small>acertadas dudando o al azar</small></div>'+
     '<div class="stat"><b>'+r.fallosSeguros+'</b><small>falladas estando seguro</small></div>'+
+    (r.zonas?'<div class="stat"><b>'+r.zonasBien+'/'+r.zonas+'</b><small>hallazgos bien rodeados (no suma ni resta)</small></div>':'')+
     '</div><p class="note" style="margin:12px 0 0">Escríbele a Claude «banco listo»: corrige contigo las falladas y las acertadas por suerte, y solo esas van a Anki.</p></div>';
   cur.preguntas.forEach((q,i)=>{
     const it=draft.items[q.id]||{};
     const v=!it.r?'<span class="verdict blank">En blanco</span>':it.r===q.correcta?'<span class="verdict ok">Correcta</span>':'<span class="verdict bad">Fallada · era la '+q.correcta+'</span>';
+    const zn=zonaDe(q,it),zv=zn===undefined?'':'<p class="verdict '+(zn===2?'ok':zn===1?'':'bad')+'" style="margin:0">'+(zn===2?'Zona: la encontraste':zn===1?'Zona: cerca, ajusta más el círculo':zn===0?'Zona: no estaba ahí, mírala en verde':'Zona: no la marcaste, mírala en verde')+'</p>';
     h+='<section class="card q"><div class="qhead"><span class="qnum">'+(i+1)+') '+v+'</span><span class="row">'+(it.c?'<span class="tag '+it.c+'">'+CONF.find(c=>c[0]===it.c)[1]+'</span>':'')+'<span class="origin">'+esc(q.tema)+' · '+esc(q.origen)+'</span></span></div>';
-    h+='<p class="stem">'+esc(q.enunciado)+'</p><div class="opts">';
+    h+='<p class="stem">'+esc(q.enunciado)+'</p>'+figHtml(q,true)+zv+'<div class="opts">';
     q.opciones.forEach((o,k)=>{const l=L[k];const cls=l===q.correcta?' right':(l===it.r?' wrong':'');h+='<div class="opt ro'+cls+'"><span class="bub">'+l+'</span><span class="txt">'+esc(o)+'</span></div>'});
-    h+='</div><p class="expl">'+esc(q.explicacion)+'</p></section>';
+    h+='</div>'+(q.imgA?'<img class="anot" loading="lazy" alt="La misma imagen con flechas y leyenda" src="'+esc(q.imgA)+'">':'')+'<p class="expl">'+esc(q.explicacion)+'</p></section>';
   });
   $view.innerHTML=h;
   document.getElementById('back').onclick=()=>{cur=null;renderList()};
+  montaFigs(true);
   window.scrollTo(0,0);
 }
 

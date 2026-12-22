@@ -42,7 +42,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;p
 <script id="datos" type="application/json">/*CASOS*/</script>
 <script>
 (function(){
-const $=i=>document.getElementById(i),TODOS=JSON.parse($('datos').textContent),N=8;
+const $=i=>document.getElementById(i),TODOS=JSON.parse($('datos').textContent),N=5;
 const hoy=new Date(),dia=new Date(hoy-hoy.getTimezoneOffset()*6e4).toISOString().slice(0,10),T0=Date.parse(dia);
 let db=null,H={},cola=[],k=0,res=[],c,fase,tr=[],pin=false,zoom=1,mover=false,op,dx;
 const mez=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
