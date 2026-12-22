@@ -4,7 +4,7 @@ letra correcta muy repetida, la correcta siempre la mas larga, [n] citados que n
 import re,sys,glob,os
 OK=set('MIR AMIR II III IV IX VI VII VIII ST PR QT QRS TC RM NO SI DII DIII AV pH LG EE UU TODO SIN CON DE DEL LARGO WHITE WOLFF FALSA PARTE TODAS AGUDO EDEMA SHOCK FUGA BRAZO FOBIA FALLO UI FINAL'.split())
 def fig(d,n):
-    for p in glob.glob(os.path.dirname(os.path.abspath(d))+'/2026*/*.py'):
+    for p in glob.glob(os.path.dirname(os.path.abspath(d))+'/20[0-9][0-9]-*/*.py'):
         for l in re.split(r"(?=Lamina_\w+\.png)",open(p).read())[1:]:
             if f'Lamina_{n}.png' in l[:160]: return set(re.findall(r"'\[(\d+)\]",l.split("')])")[0].split("')]),")[0]))
 def rev(f):
