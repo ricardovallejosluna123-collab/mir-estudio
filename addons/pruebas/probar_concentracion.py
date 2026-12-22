@@ -56,6 +56,16 @@ av(620);F[:]=[33,'WhatsApp.exe','WhatsApp',False];nv=len(V);av(2);assert len(V)=
 F[:]=[None,'anki','Anki',True];av(1);mc._terminar(False)
 # sin la aplicación: navegador
 mc.ventanas.buscar_whatsapp=lambda:None;mc.ventanas.hay_whatsapp=lambda:False;mc.empezar(25,True,None,True);mc._S['barra'].a.click();assert ab[-1]=='https://web.whatsapp.com';mc._terminar(False);print('versión 2 bien')
+# --- versión 4: aviso de pausa
+_ss=mc.QTimer.singleShot;mc.QTimer.singleShot=lambda ms,f:f();AV=[];mc._aviso_pausa=lambda n:AV.append(n)
+mc._S.update(seguidas=0,siguiente_aviso=None,ultima_tarjeta=R[0])
+for _ in range(249): mc._cuenta()
+assert AV==[];mc._cuenta();assert AV==[250],AV
+for _ in range(49): mc._cuenta()
+assert AV==[250];mc._cuenta();assert AV==[250,300],AV
+R[0]+=21*60;mc._cuenta();assert mc._S['seguidas']==1
+s=mc.nucleo.Sesion(cfg,0,120);s.pausa(100,720);assert s.desc==(100,820) and s.fin==7200+720-600,s.fin
+mc.QTimer.singleShot=_ss;print('pausa bien')
 # error interno → se apaga solo
 mc.empezar(25,True);mc.ventanas.delante=lambda:1/0;av(6);assert mc._S['s'] is None and 'apagado por un error' in inf[-1]
 mc.ventanas.delante=lambda:tuple(F);mc.empezar(25,True);mc._cierre();assert mc._S['s'] is None

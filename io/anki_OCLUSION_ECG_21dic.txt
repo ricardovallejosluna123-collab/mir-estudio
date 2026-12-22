@@ -1,0 +1,6 @@
+#separator:tab
+#html:true
+#notetype:Oclusión de imagen
+#tags column:6
+#deck column:7
+{{c1::image-occlusion:rect:left=0.2813:top=0.2119:width=0.4216:height=0.0855:oi=1}}<br>{{c2::image-occlusion:rect:left=0.2813:top=0.3048:width=0.4216:height=0.1338:oi=1}}<br>{{c3::image-occlusion:rect:left=0.2813:top=0.4461:width=0.4216:height=0.0836:oi=1}}<br>{{c4::image-occlusion:rect:left=0.2813:top=0.5372:width=0.4216:height=0.1338:oi=1}}<br>{{c5::image-occlusion:rect:left=0.2813:top=0.6784:width=0.4216:height=0.1338:oi=1}}<br>{{c6::image-occlusion:rect:left=0.2813:top=0.8197:width=0.4216:height=0.1338:oi=1}}	<img src="CD_T4_IO_localizacion_ECG.png">	<b>Oclusión · ECG del infarto</b><br>Mira las derivaciones de la fila tapada: ¿qué <b>CARA</b> es y qué <b>ARTERIA</b> la riega?	<b>Truco</b>: anterior = descendente anterior (peor pronóstico) · inferior = coronaria derecha 80 % → pide V3R-V4R · descenso V1-V3 = posterior en espejo → pide V7-V9 · VD = sueros, NO nitratos · descenso difuso + aVR arriba = tronco o 3 vasos → coronariografía temprana.<br><br><b>Siglas</b>: ST = segmento ST · aVR/aVL/aVF = derivaciones aumentadas · VD = ventrículo derecho		CD_T4 R2 oclusion	MIR::Cardiologia::(Top 01) T4 Cardiopatia isquemica::Repaso 2 SCA ECG reperfusion y complicaciones

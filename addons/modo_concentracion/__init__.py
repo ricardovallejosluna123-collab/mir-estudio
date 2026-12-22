@@ -9,7 +9,7 @@ from . import nucleo, ventanas
 
 _dir = os.path.dirname(__file__)
 _uf = os.path.join(_dir, "user_files")
-VERSION = 3
+VERSION = 4
 _S = {"s": None, "barra": None, "timer": None, "ultima_ok": None, "tarjetas": 0, "errores": 0, "estado": None, "solo": True, "wa_h": None, "pos": None}
 
 
@@ -345,9 +345,41 @@ def _dialogo():
         empezar(t.currentData(), de.isChecked(), mu.currentData(), q.currentData())
 
 
+def _aviso_pausa(n):
+    """Sus datos (21 dic): tras ~300 tarjetas seguidas recuerda unos 5 puntos menos; tras una pausa vuelve al 79 %."""
+    c = _cfg()
+    d = QMessageBox(mw)
+    d.setWindowTitle("Hora de una pausa")
+    d.setText("Llevas %d tarjetas seguidas.\n\nCon tus datos: a partir de unas 300 recuerdas unos 5 puntos menos, "
+              "y tras una pausa vuelves a rendir como al principio.\n\n¿Paras %d minutos?" % (n, c["pausa_minutos"]))
+    si = d.addButton("Pausa de %d minutos" % c["pausa_minutos"], QMessageBox.ButtonRole.AcceptRole)
+    d.addButton("Sigo un poco más", QMessageBox.ButtonRole.RejectRole)
+    d.exec()
+    if d.clickedButton() == si:
+        _S["seguidas"] = 0
+        s = _S["s"]
+        if s:
+            s.pausa(time.time(), c["pausa_minutos"] * 60)
+        else:
+            tooltip("Pausa: vuelve en %d minutos" % c["pausa_minutos"], period=6000)
+        mw.moveToState("deckBrowser")
+    else:
+        _S["siguiente_aviso"] = n + c["pausa_repetir"]
+
+
 def _cuenta(*_):
+    ahora = time.time()
+    if ahora - _S.get("ultima_tarjeta", 0) > 20 * 60:   # 20 minutos sin tarjetas = ya descansó
+        _S["seguidas"], _S["siguiente_aviso"] = 0, None
+    _S["ultima_tarjeta"] = ahora
+    _S["seguidas"] = _S.get("seguidas", 0) + 1
     if _S["s"]:
         _S["tarjetas"] += 1
+    c = _cfg()
+    meta = _S.get("siguiente_aviso") or c["pausa_cada_tarjetas"]
+    if c["pausa_cada_tarjetas"] and _S["seguidas"] >= meta:
+        _S["siguiente_aviso"] = _S["seguidas"] + c["pausa_repetir"]
+        QTimer.singleShot(300, lambda n=_S["seguidas"]: _aviso_pausa(n))
 
 
 def _cierre(*_):

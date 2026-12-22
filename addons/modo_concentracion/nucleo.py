@@ -99,6 +99,15 @@ class Sesion:
     def espera_whatsapp(self, ahora):
         return 0 if self.wa_hasta is not None else max(0, self.wa_libre - ahora)
 
+    def pausa(self, ahora, segundos):
+        """Pausa pedida al llegar al aviso de tarjetas: sustituye al descanso de la mitad si aún no llegó"""
+        if self.estado(ahora) != "estudio":
+            return
+        if self.desc and ahora < self.desc[0]:
+            self.fin -= self.desc[1] - self.desc[0]
+        self.desc = (ahora, ahora + segundos)
+        self.fin += segundos
+
     def acabar_descanso(self, ahora):
         """vuelve antes: el tiempo que sobra se quita del final"""
         if self.estado(ahora) == "descanso":

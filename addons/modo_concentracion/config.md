@@ -8,3 +8,4 @@
 **musica**: lista de ["nombre", "enlace"]. Cambia los enlaces por los tuyos.
 
 **whatsapp_ancho** y **whatsapp_alto**: tamaño de la ventanita de WhatsApp.
+**pausa_cada_tarjetas**: tras cuántas tarjetas seguidas te propone una pausa (0 = nunca). Funciona también fuera del modo concentración. **pausa_minutos**: duración. **pausa_repetir**: si dices «sigo», vuelve a avisar tantas tarjetas después. 20 minutos sin tarjetas cuentan como pausa.

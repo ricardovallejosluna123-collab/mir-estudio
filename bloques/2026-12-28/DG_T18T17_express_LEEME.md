@@ -11,3 +11,6 @@ Teóricas: 1 ángulo de Treitz; urea alta con creatinina normal · 2 Ia chorro, 
 ## Imágenes: [1]-[3] y [5]-[7] del manual; [4] esquema propio (media/DG_T18_*, DG_T17_*). Falta imagen endoscópica real de Forrest: buscar en Open-i cuando funcione.
 ## Libro Gordo: 4/4 (2019 #82, 2017 #76, 2017 #45, 2019 #37). Marcas: 15,41 · 14,88 · 15,4 · 15,3 · 16,73 · 10,28 · 17,76 · 19,37.
 ## Tarjetas previstas (~10): Treitz + urea · causas HDA · estabilizar primero (caso 7) · Forrest con regla · qué hacer en alto/bajo riesgo · HDB inestable → angioTC → gastroscopia · Heyde/cápsula · estimulan/inhiben la parietal · tronco celíaco + CAP · vago por el hiato esofágico.
+
+## Tarjetas de oclusión preparadas (21 dic)
+- `io/anki_OCLUSION_28dic.txt`: tronco celíaco (4 tarjetas por grupos) y Forrest (6). Al generar las tarjetas de este express, poner el MISMO mazo que use el express (con su Top) y meterlas en el archivo del día; NO importarlas antes de estudiar el tema.
