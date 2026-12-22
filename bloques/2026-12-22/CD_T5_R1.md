@@ -1,4 +1,4 @@
-# CD T5 · Repaso 1/2 (Top 02) · Hoy: 1/4
+# CD T5 · Repaso 1/2 (Top 02) · Hoy: 1/5
 **Insuficiencia cardiaca: qué es, cómo se reconoce y cómo se diagnostica** · Manual CD (Cardiología) págs. 59-67 · 7 preguntas del Libro Gordo aquí (20 en el tema)
 🔮 **Predictor 2027** · T5: 20 preguntas en 10 años, cayó en 10 de 10 · probabilidad de al menos 1 en 2027 ≈ 84 % (tercio alto)
 
@@ -10,6 +10,9 @@
 - **BNP y NT-proBNP**: péptidos que el corazón suelta cuando se estira
 - **ADH**: hormona antidiurética (arginina-vasopresina)
 - **FA**: fibrilación auricular · **ECG**: electrocardiograma
+- **EPOC**: enfermedad pulmonar obstructiva crónica · **lpm**: latidos por minuto
+- En la lámina: **FRA / IRC**: fracaso renal agudo / insuficiencia renal crónica · **AI**: aurícula izquierda · **E/e’**: dato de la ecografía que sube cuando el VI se llena a mucha presión
+- En la lámina: **INRA, ARM, iSGLT2**: los fármacos que alargan la vida (los vemos en el Repaso 2)
 - **NYHA**: grado de limitación, de I (ninguna) a IV (en reposo)
 - **MIR** entre paréntesis = año y número de pregunta
 
@@ -50,7 +53,7 @@ El cuerpo cree que falta sangre y responde (MIR 18, 70):
 
 🎯 **EPOC frente a IC** (MIR 19, 21): el fumador con disnea que **duerme con 2 almohadas** y se levanta a orinar → **IC**.
 
-**Radiografía del edema agudo de pulmón** 📷 [3]: corazón grande, vasos superiores gruesos, **alas de mariposa**, líneas de Kerley y derrame.
+**Radiografía del edema agudo de pulmón**: corazón grande, vasos superiores gruesos, **alas de mariposa**, líneas de Kerley y derrame.
 
 ## 4. Diagnóstico ⭐⭐⭐ 📷 [4]
 1️⃣ **Clínica + ECG** → 2️⃣ **BNP o NT-proBNP** → 3️⃣ **ECOCARDIOGRAMA**.
@@ -92,7 +95,7 @@ El cuerpo cree que falta sangre y responde (MIR 18, 70):
 - A) Predomina en hombres jóvenes.
 - B) La fibrilación auricular se tolera bien.
 - C) La mortalidad al año es menor del 5 %.
-- D) La hipertensión arterial es la enfermedad que más se asocia.
+- D) Se asocia sobre todo a hipertensión arterial.
 
 7) **MIR 2025 #99 (reescrita)** Mujer de 66 años, hipertensa y asintomática. El ECG muestra ritmo sinusal a 70 lpm y bloqueo completo de rama izquierda, con QRS de 150 ms (normal < 120). ¿Qué implica siempre este hallazgo?
 - A) Isquemia miocárdica aguda.
@@ -126,7 +129,7 @@ El cuerpo cree que falta sangre y responde (MIR 18, 70):
 
 12) *(propia, ver imagen [3])* Hombre de 74 años con un infarto previo. Se despierta a las 3 de la madrugada con mucha disnea y tiene que sentarse. Tiene esputo rosado, 28 respiraciones por minuto y crepitantes en todo el tórax. Se le hace la radiografía de la imagen. ¿Cuál es el diagnóstico?
 - A) Neumonía bilateral.
-- B) Edema agudo de pulmón cardiogénico.
+- B) Edema agudo de pulmón.
 - C) Tromboembolismo pulmonar.
 - D) Fibrosis pulmonar.
 

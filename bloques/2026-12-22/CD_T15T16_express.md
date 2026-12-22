@@ -1,4 +1,4 @@
-# CD T15 + T16 · Bloque 1/1 express (Top 13 y Top 15) · Hoy: 4/4
+# CD T15 + T16 · Bloque 1/1 express (Top 13 y Top 15) · Hoy: 4/5
 **Reanimación cardiopulmonar y síncope: solo lo preguntable** · Manual CD (Cardiología) págs. 173-184 · 9 preguntas del Libro Gordo (5 de T15 y 4 de T16)
 🔮 **Predictor 2027** · T15: 5 preguntas en 10 años, cayó en 4 de 10 · probabilidad de al menos 1 en 2027 ≈ 42 % · T16: 4 preguntas en 10 años, cayó en 4 de 10 · probabilidad de al menos 1 en 2027 ≈ 43 %
 

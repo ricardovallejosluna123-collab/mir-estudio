@@ -1,4 +1,4 @@
-# DG T48 · Bloque 1/1 (Top 11) · Hoy: 3/4
+# DG T48 · Bloque 1/1 (Top 11) · Hoy: 3/5
 **Complicaciones de la cirugía: fiebre, herida, profilaxis y fuga de la anastomosis** · Manual DG (Digestivo) págs. 195-198 · 6 preguntas del Libro Gordo, casi una por año
 🔮 **Predictor 2027** · T48: 6 preguntas en 10 años, cayó en 4 de 10 · probabilidad de al menos 1 en 2027 ≈ 50 %
 

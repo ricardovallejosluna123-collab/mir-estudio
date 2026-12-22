@@ -1,4 +1,4 @@
-# CD T5 · Repaso 2/2 (Top 02) · Hoy: 2/4
+# CD T5 · Repaso 2/2 (Top 02) · Hoy: 2/5
 **Insuficiencia cardiaca: tratamiento crónico y agudo** · Manual CD (Cardiología) págs. 67-73 · 13 preguntas del Libro Gordo aquí (20 en el tema): **lo más rentable del tema**
 🔮 **Predictor 2027** · T5: 20 preguntas en 10 años, cayó en 10 de 10 · probabilidad de al menos 1 en 2027 ≈ 84 % (tercio alto)
 
