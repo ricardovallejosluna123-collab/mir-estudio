@@ -2,6 +2,13 @@
 
 Ricardo prepara el MIR (enero 2028) con AMIR. Escribe en español (Perú, hora de Lima). Sus preferencias completas están en su memoria; `metodo.md` es la copia de seguridad.
 
+## 🔴 CONTROL ANTI-DEUDA (22 dic 2026, obligatorio; pedido por Ricardo: «que esto jamás vuelva a ocurrir»)
+1. **AL EMPEZAR y AL CERRAR**: `python3 control/control_deuda.py <collection.anki2> plan/<último>_live.html`. Lista los temas ya estudiados sin ninguna tarjeta. Decirle el resultado en una línea. Lo que salga en rojo y no esté en «Tarjetas que te debo» se apunta ESE día.
+2. **Candado**: no se envía el bloque siguiente hasta que las tarjetas del anterior estén GENERADAS y guardadas en el repo.
+3. **Sus respuestas se guardan SIEMPRE**, literales, con la corrección: `bloques/<fecha>/<ASIG>_Tn_Bk_correccion.md`, y commit + push, ANTES de hacer las tarjetas.
+4. Una tarea «Lo hace Claude» solo se marca lograda si se comprobó en su Anki.
+5. Deuda de Gine y TEP: sus respuestas de noviembre están en el chat grande bb0ad244-28c0-4379-8a22-6f37c48aca88 (2.479 turnos; el buscador NO lo encuentra: abrir con read_conversation y page_token «tNNNN»). Orientación: T5 ≈ 1804-1830 (22 nov) · T10, T30, TEP B1 ≈ 1831-1870 · T28, T2 ≈ 1870-1899 (24 nov) · T12, T23 ≈ 1903-1935 (25) · T32 = hasta 1956, T20 = 1968-1970 (26) · T19 = 26 nov, por localizar cerca. Leer SOLO los turnos del tema antes de hacer sus tarjetas e incluir sus fallos.
+
 ## Arranque (en este orden)
 1. Clonar (si no está): `git clone --depth 1 https://github.com/ricardovallejosluna123-collab/mir-estudio /home/claude/mir-estudio`
 2. Leer `estado.md` (pendientes y registro) y `temas.md` (dónde está cada tema).
