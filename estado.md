@@ -344,3 +344,4 @@
 - 6 tarjetas (4 activas + 2 reserva) en `cards_CD_T4_R1.json` y archivo del día. SIN importar.
 - Pidió revisar que todos los bloques preparados cumplan las reglas nuevas: `revisa.py` en los 19 → ninguno tiene la correcta como la más larga. Enviado CD T4 R2 (Hoy 2/5).
 - 21 dic 19:18 · CD T4 R2 CORREGIDO: casos 5/9 (fallos 6 → B, 11 → B, 13 no sabía, 14 → B). Teóricas: 1 dio caras y no arterias; 2 sin la ACTP de rescate; 3 mal (mezcló con SCACEST); 4 y 5 ✅. 6 tarjetas (`cards_CD_T4_R2.json`). Archivo del día: 12. T4 TERMINADO. Enviado DG T43 B2 (Hoy 3/5) por método normal (test sin aprobar).
+- 21 dic 19:42 · DG T43 B2 CORREGIDO: casos 6/7 (11 en duda B o C → C), teóricas 6/7 (3: no sabía que la TC de entrada en delgado es por ALARMA). 11 tarjetas (7 activas + 4 reserva). Enviado DG T43 B3 (Hoy 4/5).
