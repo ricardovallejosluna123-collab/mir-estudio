@@ -360,3 +360,4 @@
 - Diciembre completo: todos los bloques del 22 al 31 están preparados (el 30 es pausa). Pendiente: que Ricardo diga cuánto uso semanal le queda para decidir si se prepara enero.
 - 2 ene: PQ T10 B1 PREPARADO (clave 7 C·8 B·9 D·10 B·11 C·12 D); faltan T10 B2-B3 y express DG T24+T22+T23. Prueba de oclusión en artefacto: https://claude.ai/artifact/Fhcit3FspoUZsU4Q4SrruE
 - 2 ene: PQ T10 B2 PREPARADO (6 D·7 B·8 A·9 C·10 C·11 D). Falta T10 B3 (diagnóstico, abstinencia y deshabituación, MIR 2024 #48) y express DG T24+T22+T23. Demo rodear hallazgo: https://claude.ai/artifact/GeGagdQCUg2j7uZGph6Gfd
+- 2 ene: PQ T10 B3 PREPARADO (7 D·8 B·9 C·10 A·11 C·12 D), sin lámina (no hay figuras). Falta el express DG T24+T22+T23 (4.º del día) y el 3 ene.
