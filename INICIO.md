@@ -39,3 +39,5 @@ Ya NO hay tarea de las 15:25 (Ricardo la desactiva; nunca borrarla). Cada mañan
 > 1. Bloque con imagen → abrir el **Entrenamiento de imágenes** (7ead338c-ae22-4424-8781-d0c781ce5144) al enviar la corrección, o cuando ya haya respondido esa pregunta.
 > 2. Tras corregir el **último bloque del día** → abrir la **Pizarra MIR** (0e04289d-84f0-450c-8c84-7d93fe516c24): 5 imágenes.
 > 3. En el **cierre del día** → abrir el **Plan de Estudio** (d2a14c44-661a-40bc-bc88-25dff3d6e84b), repasar con él qué marcar (lograda / no lograda) y actualizar lo que haya cambiado. Comprobar que lo marcado como hecho por Claude esté hecho DE VERDAD (en Anki), sobre todo «Tarjetas que te debo».
+
+> **ORDEN POR TOP, regla ESTRICTA (22 dic 2026, Ricardo):** temas y TARJETAS siempre en orden de Top (nº de preguntas), no por calendario. Nunca pasar a un Top bajo con uno alto sin sus tarjetas. Altos primero, medios con intensidad normal, bajos (≤ 2 preguntas) a reserva. Control: `python3 analisis/2026-12-22/auditoria_tops.py <collection.anki2>` cada viernes y al cerrar cada asignatura.
