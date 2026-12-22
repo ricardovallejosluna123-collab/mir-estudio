@@ -14,7 +14,7 @@
 - **Comprobar H. pylori**: 4 semanas sin antibiótico y 2 sin IBP
 - **Hemoglobina**: 13-17 g/dl en el hombre, 12-15 en la mujer
 
-> 🔁 **Repaso del T18 (hemorragia digestiva)**: **Forrest** ordena el riesgo de resangrado: **Ia/Ib** sangra, **IIa** vaso visible, **IIb** coágulo, **IIc** mancha plana, **III** fondo limpio (bajo riesgo).
+> 📌 **Adelanto del T18 (hemorragia digestiva, lo estudias el 28 dic)**: **Forrest** ordena el riesgo de resangrado: **Ia/Ib** sangra, **IIa** vaso visible, **IIb** coágulo, **IIc** mancha plana, **III** fondo limpio (bajo riesgo).
 
 ---
 
