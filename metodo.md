@@ -126,3 +126,6 @@ Cada bloque, en este orden:
 4. **Un minuto sin mirar**: Ricardo cuenta con sus palabras lo entendido; Claude completa.
 5. Casos A-D y tarjetas de una sola pregunta.
 Listas puras sin razón detrás: mnemotecnia y pocas tarjetas.
+
+## Entrenamiento de imágenes (21 dic)
+Artefacto donde rodea con el ratón el hallazgo en Rx/TC/RM y se corrige (cobertura y precisión del trazo + zona correcta + cómo mirarla). Se usa en las preguntas con imagen radiológica de los bloques.
