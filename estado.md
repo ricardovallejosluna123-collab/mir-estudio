@@ -363,3 +363,9 @@
 - 2 ene: PQ T10 B3 PREPARADO (7 D·8 B·9 C·10 A·11 C·12 D), sin lámina (no hay figuras). Falta el express DG T24+T22+T23 (4.º del día) y el 3 ene.
 - 2 ene COMPLETO: + express DG T24+T22+T23 (7 C·8 B·9 D·10 C·11 A·12 D). revisa.py ya busca láminas en carpetas 2027. Siguiente: 3 ene (PQ T10 B4 + express DG T37 y T39).
 - 3 ene: DG T37 express PREPARADO (6 C·7 D·8 B·9 D·10 C) con lámina; solo falta la imagen 24 del MIR 2023. Faltan PQ T10 B4 (valorar partirlo, avisar a Ricardo antes) y express DG T39.
+
+## Cierre del 21 dic (01:04 del 22)
+- El express CD T1+T2 (bloques/2026-12-21/CD_T1T2_express.md, 5.º bloque del 21) NO se hizo: Ricardo decidió hacerlo el MARTES 22. Al empezar el día: moverlo en el Plan del 21 al 22 (quitarlo del 21, sin dejarlo opcional) y avisarle de que el 22 queda con 5 bloques (T48, CD T5 ×2, express T15+T16 + CD T1+T2): sugerir el orden y, si le falta energía, a qué día pasar uno (él ya aprobó hacerlo el 22).
+- Pendiente de comprobar al empezar: que importó las 34 tarjetas del 21 + 6 de oclusión ECG, que reinició Anki (pausa v4), que pulsó Optimizar en FSRS y que el repo está en PRIVADO (verificar que clonar y subir siguen funcionando).
+- Artefactos de prueba: oclusión ECG https://claude.ai/artifact/Fhcit3FspoUZsU4Q4SrruE · rodear hallazgo en TC https://claude.ai/artifact/GeGagdQCUg2j7uZGph6Gfd (le gustaron; usar el de rodear en preguntas con imagen de Rx/TC/RM si lo confirma).
+- Preparado por adelantado: todo diciembre (22-31; el 30 pausa) y enero: 2 ene completo (PQ T10 B1-B3 + DG T24+T22+T23), 3 ene solo DG T37. Faltan PQ T10 B4 (valorar partir en 2 y avisarle antes de cambiar el Plan) y DG T39.
