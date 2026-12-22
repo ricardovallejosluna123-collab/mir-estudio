@@ -1,5 +1,6 @@
 # CD T5 · Repaso 2/2 (Top 02) · Hoy: 2/4
 **Insuficiencia cardiaca: tratamiento crónico y agudo** · Manual CD (Cardiología) págs. 67-73 · 13 preguntas del Libro Gordo aquí (20 en el tema): **lo más rentable del tema**
+🔮 **Predictor 2027** · T5: 20 preguntas en 10 años, cayó en 10 de 10 · probabilidad de al menos 1 en 2027 ≈ 84 % (tercio alto)
 
 **Siglas del bloque**
 - **IC**: insuficiencia cardiaca · **FEVI**: fracción de eyección del ventrículo izquierdo
@@ -7,7 +8,7 @@
 - **ARM**: antagonista de la aldosterona (espironolactona, eplerenona)
 - **iSGLT2**: dapagliflozina, empagliflozina
 - **DAI**: desfibrilador implantable · **TRC**: resincronizador
-- **PAS**: presión arterial sistólica · **FA**: fibrilación auricular
+- **PAS**: presión arterial sistólica · **FA**: fibrilación auricular · **lpm**: latidos por minuto
 - **NYHA**: grado de limitación, de I a IV
 - **ECG**: electrocardiograma
 - **MIR** entre paréntesis = año y número de pregunta
@@ -38,6 +39,7 @@
 ## 2. Lo que NO alarga la vida ⭐⭐⭐
 - **DIURÉTICOS**: quitan **síntomas**.
 - **DIGOXINA**: menos ingresos, **no** menos muertes (MIR 21, 137).
+  - 🎮 **Tu memo: DIGODZILLA**: más **fuerza** de contracción y corazón más **lento**, como Godzilla: muy fuerte y camina despacio. Y como Godzilla, **no salva a nadie**: no baja la mortalidad.
 - **PROHIBIDOS**: **verapamilo y diltiazem** (restan fuerza) y los **antiinflamatorios**.
 
 ## 3. Si sigue mal con FEVI ≤ 35 % ⭐⭐⭐ 📷 [2]

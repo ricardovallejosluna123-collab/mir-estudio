@@ -1,5 +1,6 @@
 # DG T19 · Bloque 1/2 (Top 12) · Hoy: 4/4
 **Úlcera péptica: causas, tratamiento y Helicobacter pylori** · Manual DG (Digestivo) págs. 85-86 y 89-90 · 3 preguntas del Libro Gordo aquí (5 en el tema) + las de H. pylori
+🔮 **Predictor 2027** · T19: 5 preguntas en 10 años, cayó en 4 de 10 · probabilidad de al menos 1 en 2027 ≈ 43 %
 
 **Siglas del bloque**
 - **AINE**: antiinflamatorio no esteroideo · **AAS**: ácido acetilsalicílico
@@ -43,6 +44,7 @@
 
 ## 5. HELICOBACTER PYLORI ⭐⭐⭐
 **Bacilo gramnegativo**, vive en el moco. Su **UREASA** fabrica amonio y lo protege del ácido.
+- 🎮 **Memo**: la ureasa es el **traje de Iron Man** del H. pylori: fabrica una nube de amonio alrededor y así sobrevive en el ácido. Esa misma ureasa es la que detectan el **test del aliento** y la **ureasa rápida**.
 - **Causa**: úlcera, gastritis crónica, **adenocarcinoma gástrico** y **linfoma MALT**.
 - El **MALT de bajo grado** se cura en el 75 % **solo con erradicar**.
 

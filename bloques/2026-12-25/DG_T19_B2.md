@@ -1,5 +1,6 @@
 # DG T19 · Bloque 2/2 (Top 12) · Hoy: 1/2
 **Complicaciones de la úlcera y síndromes tras la gastrectomía + cuadro resumen** · Manual DG (Digestivo) págs. 86-88 · 2 preguntas del Libro Gordo + 2 marcas MIR
+🔮 **Predictor 2027** · T19: 5 preguntas en 10 años, cayó en 4 de 10 · probabilidad de al menos 1 en 2027 ≈ 43 %
 
 **Siglas del bloque**
 - **TC**: tomografía computarizada · **IBP**: inhibidor de la bomba de protones
@@ -47,6 +48,7 @@ Más frecuentes con **Billroth II**. Solución general: pasar a **Y de Roux**.
 - **PRECOZ** (< 1 hora): el intestino **chupa agua** de la sangre → **mareo, sudor + DIARREA**.
 - **TARDÍO** (2-4 horas): exceso de **insulina** → **HIPOGLUCEMIA**, **sin** síntomas digestivos.
 - → Comer **poco y a menudo, con pocos azúcares**. Si no basta, **análogos de somatostatina**.
+- 🎮 **Memo**: el tardío es el **bajón después del subidón de azúcar**, como el de un niño tras la tarta de cumpleaños: sube la glucosa, el páncreas se pasa con la insulina y a las 2-4 horas llega la hipoglucemia.
 
 **ASA AFERENTE** (MIR 16, 65): dolor después de comer que **se quita al VOMITAR bilis**.
 **GASTRITIS ALCALINA**: la bilis quema el estómago. El vómito **no** alivia.

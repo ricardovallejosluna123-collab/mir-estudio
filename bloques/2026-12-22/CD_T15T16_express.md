@@ -1,5 +1,6 @@
 # CD T15 + T16 · Bloque 1/1 express (Top 13 y Top 15) · Hoy: 4/4
 **Reanimación cardiopulmonar y síncope: solo lo preguntable** · Manual CD (Cardiología) págs. 173-184 · 9 preguntas del Libro Gordo (5 de T15 y 4 de T16)
+🔮 **Predictor 2027** · T15: 5 preguntas en 10 años, cayó en 4 de 10 · probabilidad de al menos 1 en 2027 ≈ 42 % · T16: 4 preguntas en 10 años, cayó en 4 de 10 · probabilidad de al menos 1 en 2027 ≈ 43 %
 
 **Siglas del bloque**
 - **RCP**: reanimación cardiopulmonar · **PCR**: parada cardiorrespiratoria (aquí no es la proteína)
@@ -22,6 +23,8 @@
 **No responde + no respira** → pedir ayuda y desfibrilador → **COMPRESIONES YA**.
 - Quien no es sanitario **no busca el pulso** (MIR 16, 63).
 - **30 compresiones : 2 ventilaciones** (MIR 20, 172). Si no quieres ventilar, solo compresiones.
+- 🎮 **Memo**: el ritmo de **100-120 por minuto** es el de la canción ***Stayin' Alive*** de los Bee Gees, la que se usa en los cursos de RCP (y la que canta Michael en *The Office*).
+- 🎮 **Memo**: la desfibrilación es «reiniciar» un corazón que va **caótico** (FV). En la **línea plana** no hay nada que reiniciar: el **desfibrilador de las películas** sobre una asistolia es un error.
 
 ## 2. La pregunta que decide todo: ¿se DESFIBRILA? ⭐⭐⭐ 📷 [2] [5]
 - **SÍ**: **FV** y **TV SIN PULSO** (también la torsión de puntas).

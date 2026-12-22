@@ -1,5 +1,6 @@
 # PQ T4 · Bloque 2/3 (Top 03) · Hoy: 2/2
 **Trauma y obsesiones: estrés agudo, estrés postraumático, TOC y dismórfico** · Manual PQ (Psiquiatría) págs. 41-44 · 5 preguntas del Libro Gordo + 5 marcas MIR
+🔮 **Predictor 2027** · T4: 13 preguntas en 10 años, cayó en 9 de 10 · probabilidad de al menos 1 en 2027 ≈ 66 % (tercio alto)
 
 **Siglas del bloque**
 - **TEPT**: trastorno de estrés postraumático
@@ -39,6 +40,7 @@
 
 - Sabe que es **ABSURDO** y que la idea **es suya**, pero no puede pararla → **EGODISTÓNICO**.
 - 🎯 **¿TOC o PSICOSIS?** TOC: «sé que es una tontería, pero…». Psicosis: está **convencido**, o cree que se la han **metido**.
+- 🎮 **Memo**: el detective **Monk** de la serie: se limpia las manos tras cada saludo y **sabe** que es exagerado, pero no puede evitarlo. Eso es egodistónico = TOC.
 
 **Tipos, por frecuencia** (MIR 15, 151): **limpieza** (50 %) → **duda y comprobar** (25 %) → **pensamientos** agresivos o sexuales, sin actos (15 %) → **orden** y simetría.
 

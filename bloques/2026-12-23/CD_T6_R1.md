@@ -1,5 +1,6 @@
 # CD T6 · Repaso 1/2 (Top 04) · Hoy: 2/4
 **Taquicardias: leer el ECG, fibrilación auricular y flúter** · Manual CD (Cardiología) págs. 75-83 · 6 preguntas del Libro Gordo aquí (15 en el tema)
+🔮 **Predictor 2027** · T6: 15 preguntas en 10 años, cayó en 10 de 10 · probabilidad de al menos 1 en 2027 ≈ 77 % (tercio alto)
 
 *Repaso híbrido: 15 minutos de recuerdo y luego preguntas. Solo te re-explico lo que falles.*
 
@@ -49,6 +50,7 @@ Tres decisiones, **separadas**:
 - 🎯 **Taquicardia regular, estrecha, a 150 justos → FLÚTER**.
 - Los fármacos funcionan mal → se cardiovierte con **electricidad**.
 - Definitivo: **ABLACIÓN del ISTMO CAVOTRICUSPÍDEO** (cura > 90 %).
+  - 🎮 **Memo**: el flúter es un **Pac-Man** que da vueltas sin parar alrededor de la válvula tricúspide (macrorreentrada). La ablación del **istmo** le corta el pasillo, y ya no puede dar la vuelta.
 - Se anticoagula **igual que la FA**, y **se sigue** aunque la ablación funcione.
 - La maniobra vagal **no lo quita**: frena el nodo y deja **ver** las ondas F.
 

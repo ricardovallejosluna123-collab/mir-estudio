@@ -1,5 +1,6 @@
 # CD T14 + T17 · Bloque 1/1 express (Top 14 y Top 17) · Hoy: 2/2
 **Venas, linfáticos y tumores del corazón** · Manual CD (Cardiología) págs. 169-172 y 185 · 6 preguntas del Libro Gordo · **Con este bloque CIERRAS CARDIOLOGÍA 🎉**
+🔮 **Predictor 2027** · T14: 5 preguntas en 10 años, cayó en 5 de 10 · probabilidad de al menos 1 en 2027 ≈ 45 % · T17: 1 pregunta en 10 años, cayó en 1 de 10 · probabilidad de al menos 1 en 2027 ≈ 25 %
 
 **Siglas del bloque**
 - **TVP**: trombosis venosa profunda · **TEP**: tromboembolismo pulmonar
@@ -50,6 +51,7 @@
 - Lo más frecuente: **METÁSTASIS** (pulmón, mama). El que **más tiende a ir al corazón**: **MELANOMA**.
 - Primario del adulto: **MIXOMA**, benigno. En la **AURÍCULA IZQUIERDA**, colgado del tabique.
   - 🧠 **Tríada**: **OBSTRUYE** (síncope, «falsa estenosis mitral») + **EMBOLIZA** (ictus y otras arterias a la vez) + **síntomas GENERALES** (fiebre, cansancio).
+  - 🎮 **Memo**: es la **bola de demolición** del videoclip, colgada del tabique: al balancearse **tapa la mitral** (síncope, falsa estenosis) y **suelta trozos** (embolias en varios sitios a la vez).
   - Ecocardiograma → **CIRUGÍA**.
 - **NIÑO**: **RABDOMIOMA** (piensa en la **esclerosis tuberosa**).
 - **Fibroelastoma**: en la **válvula aórtica**.

@@ -1,5 +1,6 @@
 # DG T5 + T7 · Bloque 1/1 express (poco preguntados: 1 pregunta cada uno) · Hoy: 1/4
 **Hepatitis crónica B, C y D + fallo hepático fulminante** · Manual DG (Digestivo) págs. 31-34 y 37-38 · 2 preguntas del Libro Gordo + 6 marcas MIR
+🔮 **Predictor 2027** · T5: 1 pregunta en 10 años, cayó en 1 de 10 · probabilidad de al menos 1 en 2027 ≈ 11 % · T7: 1 pregunta en 10 años, cayó en 1 de 10 · probabilidad de al menos 1 en 2027 ≈ 12 %
 
 **Siglas del bloque**
 - **VHB, VHC, VHD**: virus de la hepatitis B, C y D (delta)
@@ -67,6 +68,7 @@ Virus incompleto: **solo infecta si hay B**. Si llega **encima** de una B cróni
 
 **AMANITA PHALLOIDES** (MIR 19, 222)
 - 1️⃣ **6-20 horas**: diarrea y vómitos fuertes → 2️⃣ **MEJORA (engaña)** → 3️⃣ **24-48 h: fallo hepático y renal**.
+- 🎮 **Memo**: es el **falso final** de las películas de terror: el monstruo parece muerto, todos se relajan… y vuelve. La mejoría del día 2 es esa trampa: **no se da el alta**.
 - 🎯 **Síntomas ANTES de 6 horas = mejor pronóstico** (otra seta). La toxina **no** se va al cocinar.
 - → sueros, **silibilina, penicilina G, N-acetilcisteína**, y trasplante si falla.
 

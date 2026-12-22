@@ -1,5 +1,6 @@
 # CD T10 · Repaso 1/1 (Top 03) · Hoy: 1/4
 **Aorta y arterias: aneurisma, disección, embolia y claudicación** · Manual CD (Cardiología) págs. 121-133 · 11 preguntas del Libro Gordo aquí (20 en el tema)
+🔮 **Predictor 2027** · T10: 20 preguntas en 10 años, cayó en 9 de 10 · probabilidad de al menos 1 en 2027 ≈ 84 % (tercio alto)
 
 *Repaso híbrido: 15 minutos de recuerdo y luego preguntas. Solo te re-explico lo que falles.*
 
@@ -31,6 +32,7 @@ La complicación más frecuente del AAA es la **ROTURA** (MIR 22, 204): **dolor 
 **Dolor DESGARRADOR, brusco, a la espalda, en un hipertenso.** Se rompe la íntima y la sangre abre un camino falso.
 - **Marfan**: joven alto y delgado, por **necrosis quística de la media** (MIR 22, 2).
 - Prueba: **TC con contraste** → **doble luz**. Si está inestable: ecografía **transesofágica**.
+  - 🎮 **Memo**: como un **atajo de Mario Kart**: la sangre se mete por un carril falso dentro de la pared, y la TC ve las **dos pistas** (luz verdadera y falsa).
 - Pistas: pulsos distintos, soplo de **insuficiencia aórtica** nuevo, derrame pericárdico, dímero D muy alto (MIR 25, 103).
 - 1.º **LABETALOL** (PAS < 120 y pulso ≤ 60) + morfina.
 - **Tipo A** (Ascendente o cayado) → **CIRUGÍA inmediata, siempre**.

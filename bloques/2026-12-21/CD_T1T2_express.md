@@ -1,10 +1,12 @@
 # CD T1 + T2 · Bloque 1/1 express (Top 11 y Top 16) · Hoy: 5/5
 **Fisiología cardiaca y semiología: solo lo preguntable** · Manual CD (Cardiología) págs. 11-28 · 9 preguntas del Libro Gordo (7 de T1 y 2 de T2)
+🔮 **Predictor 2027** · T1: 7 preguntas en 10 años, cayó en 6 de 10 · probabilidad de al menos 1 en 2027 ≈ 55 % (tercio alto) · T2: 2 preguntas en 10 años, cayó en 2 de 10 · probabilidad de al menos 1 en 2027 ≈ 24 %
 
 **Siglas del bloque**
 - **AD / VD**: aurícula / ventrículo derecho · **VI**: ventrículo izquierdo
 - **ECG**: electrocardiograma · **PA**: presión arterial
-- **FA**: fibrilación auricular · **BAV**: bloqueo auriculoventricular
+- **FA**: fibrilación auricular · **AV**: auriculoventricular · **BAV**: bloqueo AV
+- **If**: corriente «funny» de sodio que entra despacio en las células marcapaso · **lpm**: latidos por minuto
 - **IP3**: trifosfato de inositol (mensajero dentro de la célula)
 - **ATP**: energía de la célula · **EPOC**: enfermedad pulmonar obstructiva crónica
 - **MIR** entre paréntesis = año y número de pregunta
@@ -56,6 +58,7 @@
 **Lo que preguntan**:
 - **Sin onda a** → **FA**. 💡 No hay contracción auricular.
 - **Ondas a CAÑÓN** → la aurícula choca con la **tricúspide cerrada**: **BAV completo**, taquicardia ventricular.
+  - 🎮 **Memo**: piensa en el **Bill Bala** de Mario: la aurícula dispara su sangre contra una puerta cerrada y rebota hacia el cuello.
 - **a gigante** → cuesta llenar el VD: estenosis tricúspide, hipertensión pulmonar.
 - **v gigante** → **INSUFICIENCIA TRICÚSPIDE**.
 - **x e y profundas** → **CONSTRICTIVA**. **x profunda, y ausente** → **TAPONAMIENTO**.
@@ -75,6 +78,7 @@
 - **3.er ruido** → ventrículo **dilatado** (o joven sano). **4.º ruido** → ventrículo **rígido**; siempre patológico, y **no existe en la FA**.
 - **Inspirar aumenta los soplos DERECHOS** (Rivero-Carvallo).
 - **Valsalva o ponerse de pie** → **bajan** casi todos, menos **2 que suben**: **miocardiopatía HIPERTRÓFICA** y **prolapso MITRAL**. 💡 Con menos sangre dentro, el obstáculo aprieta más.
+  - 🎮 **Memo**: Valsalva es el **«mundo del revés»** de *Stranger Things*: todos los soplos bajan, menos los **2 raros** (hipertrófica y prolapso), que suben.
 - **Un soplo DIASTÓLICO nunca es inocente**.
 - 🧠 Del manual: la **CAMPANA** suena con **poca frecuencia** (graves: 3.º y 4.º ruidos).
 - La maniobra que **menos** aporta: la **PERCUSIÓN** (MIR 21, 136).

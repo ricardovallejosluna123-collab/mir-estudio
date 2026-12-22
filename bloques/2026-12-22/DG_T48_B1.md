@@ -1,5 +1,6 @@
 # DG T48 · Bloque 1/1 (Top 11) · Hoy: 3/4
 **Complicaciones de la cirugía: fiebre, herida, profilaxis y fuga de la anastomosis** · Manual DG (Digestivo) págs. 195-198 · 6 preguntas del Libro Gordo, casi una por año
+🔮 **Predictor 2027** · T48: 6 preguntas en 10 años, cayó en 4 de 10 · probabilidad de al menos 1 en 2027 ≈ 50 %
 
 **Siglas del bloque**
 - **DPO**: día postoperatorio · **ITU**: infección del tracto urinario
@@ -57,6 +58,7 @@ Hazte **3 preguntas**, en este orden:
 - **Órgano o espacio** (absceso, peritonitis) → la más grave. Causa n.º 1: la **fuga de la anastomosis**.
 
 **Cicatrices**: **QUELOIDE** = **rebasa** la herida y **recidiva** si lo operas → corticoides locales. **HIPERTRÓFICA** = no rebasa → se puede extirpar.
+- 🎮 **Memo**: el queloide es la **HIDRA** de *Hércules*: se sale de su sitio y, si le cortas la cabeza, **vuelve a crecer**. Por eso no se opera: se le pone corticoide.
 
 ## 5. FUGA de la anastomosis ⭐⭐⭐ 📷 [5]
 **La costura del intestino se abre y sale contenido.**

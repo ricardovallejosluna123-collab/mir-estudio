@@ -1,5 +1,6 @@
 # CD T5 · Repaso 1/2 (Top 02) · Hoy: 1/4
 **Insuficiencia cardiaca: qué es, cómo se reconoce y cómo se diagnostica** · Manual CD (Cardiología) págs. 59-67 · 7 preguntas del Libro Gordo aquí (20 en el tema)
+🔮 **Predictor 2027** · T5: 20 preguntas en 10 años, cayó en 10 de 10 · probabilidad de al menos 1 en 2027 ≈ 84 % (tercio alto)
 
 *Repaso híbrido: 15 minutos de recuerdo y luego preguntas. Solo te re-explico lo que falles.*
 
@@ -37,6 +38,7 @@ El cuerpo cree que falta sangre y responde (MIR 18, 70):
 - **FEVI PRESERVADA** = **no se relaja**. Corazón **grueso**. **Mujer mayor, HIPERTENSA**.
   - Tolera **mal la FA**. 💡 Necesita la contracción de la aurícula para llenarse.
   - El pronóstico **no** es bueno.
+- 🎮 **Memo**: la **reducida** es un **globo** grande y flojo que no aprieta. La **preservada** es el corazón de **Hulk**: grueso y fuerte, pero tan rígido que no se relaja y no deja entrar la sangre.
 
 ## 3. Reconocerla ⭐⭐⭐ (MIR 19, 21) 📷 [2]
 - **IZQUIERDA → PULMÓN**: disnea, **ortopnea**, **disnea paroxística nocturna**, crepitantes.

@@ -1,5 +1,6 @@
 # PQ T4 · Bloque 3/3 (Top 03) · Hoy: 1/1
 **Benzodiacepinas y repaso de todo el tema** · Manual PQ (Psiquiatría) págs. 44-45 · 1 pregunta del Libro Gordo + 3 marcas MIR + repaso del tema · **Cierra el T4**
+🔮 **Predictor 2027** · T4: 13 preguntas en 10 años, cayó en 9 de 10 · probabilidad de al menos 1 en 2027 ≈ 66 % (tercio alto)
 
 **Siglas del bloque**
 - **BZD**: benzodiacepina · **GABA**: el principal «freno» químico del cerebro
@@ -47,6 +48,7 @@
 **INTOXICACIÓN** (MIR 10, 204): dormido, habla mal, **respira poco**. Solas son bastante seguras; **con ALCOHOL u opiáceos, matan**.
 - → vía aérea y **FLUMAZENILO**.
 - 🎯 **No** lo des si **toma BZD desde hace años** o si también tomó **antidepresivos tricíclicos** → **convulsiones**.
+  - 🎮 **Memo**: el flumazenilo es **quitar el freno de mano en plena bajada**. Si el cerebro llevaba años frenado por la BZD, o el tricíclico ya lo empujaba hacia una convulsión, se va cuesta abajo.
 
 ## 4. Otros ⭐
 - 🧠 Los de la **«ZZZ»**: **Zolpidem, Zopiclona, Zaleplón** → solo para **dormir**. Actúan en el mismo receptor y también crean dependencia. 📷 [3]

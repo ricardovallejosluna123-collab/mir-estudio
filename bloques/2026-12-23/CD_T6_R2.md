@@ -1,5 +1,6 @@
 # CD T6 · Repaso 2/2 (Top 04) · Hoy: 3/4
 **Taquicardia paroxística, WPW, taquicardia ventricular, QT largo y desfibrilador** · Manual CD (Cardiología) págs. 83-90 · 9 preguntas del Libro Gordo aquí · **Cierra el repaso de taquicardias**
+🔮 **Predictor 2027** · T6: 15 preguntas en 10 años, cayó en 10 de 10 · probabilidad de al menos 1 en 2027 ≈ 77 % (tercio alto)
 
 **Siglas del bloque**
 - **ECG**: electrocardiograma · **FA**: fibrilación auricular · **AV**: auriculoventricular
@@ -34,6 +35,7 @@
 🎯 **La trampa mortal** (MIR 22, 125) 📷 [3]: WPW **+ FA** = **irregular, ANCHA y rapidísima** (> 200).
 - **PROHIBIDO frenar el nodo**: verapamilo, betabloqueante, digoxina, **adenosina**.
 - 💡 Si cierras el nodo, **todo baja por el cable extra** → fibrilación ventricular.
+- 🎮 **Memo**: la vía accesoria es una **tubería de Mario** que se salta el nivel. Si bloqueas la entrada normal (el nodo), todo el tráfico se mete por la tubería y llega al ventrículo sin freno.
 - → **PROCAINAMIDA** si está estable, **ELECTRICIDAD** si no.
 
 ## 3. TAQUICARDIA VENTRICULAR ⭐⭐⭐ (MIR 17, 6) 📷 [1]

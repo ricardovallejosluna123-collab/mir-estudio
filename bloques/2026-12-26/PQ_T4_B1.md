@@ -1,5 +1,6 @@
 # PQ T4 · Bloque 1/3 (Top 03) · Hoy: 1/2
 **Trastornos de ansiedad: pánico, agorafobia, fobias y ansiedad generalizada** · Manual PQ (Psiquiatría) págs. 39-41 · 7 preguntas del Libro Gordo aquí (13 en el tema)
+🔮 **Predictor 2027** · T4: 13 preguntas en 10 años, cayó en 9 de 10 · probabilidad de al menos 1 en 2027 ≈ 66 % (tercio alto)
 
 **Siglas del bloque**
 - **DSM-5**: manual que clasifica las enfermedades psiquiátricas
@@ -59,6 +60,7 @@
 **Preocupación por TODO, casi todos los días, ≥ 6 MESES** + tensión muscular, cansancio, irritabilidad, mal sueño.
 - → **Terapia + ISRS**. Benzodiacepina solo **poco tiempo**.
 - 🎯 **¿TAG o depresión?** Mira lo que manda: si es la **preocupación** → TAG. Si es la **tristeza y no disfrutar de nada** → depresión.
+- 🎮 **Memo**: piensa en *Del revés 2*: **Ansiedad** se preocupa por **todo** lo que podría pasar (TAG); **Miedo** se asusta de **cosas concretas** (fobia); y **Tristeza** es la que manda en la depresión.
 
 > 🔎 **Detección rápida: ¿a qué le tiene miedo?** 📷 [4]
 > - A **otra crisis** → **PÁNICO**
