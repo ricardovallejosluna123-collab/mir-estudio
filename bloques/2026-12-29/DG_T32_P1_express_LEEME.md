@@ -1,0 +1,13 @@
+# DG T32 parte 1/2 express — clave (preparado 21 dic)
+**6 D · 7 B · 8 A · 9 C · 10 B · 11 D**
+Teóricas: 1 litiasis biliar (40 %, mujeres) y alcohol (30 %, varones) · 2 dolor típico, amilasa/lipasa > 3 veces, imagen típica (TC con contraste); 2 de 3 · 3 lipasa más sensible y específica y dura más (8-14 días); ninguna tiene valor pronóstico · 4 leve: sin fallo ni complicaciones; moderadamente grave: complicaciones y/o fallo transitorio < 48 h; grave: fallo persistente > 48 h · 5 ecografía a todos para buscar cálculos (causa) y dilatación de la vía biliar; TC al inicio solo si duda diagnóstica o PA grave con fallo orgánico y sospecha de complicación; si no, a los 3-5 días.
+## Descarte
+6 D: dolor + amilasa × 30 = diagnóstico; la eco busca la causa. A) colangitis: fiebre + ictericia, y está afebril · B) isquemia: factores de riesgo cardiovascular o FA, dolor desproporcionado · C) la TC no hace falta para diagnosticar, y precoz infraestima la necrosis.
+7 B: suero lechoso = TG muy altos; con hiperlipemia las enzimas pueden ser normales (MIR); dolor + imagen = 2 criterios. A) la amilasa normal no descarta · C) el colesterol no causa PA · D) la macroamilasemia no da dolor.
+8 A: amilasa alta + amilasuria baja + lipasa normal + todo sano. B) daría clínica e imagen · C) la salival sí pasa a la orina (amilasuria alta) · D) también da amilasuria baja, pero la creatinina es normal.
+9 C (la que NO): el colesterol no causa PA (MIR 12, 40). A) TG > 1.000 sí · B) hipercalcemia sí · D) azatioprina sí (MIR).
+10 B: fallo renal que se corrige en < 48 h = transitorio → moderadamente grave. A) leve exige que no haya NINGÚN fallo · C) grave exige fallo > 48 h · D) Atlanta no necesita Ranson.
+11 D: Cullen = periumbilical; Grey-Turner = flancos; ambos de mal pronóstico. A) mal nombre y mal pronóstico · B) Murphy es dolor al palpar la vesícula, no una mancha · C) no existe ese cuadro típico.
+## Imágenes: [1] criterios, [2] tabla 1 amilasa/lipasa, [3] tabla 2 hiperamilasemia, [4] Recuerda hiperlipemia, [5] fig. 1 TC necrosis, [6] tabla 3 Ranson (media/DG_T32_*). No se pudo bajar foto real de Cullen (Wikimedia bloquea la descarga): se describe en el texto.
+## Libro Gordo: esta parte 1/1 (2020 #168); el tema 3/3 entre las 2 partes. Marcas: microcálculos (MIR) · 12,40 · fármacos (MIR) · macroamilasemia (MIR) · 13,43 · hiperlipemia (MIR) · Atlanta (MIR) · 12,39.
+## Tarjetas previstas (~9): causas (litiasis/alcohol/TG/Ca, NO colesterol, fármacos) · 2 de 3 sin TC (caso 6) · lipasa vs amilasa + sin valor pronóstico · hiperlipemia con enzimas normales · macroamilasemia (detección rápida) · eco a todos / TC a los 3-5 días / CPRE solo con colangitis · Atlanta · Ranson con su regla · Cullen/Grey-Turner (memo turn).
