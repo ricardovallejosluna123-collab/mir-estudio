@@ -53,7 +53,7 @@ El cuerpo cree que falta sangre y responde (MIR 18, 70):
 
 🎯 **EPOC frente a IC** (MIR 19, 21): el fumador con disnea que **duerme con 2 almohadas** y se levanta a orinar → **IC**.
 
-**Radiografía del edema agudo de pulmón**: corazón grande, vasos superiores gruesos, **alas de mariposa**, líneas de Kerley y derrame.
+**Radiografía del edema agudo de pulmón** 📷 [3]: corazón grande, vasos superiores gruesos, **alas de mariposa**, líneas de Kerley y derrame.
 
 ## 4. Diagnóstico ⭐⭐⭐ 📷 [4]
 1️⃣ **Clínica + ECG** → 2️⃣ **BNP o NT-proBNP** → 3️⃣ **ECOCARDIOGRAMA**.
@@ -127,11 +127,11 @@ El cuerpo cree que falta sangre y responde (MIR 18, 70):
 - C) Inhibición de la vasopresina.
 - D) Activación de la renina y la aldosterona.
 
-12) *(propia, ver imagen [3])* Hombre de 74 años con un infarto previo. Se despierta a las 3 de la madrugada con mucha disnea y tiene que sentarse. Tiene esputo rosado, 28 respiraciones por minuto y crepitantes en todo el tórax. Se le hace la radiografía de la imagen. ¿Cuál es el diagnóstico?
-- A) Neumonía bilateral.
-- B) Edema agudo de pulmón.
-- C) Tromboembolismo pulmonar.
-- D) Fibrosis pulmonar.
+12) *(propia)* Hombre de 66 años con EPOC (enfermedad pulmonar obstructiva crónica) que consulta por disnea progresiva de 3 meses y edemas leves en los tobillos. No tiene ortopnea ni yugulares ingurgitadas. El ECG es normal y el NT-proBNP es de 70 pg/ml (corte < 125). ¿Qué es lo más adecuado?
+- A) Diagnosticar una IC con FEVI preservada.
+- B) Empezar furosemida y revisarlo en un mes.
+- C) Pedir una coronariografía preferente.
+- D) Buscar otra causa de la disnea.
 
 13) *(propia)* Mujer de 35 años que consulta por palpitaciones, calor y disnea de esfuerzo. Ha perdido peso. Tiene la piel caliente, 124 lpm, pulso saltón y edemas. La FEVI es del 68 % (normal ≥ 50) y el gasto cardiaco está muy aumentado. ¿Cuál es la causa más probable?
 - A) Hipertiroidismo.

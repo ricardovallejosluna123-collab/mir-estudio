@@ -12,3 +12,7 @@ Teóricas: 1 ≤ 40, 41-49, ≥ 50 · 2 simpático, renina-angiotensina-aldoster
 13 A: gasto alto (piel caliente, pulso saltón, adelgaza). B) FEVI baja · C) pulso pequeño y lento · D) gasto bajo.
 ## Imagen [3] explicada: media/CD_T5_fig4_EAP_anotada.png → enviarla al corregir.
 Libro Gordo: 2025 #99 y #183, 2022 #194 (→ sorpresa: es FALSO «galope S1-S2»: el galope es S3), 2021 #128, 2019 #21 y #69, 2018 #70.
+
+
+## Cambio del 22 dic 17:30
+La P12 (radiografía) se sustituyó porque ya vio la solución en el Entrenamiento de imágenes. NUEVA P12 = **D) Buscar otra causa**: NT-proBNP normal casi descarta la IC. A) necesita péptidos altos y datos en el eco; B) trata algo no demostrado; C) no hay datos de isquemia. El edema agudo de pulmón conserva su tarjeta ACTIVA con imagen (no supo qué era).
