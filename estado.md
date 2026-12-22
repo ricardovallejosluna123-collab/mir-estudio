@@ -358,3 +358,4 @@
 - 29 dic PREPARADO (bloques/2026-12-29): DG T32 parte 1/2 (clave 6 D·7 B·8 A·9 C·10 B·11 D), T32 parte 2/2 (6 C·7 D·8 B·9 A·10 C), T33 (6 C·7 D·8 B·9 A·10 C·11 B), T27+T26 (6 A·7 B·8 C·9 D·10 D·11 A). Láminas en esq_29.py. Libro Gordo 100 % por tema. Sin foto real de Cullen (Wikimedia bloquea la descarga).
 - 31 dic PREPARADO (bloques/2026-12-31): DG T50 B1 (7 B·8 C·9 D·10 A·11 C·12 B) y B2 (6 B·7 C·8 A·9 B·10 D·11 B). Láminas en esq_31.py. Corregido en predictor/preguntas.json: MIR 2025 #50 (colgajo DIEP) pasaba por T50 y es de T52.
 - Diciembre completo: todos los bloques del 22 al 31 están preparados (el 30 es pausa). Pendiente: que Ricardo diga cuánto uso semanal le queda para decidir si se prepara enero.
+- 2 ene: PQ T10 B1 PREPARADO (clave 7 C·8 B·9 D·10 B·11 C·12 D); faltan T10 B2-B3 y express DG T24+T22+T23. Prueba de oclusión en artefacto: https://claude.ai/artifact/Fhcit3FspoUZsU4Q4SrruE
