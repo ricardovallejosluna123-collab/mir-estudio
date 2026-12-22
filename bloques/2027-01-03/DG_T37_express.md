@@ -32,7 +32,7 @@
   - Intermitente + **dolor torácico** → **espasmo esofágico difuso**.
   - Progresiva + **pirosis** + microstomía → **esclerodermia** · progresiva + **regurgitación no ácida** + pérdida de peso → **ACALASIA**.
 
-🧠 **Recuerda del manual**:
+🧠 **Recuerda del manual** 📷 [3]:
 - Disfagia + regurgitación nasal + broncoaspiración → **orofaríngea**
 - Disfagia a líquidos + pérdida de peso + regurgitación no ácida → **acalasia**
 - Disfagia a sólidos + pérdida de peso + ronquera → **cáncer**
