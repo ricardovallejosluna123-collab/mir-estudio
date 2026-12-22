@@ -1,7 +1,7 @@
 # PROPUESTA v110 (22 dic, FALTA OK de Ricardo): del 23 dic al 9 ene, bloques por nº de preguntas (Top), sin cambiar cuántos hay cada día.
 import json,re
 h=open('plan/plan_v109_live.html',encoding='utf8').read();dec=json.JSONDecoder()
-i=h.index('var WEEKS = ')+12;W,e=dec.raw_decode(h[i:]);DAY={d['k']:d for w in W for d in w['days']}
+i0=i=h.index("var WEEKS = ")+12;W,e=dec.raw_decode(h[i:]);DAY={d['k']:d for w in W for d in w['days']}
 R=[('2026-12-23',[('CD','T10 · Aorta: repaso',1,20),('CD','T6 · Taquicardias: repaso',2,15),('PQ','T4 · Trastornos de ansiedad B1',1,13)]),
 ('2026-12-25',[('PQ','T4 · Trastornos de ansiedad B2-B3 (fin)',2,13)]),
 ('2026-12-26',[('PQ','T11 · Trastornos mentales orgánicos',1,9),('PQ','T9 · Conducta alimentaria',1,7)]),
