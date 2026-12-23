@@ -8,6 +8,7 @@
 - **TV**: taquicardia ventricular · **FV**: fibrilación ventricular
 - **DAI**: desfibrilador automático implantable
 - **FEVI**: fracción de eyección del ventrículo izquierdo
+- **BRD**: bloqueo de rama derecha · en la lámina: **FC** = frecuencia cardiaca · **BAV** = bloqueo auriculoventricular
 - **MIR** entre paréntesis = año y número de pregunta
 
 **📏 Valores a mano**
@@ -95,6 +96,8 @@ Hombre joven, síncope **en reposo, de noche o con FIEBRE**. ST elevado que baja
 - B) Verapamilo.
 - C) Adenosina.
 - D) Digoxina.
+
+🖍️ *Los tres ECG, el [3], el [5] y el [6], te esperan en el Entrenamiento de imágenes en cuanto te corrija el bloque.*
 
 8) **MIR 2018 #66 (reescrita)** Mujer de 34 años con palpitaciones que empiezan y acaban de golpe. Ha tenido 6 episodios este año y nota latidos en el cuello. En la crisis: taquicardia regular de QRS estrecho a 180 lpm, que cede con adenosina. El ECG basal es normal. ¿Cuál es el tratamiento definitivo?
 - A) Ablación del istmo cavotricuspídeo.
