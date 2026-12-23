@@ -113,11 +113,11 @@
 
 **Casos**
 
-7) **MIR 2026 #25 (reescrita, ver imagen [4])** Hombre de 58 años, diabético y fumador, monitorizado en urgencias por dolor torácico. De repente queda inconsciente, sin respiración ni pulso. El monitor muestra el ritmo de la imagen. Ya se han iniciado compresiones 30:2. ¿Qué haces ahora?
-- A) Cardioversión sincronizada.
-- B) Desfibrilación.
-- C) Adrenalina intravenosa.
-- D) Amiodarona intravenosa.
+7) *(propia, ver imagen [4])* Hombre de 63 años con un infarto antiguo que llega con palpitaciones y mareo desde hace 20 minutos. Está pálido y confuso, pero responde y **tiene pulso**. Tensión 74/40 mmHg. El monitor muestra el ritmo de la imagen. ¿Qué haces?
+- A) Desfibrilación sin sincronizar.
+- B) Adrenalina 1 mg intravenosa.
+- C) Cardioversión eléctrica sincronizada.
+- D) Compresiones torácicas 30:2.
 
 8) *(propia)* Mujer de 70 años en parada. El monitor muestra una línea plana, confirmada en varias derivaciones. Se están haciendo compresiones y tiene una vía. ¿Qué haces?
 - A) Una descarga de 200 julios.

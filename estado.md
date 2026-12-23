@@ -3,6 +3,7 @@
 Última actualización: **lunes 21 dic 2026, 13:00** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 23 dic 02:45 · REENVIADO CD T15+T16 (Hoy 4/4) con P7 nueva (clave 7 C). Es el último del día 22; después: corregir, tarjetas, archivo del día (35 + las suyas) a importar\ con las 4 imágenes NM.
 - 23 dic 02:45 · PIZARRA hecha (5/5 guardadas): diagnóstico 2/5 (bien litiasis y gammagrafía; fallos neumotórax → «derrame», TEP → «cáncer central», gastropatía → «varices»). 2 tarjetas con imagen (cards_PIZARRA_22dic.json) → archivo del día = 35; la gastropatía ya tenía (no duplicada). Entrenamiento 3/3. Pizarra: aviso «✅ Todo guardado» añadido. ⚠️ Hay que volver a copiar el archivo a importar\ tras corregir T15+T16 (+4 imágenes NM).
 - 23 dic 02:45 · ENTRENAMIENTO: no guardaba nada (sin base de datos); los 3 casos que hizo hoy se PERDIERON. Arreglado: guarda solo, botón «Finalizar» y pantalla de resultado (io/rodear/guardar_23dic.py). Le pedí los resultados de memoria para anotarlos; si los da, db_write en `intentos`.
 - 23 dic 02:30 · JUE 24: queda con 1 bloque (CD T1+T2). Ricardo decide ESE DÍA si adelanta 1 o los 2 de PQ T4 (B2-B3) del 25 y deja el 25 libre → preguntárselo al empezar el 24 y tener B2 y B3 listos con sus láminas. No tocar el Plan hasta entonces. Requisito: PQ T4 B1 hecho el 23.
