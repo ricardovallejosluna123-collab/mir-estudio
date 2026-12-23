@@ -49,11 +49,11 @@ const mez=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+
 const col=()=>db.collection('imagenes');
 const dias=x=>H[x.id]?(T0-Date.parse(H[x.id].dia))/864e5:1e9;
 function prio(x){const h=H[x.id];if(!h)return 1;if(h.nota===2)return dias(x)>=(h.racha>=2?30:12)?2:9;return dias(x)>=2?0:8}
-function tanda(){const v=TODOS.filter(x=>x.desde<=dia);let a=mez(v.slice()).sort((x,y)=>prio(x)-prio(y)).slice(0,N);cola=mez(a);k=0;res=[];$('fin').hidden=true;$('g').hidden=false;$('sub').textContent=v.length+' imágenes disponibles, mezcladas';pon()}
+function tanda(){const v=TODOS.filter(x=>x.desde<=dia);let a=mez(v.slice()).sort((x,y)=>prio(x)-prio(y)).slice(0,N);cola=mez(a);k=0;res=[];$('fin').hidden=true;$('fin').replaceChildren();$('g').hidden=false;$('sub').textContent=v.length+' imágenes en el banco · hoy haces una tanda de '+cola.length;pon()}
 function tira(){$('tira').replaceChildren(...cola.map((x,i)=>{const e=document.createElement('i');e.className=i<res.length?['c','b','a'][res[i].nota]:i===k?'h':'';return e}))}
 function tam(){const cv=$('cv'),r=$('lz').getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);cv.width=Math.max(1,r.width*d);cv.height=Math.max(1,r.height*d);pinta()}
 function ancho(){const v=$('ven').clientWidth,b=Math.min(v,innerHeight*.72*c.w/c.h);$('lz').style.width=Math.round(b*zoom)+'px';$('ven').style.maxHeight=zoom>1?'78vh':'none';$('zm').textContent=zoom>1?'Tamaño normal':'Ampliar';$('mv').hidden=!(zoom>1&&fase===2);tam()}
-function pon(){c=cola[k];fase=1;tr=[];zoom=1;mover=false;$('mv').setAttribute('aria-pressed','false');$('lz').classList.remove('dib');$('im').src='img/'+c.id+'.jpg';$('an').hidden=true;$('bo').hidden=true;$('z').replaceChildren();$('sg').hidden=$('ns').hidden=true;
+function pon(){$('av').textContent='';c=cola[k];fase=1;tr=[];zoom=1;mover=false;$('mv').setAttribute('aria-pressed','false');$('lz').classList.remove('dib');$('im').src='img/'+c.id+'.jpg';$('an').hidden=true;$('bo').hidden=true;$('z').replaceChildren();$('sg').hidden=$('ns').hidden=true;
  $('ps').textContent='Imagen '+(k+1)+' de '+cola.length+' · Paso 1: ¿qué es?';$('ca').textContent=c.caso;
  op=mez(c.ops.map((t,i)=>({t,i})));$('ops').replaceChildren(...op.map((o,j)=>{const b=document.createElement('button');b.textContent='ABCD'[j]+') '+o.t;b.onclick=()=>elige(o.i);return b}));tira();ancho()}
 function elige(i){if(fase!==1)return;dx=i===c.ok;[...$('ops').children].forEach((b,j)=>{b.disabled=true;if(c.zonas.length===0||0){if(op[j].i===c.ok)b.classList.add('bien');else if(op[j].i===i)b.classList.add('mal')}else if(op[j].i===i)b.style.borderColor='var(--ac)'});c._e=i;
@@ -84,14 +84,15 @@ function acaba(sinZona,z){fase=3;const nota=z===null?sinZona:(dx&&z===2?2:dx||z=
  if(z!==null)v(z===2?'Zona: la encontraste':z===1?'Zona: cerca. Ajusta más el círculo a la lesión':'Zona: no estaba ahí. Mírala en verde',z===2?1:z===1?2:0);
  const u=document.createElement('ul');c.expl.forEach(t=>{const l=document.createElement('li');l.textContent=t;u.append(l)});f.push(u);$('z').replaceChildren(...f);
  $('ps').textContent='Imagen '+(k+1)+' de '+cola.length+' · Paso 3: así se lee';$('ima').src='img/'+c.id+'_a.jpg';$('an').hidden=false;res.push({c,dx,z,nota});tira();pinta();guarda(dx,z,nota);
- $('sg').hidden=false;$('sg').disabled=false;$('sg').textContent=k+1<cola.length?'Siguiente imagen':'Ver resultado';$('sg').onclick=()=>{k++;if(k<cola.length){pon();scrollTo(0,0)}else final()}}
+ $('sg').hidden=false;$('sg').disabled=false;$('sg').textContent=k+1<cola.length?'Siguiente imagen':'Finalizar y ver resultado';$('sg').onclick=()=>{k++;if(k<cola.length){pon();scrollTo(0,0)}else final()}}
 function guarda(d,z,nota){const h=H[c.id]||{veces:0,racha:0,hist:[]},n={dia,veces:h.veces+1,nota,racha:nota===2?h.racha+1:0,hist:h.hist.concat([{dia,dx:d,zona:z,marco:c.ops[c._e]}]).slice(-20),asig:c.asig};H[c.id]=n;
  try{localStorage.setItem('pizarra',JSON.stringify(H))}catch(e){}
- if(db)db.doc('imagenes/'+c.id).set(n).then(()=>{$('av').textContent=''},()=>{$('av').textContent='No se pudo guardar este resultado en la nube. Queda en este dispositivo.'})}
+ if(!db){malos++;return estado()}pend++;estado();db.doc('imagenes/'+c.id).set(n).then(()=>{pend--;estado()},()=>{pend--;malos++;estado()})}
+let pend=0,malos=0;function estado(){const t=malos?'⚠️ '+malos+' sin subir a la nube: quedan en este dispositivo. Avísale a Claude.':pend?'Guardando…':'✅ Todo guardado en la nube. Ya puedes cerrar la página.',g=$('gu');$('av').textContent=g||(!malos&&!pend)?'':t;if(g){g.textContent=t;g.style.color=malos?'#ff9d94':'#6fd590'}else if(!malos&&!pend)$('av').textContent='✅ Guardado en la nube'}
 function final(){$('g').hidden=true;const F=$('fin');F.hidden=false;const a=res.filter(r=>r.dx).length,zs=res.filter(r=>r.z!==null),b=zs.filter(r=>r.z===2).length;
  const h=document.createElement('h2');h.style.margin='0 0 6px';h.textContent='Diagnóstico '+a+' de '+res.length+' · Zona '+b+' de '+zs.length;const p=document.createElement('p');p.textContent='Las que no salieron completas vuelven en 2 días. Las acertadas, más adelante.';
  const t=document.createElement('table'),fila=(x,e)=>{const r=document.createElement('tr');x.forEach(s=>{const d=document.createElement(e);d.textContent=s;r.append(d)});t.append(r)};fila(['Imagen','Diagnóstico','Zona'],'th');res.forEach(r=>fila([r.c.ops[r.c.ok],r.dx?'Bien':'Fallo',r.z===null?'—':['Fuera','Cerca','Bien'][r.z]],'td'));
- const bt=document.createElement('button');bt.className='pri';bt.style.marginTop='16px';bt.textContent='Otra tanda';bt.onclick=tanda;F.replaceChildren(h,p,t,bt);tira();scrollTo(0,0)}
+ const bt=document.createElement('button');bt.className='pri';bt.style.marginTop='16px';bt.textContent='Otra tanda';bt.onclick=tanda;const gu=document.createElement('p');gu.id='gu';gu.setAttribute('role','status');gu.style.fontWeight='600';F.replaceChildren(h,gu,p,t,bt);estado();tira();scrollTo(0,0)}
 $('bo').onclick=()=>{tr=[];$('sg').disabled=true;pinta()};$('ns').onclick=()=>{tr=[];acaba(null,0)};
 $('zm').onclick=()=>{zoom=zoom>1?1:2.2;if(zoom===1){mover=false;$('mv').setAttribute('aria-pressed','false')}$('lz').classList.toggle('dib',fase===2&&!mover);ancho()};
 $('mv').onclick=()=>{mover=!mover;$('mv').setAttribute('aria-pressed',mover);$('lz').classList.toggle('dib',!mover)};
