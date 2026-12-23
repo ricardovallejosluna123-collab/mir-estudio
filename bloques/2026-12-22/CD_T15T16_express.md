@@ -31,6 +31,12 @@
   → **DESCARGA** ya (MIR 26, 25; MIR 18, 30) → **2 minutos de RCP sin mirar el pulso** → reevaluar.
 - **NO**: **ASISTOLIA** y **AESP** → **RCP + ADRENALINA desde el principio**.
 
+**¿Cómo los reconozco en el monitor?**
+- **FV**: ondas **CAÓTICAS**, todas distintas.
+- **TV**: latidos **ANCHOS**, iguales, regulares y muy rápidos.
+- **ASISTOLIA**: línea **PLANA**.
+- **AESP**: el monitor muestra un ritmo que **debería** dar pulso, pero **no lo hay**.
+
 **¿Cuándo los fármacos?**
 - **ADRENALINA**: en **TODAS** las paradas (MIR 19, 224). No desfibrilable: **enseguida**. Desfibrilable: **tras la 3.ª descarga**.
 - **AMIODARONA** 300 mg: solo desfibrilables, **tras la 3.ª descarga**.
