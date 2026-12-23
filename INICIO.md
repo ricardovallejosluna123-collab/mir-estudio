@@ -48,3 +48,5 @@ Ya NO hay tarea de las 15:25 (Ricardo la desactiva; nunca borrarla). Cada mañan
 > 3. En el **cierre del día** → abrir el **Plan de Estudio** (d2a14c44-661a-40bc-bc88-25dff3d6e84b), repasar con él qué marcar (lograda / no lograda) y actualizar lo que haya cambiado. Comprobar que lo marcado como hecho por Claude esté hecho DE VERDAD (en Anki), sobre todo «Tarjetas que te debo».
 
 > **ORDEN POR TOP, regla ESTRICTA (22 dic 2026, Ricardo):** temas y TARJETAS siempre en orden de Top (nº de preguntas), no por calendario. Nunca pasar a un Top bajo con uno alto sin sus tarjetas. Altos primero, medios con intensidad normal, bajos (≤ 2 preguntas) a reserva. Control: `python3 analisis/2026-12-22/auditoria_tops.py <collection.anki2>` cada viernes y al cerrar cada asignatura.
+
+- **Entrenamiento de imágenes: ahora GUARDA** (23 dic): `db_list` colección `intentos` del slug 7ead338c (caso, dia, zona 0-2, sg, dx, lo que marcó). Leerlo al corregir el bloque y en el cierre; los signos o diagnósticos fallados → explicarlos y tarjeta. Los casos nuevos van delante y salen como pendientes; los hechos no se repiten.

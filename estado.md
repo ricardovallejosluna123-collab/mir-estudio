@@ -3,6 +3,7 @@
 Última actualización: **lunes 21 dic 2026, 13:00** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 23 dic 02:45 · ENTRENAMIENTO: no guardaba nada (sin base de datos); los 3 casos que hizo hoy se PERDIERON. Arreglado: guarda solo, botón «Finalizar» y pantalla de resultado (io/rodear/guardar_23dic.py). Le pedí los resultados de memoria para anotarlos; si los da, db_write en `intentos`.
 - 23 dic 02:30 · JUE 24: queda con 1 bloque (CD T1+T2). Ricardo decide ESE DÍA si adelanta 1 o los 2 de PQ T4 (B2-B3) del 25 y deja el 25 libre → preguntárselo al empezar el 24 y tener B2 y B3 listos con sus láminas. No tocar el Plan hasta entonces. Requisito: PQ T4 B1 hecho el 23.
 - 23 dic 02:35 · PLAN v112 (pedido por Ricardo): CD express T1+T2 pasa del 22 al JUE 24 como ÚNICO bloque (listo en bloques/2026-12-24/). El 22 queda en 4 bloques. Anula la propuesta del sáb 26.
 - 23 dic 02:35 · Ricardo pide OTRO bloque hoy: ENVIADO CD T15+T16 express (Hoy 4/5; clave en su LEEME). Entrenamiento: caso nuevo «tv» (P7). Al corregir: tarjetas (~10) y REHACER el archivo del día (33 → ~43) y volver a copiarlo a importar\; si ya importó las 33, el importador solo añade las nuevas. Queda T1+T2 (propuesto sáb 26, falta OK).
