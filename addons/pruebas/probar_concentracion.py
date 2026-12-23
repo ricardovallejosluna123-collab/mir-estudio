@@ -29,14 +29,14 @@ print('reglas bien',s.r)
 import aqt
 from aqt.qt import *
 app=QApplication([]);w=QMainWindow();menu=w.menuBar().addMenu('Herramientas');w.form=types.SimpleNamespace(menuTools=menu)
-w.addonManager=types.SimpleNamespace(addonConfigDefaults=lambda m:json.load(open(A+'/modo_concentracion/config.json')),getConfig=lambda m:None);aqt.mw=w;w.resize(900,600);w.show()
+w.addonManager=types.SimpleNamespace(addonConfigDefaults=lambda m:json.load(open(A+'/modo_concentracion/config.json')),getConfig=lambda m:None);aqt.mw=w;w.state='review';ST=[];w.moveToState=lambda x:(ST.append(x),setattr(w,'state',x));w.col=None;w.resize(900,600);w.show()
 import modo_concentracion as mc
 inf=[];mc.showInfo=lambda x,**k:inf.append(x);mc.tooltip=lambda *a,**k:None;ab=[];mc.openLink=ab.append
 F=[None,'anki','Anki',True];mini=[];mc.ventanas.delante=lambda:tuple(F);mc.ventanas.minimizar=mini.append;tr=[];mc.ventanas.existe=bool;mc.ventanas.traer=lambda h:(tr.append(h),True)[1]
 R=[1000.0];mc.time=types.SimpleNamespace(time=lambda:R[0])
 def av(k):
     for _ in range(k): R[0]+=1;mc._tick()
-mc._S['pos']=None;mc.empezar(120,True,cfg['musica'][0][1],False);assert ab;R[0]+=100;mc._cuenta();av(3);assert mc._S['barra'].m.text()=='1 tarjetas'
+mc._S['pos']=None;mc.empezar(120,True,cfg['musica'][0][1],False);assert ab;R[0]+=100;mc._cuenta();av(3);assert mc._S['barra'].m.text()=='En esta sesión: 1'
 F[:]=[7,'claude.exe','Claude',False];av(2);F[:]=[9,'chrome.exe','Inicio / X - Google Chrome',False];av(3)
 b=mc._S['barra'];print('barra:',b.t.text(),b.m.text());b.grab().save('/tmp/w/barra1.png');av(3);assert mini==[9] and tr==[7],(mini,tr)
 F[:]=[11,'WhatsApp.exe','Llamada',False];av(2);assert b.w.isVisible();b.grab().save('/tmp/w/barra2.png')
@@ -73,3 +73,13 @@ mc.ventanas.ES_WINDOWS=True
 def foto():
     d=[x for x in app.topLevelWidgets() if isinstance(x,QDialog) and x.isVisible()][0];d.grab().save('/tmp/w/dlg.png');d.reject()
 QTimer.singleShot(300,foto);mc._dialogo();print(open(A+'/modo_concentracion/user_files/sesiones.json').read()[:400])
+
+# --- versión 5: pausa corta (reloj parado) y cuenta atrás
+s=n.Sesion(cfg,0,120);t,o=corre(s,0,'ok',600);q=s.queda(600);assert s.pausa_corta(600) and s.estado(700)=='pausa' and s.queda(700)==200 and s.pasada(960)==60
+assert s.paso(800,'distraccion')[0]=='nada';s.pausa_corta(960);assert s.queda(960)==300;s.reanudar(1000);assert s.queda(1000)==q and s.estado(1000)=='estudio' and s.fin==7600 and s.r['pausas']==1 and s.r['seg_pausa']==400
+s=n.Sesion(cfg,0,25);s.abrir_whatsapp(10);s.pausa_corta(60);assert s.estado(99999)=='pausa';s.reanudar(360);assert s.wa_hasta==490
+R[0]=9e5;F[:]=[None,'anki','Anki',True];mc._S['pos']=None;D={'nombre':'Neumologia','quedan':270,'hechas':30,'total_quedan':916,'total_hechas':30,'es_total':False};mc.conteo.resumen=lambda *a:dict(D)
+w.state='review';mc.empezar(120,True,None,True);b=mc._S['barra'];av(2);assert b.q.text()=='270' and b.h.text()=='30 hechas' and '300' in b.qt.text();app.processEvents();b.adjustSize();b.grab().save('/tmp/w/v5a.png')
+q=mc._S['s'].queda(R[0]);b.pa.click();assert w.state=='overview';F[:]=[9,'chrome.exe','X',False];mini.clear();av(100);assert mini==[] and b.v.isVisible();b.adjustSize();b.grab().save('/tmp/w/v5b.png')
+av(260);assert 'Se acabó' in b.m.text();b.adjustSize();b.grab().save('/tmp/w/v5c.png');F[:]=[None,'anki','Anki',True];b.v.click();assert w.state=='review' and abs(mc._S['s'].queda(R[0])-q)<1
+D.update(quedan=269,hechas=31);mc._ensuciar();av(1);assert b.q.text()=='269';mc._terminar(False);print(inf[-1]);print('versión 5 bien')

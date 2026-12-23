@@ -42,7 +42,7 @@ def clasificar(exe, titulo, cfg, solo_anki=False):
 
 
 class Sesion:
-    """estado: estudio | descanso | fin"""
+    """estado: estudio | descanso | pausa | fin"""
 
     def __init__(self, cfg, ahora, minutos, con_descanso=True):
         self.cfg, self.inicio = cfg, ahora
@@ -56,9 +56,13 @@ class Sesion:
         self.wa_hasta = None        # visita en curso
         self.wa_libre = ahora       # desde cuándo se puede volver a entrar
         self.pase_hasta = 0         # música
-        self.r = {"fugas": 0, "seg_fuera": 0.0, "seg_whatsapp": 0.0, "visitas_whatsapp": 0, "seg_estudio": 0.0}
+        self.r = {"fugas": 0, "seg_fuera": 0.0, "seg_whatsapp": 0.0, "visitas_whatsapp": 0, "seg_estudio": 0.0,
+                  "pausas": 0, "seg_pausa": 0.0}
+        self.p_desde = self.p_hasta = None      # pausa corta en curso (el reloj se detiene)
 
     def estado(self, ahora):
+        if self.p_desde is not None:
+            return "pausa"
         if ahora >= self.fin:
             return "fin"
         if self.desc and self.desc[0] <= ahora < self.desc[1]:
@@ -68,6 +72,8 @@ class Sesion:
     def queda(self, ahora):
         """segundos hasta el próximo cambio"""
         e = self.estado(ahora)
+        if e == "pausa":
+            return max(0, self.p_hasta - ahora)
         if e == "descanso":
             return self.desc[1] - ahora
         if self.desc and ahora < self.desc[0]:
@@ -107,6 +113,36 @@ class Sesion:
             self.fin -= self.desc[1] - self.desc[0]
         self.desc = (ahora, ahora + segundos)
         self.fin += segundos
+
+    def pausa_corta(self, ahora):
+        """Botón «Pausa 5 min»: detiene el reloj. Si ya está en pausa, da otros 5."""
+        seg = self.cfg.get("pausa_corta_minutos", 5) * 60
+        if self.estado(ahora) == "pausa":
+            self.p_hasta = max(self.p_hasta, ahora) + seg
+            return True
+        if self.estado(ahora) != "estudio":
+            return False
+        self.p_desde, self.p_hasta = ahora, ahora + seg
+        self.r["pausas"] += 1
+        return True
+
+    def pasada(self, ahora):
+        """segundos de más desde que se acabó la pausa"""
+        return max(0, ahora - self.p_hasta) if self.p_desde is not None else 0
+
+    def reanudar(self, ahora):
+        """Todo lo que quedaba (sesión, descanso, WhatsApp) sigue donde estaba"""
+        if self.p_desde is None:
+            return
+        d = ahora - self.p_desde
+        self.p_desde = self.p_hasta = None
+        self.r["seg_pausa"] += d
+        self.fin += d
+        if self.desc and self.desc[0] >= ahora - d:
+            self.desc = (self.desc[0] + d, self.desc[1] + d)
+        if self.wa_hasta is not None:
+            self.wa_hasta += d
+        self.mal_desde, self.ultimo = None, ahora
 
     def acabar_descanso(self, ahora):
         """vuelve antes: el tiempo que sobra se quita del final"""

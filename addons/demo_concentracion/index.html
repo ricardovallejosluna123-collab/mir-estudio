@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo del modo concentración</title>
+<meta name="claude:search" content="Demostración interactiva de la barra del modo concentración de Anki: cuenta atrás de tarjetas del día, tarjetas hechas aparte y botón de pausa de 5 minutos. Se responden tarjetas de ejemplo, se prueba la pausa y se eligen opciones. Fondo oscuro, con una ventana de repaso simulada.">
+<style>
+:root{color-scheme:dark;--bg:#0f1514;--card:#182120;--ink:#e8efee;--mu:#9db0ad;--ln:#2d3a38;--ac:#4cc0ae;--ok:#6fd590}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif;overflow-x:clip}
+main{max-width:1080px;margin:auto;padding:20px 16px 48px}
+h1{font-size:clamp(26px,4vw,34px);line-height:1.1;margin:0 0 6px}h2{font-size:20px;margin:0 0 12px}p{margin:0}
+.mu{color:var(--mu)}
+button{font:inherit;color:var(--ink);background:#24322f;border:1px solid #3d4f4b;border-radius:8px;min-height:44px;padding:6px 14px;cursor:pointer}
+button:hover{background:#31443f}button:focus-visible,input:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.p{background:var(--ac);color:#07211d;border-color:var(--ac);font-weight:700}.p:hover{background:#6ad3c3}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<h1>Modo concentración: prueba la barra nueva</h1>
+<p class="mu">Responde tarjetas y mira cómo bajan de 300. Es una demo: no toca tu Anki.</p>
+
+<style>
+.win{position:relative;margin:18px 0 14px;background:#20292a;border:1px solid var(--ln);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-height:480px}
+.tit{padding:9px 14px;background:#161d1d;color:var(--mu);font-size:14px;border-bottom:1px solid var(--ln)}
+.hoja{flex:1;padding:34px 20px 20px;text-align:center;font-size:20px;max-width:640px;margin:auto;width:100%}
+.hoja hr{border:0;border-top:1px solid #42504e;margin:18px 0}.hoja b{color:var(--ac)}
+.res{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:12px;background:#161d1d;border-top:1px solid var(--ln)}
+.zona{display:flex;justify-content:flex-end;padding:0 12px 12px}.arriba .zona{order:-1;justify-content:center;padding:12px 12px 0}
+.barra{background:#14201f;border:1px solid #30413d;border-radius:10px;padding:10px 12px;width:min(570px,100%);box-shadow:0 8px 24px #0008}
+.f{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap}.t{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
+.q{font-size:30px;font-weight:800;color:var(--ac);line-height:1;font-variant-numeric:tabular-nums}.g{color:var(--mu);font-size:14px}.h{color:var(--ok);font-weight:700;font-size:15px}
+.pr{height:6px;background:#2d3a38;border-radius:3px;margin:9px 0;overflow:hidden}.pr i{display:block;height:100%;background:var(--ac);transition:width .25s}
+.barra button{min-height:38px;padding:4px 11px;font-size:14px}.m{flex:1 1 150px;font-size:14px}
+.fin .barra{border-color:#e0a63c}.fin .m{color:#f3c265;font-weight:700}
+@media(max-width:600px){.hoja{font-size:18px;padding-top:22px}.res button{flex:1 1 40%}}
+</style>
+<section class="win" id="win" aria-label="Ventana de Anki simulada">
+ <div class="tit">Anki · MIR · Neumología (tarjetas de ejemplo)</div>
+ <div class="hoja" id="hoja" aria-live="polite"></div>
+ <div class="zona"><div class="barra">
+  <div class="f"><span class="t" id="t">55:00</span><span class="q" id="q">300</span><span class="g" id="qt">quedan de 300 · Neumología</span><span class="h" id="h">0 hechas</span><span class="g" id="tot">Todo MIR: 916</span></div>
+  <div class="pr"><i id="pr" style="width:0"></i></div>
+  <div class="f"><span class="m" id="m" role="status">En esta sesión: 0</span><button id="pa">Pausa 5 min</button><button id="vo" class="p" hidden>Ya volví</button><button id="wa">WhatsApp</button><button id="mu">Música</button><button id="sa">Salir</button></div>
+ </div></div>
+ <div class="res" id="res"></div>
+</section>
+
+<style>
+.ata{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px}
+dl{margin:0}dt{font-weight:700}dd{margin:0 0 12px;color:var(--mu)}
+fieldset{border:0;padding:0;margin:0 0 14px}legend{padding:0;margin-bottom:6px;font-weight:700}
+.op{display:flex;flex-wrap:wrap;gap:8px}.op label{display:flex;gap:8px;align-items:center;min-height:44px;padding:6px 14px;border:1px solid var(--ln);border-radius:8px;background:var(--card);cursor:pointer}
+.op label:has(:checked){border-color:var(--ac);background:#17322d}.op input{width:18px;height:18px;accent-color:var(--ac)}
+</style>
+<div class="ata"><button id="s20">Simular 20 minutos (30 tarjetas)</button><button id="s5">Adelantar la pausa hasta el final</button><button id="re">Volver a empezar</button></div>
+<div class="dos">
+<section><h2>Qué hace cada cosa</h2><dl>
+<dt>Número grande: quedan</dt><dd>Empieza en el total del día de la asignatura y va bajando. Si haces varias sesiones, sigue donde estaba.</dd>
+<dt>Hechas, aparte</dt><dd>Las que ya no te vuelven a salir hoy. Quedan + hechas siempre da el total.</dd>
+<dt>Si fallas una</dt><dd>No se descuenta hasta que la aciertas, porque hoy te va a volver a salir.</dd>
+<dt>Pausa 5 min</dt><dd>Para el reloj de la sesión, esconde la tarjeta y deja todo libre. Al volver sigues en el mismo minuto. No gasta tu descanso de 10 minutos.</dd>
+</dl></section>
+<section><h2>Elige y dímelo en el chat</h2>
+<form id="fo">
+<fieldset><legend>La pausa dura</legend><div class="op"><label><input type="radio" name="dur" id="d5" value="5" checked>5 min</label><label><input type="radio" name="dur" id="d10" value="10">10 min</label></div></fieldset>
+<fieldset><legend>Cuando se acaba la pausa</legend><div class="op"><label><input type="radio" name="fin" id="f1" value="espera" checked>Suena y espera a «Ya volví»</label><label><input type="radio" name="fin" id="f2" value="solo">El reloj arranca solo</label></div></fieldset>
+<fieldset><legend>Total de todo el MIR</legend><div class="op"><label><input type="radio" name="tm" id="t1" value="si" checked>Que se vea</label><label><input type="radio" name="tm" id="t2" value="no">Quitarlo, me agobia</label></div></fieldset>
+<fieldset><legend>La barra va</legend><div class="op"><label><input type="radio" name="pos" id="p1" value="abajo" checked>Abajo a la derecha</label><label><input type="radio" name="pos" id="p2" value="arriba">Arriba en el centro</label></div></fieldset>
+</form></section></div>
+</main>
+<script>{
+const $=x=>document.getElementById(x),T=300,MIR=916;
+const Q=[['Hombre joven, alto y delgado, con dolor torácico brusco y disnea. ¿Qué sospechas?','Neumotórax espontáneo primario'],
+['¿Qué cociente define la obstrucción en la espirometría?','FEV1/FVC por debajo de 0,7'],
+['Derrame pleural con pH menor de 7,20 en una neumonía. ¿Qué haces?','Poner un tubo de drenaje'],
+['Mujer operada de cadera, con disnea súbita. ¿Qué prueba confirma el diagnóstico?','Angio-TC de tórax']];
+let s;const ini=()=>({hechas:0,ses:0,k:0,ver:false,seg:3300,pausa:false,p:0,mas:0,aviso:'',rep:[]});s=ini();
+const mm=x=>{x=Math.max(0,Math.round(x));return Math.floor(x/60)+':'+String(x%60).padStart(2,'0')};
+const v=n=>document.querySelector(`input[name=${n}]:checked`).value,dur=()=>+v('dur')*60;
+function barra(){const q=T-s.hechas,fin=s.pausa&&s.p<=0;
+ $('t').textContent=mm(s.pausa?s.p:s.seg);$('q').textContent=q;$('h').textContent=s.hechas+' hechas';$('tot').textContent='Todo MIR: '+(MIR-s.hechas);
+ $('tot').hidden=v('tm')==='no';$('pr').style.width=s.hechas/T*100+'%';
+ $('m').textContent=s.aviso||(fin?'Se acabó la pausa hace '+mm(s.mas):s.pausa?'Pausa: reloj parado':'En esta sesión: '+s.ses);
+ $('pa').textContent=(s.pausa?'+':'Pausa ')+v('dur')+' min';$('vo').hidden=!s.pausa;$('win').classList.toggle('fin',fin);$('win').classList.toggle('arriba',v('pos')==='arriba')}
+function hoja(){const H=$('hoja'),R=$('res');H.replaceChildren();R.replaceChildren();
+ const el=(t,x)=>{const e=document.createElement(t);if(x)e.textContent=x;return e},b=(x,f,c)=>{const e=el('button',x);e.onclick=f;if(c)e.className=c;R.append(e)};
+ if(s.pausa){H.append(el('p','Pausa. La tarjeta está guardada y el reloj de estudio, parado en '+mm(s.seg)+'.'));b('Ya volví',vuelve,'p');return}
+ const c=Q[s.k%Q.length];H.append(el('p',c[0]));
+ if(!s.ver){b('Mostrar respuesta',()=>{s.ver=true;hoja()},'p');return}
+ H.append(el('hr'),el('b',c[1]));b('Otra vez',()=>resp(0));b('Difícil',()=>resp(1));b('Bien',()=>resp(1),'p');b('Fácil',()=>resp(1))}
+function resp(ok){s.ses++;s.k++;s.ver=false;s.aviso='';if(ok&&s.hechas<T)s.hechas++;else if(!ok)avisa('Fallada: aún no se descuenta');hoja();barra()}
+let ta;function avisa(x){s.aviso=x;clearTimeout(ta);ta=setTimeout(()=>{s.aviso='';barra()},2600);barra()}
+function vuelve(){s.pausa=false;s.aviso='';hoja();barra()}
+$('pa').onclick=()=>{if(s.pausa){s.p=Math.max(0,s.p)+dur();s.mas=0}else{s.pausa=true;s.p=dur();s.mas=0;s.aviso=''}hoja();barra()};
+$('vo').onclick=vuelve;$('wa').onclick=()=>avisa('WhatsApp sigue igual que hoy');$('mu').onclick=()=>avisa('Música sigue igual que hoy');$('sa').onclick=()=>avisa('Salir sigue igual que hoy');
+let sim;$('s20').onclick=()=>{if(s.pausa)vuelve();clearInterval(sim);let n=0;sim=setInterval(()=>{if(n++>=30||s.hechas>=T){clearInterval(sim);return}s.hechas++;s.ses++;s.seg-=40;if(s.seg<0)s.seg=0;barra()},70)};
+$('s5').onclick=()=>{clearInterval(sim);if(!s.pausa){s.pausa=true;hoja()}s.p=3;s.mas=0;s.aviso='';barra()};
+$('re').onclick=()=>{clearInterval(sim);s=ini();hoja();barra()};
+$('fo').onchange=()=>{barra()};
+setInterval(()=>{if(s.pausa){if(s.p>0){s.p--;if(s.p<=0&&v('fin')==='solo')vuelve()}else s.mas++}else if(s.seg>0)s.seg--;barra()},1000);
+hoja();barra();
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input').forEach(e=>was[e.id]=v(e)));addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>$(i)?.checked)}))},true);h?.ready(async d=>{await L;d._?.forEach(i=>{const e=$(i);if(e&&!e.checked)e.click()})})</script>
+</body></html>

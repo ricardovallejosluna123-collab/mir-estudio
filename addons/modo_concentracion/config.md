@@ -9,3 +9,5 @@
 
 **whatsapp_ancho** y **whatsapp_alto**: tamaño de la ventanita de WhatsApp.
 **pausa_cada_tarjetas**: tras cuántas tarjetas seguidas te propone una pausa (0 = nunca). Funciona también fuera del modo concentración. **pausa_minutos**: duración. **pausa_repetir**: si dices «sigo», vuelve a avisar tantas tarjetas después. 20 minutos sin tarjetas cuentan como pausa.
+**pausa_corta_minutos**: lo que dura el botón «Pausa» (el reloj de la sesión se detiene).
+**mazo_total**: mazo del que se cuenta el total del día; dentro de él, la cuenta atrás es de la asignatura que tengas abierta.

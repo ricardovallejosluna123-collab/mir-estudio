@@ -7,6 +7,8 @@
  "whatsapp_ampliacion_minutos": 5,
  "whatsapp_ancho": 460,
  "whatsapp_alto": 560,
+ "pausa_corta_minutos": 5,
+ "mazo_total": "MIR",
  "pausa_cada_tarjetas": 250,
  "pausa_minutos": 12,
  "pausa_repetir": 50,

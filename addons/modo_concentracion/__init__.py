@@ -5,11 +5,11 @@ import os, json, time, datetime
 from aqt import mw, gui_hooks
 from aqt.qt import *
 from aqt.utils import askUser, openLink, showInfo, tooltip
-from . import nucleo, ventanas
+from . import conteo, nucleo, ventanas
 
 _dir = os.path.dirname(__file__)
 _uf = os.path.join(_dir, "user_files")
-VERSION = 4
+VERSION = 5
 _S = {"s": None, "barra": None, "timer": None, "ultima_ok": None, "tarjetas": 0, "errores": 0, "estado": None, "solo": True, "wa_h": None, "pos": None}
 
 
@@ -29,15 +29,34 @@ class Barra(QWidget):
         self.setObjectName("mc")
         self.setAttribute(Qt.WidgetAttribute.WA_StyledBackground)
         self.setStyleSheet("#mc{background:#14201f;border-radius:10px}QLabel{color:#e8efee;font-size:14px}"
-                           "QLabel#t{font-size:22px;font-weight:700}QPushButton{color:#e8efee;background:#24322f;border:1px solid #3d4f4b;"
+                           "QLabel#t{font-size:22px;font-weight:700}QLabel#q{font-size:26px;font-weight:800;color:#4cc0ae}"
+                           "QLabel#g{color:#9db0ad;font-size:13px}QLabel#h{font-size:14px;font-weight:700;color:#6fd590}"
+                           "QProgressBar{background:#2d3a38;border:0;border-radius:2px}QProgressBar::chunk{background:#4cc0ae;border-radius:2px}QPushButton{color:#e8efee;background:#24322f;border:1px solid #3d4f4b;"
                            "border-radius:6px;padding:6px 10px;font-size:13px}QPushButton:hover{background:#31443f}")
-        l = QHBoxLayout(self)
-        l.setContentsMargins(12, 8, 12, 8)
-        self.t, self.m = QLabel("", self), QLabel("", self)
-        self.t.setObjectName("t")
-        self.m.setMinimumWidth(170)
-        l.addWidget(self.t)
+        v = QVBoxLayout(self)
+        v.setContentsMargins(12, 8, 12, 8)
+        v.setSpacing(6)
+        f = QHBoxLayout()
+        f.setSpacing(10)
+        self.t, self.q, self.qt, self.h, self.tot, self.m = (QLabel("", self) for _ in range(6))
+        for w, n in ((self.t, "t"), (self.q, "q"), (self.qt, "g"), (self.h, "h"), (self.tot, "g")):
+            w.setObjectName(n)
+        for w in (self.t, self.q, self.qt, self.h, self.tot):
+            f.addWidget(w)
+        f.addStretch(1)
+        v.addLayout(f)
+        self.p = QProgressBar(self)
+        self.p.setTextVisible(False)
+        self.p.setFixedHeight(5)
+        v.addWidget(self.p)
+        l = QHBoxLayout()
+        v.addLayout(l)
+        self.m.setMinimumWidth(130)
         l.addWidget(self.m)
+        l.addStretch(1)
+        self.pa = self._b(l, "Pausa %d min" % _cfg()["pausa_corta_minutos"], _pausa_corta)
+        self.v = self._b(l, "Ya volví", _reanudar)
+        self.v.setStyleSheet("background:#4cc0ae;color:#07211d;border:0;font-weight:700")
         self.a = self._b(l, "WhatsApp", _whatsapp)
         self.w = self._b(l, "Es del trabajo", _ampliar)
         self.d = self._b(l, "Volver ya", _acabar_descanso)
@@ -63,7 +82,25 @@ class Barra(QWidget):
     def mouseReleaseEvent(self, e):
         self._p = None
 
+    def conteo(self, c):
+        """quedan (baja) · hechas (sube, aparte) · total del día"""
+        hay = c is not None
+        for w in (self.q, self.qt, self.h, self.p):
+            w.setVisible(hay)
+        self.tot.setVisible(hay and c["total_quedan"] is not None and not c["es_total"])
+        if hay:
+            T = c["quedan"] + c["hechas"]
+            self.q.setText(str(c["quedan"]))
+            self.qt.setText("quedan de %d · %s" % (T, c["nombre"]))
+            self.h.setText("%d hechas" % c["hechas"])
+            self.tot.setText("Todo %s: %s" % (_cfg()["mazo_total"], c["total_quedan"]))
+            self.p.setRange(0, max(1, T))
+            self.p.setValue(c["hechas"])
+
     def pon(self, tiempo, mensaje, estado, wa, abierta=False, espera=0):
+        self.pa.setVisible(estado in ("estudio", "pausa"))
+        self.pa.setText(("+%d min" if estado == "pausa" else "Pausa %d min") % _cfg()["pausa_corta_minutos"])
+        self.v.setVisible(estado == "pausa")
         self.a.setText("Cerrar WhatsApp" if abierta else "WhatsApp en %s" % nucleo.mmss(espera) if espera and estado == "estudio" else "WhatsApp")
         if self._p is None and _S["pos"] is None:
             QTimer.singleShot(0, self.colocar)
@@ -71,7 +108,14 @@ class Barra(QWidget):
         self.m.setText(mensaje)
         self.w.setVisible(wa)
         self.d.setVisible(estado == "descanso")
+        self.m.setMinimumWidth(max(130, self.m.fontMetrics().horizontalAdvance(mensaje) + 6))
+        self.layout().invalidate()
+        self.layout().activate()
+        ancho = self.width()
         self.adjustSize()
+        if self._p is None and _S["pos"] is not None and self.width() > ancho:      # si crece, que no se salga de la pantalla
+            g = self.screen().availableGeometry()
+            self.move(max(g.left(), min(self.x(), g.right() - self.width() - 4)), self.y())
 
 
     def colocar(self):
@@ -145,6 +189,52 @@ def _ampliar():
 def _acabar_descanso():
     if _S["s"]:
         _S["s"].acabar_descanso(time.time())
+
+
+def _pausa_corta():
+    """Detiene el reloj y guarda la tarjeta. En la pausa todo queda libre."""
+    s = _S["s"]
+    if not s:
+        return
+    nueva = s.estado(time.time()) == "estudio"
+    if not s.pausa_corta(time.time()):
+        return
+    _S["avisos_pausa"] = 0
+    if nueva:
+        _S["repasando"] = mw.state == "review"
+        if _S["repasando"]:
+            mw.moveToState("overview")
+    _tick()
+
+
+def _reanudar():
+    s = _S["s"]
+    if not s:
+        return
+    s.reanudar(time.time())
+    _traer_estudio()
+    if _S.pop("repasando", False) and mw.state == "overview":
+        mw.moveToState("review")
+    _tick()
+
+
+def _contar():
+    """Se recalcula al responder, al deshacer y cada 20 s (por si sincronizas el iPhone)"""
+    ahora = time.time()
+    if not _S.get("sucio", True) and ahora - _S.get("contado", 0) < 20:
+        return
+    _S["sucio"], _S["contado"] = False, ahora
+    try:
+        _S["conteo"] = conteo.resumen(mw.col, _cfg()["mazo_total"])
+    except Exception as ex:
+        _S["conteo"] = None
+        _log("conteo: %r" % (ex,))
+    if _S["barra"]:
+        _S["barra"].conteo(_S["conteo"])
+
+
+def _ensuciar(*_):
+    _S["sucio"] = True
 
 
 def _abrir_musica(url):
@@ -223,7 +313,14 @@ def _tick():
         if _S["wa_h"] and s.wa_hasta is None and e == "estudio":      # se acabó el tiempo de WhatsApp
             _cerrar_ventanita()
             orden = "nada"
-        msg = "Descanso: todo libre" if e == "descanso" else "%d tarjetas" % _S["tarjetas"]
+        _contar()
+        msg = "Descanso: todo libre" if e == "descanso" else "En esta sesión: %d" % _S["tarjetas"]
+        if e == "pausa":
+            de_mas = s.pasada(ahora)
+            msg = "Pausa: reloj parado" if not de_mas else "Se acabó la pausa hace %s" % nucleo.mmss(de_mas)
+            if de_mas and _S.get("avisos_pausa", 0) < 3 and de_mas >= 60 * _S.get("avisos_pausa", 0):
+                _S["avisos_pausa"] = _S.get("avisos_pausa", 0) + 1
+                QApplication.beep()
         if orden == "aviso":
             msg = "Vuelve al estudio: %d" % (int(seg) + 1)
         elif orden == "whatsapp":
@@ -261,6 +358,7 @@ def _terminar(completa):
     s = _S["s"]
     if not s:
         return
+    s.reanudar(time.time())
     _S["s"] = None
     if _S["timer"]:
         _S["timer"].stop()
@@ -277,9 +375,10 @@ def _terminar(completa):
         pass
     r = s.r
     QApplication.beep()
-    showInfo("%s\n\nTiempo en Anki o Claude: %d min\nTarjetas: %d\nVeces que te distrajiste: %d\nWhatsApp: %d visitas, %d min" % (
+    showInfo("%s\n\nTiempo en Anki o Claude: %d min\nTarjetas: %d\nVeces que te distrajiste: %d\nWhatsApp: %d visitas, %d min\nPausas: %d, %d min%s" % (
         "Sesión completa." if completa else "Sesión terminada antes de tiempo.", r["seg_estudio"] // 60, _S["tarjetas"], r["fugas"],
-        r["visitas_whatsapp"], round(r["seg_whatsapp"] / 60)), title="Modo concentración")
+        r["visitas_whatsapp"], round(r["seg_whatsapp"] / 60), r["pausas"], round(r["seg_pausa"] / 60),
+        "\n\nHoy, %s: %d hechas, quedan %d" % (_S["conteo"]["nombre"], _S["conteo"]["hechas"], _S["conteo"]["quedan"]) if _S.get("conteo") else ""), title="Modo concentración")
 
 
 def empezar(minutos, descanso, musica=None, solo=True):
@@ -289,7 +388,7 @@ def empezar(minutos, descanso, musica=None, solo=True):
     except OSError:
         pass
     _log("versión %d · %d min · %s" % (VERSION, minutos, "solo Anki" if solo else "Anki y Claude"))
-    _S.update(s=nucleo.Sesion(c, time.time(), minutos, descanso), tarjetas=0, errores=0, estado=None, ultima_ok=None, solo=solo, wa_h=None)
+    _S.update(s=nucleo.Sesion(c, time.time(), minutos, descanso), tarjetas=0, errores=0, estado=None, ultima_ok=None, solo=solo, wa_h=None, sucio=True, conteo=None, repasando=False)
     b = _S["barra"] = Barra()
     b.pon("", "", "estudio", False)
     if solo:
@@ -398,6 +497,9 @@ def _cierre(*_):
 
 
 gui_hooks.reviewer_did_answer_card.append(_cuenta)
+gui_hooks.reviewer_did_answer_card.append(_ensuciar)
+gui_hooks.operation_did_execute.append(_ensuciar)
+gui_hooks.state_did_change.append(_ensuciar)
 gui_hooks.profile_will_close.append(_cierre)
 _a = QAction("Modo concentración…", mw)
 _a.setShortcut(QKeySequence("Ctrl+Shift+C"))

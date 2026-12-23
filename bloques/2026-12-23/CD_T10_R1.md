@@ -93,6 +93,8 @@ La complicación más frecuente del AAA es la **ROTURA** (MIR 22, 204): **dolor 
 - C) Disección tipo B; labetalol y vigilancia.
 - D) Embolia de pulmón; heparina.
 
+🖍️ *Después de responderla, rodea tú el hallazgo en el* [Entrenamiento de imágenes](https://claude.ai/artifact/GeGagdQCUg2j7uZGph6Gfd) *(caso 1).*
+
 8) **MIR 2021 #13 (reescrita, ver imagen [3])** Mujer de 51 años, hipertensa, con dolor súbito e intenso entre las escápulas y en el epigastrio. La TC de perfil es la imagen [3]. El dolor cede con el tratamiento médico y no hay isquemia de ningún órgano. ¿Qué haces?
 - A) Labetalol y vigilancia con TC.
 - B) Cirugía inmediata de la aorta ascendente.
