@@ -5,12 +5,12 @@ import os, json, time, datetime
 from aqt import mw, gui_hooks
 from aqt.qt import *
 from aqt.utils import askUser, openLink, showInfo, tooltip
-from . import conteo, nucleo, ventanas
+from . import bloques, conteo, nucleo, ventanas
 
 _dir = os.path.dirname(__file__)
 _uf = os.path.join(_dir, "user_files")
-VERSION = 6
-_S = {"s": None, "barra": None, "timer": None, "ultima_ok": None, "tarjetas": 0, "errores": 0, "estado": None, "solo": True, "wa_h": None, "pos": None}
+VERSION = 7
+_S = {"s": None, "barra": None, "timer": None, "ultima_ok": None, "tarjetas": 0, "errores": 0, "estado": None, "solo": True, "b": None, "wa_h": None, "pos": None}
 
 
 def _cfg():
@@ -19,10 +19,14 @@ def _cfg():
     return c
 
 
+def _ruta_pos():
+    return os.path.join(_uf, "posicion_bloques.json" if _S["b"] else "posicion.json")      # un sitio para cada modo
+
+
 def _guardar_pos():
     try:
         os.makedirs(_uf, exist_ok=True)
-        with open(os.path.join(_uf, "posicion.json"), "w", encoding="utf-8") as f:
+        with open(_ruta_pos(), "w", encoding="utf-8") as f:
             json.dump([_S["pos"].x(), _S["pos"].y()] if _S["pos"] is not None else None, f)
     except Exception:
         pass
@@ -31,7 +35,7 @@ def _guardar_pos():
 def _leer_pos():
     """Dónde la dejaste. Si ese sitio ya no se ve (otra pantalla), vuelve a su esquina."""
     try:
-        with open(os.path.join(_uf, "posicion.json"), encoding="utf-8") as f:
+        with open(_ruta_pos(), encoding="utf-8") as f:
             x, y = json.load(f)
         p = QPoint(int(x), int(y))
         return p if QApplication.screenAt(p + QPoint(40, 20)) else None
@@ -74,6 +78,11 @@ class Barra(QWidget):
         self.m.setMinimumWidth(130)
         l.addWidget(self.m)
         l.addStretch(1)
+        self.ok = self._b(l, "Bloque hecho", _bloque_hecho)
+        self.ok.setStyleSheet("background:#4cc0ae;color:#07211d;border:0;font-weight:700")
+        self.me = self._b(l, "Quitar 1", _bloque_quitar)
+        self.ok.hide()
+        self.me.hide()
         self.pa = self._b(l, "Pausa %d min" % _cfg()["pausa_corta_minutos"], _pausa_corta)
         self.v = self._b(l, "Ya volví", _reanudar)
         self.v.setStyleSheet("background:#4cc0ae;color:#07211d;border:0;font-weight:700")
@@ -128,6 +137,18 @@ class Barra(QWidget):
             self.p.setRange(0, max(1, T))
             self.p.setValue(c["hechas"])
 
+    def bloques(self, b, estado):
+        """Bloque 2 de 4 · hechos aparte"""
+        listo = b.n >= b.meta
+        self.tot.hide()
+        self.q.setText("¡Hecho!" if listo else "Bloque %d" % (b.n + 1))
+        self.qt.setText("de %d" % b.meta if not listo else "")
+        self.h.setText("%d de %d hechos" % (b.n, b.meta) if listo else "%d hecho%s" % (b.n, "" if b.n == 1 else "s"))
+        self.p.setRange(0, max(1, b.meta))
+        self.p.setValue(b.n)
+        self.ok.setVisible(estado == "estudio" and not listo)
+        self.me.setVisible(estado == "estudio" and b.n > 0)
+
     def pon(self, tiempo, mensaje, estado, wa, abierta=False, espera=0):
         self.pa.setVisible(estado in ("estudio", "pausa"))
         self.pa.setText(("+%d min" if estado == "pausa" else "Pausa %d min") % _cfg()["pausa_corta_minutos"])
@@ -153,7 +174,7 @@ class Barra(QWidget):
         """abajo a la derecha, por encima de los botones de Anki"""
         if _S["pos"] is None:
             g = mw.screen().availableGeometry()
-            self.move(g.right() - self.width() - 12, g.bottom() - self.height() - 64)
+            self.move(g.right() - self.width() - 12, g.bottom() - self.height() - (12 if _S["b"] else 64))
 
 
 def _abrir_ventanita(intentos=0):
@@ -164,7 +185,7 @@ def _abrir_ventanita(intentos=0):
     if h:
         c = _cfg()
         r = mw.devicePixelRatioF()
-        ventanas.ventanita(h, int(mw.winId()), int(c["whatsapp_ancho"] * r), int(c["whatsapp_alto"] * r), int(125 * r))
+        ventanas.ventanita(h, (_S["b"] and ventanas.buscar_claude()) or int(mw.winId()), int(c["whatsapp_ancho"] * r), int(c["whatsapp_alto"] * r), int(125 * r))
         _S["wa_h"] = h
     elif intentos == 0 and not ventanas.hay_whatsapp():
         _S["s"].pase_hasta = time.time() + 15
@@ -193,11 +214,65 @@ def _whatsapp():
         s.cerrar_whatsapp(ahora)
         return _cerrar_ventanita()
     if s.estado(ahora) == "estudio" and not s.abrir_whatsapp(ahora):
-        mw.activateWindow()
-        if not askUser("Te quedan %s de espera para WhatsApp.\n\n¿Es del trabajo?" % nucleo.mmss(s.espera_whatsapp(ahora)), parent=mw, defaultno=True):
+        txt = "Te quedan %s de espera para WhatsApp.\n\n¿Es del trabajo?" % nucleo.mmss(s.espera_whatsapp(ahora))
+        if not _S["b"]:
+            mw.activateWindow()
+        if not (_caja(txt, "Sí, es del trabajo", "No") if _S["b"] else askUser(txt, parent=mw, defaultno=True)):
             return
         s.ampliar_whatsapp(time.time())
     _abrir_ventanita()
+
+
+def _caja(txt, si, no=None):
+    """Pregunta por encima de todo: en el modo bloques Anki está minimizado y sus ventanas no se verían"""
+    d = QMessageBox(None)
+    d.setWindowFlag(Qt.WindowType.WindowStaysOnTopHint, True)
+    d.setWindowTitle("Modo concentración")
+    d.setText(txt)
+    b = d.addButton(si, QMessageBox.ButtonRole.AcceptRole)
+    if no:
+        d.setDefaultButton(d.addButton(no, QMessageBox.ButtonRole.RejectRole))
+    d.show()
+    d.raise_()
+    d.activateWindow()
+    d.exec()
+    return d.clickedButton() == b
+
+
+def _bloque_hecho():
+    s, b = _S["s"], _S["b"]
+    if not s or not b or b.n >= b.meta:
+        return
+    ahora = time.time()
+    b.hecho(s.activo(ahora), ahora)
+    _tick()
+    if b.n >= b.meta:
+        QApplication.beep()
+        if _caja("¡Terminaste los %d bloques de hoy!\n\nMedia: %d min por bloque." % (b.n, round(b.media() / 60)), "Cerrar la sesión", "Seguir un poco más"):
+            _terminar(True)
+
+
+def _bloque_quitar():
+    if _S["s"] and _S["b"]:
+        _S["b"].quitar(_S["s"].activo(time.time()))
+        _tick()
+
+
+def _abrir_claude(intentos=0):
+    """Claude delante y en grande. Si está cerrado, lo abre."""
+    if not _S["s"] or not _S["b"]:
+        return
+    h = ventanas.buscar_claude()
+    if h:
+        ok = ventanas.traer(h)
+        ventanas.maximizar(h)
+        return _log("Claude delante: %s" % ("bien" if ok else "NO"))
+    if intentos == 0:
+        _S["s"].pase_hasta = time.time() + 25
+        if not ventanas.abrir_claude():
+            openLink("https://claude.ai")
+    if intentos < 25:
+        QTimer.singleShot(1000, lambda: _abrir_claude(intentos + 1))
 
 
 def _log(txt):
@@ -297,13 +372,21 @@ def _menu_musica():
 
 def _salir():
     """Siempre se puede salir: solo pide escribirlo, para que no sea un clic automático."""
-    mw.activateWindow()
-    txt, ok = QInputDialog.getText(mw, "Salir del modo concentración", "¿De verdad quieres parar ahora?\nEscribe SALIR para confirmar:")
-    if ok and txt.strip().lower() == "salir":
+    if not _S["b"]:
+        mw.activateWindow()
+    d = QInputDialog(None if _S["b"] else mw)
+    d.setWindowFlag(Qt.WindowType.WindowStaysOnTopHint, True)
+    d.setWindowTitle("Salir del modo concentración")
+    d.setLabelText("¿De verdad quieres parar ahora?\nEscribe SALIR para confirmar:")
+    d.show()
+    d.activateWindow()
+    if d.exec() and d.textValue().strip().lower() == "salir":
         _terminar(False)
 
 
 def _traer_estudio():
+    if _S["b"]:
+        return _abrir_claude()
     h = None if _S["solo"] else _S["ultima_ok"]
     if h and ventanas.existe(h):
         _log("volver a %s: %s" % (h, "bien" if ventanas.traer(h) else "NO quedó delante"))
@@ -332,7 +415,7 @@ def _tick():
         ahora = time.time()
         e = s.estado(ahora)
         if e == "fin":
-            return _terminar(True)
+            return _tiempo_cumplido() if _S["b"] and _S["b"].n < _S["b"].meta else _terminar(True)
         if e != _S["estado"]:
             if _S["estado"] is not None:
                 QApplication.beep()
@@ -342,7 +425,7 @@ def _tick():
         if h is None:
             clase = nucleo.DISTRACCION if mw.isMinimized() else nucleo.OK
         else:
-            clase = nucleo.OK if es_anki else nucleo.clasificar(exe, titulo, s.cfg, _S["solo"])
+            clase = nucleo.OK if es_anki else nucleo.clasificar(exe, titulo, s.cfg, _S["solo"], bool(_S["b"]))
         if _S["solo"] and mw.isMinimized() and clase == nucleo.OK and exe.lower() not in nucleo.SISTEMA:
             clase, escritorio = nucleo.DISTRACCION, True      # Anki minimizado: siempre se vuelve
         if clase == nucleo.OK and h and exe.lower() not in nucleo.SISTEMA and exe.lower() != "explorer.exe":
@@ -357,8 +440,16 @@ def _tick():
         if _S["wa_h"] and s.wa_hasta is None and e == "estudio":      # se acabó el tiempo de WhatsApp
             _cerrar_ventanita()
             orden = "nada"
-        _contar()
-        msg = "Descanso: todo libre" if e == "descanso" else "En esta sesión: %d" % _S["tarjetas"]
+        b = _S["b"]
+        if b:
+            _S["barra"].bloques(b, e)
+            x = b.en_este(s.activo(ahora))
+            msg = "Descanso: todo libre" if e == "descanso" else "Todos los bloques hechos" if b.n >= b.meta else "Este bloque: %s" % nucleo.mmss(x)
+            if e == "estudio" and b.ritmo and b.n < b.meta:
+                msg += " de %d min" % round(b.ritmo / 60) if x <= b.ritmo else " · %d min de más" % max(1, round((x - b.ritmo) / 60))
+        else:
+            _contar()
+            msg = "Descanso: todo libre" if e == "descanso" else "En esta sesión: %d" % _S["tarjetas"]
         if e == "pausa":
             de_mas = s.pasada(ahora)
             msg = "Pausa: reloj parado" if not de_mas else "Se acabó la pausa hace %s" % nucleo.mmss(de_mas)
@@ -373,7 +464,7 @@ def _tick():
             _volver(h, escritorio)
         if _S["wa_h"] and s.wa_hasta:
             msg = "WhatsApp: quedan %s" % nucleo.mmss(s.wa_hasta - ahora)
-        _S["barra"].pon(nucleo.mmss(s.queda(ahora)), msg, e, e == "estudio" and (clase == nucleo.WHATSAPP or bool(_S["wa_h"])),
+        _S["barra"].pon(nucleo.mmss(s.activo(ahora) if e == "estudio" and not s.total else s.queda(ahora)), msg, e, e == "estudio" and (clase == nucleo.WHATSAPP or bool(_S["wa_h"])),
                         bool(_S["wa_h"]), s.espera_whatsapp(ahora))
         _S["errores"] = 0
     except Exception as ex:
@@ -382,6 +473,19 @@ def _tick():
         if _S["errores"] >= 5:      # ante cualquier problema, se apaga solo y te deja libre
             _terminar(False)
             showInfo("El modo concentración se ha apagado por un error. Mándale esto a Claude:\n%r" % (ex,))
+
+
+def _tiempo_cumplido():
+    s, b = _S["s"], _S["b"]
+    _S["timer"].stop()
+    QApplication.beep()
+    if _caja("Se acabó el tiempo. Llevas %d de %d bloques." % (b.n, b.meta), "Dame 30 minutos más", "Terminar aquí"):
+        if _S["s"] is s:
+            s.fin = time.time() + 1800
+            _S["timer"].start(1000)
+            _traer_estudio()
+    elif _S["s"] is s:
+        _terminar(True)
 
 
 def _guardar(s, completa):
@@ -393,7 +497,8 @@ def _guardar(s, completa):
     except Exception:
         L = []
     L.append(dict({x: (int(v) if isinstance(v, float) else v) for x, v in s.r.items()}, inicio=datetime.datetime.fromtimestamp(s.inicio).strftime("%Y-%m-%d %H:%M"),
-                  minutos=s.total // 60, completa=completa, tarjetas=_S["tarjetas"]))
+                  minutos=s.total // 60, completa=completa, tarjetas=_S["tarjetas"],
+                  **({"modo": "bloques", "bloques_hechos": _S["b"].n, "bloques_meta": _S["b"].meta} if _S["b"] else {})))
     with open(p, "w", encoding="utf-8") as f:
         json.dump(L, f, ensure_ascii=False, indent=1)
 
@@ -403,8 +508,12 @@ def _terminar(completa):
     if not s:
         return
     s.reanudar(time.time())
-    _S["sucio"] = True
-    _contar()
+    b = _S["b"]
+    if b:
+        b.cerrar(s.activo(time.time()))
+    else:
+        _S["sucio"] = True
+        _contar()
     _S["s"] = None
     if _S["timer"]:
         _S["timer"].stop()
@@ -421,20 +530,32 @@ def _terminar(completa):
         pass
     r = s.r
     QApplication.beep()
+    if b:
+        _S["b"] = None
+        det = "\n".join("   Bloque %d: %d min (acabó %s)" % (i + 1, round(x["seg"] / 60), x["fin"]) for i, x in enumerate(b.d["hechos"]))
+        _caja("%s\n\nBloques de hoy: %d de %d\n%s\n\nVeces que te distrajiste: %d\nWhatsApp: %d visitas, %d min\nPausas: %d, %d min" % (
+            "¡Bloques terminados! Ahora, tu Anki." if b.n >= b.meta else "Sesión terminada. Te %s %d." % ("queda" if b.meta - b.n == 1 else "quedan", b.meta - b.n),
+            b.n, b.meta, det, r["fugas"], r["visitas_whatsapp"], round(r["seg_whatsapp"] / 60), r["pausas"], round(r["seg_pausa"] / 60)), "Cerrar")
+        return
     showInfo("%s\n\nTiempo en Anki o Claude: %d min\nTarjetas: %d\nVeces que te distrajiste: %d\nWhatsApp: %d visitas, %d min\nPausas: %d, %d min%s" % (
         "Sesión completa." if completa else "Sesión terminada antes de tiempo.", r["seg_estudio"] // 60, _S["tarjetas"], r["fugas"],
         r["visitas_whatsapp"], round(r["seg_whatsapp"] / 60), r["pausas"], round(r["seg_pausa"] / 60),
         "\n\nHoy, %s: %d hechas, quedan %d" % (_S["conteo"]["nombre"], _S["conteo"]["hechas"], _S["conteo"]["quedan"]) if _S.get("conteo") else ""), title="Modo concentración")
 
 
-def empezar(minutos, descanso, musica=None, solo=True):
+def empezar(minutos, descanso, musica=None, solo=True, meta=0):
+    """meta: nº de bloques del día (modo bloques, con Claude); 0 = tarjetas"""
     c = _cfg()
     try:
         os.remove(os.path.join(_uf, "registro.txt"))
     except OSError:
         pass
-    _log("versión %d · %d min · %s" % (VERSION, minutos, "solo Anki" if solo else "Anki y Claude"))
+    _log("versión %d · %d min · %s" % (VERSION, minutos, "bloques con Claude" if meta else "solo Anki" if solo else "Anki y Claude"))
     _S.update(s=nucleo.Sesion(c, time.time(), minutos, descanso), tarjetas=0, errores=0, estado=None, ultima_ok=None, solo=solo, wa_h=None, sucio=True, conteo=None, repasando=False)
+    s = _S["s"]
+    _S["b"] = bloques.Bloques(os.path.join(_uf, "bloques.json"), time.time(), meta) if meta else None
+    if meta:
+        _S["b"].fijar_ritmo(s.total - s.d if s.total else 0)
     _S["pos"] = _leer_pos()
     b = _S["barra"] = Barra()
     b.pon("", "", "estudio", False)
@@ -449,6 +570,9 @@ def empezar(minutos, descanso, musica=None, solo=True):
     _S["timer"].start(1000)
     if musica:
         _abrir_musica(musica)
+    if meta:
+        s.pase_hasta = max(s.pase_hasta, time.time() + 6)
+        QTimer.singleShot(300 if not musica else 20000, _abrir_claude)
     _tick()
 
 
@@ -462,7 +586,7 @@ def _dialogo():
     d.setWindowTitle("Modo concentración · versión %d" % VERSION)
     l = QFormLayout(d)
     t = QComboBox()
-    for n, m in (("Prueba de 5 minutos", 5), ("25 minutos", 25), ("1 hora", 60), ("1 hora y media", 90), ("2 horas", 120)):
+    for n, m in (("Prueba de 5 minutos", 5), ("25 minutos", 25), ("1 hora", 60), ("1 hora y media", 90), ("2 horas", 120), ("2 horas y media", 150), ("3 horas", 180)):
         t.addItem(n, m)
     i = t.findData(c["minutos"])
     t.setCurrentIndex(i if i >= 0 else 4)
@@ -473,14 +597,34 @@ def _dialogo():
     for n, url in c["musica"]:
         mu.addItem(n, url)
     q = QComboBox()
-    q.addItem("Tarjetas: solo Anki", True)
-    q.addItem("Bloques: Anki y Claude", False)
+    q.addItem("Tarjetas: solo Anki", "anki")
+    q.addItem("Bloques: Claude en grande", "bloques")
+    q.addItem("Libre: Anki y Claude", "libre")
+    hoy = bloques.Bloques(os.path.join(_uf, "bloques.json"), time.time())
+    nb = QSpinBox()
+    nb.setRange(hoy.n + 1, max(12, hoy.n + 1))
+    nb.setValue(max(hoy.meta, hoy.n + 1))
     l.addRow("Voy a hacer", q)
+    lb = QLabel("Bloques de hoy" + (" (%d hecho%s)" % (hoy.n, "" if hoy.n == 1 else "s") if hoy.n else ""))
+    l.addRow(lb, nb)
     l.addRow("Duración", t)
     l.addRow("", de)
     l.addRow("Música", mu)
     x = QLabel("Si minimizas o te vas a otra ventana, en unos segundos vuelves.\nWhatsApp: %d min por visita, en pequeño y abajo. Siempre puedes salir." % c["whatsapp_minutos"])
     l.addRow(x)
+    def cambia(*_):
+        x = q.currentData() == "bloques"
+        lb.setVisible(x)
+        nb.setVisible(x)
+        k = t.findData(0)
+        if x and k < 0:
+            t.addItem("Sin límite, hasta acabar los bloques", 0)
+        elif not x and k >= 0:
+            t.removeItem(k)
+        t.setCurrentIndex(max(0, t.findData(c["minutos_bloques"] if x else c["minutos"])))
+        d.adjustSize()
+    q.currentIndexChanged.connect(cambia)
+    cambia()
     b = QDialogButtonBox(QDialogButtonBox.StandardButton.Ok | QDialogButtonBox.StandardButton.Cancel)
     b.button(QDialogButtonBox.StandardButton.Ok).setText("Empezar")
     b.button(QDialogButtonBox.StandardButton.Cancel).setText("Cancelar")
@@ -488,7 +632,8 @@ def _dialogo():
     b.rejected.connect(d.reject)
     l.addRow(b)
     if d.exec():
-        empezar(t.currentData(), de.isChecked(), mu.currentData(), q.currentData())
+        m = q.currentData()
+        empezar(t.currentData(), de.isChecked(), mu.currentData(), m == "anki", nb.value() if m == "bloques" else 0)
 
 
 def _aviso_pausa(n):
@@ -530,6 +675,8 @@ def _cuenta(*_):
 
 def _cierre(*_):
     if _S["s"]:
+        if _S["b"]:
+            _S["b"].cerrar(_S["s"].activo(time.time()))
         _S["timer"].stop()
         if _S["wa_h"]:
             ventanas.soltar(_S["wa_h"])

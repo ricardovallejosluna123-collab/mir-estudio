@@ -83,3 +83,30 @@ w.state='review';mc.empezar(120,True,None,True);b=mc._S['barra'];av(2);assert b.
 q=mc._S['s'].queda(R[0]);b.pa.click();assert w.state=='overview';F[:]=[9,'chrome.exe','X',False];mini.clear();av(100);assert mini==[] and b.v.isVisible();b.adjustSize();b.grab().save('/tmp/w/v5b.png')
 av(260);assert 'Se acabó' in b.m.text();b.adjustSize();b.grab().save('/tmp/w/v5c.png');F[:]=[None,'anki','Anki',True];b.v.click();assert w.state=='review' and abs(mc._S['s'].queda(R[0])-q)<1
 D.update(quedan=269,hechas=31);mc._ensuciar();av(1);assert b.q.text()=='269';mc._terminar(False);print(inf[-1]);print('versión 5 bien')
+# --- versión 7: modo bloques con Claude
+kb=lambda e,t:n.clasificar(e,t,cfg,False,True)
+for e,t,r in [('claude.exe','Claude','ok'),('chrome.exe','Estudio - Claude - Google Chrome','ok'),('chrome.exe','Entrenamiento de imágenes - Google Chrome','ok'),('msedge.exe','manual.pdf - Microsoft Edge','ok'),('chrome.exe','Zelda - YouTube','distraccion'),('chrome.exe','X - PDF','distraccion'),
+ ('explorer.exe','Descargas','ok'),('explorer.exe','Program Manager','distraccion'),('steam.exe','Steam','distraccion'),('AlbionOnline.exe','Albion','distraccion'),('Acrobat.exe','x','ok'),('WhatsApp.Root.exe','WhatsApp','whatsapp'),('SnippingTool.exe','Recortes','ok')]: assert kb(e,t)==r,(e,t,kb(e,t))
+import tempfile;D7=tempfile.mkdtemp();mc._uf=D7;BL=mc.bloques.Bloques
+s=n.Sesion(cfg,0,150);assert s.desc==(4200,4800);s.pausa_corta(600);assert s.activo(700)==600;s.reanudar(900);assert s.activo(1000)==700 and s.activo(4500+600)==4200,(s.activo(5100))
+s=n.Sesion(cfg,0,0);assert s.estado(1e6)=='estudio' and s.activo(3600)==3600 and s.desc is None
+R[0]=1798000000.0;F[:]=[50,'claude.exe','Claude',False];CL=[50];mx=[];mc.ventanas.buscar_claude=lambda:CL[0];mc.ventanas.abrir_claude=lambda:(CL.__setitem__(0,50),True)[1];mc.ventanas.maximizar=mx.append
+CJ=[];RS=[True];mc._caja=lambda x,a,b=None:(CJ.append(x),RS[0])[1];_ss=mc.QTimer.singleShot;mc.QTimer.singleShot=lambda ms,f:f()
+tr.clear();mini.clear();mc.empezar(150,True,None,False,4);b=mc._S['barra'];assert tr[-1]==50 and mx==[50];av(1500)
+assert b.q.text()=='Bloque 1' and b.qt.text()=='de 4' and b.m.text()=='Este bloque: 25:00 de 35 min',b.m.text()
+def foto(f): app.processEvents();b.adjustSize();b.grab().save('/tmp/w/'+f)
+foto('b7a.png');av(840);assert '4 min de más' in b.m.text(),b.m.text();foto('b7b.png')
+F[:]=[9,'chrome.exe','Inicio / X - Google Chrome',False];tr.clear();mini.clear();av(6);assert mini==[9] and tr==[50],(mini,tr)
+F[:]=[50,'claude.exe','Claude',False];b.ok.click();assert b.q.text()=='Bloque 2' and b.h.text()=='1 hecho' and mc._S['b'].en_este(mc._S['s'].activo(R[0]))==0
+av(5);b.me.click();assert b.q.text()=='Bloque 1' and mc._S['b'].en_este(mc._S['s'].activo(R[0]))==2351,mc._S['b'].en_este(mc._S['s'].activo(R[0]));b.ok.click()
+b.pa.click();av(200);b.v.click();av(60);assert b.m.text().startswith('Este bloque: 1:0'),b.m.text();foto('b7c.png')
+mc._terminar(False);print(CJ[-1]);assert 'Te quedan 3' in CJ[-1]
+mc.empezar(0,True,None,False,4);b=mc._S['barra'];av(10);assert b.q.text()=='Bloque 2' and b.t.text()=='0:10' and b.m.text()=='Este bloque: 1:10',(b.t.text(),b.m.text());foto('b7d.png')      # sigue el bloque a medias
+for i in range(3): av(1800);b.ok.click()
+assert mc._S['s'] is None and '¡Bloques terminados!' in CJ[-1];print(CJ[-1])
+R[0]+=86400;mc.empezar(25,True,None,False,2);av(1501);assert mc._S['s'] is not None and 'Llevas 0 de 2' in CJ[-1];RS[0]=False;av(1801);assert mc._S['s'] is None
+RS[0]=True;mc.QTimer.singleShot=_ss
+F[:]=[None,'anki','Anki',True];mc.empezar(25,True,None,True);assert mc._S['b'] is None;b=mc._S['barra'];av(1);assert not b.ok.isVisible();mc._terminar(False)
+def foto2():
+    d=[x for x in app.topLevelWidgets() if isinstance(x,QDialog) and x.isVisible()][0];c=d.findChildren(QComboBox);c[0].setCurrentIndex(1);app.processEvents();d.grab().save('/tmp/w/dlg7.png');print([c[1].itemText(i) for i in range(c[1].count())],c[1].currentText());d.reject()
+QTimer.singleShot(300,foto2);mc._dialogo();print('versión 7 bien')

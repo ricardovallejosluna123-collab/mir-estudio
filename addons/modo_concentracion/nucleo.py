@@ -17,7 +17,7 @@ def es_escritorio(exe, titulo):
     return (exe or "").lower() == "explorer.exe" and (titulo or "").strip().lower() in ("", "program manager")
 
 
-def clasificar(exe, titulo, cfg, solo_anki=False):
+def clasificar(exe, titulo, cfg, solo_anki=False, bloques=False):
     """Anki no pasa por aquí. solo_anki: solo se permiten Anki y WhatsApp (y lo propio de Windows)."""
     exe, t = (exe or "").lower(), (titulo or "").lower()
     if "whatsapp" in exe:
@@ -31,6 +31,8 @@ def clasificar(exe, titulo, cfg, solo_anki=False):
             return DISTRACCION
         if _hay("whatsapp", t):
             return WHATSAPP
+        if bloques and ".pdf" in t:
+            return OK
         return OK if not solo_anki and any(_hay(p, t) for p in cfg["paginas_permitidas"]) else DISTRACCION
     if exe == "applicationframehost.exe" and _hay("whatsapp", t):
         return WHATSAPP
@@ -38,6 +40,8 @@ def clasificar(exe, titulo, cfg, solo_anki=False):
         return DISTRACCION
     if not exe:
         return OK      # no se pudo saber qué es: se deja en paz
+    if bloques:      # Claude y lo que hace falta para un bloque; una carpeta abierta también vale
+        return OK if exe == "explorer.exe" or exe in [x.lower() for x in cfg["programas_bloques"]] else DISTRACCION
     return DISTRACCION if solo_anki else OK
 
 
@@ -48,7 +52,7 @@ class Sesion:
         self.cfg, self.inicio = cfg, ahora
         self.d = cfg["descanso_minutos"] * 60 if con_descanso and minutos >= 60 else 0
         self.total = minutos * 60
-        self.fin = ahora + self.total
+        self.fin = ahora + self.total if minutos else float("inf")      # 0 = sin límite
         m = ahora + (self.total - self.d) / 2.0
         self.desc = (m, m + self.d) if self.d else None
         self.mal_desde = None
@@ -68,6 +72,15 @@ class Sesion:
         if self.desc and self.desc[0] <= ahora < self.desc[1]:
             return "descanso"
         return "estudio"
+
+    def activo(self, ahora):
+        """segundos de sesión sin contar pausas ni descanso"""
+        x = ahora - self.inicio - self.r["seg_pausa"]
+        if self.p_desde is not None:
+            x -= ahora - self.p_desde
+        if self.desc:
+            x -= max(0, min(ahora, self.desc[1]) - self.desc[0])
+        return max(0, x)
 
     def queda(self, ahora):
         """segundos hasta el próximo cambio"""

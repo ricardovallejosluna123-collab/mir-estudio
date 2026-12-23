@@ -144,3 +144,51 @@ def traer(h):
 
 def existe(h):
     return bool(ES_WINDOWS and h and u.IsWindow(h))
+
+
+def buscar_claude():
+    """Ventana de Claude: primero la aplicación (la más grande); si no, un navegador con Claude delante"""
+    if not ES_WINDOWS:
+        return None
+    app, nav = [], []
+
+    def f(h, _):
+        if u.IsWindowVisible(h):
+            exe, t, mia = _datos(h)
+            if t and not mia:
+                r = w.RECT()
+                u.GetWindowRect(h, ctypes.byref(r))
+                x = (u.IsIconic(h) and 1 << 30 or (r.right - r.left) * (r.bottom - r.top), h)
+                if exe.lower() == "claude.exe":
+                    app.append(x)
+                elif exe.lower() in ("chrome.exe", "msedge.exe", "firefox.exe", "brave.exe", "opera.exe", "vivaldi.exe") and "claude" in t.lower() and "youtube" not in t.lower():
+                    nav.append(x)
+        return True
+    u.EnumWindows(_ENUM(f), 0)
+    return max(app or nav)[1] if app or nav else None
+
+
+def abrir_claude():
+    """La aplicación si está instalada (enlace claude:). False si no lo está."""
+    import winreg
+    for raiz, ruta in ((winreg.HKEY_CLASSES_ROOT, "claude"), (winreg.HKEY_CURRENT_USER, r"Software\Classes\claude")):
+        try:
+            winreg.CloseKey(winreg.OpenKey(raiz, ruta))
+            os.startfile("claude://")
+            return True
+        except OSError:
+            pass
+    return False
+
+
+def maximizar(h):
+    """Pantalla grande. Si ya la ocupa entera (también con F11), no la toca."""
+    if not (ES_WINDOWS and h and u.IsWindow(h)):
+        return
+    mi, r = _MI(), w.RECT()
+    mi.cbSize = ctypes.sizeof(_MI)
+    u.GetMonitorInfoW(u.MonitorFromWindow(h, 2), ctypes.byref(mi))
+    u.GetWindowRect(h, ctypes.byref(r))
+    a = mi.rcWork
+    if not (r.left <= a.left and r.top <= a.top and r.right >= a.right and r.bottom >= a.bottom):
+        u.ShowWindow(h, 3)
