@@ -9,6 +9,8 @@
 - **AV**: auriculoventricular · **FEVI**: fracción de eyección del ventrículo izquierdo
 - **IC**: insuficiencia cardiaca · **lpm**: latidos por minuto
 - **CHA₂DS₂-VA**: puntos de riesgo de embolia
+- **AAS**: ácido acetilsalicílico · **HTA**: hipertensión
+- En la lámina: **CVE** = cardioversión eléctrica · **TSV / TPSV** = taquicardia supraventricular / la que va en crisis (paroxística) · **TV** = taquicardia ventricular · **WPW** = Wolff-Parkinson-White · **ACO** = anticoagulación oral · **AIT** = accidente isquémico transitorio · **IAM** = infarto
 - **MIR** entre paréntesis = año y número de pregunta
 
 **📏 Valores a mano**
@@ -48,6 +50,7 @@ Tres decisiones, **separadas**:
 ## 3. FLÚTER AURICULAR ⭐⭐⭐ (MIR 26, 11; MIR 25, 13) 📷 [6]
 **Dientes de SIERRA en II, III y aVF**, a 300 por minuto. Lo normal es que pase 1 de cada 2: **150 lpm, regular**.
 - 🎯 **Taquicardia regular, estrecha, a 150 justos → FLÚTER**.
+- Si el nodo deja pasar a ratos 1 de 2 y a ratos 1 de 3 o 4, el pulso sale **irregular**. No lo descartes por eso: manda la **sierra**.
 - Los fármacos funcionan mal → se cardiovierte con **electricidad**.
 - Definitivo: **ABLACIÓN del ISTMO CAVOTRICUSPÍDEO** (cura > 90 %).
   - 🎮 **Memo**: el flúter es un **Pac-Man** que da vueltas sin parar alrededor de la válvula tricúspide (macrorreentrada). La ablación del **istmo** le corta el pasillo, y ya no puede dar la vuelta.
