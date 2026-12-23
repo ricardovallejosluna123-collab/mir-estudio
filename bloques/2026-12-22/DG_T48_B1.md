@@ -51,6 +51,7 @@ Hazte **3 preguntas**, en este orden:
 6. **HIGIENE**: ducha del paciente y lavado de manos.
 
 ⚠️ **Cirugía cardiaca** (MIR 25, 171): el antibiótico se mantiene **24 horas**, con un **máximo de 48**. 🎯 «Al menos 48 h» es **falso**.
+🦴 **Prótesis articular infectada**: al recambiarla se añaden **antibióticos locales** (por ejemplo, en el cemento).
 
 ## 4. Herida infectada ⭐⭐ 📷 [4]
 - **Superficial** (hasta la grasa) → **ABRIR y drenar**. Antibiótico si llega a la grasa.
