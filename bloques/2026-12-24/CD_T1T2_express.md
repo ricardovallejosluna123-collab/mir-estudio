@@ -1,4 +1,4 @@
-# CD T1 + T2 · Bloque 1/1 express (Top 11 y Top 16) · Hoy: 5/5
+# CD T1 + T2 · Bloque 1/1 express (Top 11 y Top 16) · Hoy: 1/1
 **Fisiología cardiaca y semiología: solo lo preguntable** · Manual CD (Cardiología) págs. 11-28 · 9 preguntas del Libro Gordo (7 de T1 y 2 de T2)
 🔮 **Predictor 2027** · T1: 7 preguntas en 10 años, cayó en 6 de 10 · probabilidad de al menos 1 en 2027 ≈ 55 % (tercio alto) · T2: 2 preguntas en 10 años, cayó en 2 de 10 · probabilidad de al menos 1 en 2027 ≈ 24 %
 
