@@ -1,0 +1,472 @@
+{
+ "titulo": "Mini simulacro 3 · mié 23 dic (con 5 imágenes)",
+ "fecha": "Mié 23 dic",
+ "orden": 4,
+ "minutos": 38,
+ "asignaturas": "Cardiología 5 · Nefrología 5 · Neumología 4 · Digestivo 4 · Ginecología 3 · Psiquiatría 2 · Dermatología 1 · Otorrino 1",
+ "preguntas": [
+  {
+   "tema": "Cardiología · Taquicardias",
+   "origen": "MIR 2025 #13, reescrita",
+   "enunciado": "Hombre de 75 años, hipertenso, con palpitaciones desde hace 1 hora. Tensión 150/90 mmHg, 126 lpm, tonos rítmicos. Mira el electrocardiograma. ¿Cuál es el tratamiento definitivo de esta arritmia?",
+   "opciones": [
+    "Ablación de las venas pulmonares",
+    "Ablación de la vía lenta del nodo",
+    "Implante de un desfibrilador",
+    "Ablación del istmo cavotricuspídeo"
+   ],
+   "correcta": "D",
+   "explicacion": "QRS FINO + dientes de SIERRA en II, III y aVF, sin línea plana = FLÚTER común → ISTMO cavotricuspídeo. ❌ A: es para la fibrilación auricular (sería irregular y sin sierra). ❌ B: es para la intranodal (línea limpia entre los QRS). ❌ C: para arritmias ventriculares (QRS ancho).",
+   "id": "q01",
+   "img": "img/m3_flu25.jpg",
+   "imgA": "img/m3_flu25_a.jpg",
+   "w": 1544,
+   "h": 1052,
+   "pide": "Encierra un tramo de aVF (la última fila) donde se vea la clave.",
+   "zonas": [
+    {
+     "x": 0.136,
+     "y": 0.951,
+     "rx": 0.097,
+     "ry": 0.038
+    },
+    {
+     "x": 0.327,
+     "y": 0.951,
+     "rx": 0.1,
+     "ry": 0.038
+    },
+    {
+     "x": 0.518,
+     "y": 0.951,
+     "rx": 0.104,
+     "ry": 0.038
+    },
+    {
+     "x": 0.738,
+     "y": 0.951,
+     "rx": 0.13,
+     "ry": 0.038
+    }
+   ]
+  },
+  {
+   "tema": "Nefrología · Sodio",
+   "origen": "propia",
+   "enunciado": "Hombre de 66 años, fumador, con una masa pulmonar. Está asintomático. Sodio 126 mEq/l (normal 135-145), sin edemas ni deshidratación. Osmolalidad de la orina 480 mOsm/kg y sodio en orina 58 mEq/l. Tiroides y cortisol normales. ¿Qué haces primero?",
+   "opciones": [
+    "Restringir el agua que bebe",
+    "Suero salino al 0,9 %",
+    "Suero hipertónico al 3 %",
+    "Diurético tiazídico"
+   ],
+   "correcta": "A",
+   "explicacion": "Hiponatremia SIN edemas ni deshidratación + orina concentrada + sodio urinario alto (> 40) = SIADH (exceso de hormona antidiurética; aquí, por un microcítico). Asintomático → RESTRICCIÓN DE AGUA. ❌ B: puede empeorarlo (elimina la sal y se queda el agua). ❌ C: solo con convulsiones o coma. ❌ D: las tiazidas CAUSAN hiponatremia.",
+   "id": "q02"
+  },
+  {
+   "tema": "Neumología · Pleura",
+   "origen": "propia",
+   "enunciado": "Mujer de 44 años con neumonía y fiebre a pesar del antibiótico. Tiene derrame pleural. El líquido es amarillento, con pH 7,08, glucosa 32 mg/dl (normal > 60) y cultivo negativo. ¿Qué indicas?",
+   "opciones": [
+    "Mantener el mismo antibiótico",
+    "Pleurodesis con talco",
+    "Tubo de drenaje pleural",
+    "Diurético y control en una semana"
+   ],
+   "correcta": "C",
+   "explicacion": "Con neumonía + derrame, mira el pH: < 7,20 = COMPLICADO → TUBO de drenaje + antibiótico, aunque el líquido no sea pus y el cultivo salga negativo. Glucosa < 60, también. ❌ A: se tabica. ❌ B: es para derrames malignos que se repiten. ❌ D: es para el derrame de la insuficiencia cardiaca.",
+   "id": "q03"
+  },
+  {
+   "tema": "Psiquiatría · Antipsicóticos",
+   "origen": "propia",
+   "enunciado": "Mujer de 31 años que empezó con risperidona hace 2 semanas. No puede quedarse sentada: camina sin parar y dice que la inquietud está «en las piernas». No tiene delirios nuevos ni fiebre. ¿Qué le pasa?",
+   "opciones": [
+    "Un brote psicótico: subir la risperidona",
+    "Acatisia: bajar la dosis y dar propranolol",
+    "Síndrome neuroléptico maligno: dantroleno",
+    "Distonía aguda: biperideno"
+   ],
+   "correcta": "B",
+   "explicacion": "Inquietud MOTORA al empezar un antipsicótico = ACATISIA → bajar dosis o cambiarlo + PROPRANOLOL (-olol) o una benzodiacepina (-azepam). ❌ A: es la trampa: subirlo la empeora. ❌ C: daría fiebre y rigidez. ❌ D: la distonía es un espasmo doloroso (cuello, ojos) en los primeros días.",
+   "id": "q04"
+  },
+  {
+   "tema": "Neumología · Pleura",
+   "origen": "propia",
+   "enunciado": "Mujer de 58 años con disnea progresiva. En la base izquierda hay matidez y no se oye el murmullo. Mira la radiografía. ¿Cuál es el siguiente paso?",
+   "opciones": [
+    "Tubo de drenaje por aire en la pleura",
+    "Broncodilatador y alta",
+    "Angio-TC para buscar un émbolo",
+    "Toracocentesis para analizar el líquido"
+   ],
+   "correcta": "D",
+   "explicacion": "La base está BLANCA y ha desaparecido el ángulo entre las costillas y el diafragma = LÍQUIDO → pincharlo y analizarlo (criterios de Light). ❌ A: el aire se ve NEGRO, sin dibujo de vasos, y suena hueco (timpanismo). ❌ B: en el enfisema los pulmones están negros y grandes. ❌ C: el émbolo casi nunca se ve en la radiografía.",
+   "id": "q05",
+   "img": "img/m3_nm_derrame.jpg",
+   "imgA": "img/m3_nm_derrame_a.jpg",
+   "w": 1000,
+   "h": 921,
+   "pide": "Encierra el líquido.",
+   "zonas": [
+    {
+     "x": 0.78,
+     "y": 0.86,
+     "rx": 0.21,
+     "ry": 0.13
+    }
+   ]
+  },
+  {
+   "tema": "Ginecología · Cáncer de mama",
+   "origen": "propia",
+   "enunciado": "Mujer de 68 años operada con cirugía conservadora de un carcinoma ductal de 1,2 cm. Ganglio centinela negativo, receptores de estrógenos 90 %, HER2 negativo y Ki67 7 %. ¿Qué tratamiento añades?",
+   "opciones": [
+    "Radioterapia y letrozol",
+    "Quimioterapia, radioterapia y letrozol",
+    "Trastuzumab y radioterapia",
+    "Solo letrozol"
+   ],
+   "correcta": "A",
+   "explicacion": "3 preguntas: ¿receptores +? SÍ → hormonoterapia; posmenopáusica → inhibidor de la aromatasa (letrozol, anastrozol: -OZOL). ¿HER2 +? NO → sin trastuzumab. ¿Mal pronóstico? NO (pequeño, ganglio negativo, Ki67 bajo = luminal A) → SIN quimioterapia. Y cirugía conservadora → siempre se plantea RADIOTERAPIA. ❌ B: le sobra la quimio. ❌ C: HER2 negativo. ❌ D: le falta la radioterapia.",
+   "id": "q06"
+  },
+  {
+   "tema": "Nefrología · Glomerulopatías",
+   "origen": "propia",
+   "enunciado": "Hombre de 58 años con edemas en las piernas desde hace un mes. Proteinuria de 8 g al día (normal < 0,15), albúmina 2 g/dl (normal 3,5-5) y orina sin hematíes. Creatinina normal. ¿Qué anticuerpo te daría el diagnóstico sin biopsia?",
+   "opciones": [
+    "ANCA",
+    "Antimembrana basal",
+    "Anti-PLA2R",
+    "Anti-DNA"
+   ],
+   "correcta": "C",
+   "explicacion": "Síndrome NEFRÓTICO puro en un adulto (mucha proteína, sin sangre) → piensa en MEMBRANOSA primaria → ANTI-PLA2R. Dato llave de la biopsia: «espículas». ❌ A: vasculitis, con sangre en orina y fallo renal rápido. ❌ B: Goodpasture: hemorragia pulmonar + riñón. ❌ D: lupus.",
+   "id": "q07"
+  },
+  {
+   "tema": "Cardiología · Insuficiencia cardiaca",
+   "origen": "propia",
+   "enunciado": "Hombre de 70 años con insuficiencia cardiaca y FEVI de 30 % (normal ≥ 50). Toma sacubitrilo-valsartán, bisoprolol, espironolactona y dapagliflozina a dosis máximas y sigue con síntomas. Está en ritmo sinusal a 82 lpm. ¿Qué fármaco añades para reducir los ingresos?",
+   "opciones": [
+    "Verapamilo",
+    "Ivabradina",
+    "Flecainida",
+    "Enalapril"
+   ],
+   "correcta": "B",
+   "explicacion": "Ya lleva los 4 que alargan la vida. Ritmo SINUSAL y ≥ 70 lpm → IVABRADINA (frena el nodo sinusal). ❌ A: el verapamilo está prohibido con FEVI baja. ❌ C: la flecainida, prohibida en un corazón enfermo. ❌ D: enalapril + sacubitrilo = angioedema.",
+   "id": "q08"
+  },
+  {
+   "tema": "Digestivo · Vía biliar",
+   "origen": "propia",
+   "enunciado": "Mujer de 72 años con fiebre de 39 °C, ictericia y dolor en el hipocondrio derecho. Tensión 82/50 mmHg y somnolienta. Ecografía: colédoco de 12 mm (normal < 7) con un cálculo. Se inician sueros y antibiótico. ¿Qué haces a continuación?",
+   "opciones": [
+    "Colangiorresonancia programada",
+    "Colecistectomía urgente",
+    "Drenaje urgente del colédoco con CPRE",
+    "Esperar 72 horas al antibiótico"
+   ],
+   "correcta": "C",
+   "explicacion": "Fiebre + ictericia + dolor (Charcot) + hipotensión + confusión (Reynolds) = COLANGITIS GRAVE → hay que DRENAR ya: CPRE (colangiografía por endoscopia, que trata). ❌ A: la colangiorresonancia solo mira; sirve si dudas y está estable. ❌ B: la vesícula se quita después. ❌ D: sin drenaje el antibiótico no llega.",
+   "id": "q09"
+  },
+  {
+   "tema": "Neumología · Intersticiales",
+   "origen": "propia",
+   "enunciado": "Hombre de 68 años con disnea de esfuerzo progresiva y crepitantes «en velcro». No hay otra enfermedad ni exposición. Mira la TC. ¿Qué tratamiento frena la enfermedad?",
+   "opciones": [
+    "Nintedanib",
+    "Prednisona a dosis altas",
+    "Azatioprina",
+    "Broncodilatador de larga duración"
+   ],
+   "correcta": "A",
+   "explicacion": "Quistes pequeños pegados, en varias filas y bajo la pleura = PANAL → fibrosis pulmonar idiopática → ANTIFIBRÓTICO: nintedanib o pirfenidona. ❌ B y C: corticoides e inmunosupresores no sirven; juntos aumentaron la mortalidad. ❌ D: no hay obstrucción.",
+   "id": "q10",
+   "img": "img/m3_nm_panal.jpg",
+   "imgA": "img/m3_nm_panal_a.jpg",
+   "w": 1000,
+   "h": 739,
+   "pide": "Encierra una zona típica de panal.",
+   "zonas": [
+    {
+     "x": 0.34,
+     "y": 0.82,
+     "rx": 0.13,
+     "ry": 0.09
+    },
+    {
+     "x": 0.68,
+     "y": 0.82,
+     "rx": 0.12,
+     "ry": 0.09
+    },
+    {
+     "x": 0.135,
+     "y": 0.48,
+     "rx": 0.045,
+     "ry": 0.3
+    },
+    {
+     "x": 0.86,
+     "y": 0.45,
+     "rx": 0.045,
+     "ry": 0.27
+    }
+   ]
+  },
+  {
+   "tema": "Nefrología · Fracaso renal agudo",
+   "origen": "propia",
+   "enunciado": "Hombre de 71 años operado de urgencia, con hipotensión durante horas. Dos días después orina poco. Creatinina 3,9 mg/dl (basal 1). Sodio en orina 62 mEq/l, excreción fraccional de sodio 3,8 % y cilindros granulosos. No mejora con sueros. ¿Qué tiene?",
+   "opciones": [
+    "Fracaso prerrenal",
+    "Fracaso obstructivo",
+    "Nefritis intersticial",
+    "Necrosis tubular aguda"
+   ],
+   "correcta": "D",
+   "explicacion": "El túbulo está MUERTO y no recupera sodio: sodio en orina > 40, excreción fraccional > 2 %, cilindros GRANULOSOS y no responde a sueros = NECROSIS TUBULAR. ❌ A: el prerrenal AHORRA sodio (< 20 y < 1 %) y mejora con sueros. ❌ B: tendría los riñones dilatados en la ecografía. ❌ C: tras un fármaco, con fiebre, erupción y eosinófilos.",
+   "id": "q11"
+  },
+  {
+   "tema": "Dermatología · Ampollosas",
+   "origen": "propia",
+   "enunciado": "Mujer de 52 años con úlceras dolorosas en la boca desde hace 2 meses. Ahora tiene ampollas flácidas que se rompen enseguida. Al frotar la piel sana, se desprende. ¿Qué enfermedad es?",
+   "opciones": [
+    "Penfigoide ampolloso",
+    "Pénfigo vulgar",
+    "Dermatitis herpetiforme",
+    "Impétigo ampolloso"
+   ],
+   "correcta": "B",
+   "explicacion": "FLÁCIDAS + BOCA + se desprende al frotar (Nikolsky +) = PÉNFIGO vulgar: la separación está DENTRO de la epidermis (anti-desmogleína). ❌ A: penfigoiDE = profunDO: ampollas TENSAS, anciano, mucho picor, sin boca y Nikolsky negativo. ❌ C: vesículas que pican en codos y rodillas, celíaco. ❌ D: niños, costra color miel.",
+   "id": "q12"
+  },
+  {
+   "tema": "Cardiología · Cardiopatía isquémica",
+   "origen": "propia",
+   "enunciado": "Hombre de 61 años con dolor torácico e infarto inferior. Tras darle nitroglicerina, la tensión cae de 110/70 a 70/40 mmHg. Las yugulares están llenas y los pulmones, limpios. ¿Qué le das ahora?",
+   "opciones": [
+    "Furosemida intravenosa",
+    "Suero salino intravenoso",
+    "Más nitroglicerina",
+    "Betabloqueante intravenoso"
+   ],
+   "correcta": "B",
+   "explicacion": "Infarto INFERIOR + hipotensión tras nitroglicerina + yugulares llenas + pulmones LIMPIOS = infarto del VENTRÍCULO DERECHO: vive de la precarga → VOLUMEN (y pedir V3R-V4R). ❌ A y C: le quitan precarga y lo hunden. ❌ D: empeora el shock.",
+   "id": "q13"
+  },
+  {
+   "tema": "Nefrología · Glomerulopatías",
+   "origen": "propia",
+   "enunciado": "Niño de 7 años con orina «color coca-cola», edema en los párpados y tensión alta. Hace 2 semanas tuvo una faringitis. Complemento C3 bajo. ¿Qué esperas de su evolución?",
+   "opciones": [
+    "Se cura solo casi siempre",
+    "Precisa ciclofosfamida",
+    "Acabará en diálisis en un año",
+    "Precisa corticoides 6 meses"
+   ],
+   "correcta": "A",
+   "explicacion": "Nefrítico + faringitis hace 1-3 SEMANAS + C3 BAJO = glomerulonefritis POSTESTREPTOCÓCICA → tratamiento de soporte; en niños se cura sola. El C3 vuelve a la normalidad en unas 8 semanas. ❌ B y D: no la mejoran. ❌ C: excepcional en niños. Ojo: la nefropatía IgA sangra a los 1-3 DÍAS y con C3 normal.",
+   "id": "q14"
+  },
+  {
+   "tema": "Digestivo · Obstrucción intestinal",
+   "origen": "propia",
+   "enunciado": "Hombre de 74 años que lleva 5 días sin expulsar heces ni gases y con el abdomen distendido. Mira la TC. ¿Cuál es la causa?",
+   "opciones": [
+    "Adherencias de una cirugía previa",
+    "Seudoobstrucción de colon (Ogilvie)",
+    "Un tumor del colon izquierdo",
+    "Una hernia estrangulada"
+   ],
+   "correcta": "C",
+   "explicacion": "Sigue el colon: dilatado, dilatado… y de golpe se CORTA en el izquierdo = TUMOR. Es la causa más frecuente de obstrucción de colon. ❌ A y D: son causas de obstrucción de DELGADO, y el colon estaría vacío. ❌ B: en el Ogilvie todo está dilatado, SIN un punto de corte.",
+   "id": "q15",
+   "img": "img/m3_stopcolon.jpg",
+   "imgA": "img/m3_stopcolon_a.jpg",
+   "w": 887,
+   "h": 1081,
+   "pide": "Encierra el punto donde se corta la dilatación.",
+   "zonas": [
+    {
+     "x": 0.855,
+     "y": 0.425,
+     "rx": 0.075,
+     "ry": 0.065
+    }
+   ]
+  },
+  {
+   "tema": "Ginecología · Hemorragias del 3.er trimestre",
+   "origen": "propia",
+   "enunciado": "Gestante de 33 semanas con sangrado vaginal rojo vivo, abundante y sin dolor. El útero está blando y el registro fetal es normal. ¿Qué NO debes hacer?",
+   "opciones": [
+    "Una ecografía transvaginal",
+    "Un tacto vaginal",
+    "Dar corticoides para madurar al feto",
+    "Pedir pruebas cruzadas de sangre"
+   ],
+   "correcta": "B",
+   "explicacion": "Sangre ROJA + SIN dolor + útero blando + feto bien = PLACENTA PREVIA → TACTO PROHIBIDO: puede romper la placenta. ❌ A: la ecografía transvaginal SÍ, da el diagnóstico y es segura. ❌ C y D: sí se hacen: < 34-35 semanas y riesgo de hemorragia. Al revés, dolor + útero duro + sangre oscura = desprendimiento.",
+   "id": "q16"
+  },
+  {
+   "tema": "Neumología · Tromboembolismo",
+   "origen": "propia",
+   "enunciado": "Mujer de 59 años con una pierna escayolada desde hace 3 semanas, sin cirugía. Disnea brusca y síncope. Tensión 74/40 mmHg, 130 lpm y saturación 82 %. La angio-TC confirma un trombo en las dos arterias pulmonares principales. No tiene riesgo de sangrado. ¿Qué tratamiento eliges?",
+   "opciones": [
+    "Apixabán y alta en 24 horas",
+    "Heparina y observación en planta",
+    "Filtro de vena cava",
+    "Fibrinólisis y heparina"
+   ],
+   "correcta": "D",
+   "explicacion": "HIPOTENSIÓN = tromboembolismo de ALTO riesgo → abrir la arteria ya: FIBRINÓLISIS + heparina. Si la hubieran operado en las últimas 3 semanas, la fibrinólisis estaría contraindicada → embolectomía. ❌ B: es para el que tiene la tensión normal. ❌ A: riesgo bajo. ❌ C: solo si no se puede anticoagular.",
+   "id": "q17"
+  },
+  {
+   "tema": "Cardiología · Cardiopatía isquémica",
+   "origen": "imagen del MIR 2024, pregunta propia",
+   "enunciado": "Hombre de 70 años con dolor torácico desde hace 1 hora. Mira el electrocardiograma. ¿Qué dos cosas tiene?",
+   "opciones": [
+    "Infarto inferior y fibrilación auricular",
+    "Infarto anterior y ritmo sinusal",
+    "Pericarditis y flúter auricular",
+    "Infarto lateral y bloqueo completo"
+   ],
+   "correcta": "A",
+   "explicacion": "1.º el ritmo: distancias DESIGUALES y sin ondas P = FIBRILACIÓN AURICULAR. 2.º el ST: elevado en II, III y aVF = cara INFERIOR (coronaria derecha). ❌ B: el anterior eleva V1-V4. ❌ C: la pericarditis lo eleva en casi todas, y el flúter tendría sierra. ❌ D: el lateral eleva I, aVL, V5-V6.",
+   "id": "q18",
+   "img": "img/m3_ecg_inferior24.jpg",
+   "imgA": "img/m3_ecg_inferior24_a.jpg",
+   "w": 1500,
+   "h": 988,
+   "pide": "Encierra una derivación con el ST elevado.",
+   "zonas": [
+    {
+     "x": 0.175,
+     "y": 0.36,
+     "rx": 0.1,
+     "ry": 0.1
+    },
+    {
+     "x": 0.175,
+     "y": 0.53,
+     "rx": 0.1,
+     "ry": 0.1
+    },
+    {
+     "x": 0.39,
+     "y": 0.53,
+     "rx": 0.11,
+     "ry": 0.1
+    }
+   ]
+  },
+  {
+   "tema": "Nefrología · Potasio",
+   "origen": "propia",
+   "enunciado": "Mujer de 64 años con diarrea y vómitos desde hace 5 días. Debilidad en las piernas. Potasio 2,3 mEq/l (normal 3,5-5). ¿Qué cambio esperas en el electrocardiograma?",
+   "opciones": [
+    "T picudas y estrechas",
+    "QT corto",
+    "Onda U y T aplanada",
+    "PR corto con onda delta"
+   ],
+   "correcta": "C",
+   "explicacion": "Potasio BAJO: la T se APLANA y aparece la onda U detrás; el QT se alarga (riesgo de torsades). ❌ A: potasio ALTO: T picuda → luego se ensancha el QRS. ❌ B: calcio alto. ❌ D: Wolff-Parkinson-White.",
+   "id": "q19"
+  },
+  {
+   "tema": "Digestivo · Páncreas y vía biliar",
+   "origen": "propia",
+   "enunciado": "Mujer de 45 años con dolor en el hipocondrio derecho que ya cedió. Bilirrubina 2,1 mg/dl (normal < 1) y fosfatasa alcalina algo elevada. Sin fiebre. Ecografía: cálculos en la vesícula y colédoco de 7 mm, sin cálculos visibles dentro. ¿Qué prueba pides?",
+   "opciones": [
+    "CPRE diagnóstica",
+    "Laparotomía exploradora",
+    "TC sin contraste",
+    "Colangiorresonancia"
+   ],
+   "correcta": "D",
+   "explicacion": "Hay SOSPECHA de cálculo en el colédoco, pero no certeza, y está estable → primero MIRAR sin riesgo: COLANGIORRESONANCIA (o ecoendoscopia). Si se confirma → CPRE para sacarlo. ❌ A: la CPRE puede dar pancreatitis: se reserva para TRATAR. ❌ B: desproporcionada. ❌ C: ve mal los cálculos.",
+   "id": "q20"
+  },
+  {
+   "tema": "Psiquiatría · Litio",
+   "origen": "propia",
+   "enunciado": "Hombre de 55 años con trastorno bipolar, estable con litio desde hace años. Le recetan una tiazida e ibuprofeno. A la semana tiene temblor grosero, marcha inestable, diarrea y confusión. ¿Qué sospechas?",
+   "opciones": [
+    "Síndrome serotoninérgico",
+    "Intoxicación por litio",
+    "Recaída depresiva",
+    "Abstinencia alcohólica"
+   ],
+   "correcta": "B",
+   "explicacion": "Litio + TIAZIDA + ANTIINFLAMATORIO → el riñón elimina menos litio → INTOXICACIÓN: temblor grueso, ataxia, diarrea y confusión. Se pide litemia (tóxica > 1,5 mEq/l) y, si es grave, hemodiálisis. ❌ A: tras un ISRS + otro serotoninérgico, con fiebre y clonus. ❌ C y D: no explican la marcha ni los fármacos nuevos.",
+   "id": "q21"
+  },
+  {
+   "tema": "Cardiología · Aorta y arterias",
+   "origen": "propia",
+   "enunciado": "Mujer de 79 años con fibrilación auricular, sin anticoagulante. Desde hace 3 horas tiene un dolor abdominal brusco e intensísimo, pero el abdomen está blando. Lactato 5 mmol/l (normal < 2). La angio-TC muestra un stop en la arteria mesentérica superior. ¿Qué tratamiento necesita?",
+   "opciones": [
+    "Stent programado en la arteria",
+    "Embolectomía urgente",
+    "Reposo digestivo y sueros",
+    "Colonoscopia descompresiva"
+   ],
+   "correcta": "B",
+   "explicacion": "FA + dolor BRUSCO desproporcionado + abdomen blando + STOP = ÉMBOLO en la mesentérica → FOGARTY (embolectomía) YA, más heparina. Es la otra cara de lo que fallaste hoy. ❌ A: el stent es para la ESTENOSIS crónica (dolor al comer, adelgaza). ❌ C: es para la colitis isquémica leve. ❌ D: es para el vólvulo.",
+   "id": "q22"
+  },
+  {
+   "tema": "Ginecología · Hipertensión en el embarazo",
+   "origen": "propia",
+   "enunciado": "Gestante de 36 semanas con preeclampsia grave en tratamiento con sulfato de magnesio. La enfermera avisa: han desaparecido los reflejos rotulianos y respira 9 veces por minuto. ¿Qué haces?",
+   "opciones": [
+    "Gluconato cálcico y parar el magnesio",
+    "Más magnesio y repetir los reflejos",
+    "Labetalol y mantener el magnesio",
+    "Naloxona y mantener el magnesio"
+   ],
+   "correcta": "A",
+   "explicacion": "Reflejos ABOLIDOS y respira poco = INTOXICACIÓN por magnesio → parar y ANTÍDOTO: GLUCONATO CÁLCICO. Se vigilan 3 cosas: reflejos, respiración y diuresis. ❌ B: puede parar la respiración. ❌ C: baja la tensión, no revierte el magnesio. ❌ D: es el antídoto de los opioides.",
+   "id": "q23"
+  },
+  {
+   "tema": "Otorrino · Vértigo",
+   "origen": "propia",
+   "enunciado": "Mujer de 48 años con episodios de vértigo de 2 a 4 horas, con zumbido, sensación de oído taponado y pérdida de audición del mismo lado, que mejora entre crisis. ¿Qué enfermedad es?",
+   "opciones": [
+    "Neuritis vestibular",
+    "Vértigo posicional benigno",
+    "Enfermedad de Ménière",
+    "Neurinoma del acústico"
+   ],
+   "correcta": "C",
+   "explicacion": "HORAS + zumbido + hipoacusia que va y viene + oído lleno = MÉNIÈRE. ❌ A: DÍAS seguidos de vértigo, SIN afectar al oído. ❌ B: SEGUNDOS, al mover la cabeza, sin sordera. ❌ D: sordera progresiva de un lado, casi sin crisis de vértigo.",
+   "id": "q24"
+  },
+  {
+   "tema": "Digestivo · Hígado",
+   "origen": "propia",
+   "enunciado": "Hombre de 60 años con cirrosis por virus C. En la ecografía de control aparece un nódulo de 2,5 cm. En la TC capta contraste en la fase arterial y lo pierde en la venosa. ¿Qué haces?",
+   "opciones": [
+    "Biopsia para confirmar",
+    "Repetir la ecografía en 3 meses",
+    "Pedir marcadores de colon",
+    "Tratarlo como hepatocarcinoma"
+   ],
+   "correcta": "D",
+   "explicacion": "CIRROSIS + brilla en la arterial y se APAGA en la venosa (lavado) = HEPATOCARCINOMA: el diagnóstico es por imagen, sin biopsia. Después: estadio BCLC. ❌ A: solo si la imagen no es típica o no hay cirrosis. ❌ B: es para nódulos < 1 cm. ❌ C: una metástasis en un cirrótico es rara.",
+   "id": "q25"
+  }
+ ]
+}

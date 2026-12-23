@@ -55,3 +55,5 @@ Ya NO hay tarea de las 15:25 (Ricardo la desactiva; nunca borrarla). Cada mañan
 
 > **TODAS LAS IMÁGENES DEL BLOQUE, regla fija (23 dic 2026, pedido por Ricardo):** al «Entrenamiento de imágenes» va CADA imagen de pregunta del bloque, no solo una (el 23 dic faltaban las TC de la 8 y la 9 del CD T10). Modelo: `bloques/2026-12-23/cd10_img.py` (función `nuevo`). Si las explicaciones destripan preguntas aún sin responder, publicarlas junto con la corrección.
 > **Modo concentración**: en el cierre, leer `addons21/modo_concentracion/user_files/bloques.json` (minutos reales por bloque).
+
+> **TEMAS NUEVOS, regla fija (23 dic 2026, Ricardo preguntó por qué faltaban):** antes de enviar un bloque, repasar SUS PREGUNTAS Y OPCIONES: todo fármaco que aparezca (también en las opciones incorrectas) va explicado antes en el bloque, con su grupo, su «apellido» (terminación) y para qué sirve; y toda lista difícil lleva su mnemotecnia DENTRO del bloque, diciendo si es del manual o de Claude. Los nombres de fármacos son uno de sus mayores problemas (cuadro modelo: media/PQ_farmacos_apellidos.png).
