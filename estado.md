@@ -3,6 +3,7 @@
 Última actualización: **lunes 21 dic 2026, 13:00** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 23 dic 02:30 · JUE 24: queda con 1 bloque (CD T1+T2). Ricardo decide ESE DÍA si adelanta 1 o los 2 de PQ T4 (B2-B3) del 25 y deja el 25 libre → preguntárselo al empezar el 24 y tener B2 y B3 listos con sus láminas. No tocar el Plan hasta entonces. Requisito: PQ T4 B1 hecho el 23.
 - 23 dic 02:35 · PLAN v112 (pedido por Ricardo): CD express T1+T2 pasa del 22 al JUE 24 como ÚNICO bloque (listo en bloques/2026-12-24/). El 22 queda en 4 bloques. Anula la propuesta del sáb 26.
 - 23 dic 02:35 · Ricardo pide OTRO bloque hoy: ENVIADO CD T15+T16 express (Hoy 4/5; clave en su LEEME). Entrenamiento: caso nuevo «tv» (P7). Al corregir: tarjetas (~10) y REHACER el archivo del día (33 → ~43) y volver a copiarlo a importar\; si ya importó las 33, el importador solo añade las nuevas. Queda T1+T2 (propuesto sáb 26, falta OK).
 - 23 dic 02:35 · CIERRE DEL 22: bloques 3/5 (CD T5 R1 4/8+1, R2 5/9 → T5 repaso TERMINADO; DG T48 5/8, teóricas 6/6 → T48 TERMINADO). Tarjetas 33 (21 activas + 12 reserva), COPIADAS a importar\ (archivo + 15 imágenes) en la PC de casa; ⏳ FALTA que importe y verificar 33/33. NO HECHOS: CD express T15+T16 y T1+T2 (preparados) → PROPUESTO pasarlos al SÁB 26 (quedaría en 4), FALTA SU OK. ⏳ MIR sigue en 20 nuevas (falta pegar consola_30.py). 0 repasos en la PC el 22 (preguntado si los hizo en el iPhone). Sin responder: 2 tarjetas viejas ≤ 40 %.
