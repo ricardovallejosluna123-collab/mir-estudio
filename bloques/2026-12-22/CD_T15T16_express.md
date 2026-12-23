@@ -114,7 +114,7 @@
 **Casos**
 
 7) *(propia, ver imagen [4])* Hombre de 63 años con un infarto antiguo que llega con palpitaciones y mareo desde hace 20 minutos. Está pálido y confuso, pero responde y **tiene pulso**. Tensión 74/40 mmHg. El monitor muestra el ritmo de la imagen. ¿Qué haces?
-- A) Desfibrilación sin sincronizar.
+- A) Desfibrilación inmediata, sin sincronizar.
 - B) Adrenalina 1 mg intravenosa.
 - C) Cardioversión eléctrica sincronizada.
 - D) Compresiones torácicas 30:2.
@@ -123,12 +123,12 @@
 - A) Una descarga de 200 julios.
 - B) Atropina 3 mg.
 - C) Adrenalina 1 mg y seguir con las compresiones.
-- D) Esperar 3 ciclos antes de dar ningún fármaco.
+- D) Esperar 3 ciclos de reanimación antes de dar ningún fármaco.
 
 9) **MIR 2020 #174 (corregida)** Mujer de 24 años en fibrilación ventricular. Tras la 3.ª descarga y 2 minutos de reanimación, el ritmo sigue igual. Aún no ha recibido fármacos. ¿Qué administras?
-- A) Atropina 1 mg.
-- B) Solo amiodarona 150 mg.
-- C) Bicarbonato.
+- A) Atropina 1 mg y bicarbonato.
+- B) Solo amiodarona 150 mg, sin adrenalina.
+- C) Magnesio y bicarbonato intravenosos.
 - D) Adrenalina 1 mg y amiodarona 300 mg.
 
 10) **MIR 2019 #224 (reescrita)** Un niño de 4 años está en parada tras un ahogamiento. Ya se le ventila y se le comprime el tórax, y se ha conseguido una vía intraósea. El monitor muestra asistolia. ¿Cuál es el primer fármaco?
@@ -141,7 +141,7 @@
 - A) Hombre de 74 años con FEVI del 38 % (normal ≥ 50).
 - B) Mujer de 35 años con palpitaciones justo antes del síncope, estando sentada.
 - C) Mujer de 28 años con 3 síncopes en un año, de pie y con calor, precedidos de sudor y náuseas, con ECG normal.
-- D) Hombre de 77 años con bloqueo completo de rama izquierda.
+- D) Hombre de 77 años, hipertenso, que se desmaya viendo la televisión, con bloqueo completo de rama izquierda en el ECG.
 
 12) **MIR 2023 #119 (reescrita)** ¿Qué dato indica alto riesgo en un síncope?
 - A) Ocurre al girar el cuello con una camisa apretada.
@@ -150,7 +150,7 @@
 - D) El ECG muestra un bloqueo auriculoventricular Mobitz I.
 
 13) *(propia)* Mujer de 22 años con síncopes al estar mucho tiempo de pie, precedidos de visión borrosa y sudor. La exploración y el ECG son normales. ¿Qué le recomiendas?
-- A) Propranolol diario.
-- B) Un marcapasos.
-- C) Estudio electrofisiológico.
-- D) Hidratarse, evitar los desencadenantes, y cruzar las piernas y apretar los músculos al notar el aviso.
+- A) Tomar propranolol a diario y revisarla en seis meses.
+- B) Implantar un marcapasos, porque los síncopes se repiten.
+- C) Ingresarla para un estudio electrofisiológico.
+- D) Beber agua, evitar lo que lo provoca y cruzar las piernas al notar el aviso.
