@@ -48,3 +48,8 @@ def resumen(col, raiz):
     d = col.decks.id_for_name(nom)
     q, h = cuenta(col, d, arbol)
     return {"nombre": bonito(nom), "quedan": q, "hechas": h, "total_quedan": tq, "total_hechas": th, "es_total": nom == raiz}
+
+
+def respuestas(col, desde):
+    """Respuestas desde ese momento, leídas del historial de Anki: si retrocedes, Anki borra esa respuesta y aquí también baja"""
+    return col.db.scalar("select count() from revlog where id>=? and ease>0", int(desde * 1000)) or 0

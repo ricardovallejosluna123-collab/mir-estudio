@@ -10,7 +10,7 @@ _dir = os.path.dirname(__file__)
 _uf = os.path.join(_dir, "user_files")
 os.makedirs(_uf, exist_ok=True)
 _sf = os.path.join(_uf, "estadisticas.json")
-_st = {"start": None, "new": False}
+_st = {"start": None, "new": False, "pila": []}
 
 
 def _cfg():
@@ -95,7 +95,25 @@ _JS = r"""
 """
 
 
+def _quitar_deshechas(*_):
+    """Si retrocedes (R2 o Ctrl+Z), Anki borra esa respuesta de su historial: aquí también se descuenta."""
+    try:
+        while _st["pila"]:
+            rid, dia, suma = _st["pila"][-1]
+            if mw.col.db.scalar("select 1 from revlog where id=?", rid):
+                return
+            _st["pila"].pop()
+            data = _load()
+            d = data.get(dia, {})
+            for k, v in suma.items():
+                d[k] = max(0, round(d.get(k, 0) - v, 1))
+            _save(data)
+    except Exception:
+        pass
+
+
 def _on_question(card):
+    _quitar_deshechas()
     lim, warn, _ = _cfg()
     _st["start"] = time.time()
     _st["new"] = card.type == 0
@@ -117,6 +135,7 @@ def _on_answer(reviewer, card, ease):
     _st["start"] = None
     data = _load()
     d = data.setdefault(_today(), {})
+    antes = dict(d)
     d["n"] = d.get("n", 0) + 1
     d["t"] = round(d.get("t", 0) + el, 1)
     if el > lim:
@@ -129,6 +148,9 @@ def _on_answer(reviewer, card, ease):
     if ease == 1:
         d["otra_vez"] = d.get("otra_vez", 0) + 1
     _save(data)
+    suma = {k: round(v - antes.get(k, 0), 1) for k, v in d.items() if isinstance(v, (int, float)) and v != antes.get(k, 0)}
+    _st["pila"].append((mw.col.db.scalar("select max(id) from revlog where cid=?", card.id), _today(), suma))
+    del _st["pila"][:-50]
 
 
 def _ver_stats():
@@ -149,6 +171,7 @@ def _ver_stats():
 
 gui_hooks.reviewer_did_show_question.append(_on_question)
 gui_hooks.reviewer_did_answer_card.append(_on_answer)
+gui_hooks.state_did_undo.append(_quitar_deshechas)
 _act = QAction("Temporizador MIR: estadísticas", mw)
 _act.triggered.connect(_ver_stats)
 mw.form.menuTools.addAction(_act)

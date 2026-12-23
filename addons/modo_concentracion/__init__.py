@@ -9,7 +9,7 @@ from . import conteo, nucleo, ventanas
 
 _dir = os.path.dirname(__file__)
 _uf = os.path.join(_dir, "user_files")
-VERSION = 5
+VERSION = 6
 _S = {"s": None, "barra": None, "timer": None, "ultima_ok": None, "tarjetas": 0, "errores": 0, "estado": None, "solo": True, "wa_h": None, "pos": None}
 
 
@@ -17,6 +17,26 @@ def _cfg():
     c = mw.addonManager.addonConfigDefaults(__name__) or {}
     c.update(mw.addonManager.getConfig(__name__) or {})
     return c
+
+
+def _guardar_pos():
+    try:
+        os.makedirs(_uf, exist_ok=True)
+        with open(os.path.join(_uf, "posicion.json"), "w", encoding="utf-8") as f:
+            json.dump([_S["pos"].x(), _S["pos"].y()] if _S["pos"] is not None else None, f)
+    except Exception:
+        pass
+
+
+def _leer_pos():
+    """Dónde la dejaste. Si ese sitio ya no se ve (otra pantalla), vuelve a su esquina."""
+    try:
+        with open(os.path.join(_uf, "posicion.json"), encoding="utf-8") as f:
+            x, y = json.load(f)
+        p = QPoint(int(x), int(y))
+        return p if QApplication.screenAt(p + QPoint(40, 20)) else None
+    except Exception:
+        return None
 
 
 class Barra(QWidget):
@@ -63,10 +83,13 @@ class Barra(QWidget):
         self.u = self._b(l, "Música", _menu_musica)
         self._b(l, "Salir", _salir)
         self._p = None
+        self.setCursor(Qt.CursorShape.SizeAllCursor)
+        self.setToolTip("Arrástrala a donde quieras. Doble clic: vuelve a su esquina.")
 
     def _b(self, l, txt, f):
         b = QPushButton(txt, self)
         b.setFocusPolicy(Qt.FocusPolicy.NoFocus)
+        b.setCursor(Qt.CursorShape.PointingHandCursor)
         b.clicked.connect(lambda *_: f())
         l.addWidget(b)
         return b
@@ -80,7 +103,15 @@ class Barra(QWidget):
             _S["pos"] = self.pos()
 
     def mouseReleaseEvent(self, e):
+        if self._p is not None and _S["pos"] is not None:
+            _guardar_pos()
         self._p = None
+
+    def mouseDoubleClickEvent(self, e):
+        """doble clic: vuelve a su esquina"""
+        self._p = _S["pos"] = None
+        _guardar_pos()
+        self.colocar()
 
     def conteo(self, c):
         """quedan (baja) · hechas (sube, aparte) · total del día"""
@@ -226,6 +257,10 @@ def _contar():
     _S["sucio"], _S["contado"] = False, ahora
     try:
         _S["conteo"] = conteo.resumen(mw.col, _cfg()["mazo_total"])
+        n = conteo.respuestas(mw.col, _S["s"].inicio)
+        if n < _S["tarjetas"]:      # retrocedió (R2 o Ctrl+Z): se descuenta también del aviso de pausa
+            _S["seguidas"] = max(0, _S.get("seguidas", 0) - (_S["tarjetas"] - n))
+        _S["tarjetas"] = n
     except Exception as ex:
         _S["conteo"] = None
         _log("conteo: %r" % (ex,))
@@ -235,6 +270,15 @@ def _contar():
 
 def _ensuciar(*_):
     _S["sucio"] = True
+    if _S["s"] and not _S.get("en_cola"):      # al momento, sin esperar al siguiente segundo
+        _S["en_cola"] = True
+        QTimer.singleShot(0, _al_momento)
+
+
+def _al_momento():
+    _S["en_cola"] = False
+    if _S["s"] and _S["barra"]:
+        _tick()
 
 
 def _abrir_musica(url):
@@ -359,6 +403,8 @@ def _terminar(completa):
     if not s:
         return
     s.reanudar(time.time())
+    _S["sucio"] = True
+    _contar()
     _S["s"] = None
     if _S["timer"]:
         _S["timer"].stop()
@@ -389,6 +435,7 @@ def empezar(minutos, descanso, musica=None, solo=True):
         pass
     _log("versión %d · %d min · %s" % (VERSION, minutos, "solo Anki" if solo else "Anki y Claude"))
     _S.update(s=nucleo.Sesion(c, time.time(), minutos, descanso), tarjetas=0, errores=0, estado=None, ultima_ok=None, solo=solo, wa_h=None, sucio=True, conteo=None, repasando=False)
+    _S["pos"] = _leer_pos()
     b = _S["barra"] = Barra()
     b.pon("", "", "estudio", False)
     if solo:
@@ -500,6 +547,7 @@ gui_hooks.reviewer_did_answer_card.append(_cuenta)
 gui_hooks.reviewer_did_answer_card.append(_ensuciar)
 gui_hooks.operation_did_execute.append(_ensuciar)
 gui_hooks.state_did_change.append(_ensuciar)
+gui_hooks.state_did_undo.append(_ensuciar)
 gui_hooks.profile_will_close.append(_cierre)
 _a = QAction("Modo concentración…", mw)
 _a.setShortcut(QKeySequence("Ctrl+Shift+C"))

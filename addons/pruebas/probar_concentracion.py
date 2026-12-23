@@ -36,7 +36,7 @@ F=[None,'anki','Anki',True];mini=[];mc.ventanas.delante=lambda:tuple(F);mc.venta
 R=[1000.0];mc.time=types.SimpleNamespace(time=lambda:R[0])
 def av(k):
     for _ in range(k): R[0]+=1;mc._tick()
-mc._S['pos']=None;mc.empezar(120,True,cfg['musica'][0][1],False);assert ab;R[0]+=100;mc._cuenta();av(3);assert mc._S['barra'].m.text()=='En esta sesión: 1'
+NR=[0];mc.conteo.respuestas=lambda *a:NR[0];mc._leer_pos=lambda:None;mc._guardar_pos=lambda:None;mc._S['pos']=None;mc.empezar(120,True,cfg['musica'][0][1],False);assert ab;R[0]+=100;mc._cuenta();NR[0]=1;mc._ensuciar();mc.conteo.resumen=lambda *a:None;av(3);assert mc._S['barra'].m.text()=='En esta sesión: 1'
 F[:]=[7,'claude.exe','Claude',False];av(2);F[:]=[9,'chrome.exe','Inicio / X - Google Chrome',False];av(3)
 b=mc._S['barra'];print('barra:',b.t.text(),b.m.text());b.grab().save('/tmp/w/barra1.png');av(3);assert mini==[9] and tr==[7],(mini,tr)
 F[:]=[11,'WhatsApp.exe','Llamada',False];av(2);assert b.w.isVisible();b.grab().save('/tmp/w/barra2.png')
