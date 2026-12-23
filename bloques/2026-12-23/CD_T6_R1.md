@@ -85,6 +85,8 @@ Tres decisiones, **separadas**:
 - C) Es una taquicardia ventricular; hay que implantar un desfibrilador.
 - D) Es un flúter común; el tratamiento definitivo es la ablación del istmo cavotricuspídeo.
 
+🖍️ *Las dos imágenes, la [3] y la [6], te esperan en el Entrenamiento de imágenes en cuanto te corrija el bloque.*
+
 8) **MIR 2021 #22 (reescrita, ver imagen [3])** Mujer de 60 años con mareo y sudor desde hace media hora. Tensión 128/76 mmHg y saturación 97 %. Su ECG es la imagen [3]. ¿Qué tiene?
 - A) Taquicardia sinusal.
 - B) Fibrilación auricular.
