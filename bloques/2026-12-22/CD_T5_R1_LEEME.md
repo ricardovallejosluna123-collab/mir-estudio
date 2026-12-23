@@ -1,6 +1,6 @@
 # CD T5 Repaso 1 — clave (preparado 21 dic)
-**6 D · 7 B · 8 A · 9 C · 10 D · 11 C · 12 B · 13 A**
-Teóricas: 1 ≤ 40, 41-49, ≥ 50 · 2 simpático, renina-angiotensina-aldosterona, ADH; péptidos natriuréticos · 3 izquierda: disnea, ortopnea, DPN, crepitantes; derecha: yugulares, hepatomegalia, edemas, ascitis · 4 clínica + ECG → BNP → eco; para descartar · 5 edad, FA, insuficiencia renal; obesidad.
+**6 D · 7 B · 8 A · 9 C · 10 D · 11 C · 12 D (P12 nueva) · 13 A**
+Teóricas: 1 (guía 2026) reducida < 50, preservada ≥ 50; desaparece la levemente reducida 41-49 · 2 simpático, renina-angiotensina-aldosterona, ADH; péptidos natriuréticos · 3 izquierda: disnea, ortopnea, DPN, crepitantes; derecha: yugulares, hepatomegalia, edemas, ascitis · 4 clínica + ECG → BNP → eco; para descartar · 5 edad, FA, insuficiencia renal; obesidad.
 ## Descarte
 6 D. A) son mujeres mayores · B) toleran mal la FA: pierden el llenado auricular · C) pronóstico parecido al de la FEVI reducida.
 7 B. A) solo si es nuevo y con dolor · C) puede haberla, pero no siempre · D) eso es el BAV completo.

@@ -17,7 +17,7 @@
 - **MIR** entre paréntesis = año y número de pregunta
 
 **📏 Valores a mano**
-- **FEVI**: reducida **≤ 40 %** · levemente reducida **41-49 %** · preservada **≥ 50 %**
+- **FEVI**: reducida **< 50 %** · preservada **≥ 50 %** (guía 2026: desaparece la «levemente reducida», 41-49 %)
 - **BNP** < 35 pg/ml y **NT-proBNP** < 125 pg/ml → casi descartan IC crónica
 - **QRS** normal: < 120 ms
 
@@ -79,7 +79,7 @@ El cuerpo cree que falta sangre y responde (MIR 18, 70):
 ## Preguntas (13) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
 **Teóricas** (responde al lado de cada número)
 
-1) *(propia)* Di los cortes de FEVI (fracción de eyección) para IC (insuficiencia cardiaca) reducida, levemente reducida y preservada.
+1) *(propia)* Di los cortes de FEVI (fracción de eyección) para IC (insuficiencia cardiaca) reducida y preservada según la guía de 2026. ¿Qué categoría ha desaparecido?
 
 2) *(propia)* ¿Qué 3 sistemas se activan en la IC y retienen líquido o aceleran el corazón? ¿Cuál es el único mecanismo «bueno»?
 

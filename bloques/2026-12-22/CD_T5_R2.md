@@ -9,19 +9,30 @@
 - **iSGLT2**: dapagliflozina, empagliflozina
 - **DAI**: desfibrilador implantable · **TRC**: resincronizador
 - **PAS**: presión arterial sistólica · **FA**: fibrilación auricular · **lpm**: latidos por minuto
+- **TMF**: tratamiento médico fundacional, el nombre nuevo de «los 4 desde el principio»
+- **IMC**: índice de masa corporal
 - **NYHA**: grado de limitación, de I a IV
 - **ECG**: electrocardiograma
 - **MIR** entre paréntesis = año y número de pregunta
 
 **📏 Valores a mano**
-- **FEVI**: reducida ≤ 40 % · para dispositivos, **≤ 35 %**
+- **FEVI** (guía 2026): reducida **< 50 %** · preservada **≥ 50 %** · para dispositivos, **≤ 35 %**
 - **Potasio**: 3,5-5 mEq/l · **Filtrado**: > 90 ml/min
 - **QRS** normal < 120 ms · resincronizador si **≥ 130**
 
 ---
 
+## 🆕 Lo que cambió en la guía de 2026 ⭐⭐⭐
+*Es la actualización que me mandaste. El manual y la figura [2] aún llevan los cortes antiguos.*
+- **Reducida < 50 %**. Desaparece la «levemente reducida». Los 4 fármacos valen ahora para **toda** FEVI < 50.
+- **INRA**: ya se puede dar con **filtrado < 30**.
+- **DIGOXINA o DIGITOXINA**: suben de categoría. Se añaden si **FEVI ≤ 40 %** y sigue con **síntomas** pese a los 4.
+- **FEVI preservada**: **iSGLT2 + cualquier ARM** (también la **finerenona**, que solo se usa aquí).
+- **Obeso (IMC ≥ 30) con FEVI ≥ 45**: **semaglutida o tirzepatida**, para los síntomas.
+- **4 estadios**: **A** = solo riesgo · **B** = corazón dañado **sin síntomas** · **C** = IC con síntomas · **D** = avanzada. La IC «de verdad» es **C y D**.
+
 ## 1. FEVI reducida: los 4 FANTÁSTICOS ⭐⭐⭐ (MIR 24, 117) 📷 [1] [2]
-**Los 4 desde el principio, todos los pacientes, aunque no tengan síntomas:**
+**Los 4 desde el principio en toda IC con FEVI < 50 (el TMF):**
 1️⃣ **INRA** (o IECA, o ARA-II).
 2️⃣ **BETABLOQUEANTE**.
 3️⃣ **ARM**: espironolactona o eplerenona.
@@ -32,14 +43,14 @@
 
 **Detalles que caen**:
 - **IECA → INRA**: **se SUSPENDE el IECA** antes; **nunca juntos** (MIR 22, 128). 💡 Los dos suben la bradicinina → **angioedema**.
-- **ARM**: vigila el **POTASIO**; no con filtrado < 30. Si da **ginecomastia** → **eplerenona**.
+- **ARM**: vigila el **POTASIO**; cuidado con filtrado < 30. Si da **ginecomastia** → **eplerenona**.
 - **Betabloqueante**: se empieza con el paciente **ESTABLE**, nunca en pleno edema agudo.
 - **Asintomático con FEVI del 30 %** → también necesita su betabloqueante (MIR 23, 192).
 
-## 2. Lo que NO alarga la vida ⭐⭐⭐
+## 2. Lo que no es de los 4 ⭐⭐⭐
 - **DIURÉTICOS**: quitan **síntomas**.
-- **DIGOXINA**: menos ingresos, **no** menos muertes (MIR 21, 137).
-  - 🎮 **Tu memo: DIGODZILLA**: más **fuerza** de contracción y corazón más **lento**, como Godzilla: muy fuerte y camina despacio. Y como Godzilla, **no salva a nadie**: no baja la mortalidad.
+- **DIGOXINA**: menos **ingresos**. En el MIR 21, 137 la respuesta fue que **no** baja la mortalidad. 🆕 Desde 2026 se añade si la FEVI es ≤ 40 y sigue con síntomas.
+  - 🎮 **Tu memo: DIGODZILLA**: más **fuerza** de contracción y corazón más **lento**, como Godzilla: muy fuerte y camina despacio. Es el **refuerzo**: se le llama cuando los 4 no bastan.
 - **PROHIBIDOS**: **verapamilo y diltiazem** (restan fuerza) y los **antiinflamatorios**.
 
 ## 3. Si sigue mal con FEVI ≤ 35 % ⭐⭐⭐ 📷 [2]
@@ -50,7 +61,7 @@
 - Al final: asistencia ventricular o **trasplante**.
 
 ## 4. FEVI PRESERVADA ⭐⭐
-- Pronóstico: **solo los iSGLT2**.
+- Pronóstico: **iSGLT2** y, desde 2026, **cualquier ARM**.
 - Síntomas: diuréticos con cuidado. Controlar la **tensión** y la **FA**.
 
 ## 5. EDEMA AGUDO DE PULMÓN ⭐⭐⭐ 📷 [3] [4]
@@ -74,7 +85,8 @@
 > - Toma IECA y sigue con síntomas → **SUSPENDER el IECA y poner INRA**
 > - FEVI ≤ 35 + rama izquierda + QRS 150 → **TRC + DAI**
 > - Edema agudo + 190/100 → **NITROGLICERINA** · + 75/45 → **NORADRENALINA**
-> - ¿Cuál no alarga la vida? → **DIGOXINA** o diuréticos
+> - ¿Cuál **no** es de los 4? → **DIGOXINA** o diuréticos
+> - FEVI **45 %** con síntomas → ya es **REDUCIDA**: los 4
 
 ---
 
@@ -87,7 +99,7 @@
 
 3) *(propia)* ¿Por qué no se pueden dar juntos un IECA y un INRA (sacubitrilo-valsartán)?
 
-4) *(propia)* ¿Qué 2 condiciones debe cumplir el paciente para darle ivabradina? ¿Y para ponerle un resincronizador?
+4) *(propia)* Guía 2026: ¿desde qué FEVI se dan los 4 fármacos? ¿Qué se da para el pronóstico si la FEVI es preservada? ¿Cuándo se añade digoxina?
 
 5) *(propia)* Edema agudo de pulmón: ¿qué das a todos, y qué añades según la tensión?
 
