@@ -10,4 +10,4 @@ Teóricas: 1 receptor GABA-A; cloro · 2 «se MIDen en un TRIs»: midazolam, tri
 12 B (TOC). A) no es de elección · C) solo refractarios, añadida · D) no sirve en el TOC.
 13 A: miedo al juicio. B) en el metro está tranquila · C) no hay crisis inesperadas · D) es un tema concreto.
 14 D: hipertiroidismo. A), B) y C) dejan pasar lo orgánico.
-Libro Gordo: 2023 #92. Lo de flumazenilo y tricíclicos y el «LOT» no viene en el manual: es de Toxicología general (dato extra, marcarlo así en la tarjeta).
+Libro Gordo: 2023 #92. Lo de flumazenilo y tricíclicos no viene en el manual: es de Toxicología general (dato extra, marcarlo así en la tarjeta). Que lorazepam, oxazepam y temazepam no se metabolizan en el hígado SÍ viene (pág. 44); la mnemotecnia «LOT» es de Claude. 25 dic: bloque revisado línea a línea con el manual y ampliado.
