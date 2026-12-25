@@ -1,4 +1,4 @@
-# PQ T4 · Bloque 2/3 (Top 03) · Hoy: 2/2
+# PQ T4 · Bloque 2/3 (Top 03) · Hoy: 2/3
 **Trauma y obsesiones: estrés agudo, estrés postraumático, TOC y dismórfico** · Manual PQ (Psiquiatría) págs. 41-44 · 5 preguntas del Libro Gordo + 5 marcas MIR
 🔮 **Predictor 2027** · T4: 13 preguntas en 10 años, cayó en 9 de 10 · probabilidad de al menos 1 en 2027 ≈ 66 % (tercio alto)
 

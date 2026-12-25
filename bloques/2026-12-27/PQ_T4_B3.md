@@ -1,4 +1,4 @@
-# PQ T4 · Bloque 3/3 (Top 03) · Hoy: 1/1
+# PQ T4 · Bloque 3/3 (Top 03) · Hoy: 3/3
 **Benzodiacepinas y repaso de todo el tema** · Manual PQ (Psiquiatría) págs. 44-45 · 1 pregunta del Libro Gordo + 3 marcas MIR + repaso del tema · **Cierra el T4**
 🔮 **Predictor 2027** · T4: 13 preguntas en 10 años, cayó en 9 de 10 · probabilidad de al menos 1 en 2027 ≈ 66 % (tercio alto)
 
