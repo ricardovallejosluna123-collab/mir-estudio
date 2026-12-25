@@ -10,10 +10,16 @@
 - **MIR** entre paréntesis = año y número de pregunta
 
 **📏 El tiempo da el diagnóstico**
-- Trauma **< 1 mes** → **estrés AGUDO**
+- Trauma **< 1 mes** (de 3 días a 1 mes) → **estrés AGUDO**
 - Trauma **> 1 mes** → **estrés POSTRAUMÁTICO**
 
 > 🔁 **Repaso del B1: ¿a qué le tiene miedo?** Otra crisis = pánico. No poder salir = agorafobia. Una cosa = fobia específica. Que le juzguen = fobia social. Todo = generalizada.
+
+> 💊 **Los fármacos de este bloque, por su «apellido»** 📷 [4]
+> - **ISRS**: sertralina, paroxetina, fluoxetina, escitalopram. Son el tratamiento **de fondo**: tardan semanas. 🧠 *(de Claude)* Pac-Man **SE PA-FLU-ES**conde.
+> - **-IPRAMINA** → **tricíclico**: clom**ipramina**, un antidepresivo antiguo que también sube la serotonina. **Es el tricíclico del TOC.**
+> - **-AZEPAM** → **benzodiacepina**: di**azepam**. Calma en minutos, pero **crea dependencia** y no cura.
+> - **-IDONA** → **antipsicótico**: risper**idona**. Para delirios y alucinaciones, no para la ansiedad.
 
 ---
 
@@ -24,7 +30,7 @@
 3. **ÁNIMO** negativo: culpa, embotado, no recuerda partes.
 4. **ALERTA**: se sobresalta, irritable, no duerme.
 
-🧠 **«REVÁ»**: **RE**vive, e**V**ita, **Á**nimo y **A**lerta.
+🧠 *(de Claude)* **«REVÁ»**: **RE**vive, e**V**ita, **Á**nimo y **A**lerta.
 
 - **La misma clínica con < 1 MES** → **ESTRÉS AGUDO** (MIR 25, 72). 🎯 **Mira siempre cuántos días han pasado.**
 - Si empieza **> 6 meses** después: de inicio **demorado**.
@@ -58,7 +64,10 @@
 ## 3. Familia del TOC ⭐⭐ (MIR 21, 88)
 - **DISMÓRFICO CORPORAL**: obsesionado con un **defecto que no se ve** (nariz, piel). Va de cirujano en cirujano y **nunca queda contento**. → **ISRS**, **no operar**.
 - **ACUMULACIÓN**: no puede tirar nada.
-- **TRICOTILOMANÍA**: se arranca el pelo. **EXCORIACIÓN**: se rasca la piel.
+- **TRICOTILOMANÍA**: se arranca el pelo.
+- **EXCORIACIÓN**: se rasca la piel.
+
+🧠 *(de Claude)* La familia tiene una **«DATE»** (cita) con el TOC: **D**ismórfico, **A**cumulación, **T**ricotilomanía, **E**xcoriación.
 
 > 🔎 **Detección rápida**
 > - Trauma + pesadillas + **2 semanas** → **ESTRÉS AGUDO** · **3 meses** → **POSTRAUMÁTICO**
@@ -69,6 +78,8 @@
 ---
 
 ## Preguntas (14) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
+🎯 **Reto de hoy**: en cada caso, antes de mirar las opciones, escribe en 2-3 palabras qué crees que es.
+
 **Teóricas** (responde al lado de cada número)
 
 1) *(propia)* ¿Cuáles son los 4 grupos de síntomas del estrés postraumático?

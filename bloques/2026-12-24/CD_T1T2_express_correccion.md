@@ -10,3 +10,6 @@
 ## Corrección: casos 2/7 (8 acertada al azar). Fallos: 7 (A → C), 9 (C → D), 10 (C → B), 11 (C → B), 12 (B → A).
 Teóricas 5/6 + 1 a medias (4: la onda y es la AURÍCULA que se vacía al ventrículo). En la 2 faltó «al PRINCIPIO de la diástole».
 PATRÓN: teoría bien, pero no la aplica al caso (7, 11 y 12 salían de lo que él mismo escribió bien). 4 de 7 al azar.
+## Tarjetas: 12 (7 activas + 5 reserva), cards_CD_T1T2.json
+Cobertura del Libro Gordo: 2024 #32, 2021 #28, 2020 #42, 2017 #64 → tarjeta propia · 2026 #68 → tarjeta del calcio · 2017 #44 y 2019 #46 → coronarias · 2026 #67 y 2023 #30 → flujo y ECG · 2021 #136 → ruidos.
+Entrenamiento: caso potB (25 dic) · Pizarra: cd_potencial (desde el 26 dic).
