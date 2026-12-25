@@ -92,7 +92,7 @@ Míralo antes de los casos: **miedo o síntoma clave · tiempo · tratamiento** 
 ---
 
 ## Preguntas (14) · ✍️ pon S (seguro), D (dudo) o A (al azar) junto a cada letra
-🎯 **Reto**: en cada caso, escribe **primero** tu diagnóstico en 2-3 palabras y luego la letra. Ejemplo: «7) anciana, corta → c (s)».
+🎯 **Reto**: en cada caso, escribe **primero** tu diagnóstico en 2-3 palabras y luego la letra. Ejemplo de otro bloque: «BAV completo → a (s)».
 
 **Teóricas** (responde al lado de cada número)
 
