@@ -131,7 +131,7 @@ Falla el metabolismo de la neurona y se desordenan los mensajeros:
 
 6) *(propia)* ¿Qué es el «fenómeno del ocaso» y qué antipsicótico tiene indicación aprobada para la agitación con psicosis en el Alzheimer?
 
-**Casos** · 🧭 Ayer sabías la teoría, pero se te escapaba al aplicarla. Antes de mirar las opciones, escribe en **2-3 palabras** qué crees que tiene (ej.: «7) delirium por infección → C, S»).
+**Casos** · 🧭 Ayer sabías la teoría, pero se te escapaba al aplicarla. Antes de mirar las opciones, escribe en **2-3 palabras** qué crees que tiene (ej.: «crisis de pánico → letra, S»).
 
 7) **MIR 2019 #189 y MIR 2020 #85 (reescrita)** Hombre de 79 años traído a urgencias a las 7 de la tarde desde una residencia, sin informe. Está desorientado en tiempo y espacio y le cuesta recordar datos sencillos. A ratos se agita porque ve personas amenazantes aunque está solo, y a ratos está somnoliento y desatento. ¿Qué dato apoya más el diagnóstico de delirium frente al de demencia?
 - A) Las alucinaciones visuales.
