@@ -3,6 +3,7 @@
 Última actualización: **lunes 21 dic 2026, 13:00** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 26 dic 18:20 · ✅ DEUDA NM T6 TEP B1-B2 HECHA: 22 tarjetas (14 activas + 8 reserva), deudas/nm6b12.py. Archivo del día = 36 (21 activas + 15 reserva), 13 imágenes, SIN copiar a importar\ (falta añadir PQ T9: rehacer con build_dia y copiar todo de una vez, incluida la imagen nueva NM_T6_fig2_ECG_limpio.png). Esperando respuestas del PQ T9.
 - 26 dic 18:05 · TARJETAS PQ T11: 14 (7 activas + 7 reserva), bloques/2026-12-26/pq11.py, SIN importar. ENVIADO PQ T9 B1 (Hoy 2/2, último; clave en bloques/2026-12-26/PQ_T9_B1_LEEME.md; completado con el manual). Ahora: tarjetas NM T6 TEP B1-B2.
 - 26 dic 17:50 · PQ T11 CORREGIDO (casos 5/8; fallos 10, 12, 13, los TRES en negativo; teóricas 2/6 + 3 a medias, 4 en blanco). No respondió a lo de los 2 botones. Sigue: tarjetas T11 → enviar PQ T9 B1 (Hoy 2/2) → tarjetas NM T6 TEP B1-B2.
 - 26 dic 13:50 · ANKI (PC de casa, copia de las 12:33; última sincronización 2:28): hoy 513 repasos + 30 nuevas (cupo ya puesto), 0 respuestas en la PC; mañana 426, lun 335 (sin contar los de hoy que vuelvan). Integridad ok. Control de deuda: 13 temas de Gine sin tarjetas, los mismos ya apuntados. Script: control/hoy.py. HOY, además de los bloques: tarjetas NM T6 TEP B1-B2 (material en deudas/) para importar esta noche; preguntado si hago el complemento de 2 botones (6 s) hoy; antes de salir el 27 (10:30): sincronizar, mazo del iPhone, laptop, nuevas a 50.

@@ -82,7 +82,7 @@
   - ✅ **Cáncer que más se asocia: adenocarcinoma de pulmón.**
 
 ### Fallos y «no sé» → tarjetas
-- [ ] T2: trombofilia hereditaria más frecuente = **factor V Leiden**; cáncer más asociado = **adenocarcinoma de pulmón**.
+- [x] T2: trombofilia hereditaria más frecuente = **factor V Leiden**; cáncer más asociado = **adenocarcinoma de pulmón**.
 - Contenido del bloque para el resto de tarjetas: ETEV (3 presentaciones; embolias no trombóticas: séptica, amniótica, grasa, tumoral, gaseosa, cuerpo extraño); > 95 % de TVP suprapoplítea; tríada de Virchow; factores de riesgo (MIR 2016); ⚠️ paradoja del anticoagulante lúpico (alarga TTPA pero trombosa) + 🔑 lupus con TTPA alargado y disnea → dímero D (MIR 2025); fisiopatología (sobrecarga VD, hiperventilación → PaCO2 normal/baja, V/Q, menos distensibilidad); clínica (disnea brusca, taquipnea, síncope = afectación hemodinámica MIR 2015; TEP grande; infarto pulmonar MIR 2022; 🔑 hipoxemia + HTP + Rx normal + PFR normales → descarta TEP crónico); Rx (más frecuente hemidiafragma elevado; Westermark, asimetría/amputación hiliar, joroba de Hampton MIR 2022/2017 → imagen fig1); gasometría (hipoxemia + hipocapnia + gradiente A-a ↑); ECG (más frecuente taquicardia sinusal; más específico SI-QIII-TIII MIR 2020 → imagen fig2, enseñar a leerlo); dímero D (VPN, cuándo no se pide, edad × 10, 🧠 YEARS «Ninguna → 1.000 · Alguna → 500»); ⚡ detección rápida del TEP y del TEP con infarto pulmonar.
 
 ---
@@ -151,10 +151,10 @@
 - **11) (dudó C/A) → ✅ C.** Sospecha baja → 1.ª prueba dímero D; su valor es el **VPN**: negativo = TEP descartado. No hace falta angioTC (radiación, contraste, hallazgos dudosos que llevan a anticoagular sin necesidad). AngioTC solo si dímero D positivo o sospecha alta (directa). 🧠 «Sospecha baja + dímero D negativo = FIN, no es TEP».
 
 ### Fallos y «no sé» → tarjetas
-- [ ] T1: ventajas de la angioTC (más sensible, más disponible, ve otras causas como disección de aorta).
-- [ ] T3: gammagrafía alta probabilidad = **≥ 2** defectos de perfusión con ventilación normal; cuándo descarta; por qué no sirve en EPOC/fibrosis (imagen fig5).
-- [ ] T5: eco Doppler de piernas = elección en la **EMBARAZADA** (no «en la TVP» a secas).
-- [ ] T7: eco multiórgano: cuándo es positiva y valor en estable (negativa no descarta) vs inestable (descarta si VD normal).
-- [ ] T8: HBPM en sospecha baja-media solo si la angioTC tarda > 4 h.
-- [ ] Caso 11 (dudó): sospecha baja + dímero D negativo → descartar TEP, NO angioTC.
+- [x] T1: ventajas de la angioTC (más sensible, más disponible, ve otras causas como disección de aorta).
+- [x] T3: gammagrafía alta probabilidad = **≥ 2** defectos de perfusión con ventilación normal; cuándo descarta; por qué no sirve en EPOC/fibrosis (imagen fig5).
+- [x] T5: eco Doppler de piernas = elección en la **EMBARAZADA** (no «en la TVP» a secas).
+- [x] T7: eco multiórgano: cuándo es positiva y valor en estable (negativa no descarta) vs inestable (descarta si VD normal).
+- [x] T8: HBPM en sospecha baja-media solo si la angioTC tarda > 4 h.
+- [x] Caso 11 (dudó): sospecha baja + dímero D negativo → descartar TEP, NO angioTC.
 - Contenido del bloque para el resto de tarjetas: angioTC de elección (MIR 2025/2011/2010; limita en trombos periféricos; evitar en IR —segura con Cr < 2—, embarazo, alergia a yodo; leer la fig3: mancha oscura en arteria blanca); gammagrafía V/Q (elección si angioTC contraindicada; leer la fig5: ventila bien, no perfunde); angiografía = gold standard; ecocardiograma (disfunción VD estratifica; 🔑 inestable con VD normal → el TEP no es la causa; McConnell = agudo vs discinesia global = HTP crónica; leer fig4: VD enorme que aplasta al VI en «D»); algoritmo (fig6, MIR 2010): inestable → angioTC o eco a pie de cama + **HNF** en bolo (dura poco, por la fibrinólisis); estable baja-media → dímero D; alta → HBPM + angioTC; 🧠 «Inestable → pie de cama + HNF · Estable baja → dímero D · Estable alta → HBPM + angioTC»; embarazada (fig7: YEARS 500/1.000 → Doppler → Rx normal: gammagrafía de perfusión / Rx alterada: angioTC; radiación similar: placenta vs mama; consentimiento escrito); ⚡ detección rápida y 🔑 pista del examen («elección» = angioTC · «gold standard» = angiografía · «descarta» con sospecha baja = dímero D negativo).
