@@ -12,6 +12,7 @@ import json
 import os
 import re
 import sys
+import threading
 import time
 
 from aqt import gui_hooks, mw
@@ -42,7 +43,7 @@ from aqt.qt import (
 )
 from aqt.utils import askUser, showInfo, showWarning, tooltip
 
-from . import core, nube
+from . import core, nube, pronostico
 
 ADDON_DIR = os.path.dirname(__file__)
 
@@ -668,6 +669,120 @@ gui_hooks.sync_did_finish.append(lambda: QTimer.singleShot(1500, _nube_auto))
 
 
 # ---------------------------------------------------------------------------
+# Widget «Mi día MIR»: deja en la nube cuántas tarjetas tocan hoy y mañana
+# ---------------------------------------------------------------------------
+
+_widget_ocupado = False
+_widget_reloj = None
+
+
+def _widget_datos():
+    """(clave de la nube, cuenta) si cambió desde el último envío; si no, None."""
+    conf = nube.leer(NUBE)
+    if not mw.col or not conf.get("key"):
+        return None
+    datos = pronostico.contar(mw.col)
+    if not datos or datos == conf.get("widget"):
+        return None
+    return conf, datos
+
+
+def _widget_guardar(datos: dict) -> None:
+    c = nube.leer(NUBE)
+    if c.get("key"):
+        c["widget"] = datos
+        nube.guardar(NUBE, c)
+
+
+def _widget_enviar(datos: dict) -> dict:
+    # la hora va aparte: no cuenta como cambio
+    return {**datos, "hecho": datetime.datetime.now().astimezone().isoformat(timespec="seconds")}
+
+
+def mandar_widget(*_a, manual: bool = False) -> None:
+    """En segundo plano y en silencio; nunca en mitad de una sincronización."""
+    global _widget_ocupado
+    if _widget_ocupado or not mw.col or mw.progress.busy():
+        return
+    try:
+        listo = _widget_datos()
+    except Exception as e:  # noqa: BLE001
+        if manual:
+            showWarning(f"No pude contar las tarjetas: {e}", title="Anki Viaje")
+        return
+    if not listo:
+        if manual:
+            if nube.leer(NUBE).get("key"):
+                tooltip("El widget ya tiene la cuenta al día")
+            else:
+                on_nube_config()
+        return
+    conf, datos = listo
+    _widget_ocupado = True
+
+    def fin(fut) -> None:
+        global _widget_ocupado
+        _widget_ocupado = False
+        try:
+            subido = fut.result()
+        except Exception as e:  # noqa: BLE001
+            if manual:
+                showWarning(str(e), title="Anki Viaje")
+            return  # se reintenta solo a los pocos minutos
+        _widget_guardar(datos)
+        if manual:
+            m = datos["dias"][1]
+            tooltip(
+                f"☁️ Widget: mañana {m['repasos']} repasos y {m['nuevas']} nuevas" if subido
+                else "Otro equipo ya mandó una cuenta más nueva: sincroniza este Anki",
+                period=5000,
+            )
+
+    mw.taskman.run_in_background(
+        lambda: nube.subir_pronostico(conf, _widget_enviar(datos)), fin, uses_collection=False
+    )
+
+
+def _widget_al_cerrar() -> None:
+    """Última cuenta al cerrar Anki. Espera 8 s como mucho: sin internet se cierra igual."""
+    try:
+        listo = _widget_datos()
+        if not listo:
+            return
+        conf, datos = listo
+        hecho = []
+
+        def subir() -> None:
+            try:
+                nube.subir_pronostico(conf, _widget_enviar(datos), espera=8)
+                hecho.append(1)
+            except Exception:  # noqa: BLE001
+                pass
+
+        h = threading.Thread(target=subir, daemon=True)
+        h.start()
+        h.join(8)
+        if hecho:
+            _widget_guardar(datos)
+    except Exception:  # noqa: BLE001
+        pass
+
+
+def _widget_al_abrir() -> None:
+    global _widget_reloj
+    if _widget_reloj is None:
+        _widget_reloj = QTimer(mw)
+        _widget_reloj.timeout.connect(mandar_widget)
+        _widget_reloj.start(5 * 60 * 1000)
+    QTimer.singleShot(25000, mandar_widget)
+
+
+gui_hooks.profile_did_open.append(_widget_al_abrir)
+gui_hooks.sync_did_finish.append(lambda: QTimer.singleShot(8000, mandar_widget))
+gui_hooks.profile_will_close.append(_widget_al_cerrar)
+
+
+# ---------------------------------------------------------------------------
 # Menú
 # ---------------------------------------------------------------------------
 
@@ -691,6 +806,9 @@ def _setup_menu() -> None:
     a6 = QAction("Anki Viaje: mandar el mazo al iPhone por la nube…", mw)
     a6.triggered.connect(on_mandar)
     mw.form.menuTools.addAction(a6)
+    a7 = QAction("Anki Viaje: mandar la cuenta al widget ahora", mw)
+    a7.triggered.connect(lambda: mandar_widget(manual=True))
+    mw.form.menuTools.addAction(a7)
     mw.form.menuTools.addAction(a5)
 
 

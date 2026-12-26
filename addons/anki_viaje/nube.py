@@ -136,3 +136,28 @@ def subir_mazo(conf: dict, mazo: str, info: dict) -> None:
         r = _post(conf, "/git/refs", {"ref": "refs/heads/mazo", "sha": commit})
     if r.status_code not in (200, 201):
         raise NubeError(f"GitHub no aceptó el mazo (error {r.status_code}).")
+
+
+# --- cuenta de tarjetas para el widget --------------------------------------
+# Rama aparte («widget») con un solo commit y un solo archivo, pronostico.json.
+
+
+def subir_pronostico(conf: dict, datos: dict, espera: int = 25) -> bool:
+    """Deja la cuenta en la nube. False si otro equipo ya dejó una más nueva."""
+    r = _get(conf, "/contents/pronostico.json?ref=widget", raw=True)
+    if r is not None:
+        try:
+            otro = json.loads(r.content.decode("utf-8"))
+            if (otro.get("dia_anki", ""), otro.get("ultimo_repaso", 0)) > (datos["dia_anki"], datos["ultimo_repaso"]):
+                return False
+        except (ValueError, AttributeError, TypeError):
+            pass
+    texto = json.dumps(datos, ensure_ascii=False, indent=1)
+    tree = _crear(conf, "/git/trees", {"tree": [{"path": "pronostico.json", "mode": "100644", "type": "blob", "content": texto}]}, espera)
+    commit = _crear(conf, "/git/commits", {"message": "Tarjetas para el widget", "tree": tree, "parents": []}, espera)
+    r = _post(conf, "/git/refs/heads/widget", {"sha": commit, "force": True}, "PATCH", espera)
+    if r.status_code in (404, 422):
+        r = _post(conf, "/git/refs", {"ref": "refs/heads/widget", "sha": commit}, espera=espera)
+    if r.status_code not in (200, 201):
+        raise NubeError(f"GitHub no aceptó la cuenta del widget (error {r.status_code}).")
+    return True
