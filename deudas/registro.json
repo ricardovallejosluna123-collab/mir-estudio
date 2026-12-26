@@ -1,0 +1,372 @@
+{
+ "tarjetas": [
+  {
+   "id": "GC-T31",
+   "tema": "GC T31 · Patología mamaria",
+   "top": 1,
+   "bloques": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+   ],
+   "preguntas": null,
+   "estudiado": "2026-11-18",
+   "fecha": "2026-12-14",
+   "plazo": "medio",
+   "quien": "Claude"
+  },
+  {
+   "id": "CD-T13",
+   "tema": "CD T13 · Cardiopatías congénitas",
+   "top": 9,
+   "bloques": [
+    "B1",
+    "B2"
+   ],
+   "preguntas": null,
+   "estudiado": "2026-11-30",
+   "fecha": "2026-12-17",
+   "plazo": "medio",
+   "quien": "Claude"
+  },
+  {
+   "id": "GC-T29",
+   "tema": "GC T29 · Patología uterina",
+   "top": 2,
+   "bloques": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "preguntas": null,
+   "estudiado": "2026-11-19",
+   "fecha": "2026-12-18",
+   "plazo": "medio",
+   "quien": "Claude"
+  },
+  {
+   "id": "GC-T19",
+   "tema": "GC T19 · Amenorreas",
+   "top": 3,
+   "bloques": [
+    "B1",
+    "B2"
+   ],
+   "preguntas": 10,
+   "estudiado": "2026-11-26",
+   "fecha": "2026-12-22",
+   "plazo": "medio",
+   "quien": "Claude",
+   "nota": "Hechas sin sus fallos de noviembre: localizarlos en el chat grande y añadir lo que falte."
+  },
+  {
+   "id": "NM-T6",
+   "tema": "NM T6 · Tromboembolismo pulmonar",
+   "top": 5,
+   "bloques": [
+    "B1",
+    "B2"
+   ],
+   "preguntas": 9,
+   "estudiado": "2026-11-23",
+   "fecha": "2026-12-23",
+   "plazo": "medio",
+   "quien": "Claude",
+   "hechas": "2026-12-26"
+  },
+  {
+   "id": "GC-T10",
+   "tema": "GC T10 · Hipertensión del embarazo",
+   "top": 5,
+   "bloques": [
+    "B1",
+    "B2"
+   ],
+   "preguntas": 6,
+   "estudiado": "2026-11-23",
+   "fecha": "2026-12-25",
+   "plazo": "medio",
+   "quien": "Claude"
+  },
+  {
+   "id": "GC-T5a",
+   "tema": "GC T5 · Hemorragias del 1.er trimestre",
+   "top": 4,
+   "bloques": [
+    "B1",
+    "B2"
+   ],
+   "preguntas": 6,
+   "estudiado": "2026-11-22",
+   "fecha": "2026-12-26",
+   "plazo": "medio",
+   "quien": "Claude"
+  },
+  {
+   "id": "GC-T5b",
+   "tema": "GC T5 · Hemorragias del 1.er trimestre",
+   "top": 4,
+   "bloques": [
+    "B3"
+   ],
+   "preguntas": 6,
+   "estudiado": "2026-11-22",
+   "fecha": "2026-12-27",
+   "plazo": "medio",
+   "quien": "Claude"
+  },
+  {
+   "id": "GC-T30a",
+   "tema": "GC T30 · Cáncer de ovario",
+   "top": 6,
+   "bloques": [
+    "B1"
+   ],
+   "preguntas": 5,
+   "estudiado": "2026-11-23",
+   "fecha": "2026-12-27",
+   "plazo": "medio",
+   "quien": "Claude"
+  },
+  {
+   "id": "GC-T30b",
+   "tema": "GC T30 · Cáncer de ovario",
+   "top": 6,
+   "bloques": [
+    "B2"
+   ],
+   "preguntas": 5,
+   "estudiado": "2026-11-23",
+   "fecha": "2026-12-28",
+   "plazo": "medio",
+   "quien": "Claude"
+  },
+  {
+   "id": "GC-T2a",
+   "tema": "GC T2 · Diagnóstico prenatal",
+   "top": 8,
+   "bloques": [
+    "B1"
+   ],
+   "preguntas": 5,
+   "estudiado": "2026-11-24",
+   "fecha": "2026-12-28",
+   "plazo": "medio",
+   "quien": "Claude"
+  },
+  {
+   "id": "GC-T2b",
+   "tema": "GC T2 · Diagnóstico prenatal",
+   "top": 8,
+   "bloques": [
+    "B2"
+   ],
+   "preguntas": 5,
+   "estudiado": "2026-11-25",
+   "fecha": "2026-12-29",
+   "plazo": "medio",
+   "quien": "Claude"
+  },
+  {
+   "id": "GC-T12a",
+   "tema": "GC T12 · Parto pretérmino",
+   "top": 9,
+   "bloques": [
+    "B1"
+   ],
+   "preguntas": 5,
+   "estudiado": "2026-11-25",
+   "fecha": "2026-12-29",
+   "plazo": "medio",
+   "quien": "Claude"
+  },
+  {
+   "id": "GC-T12b",
+   "tema": "GC T12 · Parto pretérmino",
+   "top": 9,
+   "bloques": [
+    "B2",
+    "B3"
+   ],
+   "preguntas": 5,
+   "estudiado": "2026-11-25",
+   "fecha": "2026-12-31",
+   "plazo": "medio",
+   "quien": "Claude"
+  },
+  {
+   "id": "GC-T32",
+   "tema": "GC T32 · Climaterio",
+   "top": 11,
+   "bloques": [
+    "B1",
+    "B2"
+   ],
+   "preguntas": 5,
+   "estudiado": "2026-11-26",
+   "fecha": "2027-01-02",
+   "plazo": "medio",
+   "quien": "Claude"
+  },
+  {
+   "id": "GC-T22",
+   "tema": "GC T22+T24 · express",
+   "top": null,
+   "bloques": [
+    "express"
+   ],
+   "preguntas": 5,
+   "estudiado": "2026-11-27",
+   "fecha": "2027-01-03",
+   "plazo": "medio",
+   "quien": "Claude",
+   "temas": [
+    22,
+    24
+   ]
+  },
+  {
+   "id": "GC-T28a",
+   "tema": "GC T28 · Cérvix",
+   "top": 7,
+   "bloques": [
+    "B1"
+   ],
+   "preguntas": 4,
+   "estudiado": "2026-11-24",
+   "fecha": "2027-01-03",
+   "plazo": "medio",
+   "quien": "Claude"
+  },
+  {
+   "id": "GC-T28b",
+   "tema": "GC T28 · Cérvix",
+   "top": 7,
+   "bloques": [
+    "B2",
+    "B3"
+   ],
+   "preguntas": 4,
+   "estudiado": "2026-11-24",
+   "fecha": "2027-01-04",
+   "plazo": "medio",
+   "quien": "Claude"
+  },
+  {
+   "id": "GC-T20",
+   "tema": "GC T20 · Ovario poliquístico",
+   "top": null,
+   "bloques": [
+    "express"
+   ],
+   "preguntas": 4,
+   "estudiado": "2026-11-26",
+   "fecha": "2027-01-05",
+   "plazo": "medio",
+   "quien": "Claude",
+   "temas": [
+    20
+   ]
+  },
+  {
+   "id": "GC-T23",
+   "tema": "GC T23 · Endometriosis",
+   "top": null,
+   "bloques": [
+    "express"
+   ],
+   "preguntas": 4,
+   "estudiado": "2026-11-25",
+   "fecha": "2027-01-05",
+   "plazo": "medio",
+   "quien": "Claude",
+   "temas": [
+    23
+   ]
+  },
+  {
+   "id": "GC-T25",
+   "tema": "GC T25 · express",
+   "top": null,
+   "bloques": [
+    "express"
+   ],
+   "preguntas": 3,
+   "estudiado": "2026-11-27",
+   "fecha": "2027-01-06",
+   "plazo": "medio",
+   "quien": "Claude",
+   "temas": [
+    25
+   ]
+  },
+  {
+   "id": "GC-T11",
+   "tema": "GC T11+T13 · express",
+   "top": null,
+   "bloques": [
+    "express"
+   ],
+   "preguntas": 3,
+   "estudiado": "2026-11-27",
+   "fecha": "2027-01-06",
+   "plazo": "medio",
+   "quien": "Claude",
+   "temas": [
+    11,
+    13
+   ]
+  }
+ ],
+ "otras": [
+  {
+   "id": "DUP",
+   "que": "Depurar tarjetas antiguas repetidas (4 partes)",
+   "plazo": "medio",
+   "fecha": "2026-12-29",
+   "quien": "Claude",
+   "estado": "pendiente",
+   "nota": "1/4 tocaba el 26 dic."
+  },
+  {
+   "id": "FEVI",
+   "que": "2 tarjetas de insuficiencia cardiaca con el corte antiguo (nid 1795761729748 y 1796442749551)",
+   "plazo": "medio",
+   "fecha": null,
+   "quien": "Ricardo (dar su OK)",
+   "estado": "pendiente"
+  },
+  {
+   "id": "MINI3",
+   "que": "Mini simulacro 3 (25 preguntas, 5 de imagen)",
+   "plazo": "medio",
+   "fecha": null,
+   "quien": "Ricardo",
+   "estado": "pendiente",
+   "nota": "Cargado desde el 23 dic; falta ponerle fecha."
+  },
+  {
+   "id": "DM-OR",
+   "que": "Dar cupo de nuevas a Dermatología y Otorrino (hoy a 0)",
+   "plazo": "medio",
+   "fecha": "2026-12-27",
+   "quien": "Los dos",
+   "estado": "pendiente"
+  },
+  {
+   "id": "RESERVA",
+   "que": "Reactivar las tarjetas en reserva, poco a poco y por Top",
+   "plazo": "largo",
+   "fecha": "2027-06-01",
+   "quien": "Claude",
+   "estado": "pendiente"
+  }
+ ],
+ "plazos": {
+  "corto": "1-3 días: lo que falta del día (importar, corregir, verificar). Vive en estado.md.",
+  "medio": "con fecha en el Plan, hasta 1 mes.",
+  "largo": "más de 1 mes o fase de repaso (junio)."
+ }
+}

@@ -9,6 +9,14 @@ Ricardo prepara el MIR (enero 2028) con AMIR. Escribe en español (Perú, hora d
 4. Una tarea «Lo hace Claude» solo se marca lograda si se comprobó en su Anki.
 5. Deuda de Gine y TEP: sus respuestas de noviembre están en el chat grande bb0ad244-28c0-4379-8a22-6f37c48aca88 (2.479 turnos; el buscador NO lo encuentra: abrir con read_conversation y page_token «tNNNN»). Orientación: T5 ≈ 1804-1830 (22 nov) · T10, T30, TEP B1 ≈ 1831-1870 · T28, T2 ≈ 1870-1899 (24 nov) · T12, T23 ≈ 1903-1935 (25) · T32 = hasta 1956, T20 = 1968-1970 (26) · T19 = 26 nov, por localizar cerca. Leer SOLO los turnos del tema antes de hacer sus tarjetas e incluir sus fallos.
 
+## 📌 TABLERO DE DEUDAS (26 dic 2026, idea de Ricardo: «para evitar otra vez las deudas»)
+- **Qué es**: `deudas/registro.json` = todo lo pendiente a medio (hasta 1 mes) y largo plazo, con fecha, responsable y estado. `deudas/TABLERO.md` = el informe, que se genera solo comprobando su Anki.
+- **Cuándo**: al EMPEZAR y al CERRAR cada día: `python3 control/tablero_deudas.py <collection.anki2>`. Decirle a Ricardo UNA línea: «Deudas: X de Y en Anki · Z vencidas». El informe entero, solo los domingos o si lo pide.
+- **Entrar**: lo que quede sin hacer al cierre del día entra en el registro ESE día, con fecha. Nada se apunta solo en `estado.md`.
+- **Salir**: una deuda de tarjetas solo se cierra cuando el script las encuentra en su colección. Nunca a mano.
+- **Vencidas**: se hacen justo después de enviar el Bloque 1, mientras él hace sus Anki. No se dejan para el cierre.
+- **Doble control**: que estén en Anki no basta; mirar también cuántas ha VISTO (el 26 dic, GC T29 y T19 tenían 0 de 46).
+
 ## Arranque (en este orden)
 1. Clonar (si no está): `git clone --depth 1 https://github.com/ricardovallejosluna123-collab/mir-estudio /home/claude/mir-estudio`
 2. Leer `estado.md` (pendientes y registro) y `temas.md` (dónde está cada tema).
