@@ -3,6 +3,7 @@
 Última actualización: **lunes 21 dic 2026, 13:00** (cierre del 10 dic) (chat del domingo 6) (desde el chat grande; el 5 dic empieza el sistema de chat diario).
 
 ## Chat del día
+- 26 dic 18:05 · TARJETAS PQ T11: 14 (7 activas + 7 reserva), bloques/2026-12-26/pq11.py, SIN importar. ENVIADO PQ T9 B1 (Hoy 2/2, último; clave en bloques/2026-12-26/PQ_T9_B1_LEEME.md; completado con el manual). Ahora: tarjetas NM T6 TEP B1-B2.
 - 26 dic 17:50 · PQ T11 CORREGIDO (casos 5/8; fallos 10, 12, 13, los TRES en negativo; teóricas 2/6 + 3 a medias, 4 en blanco). No respondió a lo de los 2 botones. Sigue: tarjetas T11 → enviar PQ T9 B1 (Hoy 2/2) → tarjetas NM T6 TEP B1-B2.
 - 26 dic 13:50 · ANKI (PC de casa, copia de las 12:33; última sincronización 2:28): hoy 513 repasos + 30 nuevas (cupo ya puesto), 0 respuestas en la PC; mañana 426, lun 335 (sin contar los de hoy que vuelvan). Integridad ok. Control de deuda: 13 temas de Gine sin tarjetas, los mismos ya apuntados. Script: control/hoy.py. HOY, además de los bloques: tarjetas NM T6 TEP B1-B2 (material en deudas/) para importar esta noche; preguntado si hago el complemento de 2 botones (6 s) hoy; antes de salir el 27 (10:30): sincronizar, mazo del iPhone, laptop, nuevas a 50.
 - Chat del día iniciado: 2026-12-26 13:36 (sáb). HOY 2 BLOQUES (Ricardo sale): ENVIADO PQ T11 B1 (Hoy 1/2; clave en bloques/2026-12-26/PQ_T11_B1_LEEME.md; movido desde 2026-12-28 y releído con el manual). Siguiente: PQ T9 B1 (Hoy 2/2, bloques/2026-12-28/). El Plan solo tiene marcas hasta el 22 dic: en el cierre, marcar con él 23, 24, 25 y 26.

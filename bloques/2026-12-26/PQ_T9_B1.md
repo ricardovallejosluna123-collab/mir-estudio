@@ -93,6 +93,15 @@
 - **Tratamiento**: no se usa el **psicoanálisis**. **Ciproheptadina** = abre el apetito, ayuda poco.
 - **Bulimia**: con las purgas bajan también **sodio y magnesio**. Pronóstico **mejor** que la anorexia, sobre todo tras **1 año** sin síntomas.
 - **Trastorno por atracón**: come muy rápido, hasta sentirse mal, sin hambre, a solas por vergüenza y con culpa después (≥ 3 de estas). Mismo ritmo: **1 por semana, 3 meses**.
+- **Por qué aparece la anorexia**: presión cultural por la delgadez, familia rígida y exigente, personalidad perfeccionista. **La bulimia**: sobrepeso previo (propio o familiar), familia desestructurada, abuso sexual en la infancia.
+- **Frecuencia**: anorexia 0,3-0,9 % entre los 12 y los 21 años; bulimia, 1-3 %.
+- **Bulimia, en estudio**: antiepilépticos (topiramato, zonisamida, gabapentina).
+- **Restrictivo/evitativo**: pierde peso, le faltan nutrientes, depende de suplementos o sonda, o le estropea la vida social (basta 1).
+
+> 📖 **Palabras de las preguntas**
+> - **Caquéctica**: extremadamente delgada, desnutrida.
+> - **Hospital de día**: va por el día y duerme en casa. Sirve para casos **menos graves**, o después del ingreso.
+> - **Gonadotrofinas**: LH y FSH.
 
 > 🔎 **Detección rápida**
 > - Delgadísima, se ve gorda, niega estar enferma → **ANOREXIA**
@@ -117,7 +126,7 @@
 
 5) *(propia)* ¿Qué neurotransmisor falla en la bulimia y cuál es su tratamiento?
 
-**Casos**
+**Casos** · 🧭 Dos pasos antes de marcar: 1) escribe tu **diagnóstico en 2-3 palabras**; 2) si la pregunta dice **NO, IMPROBABLE o INCORRECTA**, pon **V o F** a cada opción y marca la que queda sola. Hoy hay **3** de esas.
 
 6) **MIR 2026 #63 (reescrita)** Chica de 16 años que se ve gorda. Lleva 3 meses sin regla y ha perdido 16 kg en 8 meses. Hace ejercicio todo el día. Está caquéctica, con IMC 12,3 (normal 18,5-25). Ya se han descartado complicaciones agudas. ¿Qué actitud es la más adecuada?
 - A) Plan ambulatorio con psiquiatra y psicólogo.
