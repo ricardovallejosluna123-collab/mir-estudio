@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Anki con 2 botones</title>
+<meta name="claude:search" content="Demo de repaso estilo Anki con solo dos botones, Otra vez y Bien, y un freno que no deja ver la respuesta hasta pasados unos segundos. Se repasan seis tarjetas de medicina, se ajusta el freno y al final se ve un resumen de tiempos. Fondo oscuro. Simulador de flashcards, prototipo de complemento.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0f1514;--sup:#182120;--ln:#2d3a38;--ink:#e8efee;--mu:#a3b5b2;--ac:#4cc0ae;--no:#ff9d94;--av:#f2c266}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg)}
+body{color:var(--ink);font:17px/1.5 "Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+main{max-width:860px;margin:auto;padding:20px 16px 40px}
+h1{font-size:32px;line-height:1.05;margin:0 0 6px}h2{font-size:22px;margin:0 0 10px;line-height:1.2}p{margin:0 0 12px}
+.mu{color:var(--mu)}
+button,select{font:inherit;color:inherit;min-height:48px;border-radius:10px;border:1px solid var(--ln);background:var(--sup);padding:8px 16px;cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<h1>Anki con 2 botones</h1>
+<p class="mu">Demo con 6 tarjetas de hoy. Nada de lo que pulses aquí cambia tu Anki.</p>
+<style>
+.anki{border:1px solid var(--ln);border-radius:14px;background:var(--sup);overflow:clip;margin:16px 0 22px}
+.top{display:flex;justify-content:space-between;gap:12px;padding:10px 16px;border-bottom:1px solid var(--ln);font-size:15px;color:var(--mu);flex-wrap:wrap}
+.top b{color:var(--ink)}
+#carta{padding:22px 18px;min-height:300px;text-align:center}
+#carta img{max-width:100%;height:auto;border-radius:6px;background:#fff}
+#resp{border-top:1px solid var(--ln);margin-top:18px;padding-top:18px}
+#resp ul{padding-left:4px}#resp [style*="#777"]{color:var(--mu)!important;border-color:var(--ln)!important}
+.pie{position:sticky;bottom:0;background:var(--sup);padding:14px 16px 16px;border-top:1px solid var(--ln)}
+#aviso{min-height:26px;margin:0 0 10px;text-align:center;color:var(--mu)}#aviso.frena{color:var(--av);font-weight:700}
+.bot{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bot button{min-height:62px;font-weight:700;font-size:19px}
+#ver{grid-column:1/-1;position:relative;overflow:hidden}
+#ver i{position:absolute;inset:0 auto 0 0;width:0;background:#24514a}#ver span{position:relative}
+#ver.ya{background:var(--ac);color:#07211d;border-color:var(--ac)}#ver.ya i{display:none}
+#otra{border-color:var(--no);color:var(--no)}#bien{border-color:var(--ac);color:var(--ac)}
+#otra small,#bien small{display:block;font-weight:400;font-size:14px;color:var(--mu)}
+.esp{opacity:.4}[hidden]{display:none!important}
+</style>
+<section class="anki" aria-label="Repaso">
+<div class="top"><span id="mazo"></span><span>Quedan <b id="q"></b> · Hechas <b id="h"></b></span></div>
+<div id="carta" aria-live="polite"></div>
+<div class="pie"><p id="aviso"></p>
+<div class="bot"><button id="ver"><i></i><span></span></button>
+<button id="otra" hidden>Otra vez<small>No la recordé, o a medias</small></button>
+<button id="bien" hidden>Bien<small>La dije antes de girarla</small></button>
+<button id="rep" hidden style="grid-column:1/-1">Repetir la demo</button></div></div>
+</section>
+<style>
+.aj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;align-items:end;margin-bottom:26px}
+.aj label{display:block}.aj select{width:100%;margin-top:4px}
+kbd{border:1px solid var(--ln);border-radius:5px;padding:1px 7px;background:var(--sup);font:inherit;font-size:15px}
+</style>
+<h2>Ajusta el freno a tu gusto</h2>
+<div class="aj">
+<label for="seg">Espera antes de ver la respuesta<select id="seg"><option value="2">2 segundos</option><option value="3">3 segundos</option><option value="4" selected>4 segundos</option><option value="6">6 segundos</option><option value="auto">Según el largo: de 3 a 8</option><option value="0">Sin freno</option></select></label>
+<button id="des">Deshacer la última</button>
+</div>
+<p><kbd>Espacio</kbd> ver respuesta y «Bien» · <kbd>1</kbd> Otra vez · <kbd>Z</kbd> deshacer</p>
+<p class="mu">Los botones también esperan 1 segundo tras girar la tarjeta, para que una pulsación doble no la dé por buena.</p>
+</main>
+<script src="cartas.js"></script>
+<script>{
+const $=i=>document.getElementById(i),N=CARTAS.length;
+let cola,hechas,log,t0,t1,fase,frenos,hist,esp;
+const largo=c=>{const w=c.f.replace(/<[^>]+>/g,' ').split(/\s+/).length;return Math.max(3,Math.min(8,Math.round(w/9)))};
+const espera=c=>{const v=$('seg').value;return v==='auto'?largo(c):+v};
+function pon(){
+ $('q').textContent=cola.length;$('h').textContent=hechas;
+ for(const b of['otra','bien','rep'])$(b).hidden=true;$('ver').hidden=false;$('des').disabled=!hist.length;$('des').classList.toggle('esp',!hist.length);
+ if(!cola.length)return fin();
+ const c=CARTAS[cola[0]];$('mazo').textContent=c.m;$('carta').innerHTML='<div>'+c.f+'</div>';
+ fase='pregunta';t0=performance.now();esp=espera(c);av('Dila en 2 o 3 palabras antes de girarla.');tic()}
+function av(t,f){$('aviso').textContent=t;$('aviso').className=f?'frena':''}
+function tic(){
+ if(fase!=='pregunta')return;
+ const s=(performance.now()-t0)/1000,r=esp-s,v=$('ver');
+ v.classList.toggle('ya',r<=0);v.querySelector('i').style.width=esp?Math.min(100,s/esp*100)+'%':'0';
+ v.querySelector('span').textContent=r>0?'Piensa… '+Math.ceil(r):'Mostrar respuesta';
+ if(r>0)setTimeout(tic,80);else if($('aviso').className)av('¿Ya la dijiste? Gírala.')}
+function gira(){
+ if(fase!=='pregunta')return;
+ const r=esp-(performance.now()-t0)/1000;
+ if(r>0){frenos++;return av('Frenado: faltan '+Math.ceil(r)+' s. ¿Cuál es tu respuesta?',1)}
+ fase='respuesta';t1=performance.now();
+ const d=document.createElement('div');d.id='resp';d.innerHTML=CARTAS[cola[0]].b;$('carta').append(d);
+ $('ver').hidden=true;$('otra').hidden=$('bien').hidden=false;
+ av('¿Coincide con lo que dijiste?');
+ for(const b of['otra','bien'])$(b).classList.add('esp');setTimeout(()=>{for(const b of['otra','bien'])$(b).classList.remove('esp')},1000)}
+function nota(ok){
+ if(fase!=='respuesta')return;
+ if(performance.now()-t1<1000){frenos++;return av('Lee la respuesta antes de puntuarla.',1)}
+ hist.push({cola:[...cola],hechas,n:log.length});
+ const i=cola.shift();log.push({i,ok,s:(performance.now()-t0)/1000});
+ if(ok)hechas++;else cola.push(i);
+ pon();$('carta').scrollIntoView({block:'nearest'})}
+function deshacer(){const h=hist.pop();if(!h)return;cola=h.cola;hechas=h.hechas;log.length=h.n;pon()}
+function fin(){
+ fase='fin';$('ver').hidden=true;$('rep').hidden=false;$('mazo').textContent='Resumen';
+ const m=log.reduce((a,x)=>a+x.s,0)/log.length,r=log.filter(x=>x.s<2).length,o=log.filter(x=>!x.ok).length;
+ const fila=(t,p,c)=>`<div style="text-align:left;margin:0 0 14px"><div>${t}</div><div style="height:26px;background:var(--bg);border-radius:6px;overflow:hidden"><div style="height:100%;width:${p}%;background:${c}"></div></div><b>${Math.round(p)} %</b></div>`;
+ $('carta').innerHTML=`<h2>Terminaste las ${N}</h2><p>${m.toFixed(1).replace('.',',')} segundos por tarjeta · ${o} «Otra vez» · ${frenos} ${frenos===1?'pulsación frenada':'pulsaciones frenadas'}</p><p style="text-align:left"><b>Respondidas en menos de 2 segundos</b></p>`+fila('Tus repasos de los últimos 7 días',51,'var(--no)')+fila('Esta demo',r/log.length*100,'var(--ac)');
+ av('')}
+function inicio(){cola=[...Array(N).keys()];hechas=0;log=[];hist=[];frenos=0;pon()}
+$('ver').onclick=gira;$('otra').onclick=()=>nota(false);$('bien').onclick=()=>nota(true);$('rep').onclick=inicio;$('des').onclick=deshacer;
+$('seg').onchange=()=>{if(fase==='pregunta'){esp=espera(CARTAS[cola[0]]);tic()}};
+addEventListener('keydown',e=>{
+ if(e.target.tagName==='SELECT'||e.ctrlKey||e.metaKey||e.altKey)return;
+ const k=e.key.toLowerCase();
+ if(k===' '||k==='enter'&&e.target.tagName!=='BUTTON'){e.preventDefault();if(e.repeat)return;fase==='pregunta'?gira():nota(true)}
+ else if(k==='1')nota(false);else if(k==='2'||k==='3')nota(true);else if(k==='z')deshacer()});
+addEventListener('keyup',e=>{if(e.key===' '&&e.target.tagName==='BUTTON')e.preventDefault()});
+const st=d=>{if(d&&d.cola){({cola,hechas,log,hist,frenos}=d);$('seg').value=d.seg;pon()}else inicio()};
+window.claude?.hot?.snapshot?.(()=>({cola,hechas,log,hist,frenos,seg:$('seg').value}));
+window.claude?.hot?.ready?window.claude.hot.ready(st):st(window.claude?.hot?.data);
+}</script></body></html>
