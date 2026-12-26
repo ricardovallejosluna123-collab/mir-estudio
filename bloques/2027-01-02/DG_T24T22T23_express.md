@@ -71,6 +71,11 @@
 
 🎯 **Cómo lo pregunta el MIR**: diabética tipo 1 de 20 años de evolución + náuseas, vómitos y distensión + gastroscopia con **restos de comida** y sin obstrucción → **gammagrafía de vaciamiento** → **metoclopramida**.
 
+## ➕ Lo que completa el manual
+- **Quitar por endoscopia** un cáncer precoz: **mucosectomía** si mide **< 1 cm** y no llega a la submucosa; **disección submucosa** en los demás seleccionados.
+- **Vigilancia**: endoscopia con **cromoendoscopia** (tiñe la mucosa para ver mejor) cada 1-3 años en los de alto riesgo, como la gastritis **autoinmune**.
+- **Estadio IV**: quimioterapia (fluoropirimidina + **cisplatino**). Si es **HER2 positivo**, **trastuzumab**. Si expresa **PD-L1 > 5 %**, inmunoterapia (**nivolumab**).
+
 > 🔎 **Detección rápida**
 > - Vómitos intensos + masa antral → **cáncer de píloro** · disfagia → **cáncer de cardias**
 > - Estómago rígido que no se distiende → **linitis plástica** (difuso)
@@ -134,5 +139,3 @@
 - B) Manometría esofágica de alta resolución.
 - C) TC de abdomen.
 - D) Estudio isotópico del vaciamiento gástrico.
-
-📊 Recuerda mirar Ajustes > Uso

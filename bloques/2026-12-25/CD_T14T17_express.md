@@ -56,6 +56,17 @@
 - **NIÑO**: **RABDOMIOMA** (piensa en la **esclerosis tuberosa**).
 - **Fibroelastoma**: en la **válvula aórtica**.
 
+## ➕ Lo que completa el manual
+- **Venas superficiales** (MIR): **safena interna** (sube por dentro hasta la ingle) y **externa** (por detrás hasta la rodilla). Las **profundas** llevan el **80 %** de la sangre.
+- **VARICES**: más en mujeres, por estar de pie, embarazo u obesidad. En las **pequeñas**, la **escleroterapia** es tan eficaz como operar (MIR). Complicaciones: sangrado (**varicorragia**) y trombo (**varicoflebitis**).
+- **Trombosis venosa masiva**: pierna **AZUL** = **flegmasia cerulea dolens** · pierna **BLANCA** = **flegmasia alba dolens**.
+- **La imita**: la rotura de un **quiste de Baker** (quiste detrás de la rodilla).
+- **Prevención**: caminar pronto, medias y anticoagulante.
+- **Úlcera venosa**: **indolora** (MIR). La piel se pone ocre por el hierro (**hemosiderina**) de los glóbulos rojos que salen.
+- **Tromboflebitis superficial**: en el **brazo**, por medicación intravenosa; en la **pierna**, por una variz.
+- **LINFEDEMA de nacimiento** = **MILROY**; en la pubertad = **Meige**.
+- **LINFANGITIS**: **líneas rojas** que suben desde una herida → **estreptococo pyogenes** → antibiótico.
+
 > 🔎 **Detección rápida**
 > - Pierna hinchada + sospecha baja → **DÍMERO D** · alta → **DOPPLER**
 > - Nadadora con el brazo hinchado → **PAGET-SCHROETTER**

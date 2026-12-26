@@ -88,6 +88,14 @@ La **célula PARIETAL** (cuerpo y fundus) fabrica el **HCl** y el **factor intr�
 - **Pedículo hepático**, de delante atrás: **conducto hepático común, arteria hepática, vena PORTA**. 🧠 «**CAP**»: **C**onducto, **A**rteria, **P**orta.
 - **Nervio VAGO**: baja pegado al esófago y entra al abdomen por el **HIATO ESOFÁGICO** (MIR 19, 37).
 
+## ➕ Lo que completa el manual
+- **Causa más importante de muerte** en la hemorragia alta: la **enfermedad del corazón** que ya tenía, que se descompensa.
+- **Peor pronóstico**: Forrest de alto riesgo, **> 60 años**, otras enfermedades, sigue sangrando o vuelve a sangrar, muchas transfusiones.
+- **Inhibidor de la bomba de protones**: dosis altas (80 mg) (MIR 15, 4), **ya antes de la endoscopia**; después, en vena **72 horas** si es de alto riesgo.
+- **Dieta**: no aumenta el resangrado; si es de alto riesgo, líquida 24 h por si hay que repetir la endoscopia.
+- **Fases del ácido**: **cefálica** (ver y oler la comida → nervio **vago**), **gástrica** (**gastrina**) e **intestinal**.
+- **Lo que más protege** la mucosa: el **FLUJO DE SANGRE**. Luego, moco, bicarbonato y prostaglandinas.
+
 > 🔎 **Detección rápida**
 > - Melenas + 80/40 mmHg → **VÍAS y VOLUMEN** antes que la endoscopia
 > - Vaso visible en la úlcera → **Forrest IIa** → **adrenalina + clip**
@@ -151,5 +159,3 @@ La **célula PARIETAL** (cuerpo y fundus) fabrica el **HCl** y el **factor intr�
 - B) Por el orificio de la vena cava inferior.
 - C) Por el hiato aórtico.
 - D) Por el hiato esofágico.
-
-📊 Recuerda mirar Ajustes > Uso

@@ -68,6 +68,13 @@
 
 **Prevención**: detección precoz (entrevista, test **MALT**, GGT, VCM, GOT/GPT) y grupos de autoayuda / UDA.
 
+## ➕ Lo que completa el manual
+- **Abstinencia, el reloj**: empieza a las **4-12 horas**, es máxima a las **48 horas** y mejora al **4.º-5.º día**.
+- **Benzodiacepinas** que se usan (MIR): diazepam, **clordiacepóxido** y, si el hígado está mal, **lorazepam**. Siempre con **tiamina** (vitamina B1).
+- El alcohol es la **primera causa** de que suba el tamaño de los glóbulos rojos (VCM, volumen corpuscular medio) (MIR).
+- **Deshabituación**: larga, de **6 meses a 1 año**, con grupos de autoayuda. Después, el **50 %** sigue sin beber más de un año (MIR).
+- **Disulfiram** y **cianamida**: empezar tras **3 días** sin beber. Prohibidos en **cardiopatía** y **embarazo**; el disulfiram, también en **hepatopatía**.
+
 > 🔎 **Detección rápida**
 > - Marcador más sensible y específico → **CDT** · más sensible → **GGT** · más específico → **VCM**
 > - Temblor + sudor + midriasis a las 12-48 h de dejar de beber → **abstinencia** → **benzodiacepinas + tiamina**
@@ -110,7 +117,7 @@
 9) *(propia)* Hombre de 45 años que a las 24 horas de dejar de beber hace una crisis convulsiva generalizada, que cede con diazepam intravenoso. El TC (tomografía computarizada) craneal es normal. ¿Qué haces con los antiepilépticos?
 - A) Empezar valproato durante 1 año.
 - B) Empezar levetiracetam de por vida.
-- C) No hace falta tratamiento antiepiléptico de mantenimiento.
+- C) No necesita antiepiléptico de mantenimiento.
 - D) Empezar fenitoína hasta que deje de beber.
 
 10) *(propia)* Hombre de 50 años en tratamiento con disulfiram que bebe dos cervezas en una boda. Poco después está rojo, con palpitaciones, náuseas y la tensión baja. ¿Qué explica el cuadro?
@@ -130,5 +137,3 @@
 - B) GGT (gamma-glutamil transpeptidasa) sérica elevada.
 - C) Cociente GOT/GPT.
 - D) Transferrina deficiente en carbohidratos (CDT).
-
-📊 Recuerda mirar Ajustes > Uso

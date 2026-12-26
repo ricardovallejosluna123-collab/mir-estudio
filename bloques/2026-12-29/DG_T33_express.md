@@ -79,6 +79,10 @@
 - **TIPO 2** = **sin IgG4**: unos 50 años, Europa y EE. UU. Se asocia a **EII**. Histología: **lesiones epiteliales granulocíticas**. Necesita **biopsia**. Rara vez recae.
 - **Tratamiento**: **corticoides** (ambas). En recaídas del tipo 1: **rituximab**.
 
+## ➕ Lo que completa el manual
+- **Prueba de oro** de la grasa en heces: **Van de Kamer**. Casi no se usa: hoy, **elastasa fecal** (MIR 26, 144).
+- **Pancreatitis autoinmune**: al microscopio, linfocitos y células plasmáticas que **comprimen los conductos**, con imagen «en **herradura**».
+
 > 🔎 **Detección rápida**
 > - Bebedor y fumador + dolor + heces grasas + diabetes → **PC**
 > - Heces que flotan + adelgazamiento → **elastasa fecal**
@@ -140,5 +144,3 @@
 - B) Derivación del conducto pancreático a un asa de yeyuno (Puestow).
 - C) Pancreatectomía total con esplenectomía y autotrasplante de islotes.
 - D) Esfinterotomía quirúrgica de la papila.
-
-📊 Recuerda mirar Ajustes > Uso

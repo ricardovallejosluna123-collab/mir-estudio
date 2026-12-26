@@ -72,6 +72,20 @@ Virus incompleto: **solo infecta si hay B**. Si llega **encima** de una B cróni
 - 🎯 **Síntomas ANTES de 6 horas = mejor pronóstico** (otra seta). La toxina **no** se va al cocinar.
 - → sueros, **silibilina, penicilina G, N-acetilcisteína**, y trasplante si falla.
 
+## ➕ Lo que completa el manual
+**Hepatitis B y C**
+- **Lamivudina**: ya no es de elección en la B, por las **resistencias**. Primera línea: **entecavir** o **tenofovir**.
+- **Contagio al nacer** (perinatal) → fase larga con muchísimo virus y poca inflamación.
+- **Reactivación**: quimioterapia, **rituximab** o anti-TNF pueden despertar la B → pedir **HBsAg y anti-HBc antes** de inmunosuprimir.
+- **Hepatitis C curada con cirrosis o fibrosis avanzada**: sigue con **ecografías** para buscar hepatocarcinoma. Antes de tratar, **elastografía** (mide la rigidez del hígado).
+- **Hepatitis B**: pedir serología de la **D** al diagnóstico y **cada año**.
+
+**Fallo hepático fulminante**
+- **Causa según el país**: Reino Unido, **paracetamol**; India, **hepatitis E**; en España, la que más acaba hoy en trasplante es la **autoinmune**.
+- **Criterios del King’s College** = decidir el **trasplante urgente**.
+- La **transaminasa no marca el pronóstico**. Gravedad: encefalopatía, **hipoglucemia** y sangrado.
+- **Setas**: la mortal es la **Amanita phalloides** (alfa-amatoxina: para la fabricación de proteínas en el hígado). La **Amanita muscaria**, roja con manchas blancas, da **alucinaciones**, no fallo hepático.
+
 > 🔎 **Detección rápida**
 > - Solo anti-HBs → **VACUNADO** · solo anti-HBc IgM → **VENTANA**
 > - HBeAg negativo + ALT alta + ADN alto → **PRECORE** → tratar
@@ -103,7 +117,7 @@ Virus incompleto: **solo infecta si hay B**. Si llega **encima** de una B cróni
 - A) La vía de contagio más frecuente es de madre a hijo.
 - B) En la infección aguda casi todos se ponen amarillos.
 - C) En el adulto se cronifica en menos del 10 %.
-- D) Casi todos los pacientes con infección crónica tienen anti-VHC positivo.
+- D) Casi todos los crónicos tienen anti-VHC positivo.
 
 8) *(propia)* Enfermera de 26 años. Serología: HBsAg negativo, anti-HBc negativo, anti-HBs positivo. ¿Cómo lo interpretas?
 - A) Hepatitis B curada.
@@ -130,16 +144,16 @@ Virus incompleto: **solo infecta si hay B**. Si llega **encima** de una B cróni
 - D) Está curado y ya no se puede volver a infectar.
 
 12) **MIR 2019 #222 (reescrita)** Hombre de 41 años que cenó setas silvestres. A las 10 horas empezó con vómitos y diarrea intensos. Al día siguiente se encuentra mejor y quiere irse a casa. ALT 180 UI/l (normal < 40). ¿Qué haces?
-- A) Alta: ya mejoró.
-- B) Alta si puede beber, con probióticos.
+- A) Alta, porque ya ha mejorado y la ALT es poco alta.
+- B) Alta si puede beber, con probióticos y control en 3 días.
 - C) Atropina, porque es un cuadro colinérgico.
 - D) Ingreso, silibilina y N-acetilcisteína, y vigilar el INR.
 
 13) *(propia)* Mujer de 29 años, sana. Lleva 2 semanas amarilla. ALT 2.400 UI/l (normal < 40), INR 2,3 (normal 0,8-1,2), glucemia 52 mg/dl (normal 70-100). Está desorientada y le tiemblan las manos. ¿Cuál es la actitud correcta?
-- A) Reposo en planta y analítica en 48 horas.
+- A) Ingreso en planta con reposo y otra analítica en 48 horas.
 - B) Trasladarla a un centro con trasplante hepático y dar N-acetilcisteína.
-- C) Biopsia del hígado antes de decidir.
-- D) Tranquilizar a la familia si mañana baja la ALT.
+- C) Biopsia del hígado antes de decidir el tratamiento.
+- D) Observación, y alta si mañana ha bajado la ALT.
 
 14) *(propia)* Hombre de 35 años, portador inactivo de hepatitis B, estable durante años. Usa drogas intravenosas. De repente tiene ictericia y la ALT en 1.900 UI/l (normal < 40). ADN del VHB 300 UI/ml. Anti-VHC y ARN del VHC negativos. ¿Qué pides?
 - A) Repetir el HBeAg.

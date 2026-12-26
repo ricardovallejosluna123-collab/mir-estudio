@@ -65,6 +65,10 @@
 - **Cáncer**: boca, faringe, **esófago**, estómago, **hígado**, colon, recto y **mama**.
 - Embarazo: **síndrome alcohólico fetal** (Pediatría).
 
+## ➕ Lo que completa el manual
+- **Alucinosis alcohólica**: a veces el paciente **se cree** lo que oye y acaba en una interpretación **delirante** (MIR). Se distingue del delirium tremens porque la **conciencia está normal**.
+- **Celotipia** (delirio de celos): frecuente en alcohólicos, pero **no** se considera causada por el alcohol.
+
 > 🔎 **Detección rápida**
 > - Borracho agitado en urgencias → **haloperidol**, no benzodiacepinas
 > - Alcohólico que **inventa** lo que no recuerda → **Korsakoff** → **tiamina**
@@ -131,5 +135,3 @@
 - B) Es una alucinosis alcohólica con voces y se trata con antipsicóticos.
 - C) Es un síndrome de Korsakoff con confabulaciones.
 - D) Es un delirium tremens en fase inicial.
-
-📊 Recuerda mirar Ajustes > Uso

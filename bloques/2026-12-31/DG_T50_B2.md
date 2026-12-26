@@ -66,6 +66,10 @@ Cuando duele y la exploración **no** muestra hemorroides, fisura ni absceso. �
 
 🎯 **Cómo lo pregunta el MIR** (2025 #118): «peso continuo + ano normal + **puborrectal tenso y doloroso** al tacto» → **elevador del ano**. 💡 El **puborrectal es parte del elevador**: ahí está la clave.
 
+## ➕ Lo que completa el manual
+- **El recto es un almacén**: se distiende y avisa. Si falla el aviso, el músculo o el nervio → **incontinencia** (MIR 15, 45).
+- **Fístula en la enfermedad de Crohn**: **varios trayectos**, vuelve a menudo y es difícil de tratar.
+
 > 🔎 **Detección rápida**
 > - Úlcera anal que no cura (VIH, VPH) + ganglio inguinal → **biopsia**: **cáncer epidermoide**
 > - Cáncer de ano → **radioterapia (con quimio)**; amputación solo si queda tumor
@@ -127,5 +131,3 @@ Cuando duele y la exploración **no** muestra hemorroides, fisura ni absceso. �
 - B) Biofeedback y fibra con laxantes suaves para no hacer fuerza.
 - C) Mesalazina en supositorios.
 - D) Corticoides en enema.
-
-📊 Recuerda mirar Ajustes > Uso

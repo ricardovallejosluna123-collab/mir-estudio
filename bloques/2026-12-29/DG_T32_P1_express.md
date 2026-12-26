@@ -82,6 +82,10 @@
 - **Edematosa-intersticial (85-90 %)**: la más frecuente y benigna.
 - **NECROTIZANTE (10-15 %)**: hay zonas que no captan contraste en la TC. Peor pronóstico **porque la necrosis se puede infectar**.
 
+## ➕ Lo que completa el manual
+- **La amilasa NO dice la gravedad** (MIR 13, 43), y una amilasa normal **no descarta** la pancreatitis.
+- **Triglicéridos > 1.000** dan pancreatitis; el **colesterol alto, no** (MIR 12, 40).
+
 > 🔎 **Detección rápida**
 > - Dolor en cinturón + lipasa × 3 → **PA**: ya está diagnosticada, **sin TC**
 > - PA + suero lechoso + enzimas normales → **hipertrigliceridemia**
@@ -142,5 +146,3 @@
 - B) Signo de Murphy, por inflamación de la vesícula asociada.
 - C) Trombosis de la vena umbilical, por la hipercoagulabilidad de la inflamación.
 - D) Signo de Cullen, por pancreatitis necrotizante: de mal pronóstico.
-
-📊 Recuerda mirar Ajustes > Uso

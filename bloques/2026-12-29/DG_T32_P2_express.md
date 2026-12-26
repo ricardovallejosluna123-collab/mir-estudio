@@ -69,6 +69,13 @@
   - Si hay que tratar: **drenaje por ECOENDOSCOPIA** al estómago → percutáneo → cirugía (cistogastrostomía…).
 - **Ascitis pancreática**: amilasa en el líquido **> 1.000 UI/l** (rotura de un pseudoquiste o del conducto) → **somatostatina u octreótido** (frenan la secreción del páncreas) y evacuar.
 
+## ➕ Lo que completa el manual
+- **RANSOM** (MIR 12, 39): **≥ 3 criterios a las 48 h** = grave. Hoy casi en desuso, lo sustituye el **BISAP**.
+  - 🧠 Del manual: «**LLEGA** Herminio con **CREA**ciones **ALOCAD**as».
+  - **Al ingreso, LLEGA**: **L**eucocitos > 16.000 · **L**DH > 350 · **E**dad > 55 · **G**lucosa > 200 · **A**ST > 250.
+  - **A las 48 h**: baja el **H**ematocrito > 10 % · sube la **CREA**tinina (urea) · **A**lbúmina < 3,2 · **L**íquidos perdidos > 4 litros · **O**xígeno < 60 · **CA**lcio < 8 · **D**éficit de bases > 4.
+- Otras escalas: **APACHE II ≥ 8** y **Balthazar** (por TC).
+
 > 🔎 **Detección rápida**
 > - PA al ingreso → **sueros moderados + analgesia sin AINE + comer pronto**
 > - PA grave que no come → **enteral por sonda**, no parenteral
@@ -123,5 +130,3 @@
 - B) Pancreatectomía distal para extirparlo.
 - C) Vigilancia: es un pseudoquiste y no da síntomas.
 - D) Drenaje percutáneo guiado por TC.
-
-📊 Recuerda mirar Ajustes > Uso

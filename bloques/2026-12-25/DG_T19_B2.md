@@ -55,6 +55,13 @@ Más frecuentes con **Billroth II**. Solución general: pasar a **Y de Roux**.
 **CÁNCER del muñón**: muchos años después.
 **Carencias**: **hierro, B12, calcio y ácido fólico**.
 
+## ➕ Lo que completa el manual
+- **Perforación**: el aire se ve en el **70 %** de las radiografías (MIR 26, 23). Otro signo: se dibuja el **ligamento falciforme**. Si es normal y sigues sospechando → **TC**.
+- **Penetración**: el dolor **cambia**: se hace continuo, ya no calma al comer, despierta de noche y va a la **espalda** (páncreas).
+- **Obstrucción pilórica**: primero **dieta absoluta y antisecretores** (MIR), por si es solo inflamación. Luego balón y, si falla, cirugía.
+- **Diarrea postvagotomía** (MIR): causa desconocida → **loperamida** e hidratación.
+- Tras la gastrectomía faltan **hierro, calcio, ácido fólico y vitamina B12**.
+
 > 🔎 **Detección rápida**
 > - Dolor en puñalada + abdomen en tabla + aire → **PERFORACIÓN** → cirugía
 > - Úlcera que ahora duele en la **espalda**, sin parar → **PENETRACIÓN** en el páncreas
@@ -118,7 +125,7 @@ Más frecuentes con **Billroth II**. Solución general: pasar a **Y de Roux**.
 - D) Síndrome del asa aferente.
 
 13) *(propia)* Hombre de 58 años con úlceras de repetición. Lleva 3 semanas con vómitos de comida del día anterior, sin bilis. pH 7,52 (normal 7,35-7,45), cloro 86 mEq/l (normal 98-106) y potasio 3 mEq/l (normal 3,5-5). ¿Cuál es la actitud inicial?
-- A) Gastroenteroanastomosis urgente.
+- A) Gastroenteroanastomosis urgente, sin más pruebas.
 - B) Sonda, sueros con cloruro y potasio, IBP y endoscopia.
-- C) Dieta blanda y procinéticos en casa.
-- D) Bicarbonato intravenoso.
+- C) Dieta blanda y procinéticos en casa durante 2 semanas.
+- D) Bicarbonato intravenoso hasta normalizar el pH.

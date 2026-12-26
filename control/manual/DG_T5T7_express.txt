@@ -1,0 +1,80 @@
+palabras manual 3486 frases 137 con marca MIR 17
+ - 100% Carlos Ferre-Aracil (51), Beatriz Rodríguez-Batllori Arán (44), Ana Pérez 5.1.
+ - 74% Hepatitis crónica por VHB Introducción Se estima que más de 240 millones de personas en el mundo son portadores crónicos del HBsAg, con grandes variaciones regionales; hay países de baja endemicidad como España (<2%), y países de alta endemicidad (>8%) como Ch
+ - 80% La prevalencia global está bajando gracias a la mejoría en las condiciones sociosanitarias y a los programas de vacunación universal.
+ - 83% La fosfatasa alcalina suele ser normal y hay elevación discreta de bilirrubina.
+ - 67% A diferencia de la hepatitis autoinmune, no hay hipergammaglobulinemia ni autoanticuerpos circulantes.
+⭐ 67% Diagnóstico (MIR 16, 75) La infección crónica por el VHB es un proceso dinámico que refleja las interacciones entre el virus y el huésped.
+ - 67% Se distinguen cuatro fases evolutivas no necesariamente consecutivas: y Infección crónica HBeAg positiva: conocida previamente como fase de tolerancia inmune, se caracteriza por la presencia de muy elevados niveles de DNA pero escasa respuesta necroinflamatori
+⭐ 59% Esta fase es más frecuente y prolongada en pacientes con adquisición perinatal de la infección. y Hepatitis crónica HBeAg positiva: caracterizada por intensa actividad necroinflamatoria hepática con riesgo ENFOQUE MIR Tema de importancia intermedia para el MIR
+ - 100% Importante también el concepto de reactivación del VHB en pacientes inmunodeprimidos y su prevención.
+ - 78% Por último, el VHC, y especialmente su tratamiento, es un tema que en su momento fue muy importante por la revolución que supuso la curación de estos pacientes, si bien actualmente es poco preguntando porque el VHC se ha convertido en una enfermedad rara graci
+ - 67% El riesgo de progresión de la enfermedad hepática es mínimo y no requiere tratamiento.
+ - 100% Es una variante bastante habitual en nuestro país.
+ - 67% Diagnóstico serológico (Ver tablas 1 y 2) Tratamiento El objetivo del tratamiento es conseguir la supresión de la replicación viral y evitar la progresión de la enfermedad hepática.
+⭐ 64% Fármacos y Antivirales orales (MIR 16, 108): son análogos de nucleósidos/nucleótidos que suprimen la replicación viral al inhibir la polimerasa del VHB.
+ - 71% Rara vez consiguen eliminar el virus y por ello, a diferencia del IFN-α, en la gran mayoría de ocasiones será un tratamiento indefinido.
+ - 88% Tienen escasos efectos adversos pero pueden provocar insuficiencia renal, miopatías o neuropatías.
+⭐ 60% La lamivudina, utilizada hace años, ya no es de elección por el elevado riesgo de resistencias. 3 Manual AMIR Prevención de reactivaciones en paciente inmunodeprimido La administración de fármacos inmunosupresores (quimioterapia, rituximab, anti-TNF) puede pro
+ - 70% Por ello se recomienda, antes de iniciar el tratamiento inmunosupresor, la determinación de HBsAg y anti-HBc y actuar según el siguiente algoritmo: (Ver figura 1) 5.2.
+⭐ 58% Hepatitis crónica por VHC (MIR 12, 29) Clínica La gran mayoría de los pacientes se encuentran asintomáticos y un importante porcentaje de los mismos desconoce su condición de infectado.
+ - 67% Un número importante de pacientes puede debutar con cirrosis descompensada o un hepatocarcinoma.
+ - 67% Algoritmo de profilaxis de reactivación de VHB.
+⭐ 40% Pronóstico (MIR 12, 30) Se cronifica en más del 80% de los casos, y un 20-30% de éstos evoluciona a cirrosis tras una mediana de 20-30 años.
+ - 83% Existe relación con la aparición de hepatocarcinoma décadas después.
+⭐ 75% MIR 13, 41) Objetivo El objetivo fundamental del tratamiento es erradicar el VHC (negativizar el RNA) y evitar la progresión de la enfermedad.
+ - 80% La curación disminuye la hipertensión portal y la fibrosis.
+ - 100% No obstante, los pacientes cirróticos permanecen con riesgo de complicaciones y se deberá continuar con el screening de hepatocarcinoma.
+⭐ 100% Es el objetivo a conseguir (MIR) ya que supone la curación.
+ - 72% Dada la alta eficacia de los antivirales directos, el objetivo actual en España es la búsqueda activa de casos asintomáticos para tratarlos, de forma que las infecciones persistentes se acerquen a cero (fundamentalmente reinfecciones y casos importados de zona
+ - 79% Es lo que se conoce como eliminación (que no erradicación) del VHC. 3 Hepatitis viral crónica Tratamiento hasta 2014 Previamente a la introducción de los nuevos antivirales de acción directa (AAD), el tratamiento del VHC se hacía con interferón pegilado α y ri
+ - 77% Tratamiento actual y Generalidades: el tratamiento actual se basa en pautas de AAD orales combinando varias de las familias disponibles para obtener un efecto sinérgico antiviral.
+ - 77% Todos ellos se asocian a altísimas tasas de curación (>98%) con tratamientos de 8-12 semanas y presentando muy escasos o casi nulos efectos secundarios.
+ - 67% Tras finalizar el tratamiento, prácticamente todos los pacientes tienen carga viral indetectable, teniéndose que hacer una segunda determinación a las 12 semanas para confirmar la RVS.
+ - 75% - Inhibidores de proteasa VHC (-previr): simeprevir, paritaprevir, grazoprevir, glecaprevir, voxilaprevir.
+ - 70% - Inhibidores de la proteína NS5A (proteína del complejo de replicación): ledipasvir, ombitasvir, elbasvir, velpatasvir, pibrentasvir.
+ - 75% - Inhibidores de la polimerasa: dasabuvir y sofosbuvir.
+ - 79% Se debe realizar una elastografía previa al tratamiento, de tal forma que si nuestro paciente presenta F3-F4, aunque después del tratamiento revierta esa fibrosis, el paciente deberá someterse a screening de hepatocarcinoma semestralmente. 5.3.
+⭐ 67% En el momento del diagnóstico de una hepatitis B, y anualmente durante el seguimiento posterior, se debe solicitar serología contra el VHD para descartar coinfección o sobreinfección por VHD. 3 Manual AMIR Tratamiento Clásicamente ha venido siendo tratada con 
+ - 75% Actualmente muestra resultados prometedores un nuevo fármaco de administración subcutánea llamado bulevirtida, que actúa como un inhibidor de la entrada del virus delta en los hepatocitos.
+ - 71% Beatriz Rodríguez-Batllori Arán (44), Carlos Ferre-Aracil (51), Ana Pérez Definición Enfermedad inflamatoria crónica del hígado de causa desconocida.
+ - 80% Existe una cierta predisposición genética, con asociación a HLA-DR3 y DR4.
+ - 67% El 40% tiene alguna enfermedad autoinmune, siendo lo más común la enfermedad de tiroides, diabetes, Sjögren y vitíligo.
+ - 87% Anatomía patológica No es específico pero si muy característico encontrar hepatitis de interfase (necrosis en la zona de interfase), infiltración de células plasmáticas y aparición de “rosetas” en el área periportal.
+⭐ 89% Características clínicas (MIR 24, 76) Es más frecuente en mujeres (4:1) y puede debutar a cualquier edad, aunque tiene dos picos de mayor incidencia: pubertad y entre los 40-60 años.
+ - 77% También se ha descrito el debut durante el embarazo, postparto, tras un trasplante hepático por otra etiología o tras la ingesta de ciertos medicamentos (nitrofurantoína o minociclina).
+ - 80% El fenotipo más frecuente se caracteriza por la presencia de síntomas inespecíficos de cualquier hepatitis como astenia, anorexia, molestia en hipocondrio derecho, prurito, ictericia o artralgias.
+ - 67% Un tercio de los pacientes ya tienen cirrosis al diagnóstico.
+⭐ 70% ENFOQUE MIR Tema relativamente sencillo si pensamos que la Hepatitis Autoinmune es muy similar a la mayoría de enfermedades autoinmunes que estudiaréis (predominio en mujeres jóvenes, asociación con otras enfermedades autoinmunes y autoanticuerpos, tratamiento
+ - 89% Importante recordar los anticuerpos asociados y el aumento de IgG. 5 HAI) z González (19), Sergio Sevilla-Ribota (43).
+ - 83% Una característica importante es el aumento significativo de gammaglobulina a expensas de IgG.
+ - 80% Los dos últimos se han asociado a formas graves o con mala respuesta al tratamiento.
+ - 71% Clasificación Diagnóstico Se debe realizar una biopsia hepática ante cualquier sospecha de HAI.
+⭐ 50% En el caso de insuficiencia hepática aguda, se utilizará la biopsia transyugular (MIR).
+ - 71% TIPO 1 TIPO 2 FRECUENCIA 75% 25% ANTICUERPOS ANA AML Anticuerpos SLA Anti-LKM EDAD DE DEBUT Cualquiera Niños GRAVEDAD Amplio espectro Debut más grave y más evolución a cirrosis FRACASO DE TRATAMIENTO Infrecuente Frecuente RECAÍDA/ NECESIDAD DE TRATAMIENTO A LA
+⭐ 100% Se debe diferenciar la pauta de inducción de la fase de mantenimiento: y Pauta de inducción (MIR 15, 226): se recomienda emplear corticoides (habitualmente prednisona) a una dosis inicial de 0,5-1 mg/kg/día, solos o en combinación con azatioprina o micofenolat
+ - 78% Es habitual optar por la pauta combinada, con el objetivo de emplear el rango más bajo de la dosis de corticoides y disminuir los efectos secundarios. y Una vez alcanzada la remisión, se establece el tratamiento de mantenimiento, definido como la dosis míPARÁM
+ - 92% Criterios simplificados para el diagnóstico de HAI. 6 Digestivo y Cirugía General nima eficaz de prednisona en monoterapia o combinada (con azatioprina o micofenolato).
+ - 85% Esta dosis de mantenimiento se logra con reducciones lentas y progresivas del corticoide empleado en la inducción, que serán guiadas por los valores de transaminasas.
+ - 75% La budesonida se ha empleado tradicionalmente para inducir la remisión en pacientes con transaminasas bajas y sin cirrosis.
+ - 93% Actualmente está desaconsejada por no haber demostrado no-inferioridad frente a prednisona, aunque es una opción a considerar en la fase de mantenimiento como alternativa a la prednisona en pacientes corticodependientes.
+ - 93% Antes de iniciar tratamiento con azatioprina se debe solicitar determinación de la enzima tiopurinmetiltransferasa (TPMT), dando que si la función de esta es <10% puede suponer riesgo de toxicidad importante para el paciente, principalmente mielotoxicidad.
+ - 70% Es muy importante el inicio precoz de la corticoterapia en las hepatitis graves, ya que puede evitar la progresión a hepatitis fulminante.
+ - 75% En caso de ausencia de respuesta a cortisona puede ser útil el tacrolimus.
+ - 100% Se ha descrito recurrencia en el injerto de hasta un 20-50%.
+ - 67% En la mayoría de pacientes, los corticoides se pueden reducir o suspender en un plazo de 1-2 meses.
+ - 100% En cambio, la mayoría de pacientes precisarán inmunosupresión de por vida.
+ - 69% Se puede plantear la retirada del tratamiento en casos seleccionados que hayan mantenido remisión de larga data (al menos 2 años) con dosis bajas de inmunosupresores. 3 Tema 7 Insuficiencia hepática ag (hepatitis fulminante) Autores:
+⭐ 70% Carlos Ferre-Aracil (51), Beatriz Rodríguez-Batllori Arán (44), Sergio Sev Definición (MIR 13, 40) Paciente con hígado previamente sano que en menos de 26 semanas presenta signos de insuficiencia hepatocelular grave expresada por alargamiento del tiempo de pro
+ - 100% Etiología Varía en función de la zona geográfica.
+ - 80% Así, la ingesta de paracetamol como intento autolítico es la causa más frecuente en Reino Unido, mientras que en el subcontinente indio es el VHE.
+ - 100% Cabe destacar que una cuarta parte de los casos son de origen desconocido.
+ - 78% Amanita, Lepiota y Galerina. y Patología vascular: hepatitis isquémica, síndrome de Budd-Chiari.
+ - 72% Pueden aparecer signos de gravedad (encefalopatía hepática, hipoglucemia o diátesis hemorrágica) y complicaciones (hipertensión intracraneal, infección, insuficiencia renal, alteraciones hidroelectrolíticas, fracaso multiorgánico).
+⭐ 67% La elevación de la bilirrubina es paralela a la evolución del cuadro. y Ecografía abdominal: es imprescindible su realización para el diagnóstico diferencial, a veces para conocer la etiología (síndrome de Budd-Chiari) y datos anatómicos de cara a un eventual 
+ - 75% Los criterios de necesidad de trasplante en lista de urgencia cero más utilizados son los descritos por King’s College.
+ - 75% El tratamiento general se basa en la detección precoz de las complicaciones extrahepáticas y evitar el uso de fármacos prescindibles.
+⭐ 56% Fallo hepático fulminante por Amanita phalloides (MIR 19, 222) Existen más de 100 especies distintas de setas venenosas, pero más del 90% de los casos de intoxicación mortal se deben a Amanita phalloides (también llamada el sombrero de la muerte o cicuta verde
+ - 77% La alfa-amatoxina es la toxina letal, que se absorbe fácilmente en el intestino y llega al hígado a través de la circulación portal, donde produce una inhibición de la síntesis de RNA mensajero y proteínas de los hepatocitos que acaba conduciendo a una necrosi
+ - 67% Muchos pacientes requieren trasplante hepático urgente para sobrevivir.
+ - 76% No se debe confundir esta seta con otras del mismo género tóxicas (como Amanita muscaria con su característico sombrero rojo con manchas blancas, que es alucinógena y con efectos colinérgicos) e incluso comestibles (como Amanita caesarea).

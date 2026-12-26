@@ -140,5 +140,3 @@ Dos cuadros especiales:
 - B) Amnesia lacunar o *black out* en una intoxicación habitual.
 - C) Abstinencia alcohólica.
 - D) Intoxicación idiosincrásica.
-
-📊 Recuerda mirar Ajustes > Uso

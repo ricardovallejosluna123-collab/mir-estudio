@@ -66,6 +66,14 @@
 
 **Menores de 55 años con dispepsia y sin alarma** → **«test and treat»**: aliento, y si es positivo, tratar, sin endoscopia.
 
+## ➕ Lo que completa el manual
+- **Por qué se toman ANTES del desayuno** los inhibidores de la bomba de protones: son **profármacos** que se activan con el ácido (MIR 22, 54). Van en cápsula con **cubierta entérica** porque el ácido del estómago los rompe (MIR 14, 46). Dosis única, en ayunas, unos **15 minutos antes**.
+- **Efectos adversos**: pocos (dolor de cabeza, diarrea). A largo plazo, lo único demostrado es **más infecciones intestinales**. **No** está demostrado que den osteoporosis, demencia ni insuficiencia renal.
+- **Anti-H2** (**-TIDINA**: rani**tidina**, famo**tidina**): menos potentes, no son de primera línea.
+- **Antiinflamatorios**: dañan sobre todo por efecto **sistémico**, no por el roce. Son la causa más frecuente de **muchas úlceras en el intestino delgado** (MIR).
+- **Alternativa** si necesita antiinflamatorio: un inhibidor de la **COX-2** (**-COXIB**: cele**coxib**), que daña menos el estómago.
+- La **úlcera gástrica no es premaligna**, pero se puede **confundir con un cáncer**: por eso se biopsia y se comprueba que ha cerrado (MIR 17, 75).
+
 > 🔎 **Detección rápida**
 > - Úlcera **gástrica**, biopsia benigna → **IBP 8 semanas + endoscopia de CONTROL**
 > - Dispepsia, 30 años, sin alarma → **ALIENTO**
@@ -110,10 +118,10 @@
 - D) Bloquea el receptor H2 de la histamina en la célula parietal.
 
 10) *(propia)* Hombre de 34 años con ardor y pesadez después de comer desde hace 2 meses. No ha perdido peso, no vomita ni tiene anemia. ¿Cuál es el siguiente paso?
-- A) Endoscopia digestiva alta.
+- A) Endoscopia digestiva alta con biopsias.
 - B) Test del aliento, y tratar si es positivo.
-- C) Serología de H. pylori.
-- D) Tránsito baritado.
+- C) Serología de H. pylori, y tratar si es positiva.
+- D) Tránsito baritado y control en un mes.
 
 11) *(propia)* Mujer de 45 años con úlcera duodenal no complicada y H. pylori positivo. Tuvo un shock anafiláctico por amoxicilina. ¿Qué tratamiento eliges?
 - A) Omeprazol, claritromicina, amoxicilina y metronidazol, 14 días.

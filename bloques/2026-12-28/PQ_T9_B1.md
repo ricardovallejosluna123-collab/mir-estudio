@@ -1,4 +1,4 @@
-# PQ T9 · Bloque 1/1 (Top 05) · Hoy: 4/4
+# PQ T9 · Bloque 1/1 (Top 05) · Hoy: 2/2
 **Trastornos de la conducta alimentaria: anorexia, bulimia y otros** · Manual PQ (Psiquiatría) págs. 55-58 · 7 preguntas del Libro Gordo
 🔮 **Predictor 2027** · T9: 7 preguntas en 10 años, cayó en 7 de 10 · probabilidad de al menos 1 en 2027 ≈ 53 %
 
@@ -83,6 +83,17 @@
 - **RUMIACIÓN**: regurgita la comida una y otra vez, durante ≥ 1 mes.
 - **PICA**: come cosas que no son alimento (tierra, tiza).
 
+## ➕ Lo que completa el manual
+- **Estómago**: hinchazón y **vaciado lento** (MIR): se llena con dos bocados.
+- **Sangre**: anemia, neutrófilos y plaquetas bajos, **linfocitos altos** y **velocidad de sedimentación baja**.
+- **Iones**: bajan también **magnesio, zinc y fósforo**. En el hombre baja la **testosterona**.
+- **Suben también** las **transaminasas** y la **urea**. La regla de los «3 que suben» es la de hormonas y colesterol.
+- **Descarta lo orgánico** (MIR 11, 148): hipertiroidismo, digestivo, tumor cerebral, cáncer oculto, sida, tóxicos.
+- **Curso**: tras unos 5 años es frecuente pasar a atracones y purgas → el diagnóstico cambia a **bulimia**.
+- **Tratamiento**: no se usa el **psicoanálisis**. **Ciproheptadina** = abre el apetito, ayuda poco.
+- **Bulimia**: con las purgas bajan también **sodio y magnesio**. Pronóstico **mejor** que la anorexia, sobre todo tras **1 año** sin síntomas.
+- **Trastorno por atracón**: come muy rápido, hasta sentirse mal, sin hambre, a solas por vergüenza y con culpa después (≥ 3 de estas). Mismo ritmo: **1 por semana, 3 meses**.
+
 > 🔎 **Detección rápida**
 > - Delgadísima, se ve gorda, niega estar enferma → **ANOREXIA**
 > - Anorexia + **bradicardia, lanugo, colesterol alto** → lo típico (la taquicardia **no**)
@@ -110,7 +121,7 @@
 
 6) **MIR 2026 #63 (reescrita)** Chica de 16 años que se ve gorda. Lleva 3 meses sin regla y ha perdido 16 kg en 8 meses. Hace ejercicio todo el día. Está caquéctica, con IMC 12,3 (normal 18,5-25). Ya se han descartado complicaciones agudas. ¿Qué actitud es la más adecuada?
 - A) Plan ambulatorio con psiquiatra y psicólogo.
-- B) Ingreso en psiquiatría para recuperar primero el estado nutricional, y después psicoterapia.
+- B) Ingreso para recuperar peso y, después, psicoterapia.
 - C) Derivarla cuanto antes a un nutricionista para hacer una dieta adecuada.
 - D) Derivarla a un hospital de día de trastornos de la conducta alimentaria.
 
@@ -149,5 +160,3 @@
 - B) Con una delgadez extrema es muy difícil cambiar la conducta solo con psicoterapia.
 - C) La terapia cognitivo-conductual se usa a menudo en la bulimia.
 - D) La bulimia necesita ingreso con más frecuencia que la anorexia.
-
-📊 Recuerda mirar Ajustes > Uso

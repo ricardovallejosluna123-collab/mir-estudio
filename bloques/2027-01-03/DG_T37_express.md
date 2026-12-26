@@ -74,6 +74,10 @@
 - **Esclerodermia**: mujeres 35-40 · **pirosis +++** · EEI **hipotónico** (relaja bien).
 - **Cáncer**: hombres > 60 · **sólidos primero**, luego líquidos · pérdida de peso.
 
+## ➕ Lo que completa el manual
+- **Disfagia orofaríngea**: la causa más frecuente es el **ICTUS** (accidente cerebrovascular) (MIR 23, 67). También párkinson, miastenia y divertículo de Zenker.
+- **Fármacos en la acalasia**: nitratos, calcioantagonistas, **sildenafilo** y trazodona. Son lo que **menos** funciona: solo en muy ancianos o de puente.
+
 > 🔎 **Detección rápida**
 > - Atragantamiento + tos al tragar + ACV → **disfagia orofaríngea**
 > - Disfagia a líquidos y sólidos + regurgitación + pérdida de peso, **sin pirosis** → **acalasia** → endoscopia + **manometría**
@@ -128,5 +132,3 @@
 - B) Nifedipino antes de las comidas.
 - C) Miotomía de Heller laparoscópica.
 - D) Dilataciones con bujías cada 6 meses.
-
-📊 Recuerda mirar Ajustes > Uso

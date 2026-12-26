@@ -108,6 +108,13 @@ Demasiadas bacterias en el **intestino delgado**.
 - **Tratamiento**: no quitar los lácteos sin diagnóstico (muchos tienen SII). Reducir raciones, mejor **fermentados, quesos y sin lactosa**; comprimidos de lactasa.
 - Tras una gastroenteritis puede faltar lactasa **unas semanas** (se recupera).
 
+## ➕ Lo que completa el manual
+- **4 mecanismos de la diarrea** (MIR 19, 84): **osmótica** (algo atrae agua) · **secretora** (el intestino la suelta) · **motora** (va muy rápido) · **exudativa** (sale sangre, moco y pus).
+- **Whipple avanzado**: además de articulaciones, **cerebro** (demencia, no mueve bien los ojos), **corazón** y **pleura**.
+- **Lactosa**: reintroducir los lácteos **poco a poco** hasta encontrar su límite. Mejor yogur, queso y leche sin lactosa.
+- **Colitis microscópica** que no responde a la budesonida: azatioprina o anti-TNF (anticuerpos contra el factor de necrosis tumoral).
+- **Diarrea aguda, ingresar si**: sangre, no tolera líquidos, deshidratado, sepsis, **> 70 años**, fiebre alta que no cede o enfermedad de base.
+
 > 🔎 **Detección rápida**
 > - Diarrea que **cede con el ayuno** → **osmótica** · no cede, heces enormes → **secretora**
 > - Mujer > 60 + diarrea acuosa crónica + IBP/ISRS + **colonoscopia normal** → **colitis microscópica** → biopsias → **budesonida**
@@ -169,5 +176,3 @@ Demasiadas bacterias en el **intestino delgado**.
 - B) Dieta sin gluten estricta de por vida.
 - C) Claritromicina con etambutol y rifabutina durante 12 meses o más.
 - D) Corticoides orales en pauta descendente.
-
-📊 Recuerda mirar Ajustes > Uso

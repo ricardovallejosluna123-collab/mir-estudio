@@ -84,6 +84,9 @@ Todos tenemos **cojinetes hemorroidales** (ayudan a la continencia fina). Son en
 - Más **complejas**, **recidivan** y son difíciles de tratar → ser **conservador**.
 - 👉 **Primero tratar la EII** (metronidazol, **infliximab**, inmunosupresores) + **SETÓN** que no corta. **No fistulotomía**.
 
+## ➕ Lo que completa el manual
+- **Hemorroides**: todos tenemos **almohadillas** de vasos en el ano que ayudan a cerrar. Son enfermedad solo cuando **se salen, sangran o duelen**. Las favorecen el estreñimiento, la edad y el embarazo.
+
 > 🔎 **Detección rápida**
 > - Sangre roja brillante sin dolor → **hemorroides internas**
 > - Bulto azulado muy doloroso de 2 días → **hemorroide externa trombosada** → < 72 h: **cirugía**
@@ -148,5 +151,3 @@ Todos tenemos **cojinetes hemorroidales** (ayudan a la continencia fina). Son en
 - B) Extirpación quirúrgica del trombo.
 - C) Hemorroidectomía programada en 3 meses.
 - D) Esclerosis de la hemorroide.
-
-📊 Recuerda mirar Ajustes > Uso

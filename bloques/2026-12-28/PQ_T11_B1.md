@@ -1,4 +1,4 @@
-# PQ T11 · Bloque 1/1 (Top 04) · Hoy: 2/4
+# PQ T11 · Bloque 1/1 (Top 04) · Hoy: 1/2
 **Trastornos mentales orgánicos: delirium, pseudodemencia y síntomas conductuales de la demencia** · Manual PQ (Psiquiatría) págs. 71-73 · 9 preguntas del Libro Gordo (8 distintas: una se repitió en 2019 y 2020)
 🔮 **Predictor 2027** · T11: 9 preguntas en 10 años, cayó en 7 de 10 · probabilidad de al menos 1 en 2027 ≈ 54 %
 
@@ -89,6 +89,21 @@ Falla el metabolismo de la neurona y se desordenan los mensajeros:
 - Tratamiento: **1.º medidas conductuales y del entorno**.
 - Si hay **psicosis o agitación grave** → antipsicóticos atípicos a dosis bajas: **RISPERIDONA**, el **único con indicación aprobada** en España (MIR 20, 84). También quetiapina o aripiprazol.
 
+## ➕ Lo que completa el manual
+- **DELIRIUM no es DELIRIO** 🎯. **Delirium** = el **cerebro falla de golpe**: conciencia y atención caídas. **Delirio** = una **idea falsa** que nadie le quita (psicosis). En el delirium **puede** haber delirios, pero no son lo que lo define.
+- **Ilusión** = ve algo real y lo confunde (el perchero es un hombre). **Alucinación** = ve algo que **no está**.
+- Se sobresalta mucho con **estímulos bruscos** (MIR). La afectividad es de miedo; en la demencia es **lábil** (cambia de llanto a risa).
+- **Memoria**: en la pseudodemencia falla la **reciente y la antigua** por igual; en la demencia, al principio, solo la **reciente**.
+- **Privación de sueño**: la depresión **mejora**; la demencia **empeora** (MIR).
+- Hay demencias que **empiezan con depresión**: mejoran algo con el antidepresivo, pero **siguen avanzando**.
+
+> 💊 **Fármacos de las preguntas**
+> - **Sulpirida**: un **antipsicótico** que se receta para el mareo. En un anciano, **confunde y adormece**.
+> - **Escitalopram**: **ISRS** (inhibidor de la recaptación de serotonina), para la depresión.
+> - **Trazodona**: antidepresivo que da **sueño**.
+> - **-AZEPAM** (loraz**epam**): benzodiacepina. **-IDONA** (risper**idona**): antipsicótico.
+> - **Oxibutinina**: para la incontinencia. **Biperideno**: para el párkinson. Los dos, **anticolinérgicos**.
+
 > 🔎 **Detección rápida**
 > - Anciano + infección + **de golpe** + alucinaciones visuales + peor de noche → **DELIRIUM**
 > - ¿Qué lo separa de la demencia? → **FLUCTUACIÓN de la conciencia y la atención**
@@ -165,5 +180,3 @@ Falla el metabolismo de la neurona y se desordenan los mensajeros:
 - B) Lorazepam.
 - C) Risperidona.
 - D) Trazodona.
-
-📊 Recuerda mirar Ajustes > Uso
