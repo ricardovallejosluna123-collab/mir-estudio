@@ -1,0 +1,38 @@
+PAQUETE DE COMPLEMENTOS PARA LA LAPTOP - 26 dic 2026
+=====================================================
+
+ANTES DE EMPEZAR
+1. En la PC de casa: abre Anki, pulsa Sincronizar y ciérralo.
+2. En la laptop: abre Anki y pulsa Sincronizar. Espera a que termine.
+
+INSTALAR (2 minutos)
+1. Descomprime este zip en una carpeta (clic derecho > Extraer todo).
+2. En Anki: Herramientas > Complementos > Instalar desde archivo...
+3. Entra en la carpeta, pulsa Ctrl+E para elegir los 8 archivos a la vez y abre.
+4. Si pregunta si confías en ellos, acepta.
+5. Cierra Anki y vuelve a abrirlo.
+
+Si ya tenías alguno, se actualiza solo. No pierdes la clave de la nube,
+las estadísticas ni tus ajustes.
+
+QUÉ LLEVA
+1 Importador de Claude     Herramientas > Importar archivos de Claude
+2 Anki Viaje               mandar el mazo al iPhone y recoger los repasos
+3 Temporizador MIR         25 segundos por tarjeta
+4 Cronómetro MIR           tiempo real por asignatura
+5 Modo concentración       Ctrl + Mayús + C (también para los bloques)
+6 Auditoría MIR            apuntar qué quieres cambiar de una tarjeta
+7 Informe MIR              datos para el análisis del domingo
+8 Mando PS5                repasar con el mando
+
+COMPROBAR QUE FUNCIONA
+- En Herramientas aparecen: Importar archivos de Claude, Anki Viaje,
+  Auditoría, Temporizador, Cronómetro, Modo concentración, Informe y Mando PS5.
+- Abre un mazo: se ve la cuenta atrás de 25 segundos.
+
+IMPORTANTE: EL IPHONE
+Solo UN equipo debe mandar el mazo al iPhone. En el viaje, la LAPTOP:
+- Laptop: Herramientas > Anki Viaje: configurar la nube > MARCA
+  "Mandar también el mazo al iPhone".
+- PC de casa: en el mismo sitio, DESMÁRCALO antes de salir.
+Al volver, al revés.
