@@ -5,7 +5,7 @@ import datetime
 src=open('/home/claude/mir-estudio/analisis/2026-12-26/consola_viaje.py').read()
 def run(tag):
     p='/home/claude/w/a/t.anki2'
-    for f in os.listdir('/home/claude/w/a'): os.remove('/home/claude/w/a/'+f)
+    shutil.rmtree('/home/claude/w/a');os.makedirs('/home/claude/w/a')
     shutil.copy('/home/claude/w/c.anki2',p);os.chmod(p,0o644)
     if os.environ.get('MANANA'):
         import sqlite3;k=sqlite3.connect(p);k.execute('update col set crt=crt-86400');k.commit();k.close()
