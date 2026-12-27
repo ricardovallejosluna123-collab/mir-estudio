@@ -52,7 +52,7 @@ def c2(deck, tag, front, short, bullets=(), img=(), pista=None, det=None, mnemo=
     if recuerda:
         b += '<div style="margin-top:6px">🔁 <b>Recuerda:</b> %s</div>' % esc(recuerda)
     siglas = list(siglas)
-    txt = re.sub('<[^>]+>', ' ', f + ' ' + ' '.join(str(x) for x in (short,) + tuple(bullets) + (pista, det, mnemo, trampa, recuerda) if x))
+    txt = re.sub('<[^>]+>', ' ', f + ' ' + ' '.join(esc(str(x)) for x in (short,) + tuple(bullets) + (pista, det, mnemo, trampa, recuerda) if x))
     defined = ' '.join(k for k, v in siglas)
     for k, v in AUTO.items():
         if re.search(r'(?<![A-Za-zÁÉÍÓÚÑ0-9])' + re.escape(k) + r'(?![A-Za-zÁÉÍÓÚÑ0-9])', txt) and not re.search(r'(?<![A-Za-z])' + re.escape(k) + r'(?![A-Za-z])', defined):

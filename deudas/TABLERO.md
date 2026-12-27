@@ -1,7 +1,7 @@
 # 📌 Tablero de deudas
 _Se genera solo con `control/tablero_deudas.py`. Comprobado en Anki. Fecha: 2026-12-26_
 
-**Tarjetas atrasadas: 13 de 36 bloques en Anki · 2 hechos sin importar · 2 vencidos** · Ginecología: 10 de 32
+**Tarjetas atrasadas: 13 de 36 bloques en Anki · 6 hechos sin importar · 0 vencidos** · Ginecología: 10 de 32
 
 ## 🟡 Mediano plazo (tiene fecha en el Plan)
 | Tema | Bloques | Preguntas MIR | Estudiado | Fecha | Estado |
@@ -11,8 +11,8 @@ _Se genera solo con `control/tablero_deudas.py`. Comprobado en Anki. Fecha: 2026
 | GC T29 · Patología uterina (Top 02) | B1, B2, B3 | – | 19/11 | 18/12 | ✅ En Anki (32; vistas 0 de 32 activas) |
 | GC T19 · Amenorreas (Top 03) | B1, B2 | 10 | 26/11 | 22/12 | ✅ En Anki (24; vistas 0 de 14 activas) |
 | NM T6 · Tromboembolismo pulmonar (Top 05) | B1, B2 | 9 | 23/11 | 23/12 | 📥 Hechas, falta importar |
-| GC T10 · Hipertensión del embarazo (Top 05) | B1, B2 | 6 | 23/11 | 25/12 | 🔴 VENCIDA |
-| GC T5 · Hemorragias del 1.er trimestre (Top 04) | B1, B2 | 6 | 22/11 | 26/12 | 🟠 Toca hoy |
+| GC T10 · Hipertensión del embarazo (Top 05) | B1, B2 | 6 | 23/11 | 25/12 | 📥 Hechas, falta importar |
+| GC T5 · Hemorragias del 1.er trimestre (Top 04) | B1, B2 | 6 | 22/11 | 26/12 | 📥 Hechas, falta importar |
 | GC T5 · Hemorragias del 1.er trimestre (Top 04) | B3 | 6 | 22/11 | 27/12 | ⏳ Pendiente |
 | GC T30 · Cáncer de ovario (Top 06) | B1 | 5 | 23/11 | 27/12 | ⏳ Pendiente |
 | GC T30 · Cáncer de ovario (Top 06) | B2 | 5 | 23/11 | 28/12 | ⏳ Pendiente |
