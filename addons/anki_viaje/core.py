@@ -470,6 +470,52 @@ def pending_answers(results: dict, record: dict) -> list[dict]:
     return results["answers"][record.get("applied", 0):]
 
 
+def ya_en_anki(col: Collection, answers: list[dict]) -> set:
+    """Respuestas que esta colección ya tiene (las recogió este equipo u otro sincronizado).
+
+    Al aplicarlas se guardan con su hora real, así que se reconocen por tarjeta y hora.
+    """
+    out = set()
+    for a in answers:
+        cid, at = int(a["cid"]), int(a.get("at", 0) or 0)
+        if at and col.db.scalar("select 1 from revlog where id = ? and cid = ?", at, cid):
+            out.add((cid, at))
+    return out
+
+
+def registro_para_nube(record: dict) -> dict:
+    """Lo que otro equipo necesita para recoger los repasos de este mazo."""
+    return {k: record[k] for k in ("created", "deck", "count", "expected_reps")}
+
+
+def registro_de_nube(reg: dict | None) -> dict | None:
+    if not isinstance(reg, dict) or not isinstance(reg.get("expected_reps"), dict):
+        return None
+    return {
+        "created": int(reg.get("created", 0)),
+        "deck": reg.get("deck", "MIR"),
+        "count": int(reg.get("count", len(reg["expected_reps"]))),
+        "expected_reps": dict(reg["expected_reps"]),
+        "applied": 0,
+        "skipped": [],
+        "crono": {},
+        "missing_media": [],
+    }
+
+
+def dar_por_hechas(results: dict, record: dict, hechas: set) -> bool:
+    """Si TODO lo pendiente ya está en Anki, pone el registro al día sin aplicar nada."""
+    todo = pending_answers(results, record)
+    if any((int(a["cid"]), int(a.get("at", 0) or 0)) not in hechas for a in todo):
+        return False
+    exp = record["expected_reps"]
+    for a in todo:
+        if str(a["cid"]) in exp:
+            exp[str(a["cid"])] += 1
+    record["applied"] = max(record.get("applied", 0), len(results["answers"]))
+    return True
+
+
 def apply_results(col: Collection, results: dict, record: dict, progress=None) -> dict:
     """Aplica las respuestas con el planificador de Anki (FSRS/SM-2).
 
@@ -490,6 +536,7 @@ def apply_results(col: Collection, results: dict, record: dict, progress=None) -
     }
     newly_skipped_conflict = set()
     newly_missing = set()
+    hechas = ya_en_anki(col, todo)
 
     # si acabas de repasar en el PC, Anki guarda la cola de ese mazo y rechaza
     # respuestas de otras tarjetas («not at top of queue»): guardar una tarjeta
@@ -513,6 +560,10 @@ def apply_results(col: Collection, results: dict, record: dict, progress=None) -
         ease = int(ans["ease"])
         if key in skipped or key not in expected or ease not in RATINGS:
             summary["skipped_answers"] += 1
+            continue
+        if (cid, int(ans.get("at", 0) or 0)) in hechas:
+            # ya la aplicó otro equipo (o este, antes de un corte): nunca dos veces
+            expected[key] += 1
             continue
         try:
             card = col.get_card(cid)
@@ -627,6 +678,16 @@ def merge_cronometro(data: dict, results: dict, record: dict) -> float:
 def pending_notas(results: dict, record: dict) -> list[dict]:
     hechas = record.get("notas", {})
     return [n for n in results.get("notas") or [] if hechas.get(str(n["cid"])) != n["at"]]
+
+
+def notas_ya_en_anki(col: Collection, results: dict, record: dict) -> None:
+    """Da por guardadas las notas que ya están, con el mismo texto, en la tarjeta."""
+    for x in pending_notas(results, record):
+        try:
+            if nota.leer(col.get_card(int(x["cid"])).note())[0] == (x["t"] or "").strip():
+                record.setdefault("notas", {})[str(x["cid"])] = x["at"]
+        except Exception:  # noqa: BLE001
+            continue
 
 
 def apply_notas(col: Collection, results: dict, record: dict) -> int:

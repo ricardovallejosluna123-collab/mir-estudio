@@ -74,8 +74,16 @@ def probar(conf: dict) -> None:
         raise NubeError("Ese repositorio es PÚBLICO. Cámbialo a privado.")
 
 
-def novedades(conf: dict, exports: dict) -> list[tuple[str, str, str]]:
-    """(export_id, sha, texto) de los repasos que cambiaron y salieron de ESTE PC."""
+def _fecha(texto: str) -> int:
+    try:
+        return max((int(a.get("at", 0)) for a in json.loads(texto)["answers"]), default=0)
+    except (ValueError, KeyError, TypeError):
+        return 0
+
+
+def novedades(conf: dict) -> list[tuple[str, str, str, dict | None]]:
+    """(export_id, sha, texto, registro) de los repasos que cambiaron, sea cual sea
+    el equipo que mandó el mazo."""
     r = _get(conf, "/contents/repasos")
     if r is None:
         # carpeta aún sin crear, o repositorio inaccesible: distinguirlo
@@ -84,12 +92,58 @@ def novedades(conf: dict, exports: dict) -> list[tuple[str, str, str]]:
     out = []
     for f in r.json():
         eid, ext = os.path.splitext(f.get("name", ""))
-        if ext != ".json" or eid not in exports or conf.get("vistos", {}).get(eid) == f["sha"]:
+        if ext != ".json" or conf.get("vistos", {}).get(eid) == f["sha"]:
             continue
         c = _get(conf, f"/contents/repasos/{eid}.json", raw=True)
         if c is not None:
-            out.append((eid, f["sha"], c.content.decode("utf-8")))
-    return sorted(out, key=lambda x: exports[x[0]].get("created", 0))
+            out.append((eid, f["sha"], c.content.decode("utf-8"), leer_registro(conf, eid)))
+    return sorted(out, key=lambda x: _fecha(x[2]))
+
+
+# --- registro compartido ----------------------------------------------------
+# registros/<export_id>.json: lo sube el equipo que manda el mazo, para que
+# cualquier otro pueda recoger los repasos. «hechas» = cuántas respuestas aplicó
+# ya un equipo: si a otro le faltan, es que aún no ha sincronizado.
+
+
+def leer_registro(conf: dict, eid: str) -> dict | None:
+    r = _get(conf, f"/contents/registros/{eid}.json", raw=True)
+    if r is None:
+        return None
+    try:
+        d = json.loads(r.content.decode("utf-8"))
+        return d if isinstance(d, dict) else None
+    except ValueError:
+        return None
+
+
+def subir_registro(conf: dict, eid: str, datos: dict, hechas: int = 0, espera: int = 60) -> None:
+    path = f"/contents/registros/{eid}.json"
+    for _ in range(3):
+        g = _get(conf, path)
+        cuerpo, sha = dict(datos), None
+        if g is not None:
+            j = g.json()
+            sha = j["sha"]
+            try:
+                antes = json.loads(base64.b64decode(j.get("content", "")).decode("utf-8"))
+                cuerpo = {**cuerpo, **antes}
+                hechas = max(hechas, int(antes.get("hechas", 0)))
+            except (ValueError, TypeError):
+                pass
+        cuerpo["hechas"] = hechas
+        b = {
+            "message": f"Registro del mazo {eid}",
+            "content": base64.b64encode(json.dumps(cuerpo).encode("utf-8")).decode("ascii"),
+        }
+        if sha:
+            b["sha"] = sha
+        r = _post(conf, path, b, "PUT", espera)
+        if r.status_code in (200, 201):
+            return
+        if r.status_code not in (409, 422):
+            break
+    raise NubeError(f"GitHub no aceptó el registro del mazo (error {r.status_code}).")
 
 
 # --- mazo hacia el iPhone -------------------------------------------------

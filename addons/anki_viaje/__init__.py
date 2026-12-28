@@ -248,6 +248,12 @@ def on_export() -> None:
         reg = core.load_registry(_registry_path())
         reg["exports"][export_id] = record
         core.save_registry(_registry_path(), reg)
+        conf = nube.leer(NUBE)
+        if conf.get("key"):  # si no hay internet, se podrá importar en este equipo
+            datos = core.registro_para_nube(record)
+            mw.taskman.run_in_background(
+                lambda: nube.subir_registro(conf, export_id, datos), lambda f: f.exception(), uses_collection=False
+            )
         mb = size / (1024 * 1024)
         falta = record.get("missing_media") or []
         aviso = (
@@ -501,7 +507,7 @@ def revisar_nube(manual: bool = False, despues=None) -> None:
             on_nube_config()
         return
     _nube_ocupada = True
-    exports = core.load_registry(_registry_path())["exports"]
+    aviso_final = []
 
     def fin() -> None:
         global _nube_ocupada
@@ -524,6 +530,7 @@ def revisar_nube(manual: bool = False, despues=None) -> None:
             elif manual:
                 tooltip("No hay repasos nuevos del iPhone en la nube")
             return
+        aviso_final.append(True)  # hubo algo que mirar
         siguiente(list(nuevos))
 
     def siguiente(cola: list) -> None:
@@ -531,14 +538,31 @@ def revisar_nube(manual: bool = False, despues=None) -> None:
             fin()
             if despues and mw.col:
                 despues()
+            elif manual and aviso_final and aviso_final[-1] is True:
+                tooltip("Tu Anki ya tiene todos los repasos del iPhone")
             return
-        eid, sha, texto = cola.pop(0)
+        eid, sha, texto, compartido = cola.pop(0)
 
         def visto() -> None:
             c = nube.leer(NUBE)
             c.setdefault("vistos", {})[eid] = sha
+            c.get("avisados", {}).pop(eid, None)
             nube.guardar(NUBE, c)
             siguiente(cola)
+
+        def aplicado() -> None:
+            aviso_final.append(False)
+            _marcar_hechas(eid, len(core.ya_en_anki(mw.col, results["answers"])))
+            visto()
+
+        def aviso(txt: str) -> None:
+            """Una sola vez por cada cambio; al pedirlo a mano, siempre."""
+            aviso_final.append(False)
+            c = nube.leer(NUBE)
+            if manual or c.get("avisados", {}).get(eid) != sha:
+                c.setdefault("avisados", {})[eid] = sha
+                nube.guardar(NUBE, c)
+                showWarning(txt, title="Anki Viaje")
 
         try:
             results = core.parse_results(texto)
@@ -548,9 +572,85 @@ def revisar_nube(manual: bool = False, despues=None) -> None:
             fin()
             showWarning(str(e), title="Anki Viaje")
             return
-        _import_results(results, auto=True, al_terminar=visto, al_fallar=fin)
+        respuestas = results["answers"]
+        tiene = core.ya_en_anki(mw.col, respuestas)
+        faltan = len(respuestas) - len(tiene)
+        reg_path = _registry_path()
+        reg = core.load_registry(reg_path)
+        record = reg["exports"].get(eid)
 
-    mw.taskman.run_in_background(lambda: nube.novedades(conf, exports), listo)
+        if faltan and int((compartido or {}).get("hechas", 0)) > len(tiene):
+            # otro equipo ya las aplicó y aquí aún no han llegado
+            aviso(
+                f"Otro de tus equipos ya recogió los repasos del iPhone, pero a este Anki le "
+                f"faltan {faltan}.\n\nPulsa Sincronizar en el otro equipo y después en este. "
+                "Hasta entonces, no repases MIR aquí."
+            )
+            fin()
+            return
+        if not record:
+            record = core.registro_de_nube(compartido)
+            if record:
+                reg["exports"][eid] = record
+                core.save_registry(reg_path, reg)
+        if not record:
+            if not faltan:
+                visto()  # los recogió otro equipo y ya están sincronizados
+                return
+            ultimo = datetime.datetime.fromtimestamp(max(a["at"] for a in respuestas) / 1000)
+            aviso(
+                f"En la nube hay {faltan} repaso(s) del iPhone (último: {ultimo:%d/%m %H:%M}) de un "
+                f"mazo que este Anki no reconoce ({eid}), así que NO están guardados aquí.\n\n"
+                "Siguen a salvo en la nube y en el iPhone. Abre Anki en el equipo que mandó ese "
+                "mazo, sincroniza los dos y vuelve a probar. Mientras, no repases MIR aquí."
+            )
+            siguiente(cola)
+            return
+        core.notas_ya_en_anki(mw.col, results, record)
+        if not core.pending_notas(results, record) and core.dar_por_hechas(results, record, tiene):
+            core.save_registry(reg_path, reg)
+            visto()
+            return
+        _import_results(results, auto=True, al_terminar=aplicado, al_fallar=fin)
+
+    def buscar() -> list:
+        for e, n in list(conf.get("por_marcar", {}).items()):
+            nube.subir_registro(conf, e, {}, n)  # quedó pendiente por falta de internet
+            marcadas.append(e)
+        return nube.novedades(conf)
+
+    marcadas: list = []
+
+    def tras_buscar(fut) -> None:
+        if marcadas:
+            c = nube.leer(NUBE)
+            for e in marcadas:
+                c.get("por_marcar", {}).pop(e, None)
+            nube.guardar(NUBE, c)
+        listo(fut)
+
+    mw.taskman.run_in_background(buscar, tras_buscar)
+
+
+def _marcar_hechas(eid: str, n: int) -> None:
+    """Avisa a los otros equipos de cuántas respuestas de ese mazo ya están aplicadas."""
+    c = nube.leer(NUBE)
+    if not c.get("key") or not n:
+        return
+    c.setdefault("por_marcar", {})[eid] = n
+    nube.guardar(NUBE, c)
+
+    def fin(fut) -> None:
+        try:
+            fut.result()
+        except Exception:  # noqa: BLE001
+            return  # se reintenta en la próxima revisión
+        d = nube.leer(NUBE)
+        if d.get("por_marcar", {}).get(eid) == n:
+            d["por_marcar"].pop(eid)
+            nube.guardar(NUBE, d)
+
+    mw.taskman.run_in_background(lambda: nube.subir_registro(c, eid, {}, n), fin, uses_collection=False)
 
 
 def _mandar_mazo(deck: str, days: int, new: int, auto: bool = False) -> None:
@@ -614,7 +714,12 @@ def _mandar_mazo(deck: str, days: int, new: int, auto: bool = False) -> None:
             else:
                 showInfo(txt + ".\n\nEn el iPhone abre Anki Viaje con internet y toca «Actualizar mazo».", title="Anki Viaje")
 
-        mw.taskman.run_in_background(lambda: nube.subir_mazo(conf, texto, info), listo, uses_collection=False)
+        def mandar() -> None:
+            # primero el registro: ningún mazo sale sin que los otros equipos puedan recogerlo
+            nube.subir_registro(conf, bundle["export_id"], core.registro_para_nube(record))
+            nube.subir_mazo(conf, texto, info)
+
+        mw.taskman.run_in_background(mandar, listo, uses_collection=False)
 
     QueryOp(parent=mw, op=op, success=subir).failure(fallo).with_progress(
         "Preparando el mazo del iPhone…"
@@ -798,7 +903,7 @@ def _setup_menu() -> None:
     mw.form.menuTools.addAction(a1)
     mw.form.menuTools.addAction(a2)
     mw.form.menuTools.addAction(a3)
-    a4 = QAction("Anki Viaje: recoger repasos de la nube ahora", mw)
+    a4 = QAction("Anki Viaje: 🔄 recoger repasos del iPhone ahora", mw)
     a4.triggered.connect(lambda: revisar_nube(manual=True))
     a5 = QAction("Anki Viaje: configurar la nube…", mw)
     a5.triggered.connect(on_nube_config)
