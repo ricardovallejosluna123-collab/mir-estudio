@@ -28,6 +28,11 @@ ul{padding-left:20px;margin:10px 0}li{margin:5px 0}
 #an{margin-top:14px}#an img{width:100%;border-radius:8px;background:#fff;display:block}
 table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;padding:6px 8px;border-bottom:1px solid var(--ln)}
 .tira{display:flex;gap:4px;margin:0 0 12px}.tira i{flex:1;height:6px;border-radius:3px;background:var(--ln)}.tira .a{background:var(--ok)}.tira .b{background:var(--wa)}.tira .c{background:var(--no)}.tira .h{background:var(--ac)}
+/* caja «Pregunta sobre esta imagen» (28 dic) */
+.pq{border-top:1px solid var(--ln);margin-top:18px;padding-top:14px}.pq h3{font-size:17px;margin:0 0 4px}.pq .pm{color:var(--mu);font-size:14px;margin:0 0 10px}
+.pq .chs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}.pq .chs button{font-size:15px;padding:7px 12px}
+.pq textarea{width:100%;min-height:76px;font:inherit;font-size:16px;color:var(--tx);background:var(--bg);border:1px solid #4a5b58;border-radius:8px;padding:10px;resize:vertical}.pq textarea::placeholder{color:var(--mu)}.pq textarea:focus-visible{outline:3px solid var(--ac);outline-offset:1px}
+.pq .hil{display:grid;gap:10px;margin-bottom:12px}.pq .hil:empty{display:none}.pq .yo{font-weight:600}.pq .cl{white-space:pre-wrap;overflow-wrap:anywhere;border-left:3px solid var(--ac);padding-left:12px}.pq .es{min-height:1.4em;color:var(--mu);font-size:14px;margin:6px 0 0}
 </style></head><body><main>
 <header><h1>Pizarra MIR</h1><p id="sub">Reconoce la imagen y señala la lesión</p></header>
 <div class="tira" id="tira"></div>
@@ -83,7 +88,8 @@ function acaba(sinZona,z){fase=3;const nota=z===null?sinZona:(dx&&z===2?2:dx||z=
  v(dx?'Diagnóstico: correcto':'Diagnóstico: era «'+c.ops[c.ok]+'»',dx?1:0);
  if(z!==null)v(z===2?'Zona: la encontraste':z===1?'Zona: cerca. Ajusta más el círculo a la lesión':'Zona: no estaba ahí. Mírala en verde',z===2?1:z===1?2:0);
  const u=document.createElement('ul');c.expl.forEach(t=>{const l=document.createElement('li');l.textContent=t;u.append(l)});f.push(u);$('z').replaceChildren(...f);
- $('ps').textContent='Imagen '+(k+1)+' de '+cola.length+' · Paso 3: así se lee';$('ima').src='img/'+c.id+'_a.jpg';$('an').hidden=false;res.push({c,dx,z,nota});tira();pinta();guarda(dx,z,nota);
+ $('ps').textContent='Imagen '+(k+1)+' de '+cola.length+' · Paso 3: así se lee';$('ima').src='img/'+c.id+'_a.jpg';$('an').hidden=false;res.push({c,dx,z,nota});tira();pinta();guarda(dx,z,nota);const cc=c,mz=z;$('z').append(pqCaja({id:cc.id,dia,getDb:async()=>db,ctx:()=>[cc.asig+' · '+cc.caso,'Se le pidió: '+cc.pide,'Diagnóstico correcto: '+cc.ops[cc.ok]+'. Otras opciones: '+cc.ops.filter((_,q)=>q!==cc.ok).join(' | '),'Explicación: '+cc.expl.join(' '),cc.zonas.length?'Zona correcta (centro, en % desde la izquierda y desde arriba): '+cc.zonas.map(q=>Math.round(q[0]*100)+' %, '+Math.round(q[1]*100)+' %').join(' | '):'','Ricardo marcó «'+cc.ops[cc._e]+'» y su círculo '+(mz===2?'acertó':mz===1?'quedó cerca':mz===0?'no acertó':'no se pidió')+'.'].filter(Boolean).join('\n'),
+  imagenes:async()=>{const b=q=>new Promise((s,n)=>{const g=()=>{const o=document.createElement('canvas'),m=Math.min(1,1500/q.naturalWidth);o.width=q.naturalWidth*m;o.height=q.naturalHeight*m;o.getContext('2d').drawImage(q,0,0,o.width,o.height);o.toBlob(s,'image/jpeg',.9)};if(q.complete&&q.naturalWidth)g();else{q.onload=g;q.onerror=()=>n(0)}});return[await b($('im')),await b($('ima'))]}}));
  $('sg').hidden=false;$('sg').disabled=false;$('sg').textContent=k+1<cola.length?'Siguiente imagen':'Finalizar y ver resultado';$('sg').onclick=()=>{k++;if(k<cola.length){pon();scrollTo(0,0)}else final()}}
 function guarda(d,z,nota){const h=H[c.id]||{veces:0,racha:0,hist:[]},n={dia,veces:h.veces+1,nota,racha:nota===2?h.racha+1:0,hist:h.hist.concat([{dia,dx:d,zona:z,marco:c.ops[c._e]}]).slice(-20),asig:c.asig};H[c.id]=n;
  try{localStorage.setItem('pizarra',JSON.stringify(H))}catch(e){}
@@ -97,9 +103,45 @@ $('bo').onclick=()=>{tr=[];$('sg').disabled=true;pinta()};$('ns').onclick=()=>{t
 $('zm').onclick=()=>{zoom=zoom>1?1:2.2;if(zoom===1){mover=false;$('mv').setAttribute('aria-pressed','false')}$('lz').classList.toggle('dib',fase===2&&!mover);ancho()};
 $('mv').onclick=()=>{mover=!mover;$('mv').setAttribute('aria-pressed',mover);$('lz').classList.toggle('dib',!mover)};
 addEventListener('resize',()=>{if(c&&!$('g').hidden)ancho()});$('im').addEventListener('load',()=>tam());
+/* Caja «Pregunta sobre esta imagen»: Claude responde aquí mismo; cada pregunta queda en la colección «preguntas». */
+const PQ={ant:{},sample:undefined};
+async function pqCarga(db){try{const s=await db.collection('preguntas').get();s.docs.map(d=>d.data()).filter(x=>x&&x.caso&&x.pregunta).sort((a,b)=>a.ts-b.ts).forEach(x=>(PQ.ant[x.caso]=PQ.ant[x.caso]||[]).push(x))}catch(e){}}
+function pqCaja({id,dia,ctx,imagenes,getDb}){
+ const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+ const D=el('section','pq'),hil=el('div','hil'),ta=el('textarea'),es=el('p','es'),chs=el('div','chs'),bar=el('div','bar'),en=el('button','p pri','Preguntar'),st=el('button','','Parar');
+ const lista=PQ.ant[id]=PQ.ant[id]||[],pinta=x=>{const y=el('div','yo','Tú: '+x.pregunta),c=el('div','cl',x.respuesta||'Guardada para verla con Claude en el chat.');hil.append(y,c);return c};
+ lista.forEach(pinta);ta.placeholder='Escribe lo que no te queda claro de esta imagen…';ta.setAttribute('aria-label','Tu pregunta sobre esta imagen');ta.maxLength=1500;es.setAttribute('role','status');st.hidden=true;
+ ['¿Qué es cada parte de la imagen?','¿Por qué el hallazgo está en esa zona?','¿Cómo lo distingo de otros parecidos?'].forEach(t=>{const b=el('button','',t);b.type='button';b.onclick=()=>{ta.value=(ta.value.trim()?ta.value.trim()+' ':'')+t;ta.focus()};chs.append(b)});
+ bar.append(en,st);D.append(el('h3','','✍️ Pregunta sobre esta imagen'),el('p','pm','Claude te responde aquí. Todo queda guardado para repasarlo en el chat y hacer tarjetas.'),hil,chs,ta,bar,es);
+ let ctl=null;
+ en.onclick=async()=>{const p=ta.value.trim();if(!p){es.textContent='Escribe primero tu pregunta.';ta.focus();return}if(ctl)return;
+  ctl=new AbortController();en.disabled=true;es.textContent='';const x={caso:id,dia,ts:Date.now(),pregunta:p,respuesta:''},prev=lista.slice(-4).filter(y=>y.respuesta);lista.push(x);const c=pinta(x);c.textContent='Pensando…';ta.value='';st.hidden=false;
+  const db=await getDb(),guarda=async()=>{if(!db)return false;try{await db.doc('preguntas/'+id+'_'+x.ts).set(JSON.parse(JSON.stringify(x)));return true}catch(e){return false}};
+  let g=await guarda(),fallo='';
+  try{if(PQ.sample===undefined)PQ.sample=window.claude?await claude.use('sample'):null;if(!PQ.sample)throw{code:'no'};
+   const lim=await PQ.sample.limits().catch(()=>null);let ims=[];if(lim&&lim.images)try{ims=(await imagenes()).filter(Boolean).slice(0,lim.images.maxCount)}catch(e){}
+   const T=[{role:'user',content:PQREG+'\n\nDATOS REVISADOS DEL CASO:\n'+ctx()+'\n\n'+(ims.length?'Te adjunto '+(ims.length>1?'dos imágenes: la original y la misma con el hallazgo marcado.':'la imagen del caso.'):'No puedes ver la imagen: responde solo con los datos revisados y dilo.')}];
+   prev.forEach(y=>T.push({role:'user',content:y.pregunta},{role:'assistant',content:y.respuesta}));T.push({role:'user',content:p});
+   const o={cache:false,signal:ctl.signal,onText:({text})=>{c.textContent=text}};if(ims.length)o.images=ims;
+   const r=await PQ.sample(T,o);x.respuesta=r.text;c.textContent=r.text+(r.truncated?'\n\n(Se cortó: pregunta algo más concreto.)':'')}
+  catch(e){const k=e&&e.code;x.respuesta=k==='refused'?'':(e&&e.text)||'';c.textContent=x.respuesta||'Sin respuesta por ahora.';
+   fallo=k==='cancelled'?'Parado.':k==='rate_limited'?'Llegaste al límite de uso por ahora.':k==='not_granted'?'No diste permiso para usar Claude en esta página.':k==='no'||k==='not_declared'||k==='sampling_disabled'||k==='capability_disabled'?'Claude no está disponible aquí.':'No se pudo responder. Vuelve a intentarlo.'}
+  g=await guarda()||(!x.respuesta&&g);es.textContent=(fallo?fallo+' ':'')+(g?(fallo?'Tu pregunta quedó guardada: dile a Claude en el chat que la mire.':'Guardado.'):'⚠️ No se guardó en la nube: copia tu pregunta en el chat.');
+  ctl=null;en.disabled=false;st.hidden=true};
+ st.onclick=()=>ctl&&ctl.abort();return D}
+const PQREG=`Eres el profesor de Ricardo, médico de Perú que prepara el examen MIR. Acaba de hacer un ejercicio: rodear un hallazgo en una imagen médica y elegir el diagnóstico. Responde a su pregunta sobre ESA imagen.
+Reglas:
+- Español sencillo, frases cortas, como máximo 200 palabras. Una idea por línea, empezando por «- ». Sin asteriscos, almohadillas ni tablas.
+- Sitúa cada estructura con referencias de la propia imagen (arriba, abajo, a la derecha, junto a qué, de qué color se ve) para que pueda encontrarla.
+- Explica el porqué: qué es, por qué se ve así y qué detalle descarta las otras opciones.
+- Los DATOS REVISADOS mandan. Si la imagen no permite asegurar algo, dilo; no inventes estructuras ni hallazgos.
+- Define cada sigla la primera vez. Di «tipo de cáncer», nunca «estirpe».
+- Acaba con una línea que empiece por «Truco: » para reconocerlo en el examen.
+- Es material de estudio, no un paciente real.`;
+
 let ya=false;const empieza=()=>{if(!ya){ya=true;tanda()}};
 try{H=JSON.parse(localStorage.getItem('pizarra')||'{}')}catch(e){H={}}
 setTimeout(empieza,4000);
-(async()=>{try{db=window.claude&&await claude.use('db');if(db){const s=await col().get();s.docs.forEach(d=>{const x=d.data(),l=H[d.id];if(!l||x.veces>=l.veces)H[d.id]=JSON.parse(JSON.stringify(x))})}else $('av').textContent='Tus resultados se guardan solo en este dispositivo.'}catch(e){db=null;$('av').textContent='Tus resultados se guardan solo en este dispositivo.'}empieza()})();
+(async()=>{try{db=window.claude&&await claude.use('db');if(db){const s=await col().get();s.docs.forEach(d=>{const x=d.data(),l=H[d.id];if(!l||x.veces>=l.veces)H[d.id]=JSON.parse(JSON.stringify(x))});pqCarga(db)}else $('av').textContent='Tus resultados se guardan solo en este dispositivo.'}catch(e){db=null;$('av').textContent='Tus resultados se guardan solo en este dispositivo.'}empieza()})();
 })();
 </script></body></html>

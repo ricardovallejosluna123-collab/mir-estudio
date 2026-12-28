@@ -1,0 +1,5 @@
+/* caja «Pregunta sobre esta imagen» (28 dic) */
+.pq{border-top:1px solid var(--ln);margin-top:18px;padding-top:14px}.pq h3{font-size:17px;margin:0 0 4px}.pq .pm{color:var(--mu);font-size:14px;margin:0 0 10px}
+.pq .chs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}.pq .chs button{font-size:15px;padding:7px 12px}
+.pq textarea{width:100%;min-height:76px;font:inherit;font-size:16px;color:var(--tx);background:var(--bg);border:1px solid #4a5b58;border-radius:8px;padding:10px;resize:vertical}.pq textarea::placeholder{color:var(--mu)}.pq textarea:focus-visible{outline:3px solid var(--ac);outline-offset:1px}
+.pq .hil{display:grid;gap:10px;margin-bottom:12px}.pq .hil:empty{display:none}.pq .yo{font-weight:600}.pq .cl{white-space:pre-wrap;overflow-wrap:anywhere;border-left:3px solid var(--ac);padding-left:12px}.pq .es{min-height:1.4em;color:var(--mu);font-size:14px;margin:6px 0 0}
