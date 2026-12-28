@@ -8,3 +8,5 @@ Teóricas: 1 tolerancia (más dosis, mismo efecto), abstinencia (cuadro al retir
 ## Marcas: 20,148 · 26,60 · 22,27 · genéticos (MIR) · muerte > 3-4 g/l (MIR) · black out (MIR).
 ## Tarjetas previstas (~12): definiciones (tolerancia/abstinencia/dependencia) · sin abstinencia: fenciclidina y alucinógenos · desintoxicación vs deshabituación · pupilas por droga (caso 11) · etapas del cambio + postcontemplación (casos 7 y 10) · consumo de riesgo 20/10 g y UBE · comorbilidad alta (MIR 26, 60) · genética/personalidad · metabolismo ADH/ALDH + disulfiram · NADH → hipoglucemia (MIR 22, 27) · alcoholemia por niveles · idiosincrásica vs black out (caso 12) · DSM-5.
 ## Siguiente: B2 (complicaciones y abstinencia del alcohol, 2022 #93 y 2024 #48), B3 el mismo día; T10 B4 el 3 ene.
+
+## 28 dic: movido desde 2027-01-02 y comparado línea a línea con el manual; añadidos: 2 fases y diuresis, primario/secundario, acetato/úrico/GGT-VCM (opciones de la 8), cannabis-esquizofrenia (9), fenciclidina e inhalantes. El tratamiento de la intoxicación va en el B2. B4 SIN preparar.

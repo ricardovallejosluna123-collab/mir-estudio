@@ -1,7 +1,7 @@
 # 📌 Tablero de deudas
-_Se genera solo con `control/tablero_deudas.py`. Comprobado en Anki. Fecha: 2026-12-27_
+_Se genera solo con `control/tablero_deudas.py`. Comprobado en Anki. Fecha: 2026-12-28_
 
-**Tarjetas atrasadas: 18 de 36 bloques en Anki · 0 hechos sin importar · 0 vencidos** · Ginecología: 14 de 32
+**Tarjetas atrasadas: 20 de 36 bloques en Anki · 0 hechos sin importar · 0 vencidos** · Ginecología: 16 de 32
 
 ## 🟡 Mediano plazo (tiene fecha en el Plan)
 | Tema | Bloques | Preguntas MIR | Estudiado | Fecha | Estado |
@@ -10,13 +10,13 @@ _Se genera solo con `control/tablero_deudas.py`. Comprobado en Anki. Fecha: 2026
 | CD T13 · Cardiopatías congénitas (Top 09) | B1, B2 | – | 30/11 | 17/12 | ✅ En Anki (23; vistas 14 de 23 activas) |
 | GC T29 · Patología uterina (Top 02) | B1, B2, B3 | – | 19/11 | 18/12 | ✅ En Anki (32; vistas 0 de 32 activas) |
 | GC T19 · Amenorreas (Top 03) | B1, B2 | 10 | 26/11 | 22/12 | ✅ En Anki (24; vistas 0 de 14 activas) |
-| NM T6 · Tromboembolismo pulmonar (Top 05) | B1, B2 | 9 | 23/11 | 23/12 | ✅ En Anki (31; vistas 9 de 23 activas) |
+| NM T6 · Tromboembolismo pulmonar (Top 05) | B1, B2 | 9 | 23/11 | 23/12 | ✅ En Anki (31; vistas 13 de 23 activas) |
 | GC T10 · Hipertensión del embarazo (Top 05) | B1, B2 | 6 | 23/11 | 25/12 | ✅ En Anki (19; vistas 0 de 14 activas) |
 | GC T5 · Hemorragias del 1.er trimestre (Top 04) | B1, B2 | 6 | 22/11 | 26/12 | ✅ En Anki (22; vistas 0 de 14 activas) |
-| GC T5 · Hemorragias del 1.er trimestre (Top 04) | B3 | 6 | 22/11 | 27/12 | 🟠 Toca hoy |
-| GC T30 · Cáncer de ovario (Top 06) | B1 | 5 | 23/11 | 27/12 | 🟠 Toca hoy |
-| GC T30 · Cáncer de ovario (Top 06) | B2 | 5 | 23/11 | 28/12 | ⏳ Pendiente |
-| GC T2 · Diagnóstico prenatal (Top 08) | B1 | 5 | 24/11 | 28/12 | ⏳ Pendiente |
+| GC T5 · Hemorragias del 1.er trimestre (Top 04) | B3 | 6 | 22/11 | 27/12 | ✅ En Anki (9; vistas 0 de 7 activas) |
+| GC T30 · Cáncer de ovario (Top 06) | B1 | 5 | 23/11 | 27/12 | ✅ En Anki (11; vistas 0 de 7 activas) |
+| GC T30 · Cáncer de ovario (Top 06) | B2 | 5 | 23/11 | 28/12 | 🟠 Toca hoy |
+| GC T2 · Diagnóstico prenatal (Top 08) | B1 | 5 | 24/11 | 28/12 | 🟠 Toca hoy |
 | GC T2 · Diagnóstico prenatal (Top 08) | B2 | 5 | 25/11 | 29/12 | ⏳ Pendiente |
 | GC T12 · Parto pretérmino (Top 09) | B1 | 5 | 25/11 | 29/12 | ⏳ Pendiente |
 | GC T12 · Parto pretérmino (Top 09) | B2, B3 | 5 | 25/11 | 31/12 | ⏳ Pendiente |
@@ -35,9 +35,9 @@ _Se genera solo con `control/tablero_deudas.py`. Comprobado en Anki. Fecha: 2026
 - **Depurar tarjetas antiguas repetidas (4 partes)** · 29/12 · lo hace: Claude. 1/4 tocaba el 26 dic.
 - **2 tarjetas de insuficiencia cardiaca con el corte antiguo (nid 1795761729748 y 1796442749551)** · sin fecha · lo hace: Ricardo (dar su OK)
 - **Mini simulacro 3 (25 preguntas, 5 de imagen)** · sin fecha · lo hace: Ricardo. Cargado desde el 23 dic; falta ponerle fecha.
-- **Dar cupo de nuevas a Dermatología y Otorrino (hoy a 0)** · 27/12 · lo hace: Los dos
+- **Dar cupo de nuevas a Dermatología y Otorrino (hoy a 0)** · 27/12 · lo hace: Los dos 🔴 VENCIDA
 
 ## 🔵 Largo plazo
 - **Reactivar las tarjetas en reserva, poco a poco y por Top** · 1/6 · lo hace: Claude
 
-En reserva ahora mismo: 380 tarjetas.
+En reserva ahora mismo: 392 tarjetas.

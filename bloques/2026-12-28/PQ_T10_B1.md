@@ -5,12 +5,14 @@
 **Siglas del bloque**
 - **SNC**: sistema nervioso central · **DSM-5**: manual diagnóstico de la Asociación Americana de Psiquiatría, 5.ª edición
 - **ADH**: alcohol deshidrogenasa · **ALDH**: acetaldehído deshidrogenasa · **NADH / NAD+**: cofactor reducido / oxidado (el «transportador» de electrones)
+- **GGT / VCM**: gamma-glutamil transferasa (enzima del hígado) / volumen corpuscular medio (tamaño del glóbulo rojo)
 - **UBE**: unidad de bebida estándar (= 10 g de alcohol) · **LSD**: dietilamida del ácido lisérgico (un alucinógeno)
 - **MIR** entre paréntesis = año y número de pregunta
 
 **📏 Valores a mano**
 - **Consumo de riesgo**: **20 g/día** en hombres y **10 g/día** en mujeres (1 UBE = 10 g)
 - **Alcoholemia**: **0,5 g/l** = límite legal para conducir · **> 3-4 g/l** = coma y muerte
+- **Frecuencia respiratoria** normal: 12-20 por minuto
 
 > 🔁 **Repaso del T4 de Psiquiatría (ansiedad)**: las **benzodiacepinas** son depresoras del SNC como el alcohol. Por eso **se potencian** (peligro de depresión respiratoria) y por eso **la benzodiacepina trata la abstinencia del alcohol** (lo verás en el B2).
 
@@ -36,6 +38,9 @@
 - **MIDRIASIS** → **estimulantes** (cocaína, anfetaminas, éxtasis), **fenciclidina** y **alucinógenos**
 - **Medias** → alcohol, cannabis, inhalantes
 
+- 📝 **Fenciclidina** («polvo de ángel»): anestésico que «desconecta» de la realidad y excita. **Inhalantes**: pegamentos y disolventes.
+- 📝 **Cannabis de alta potencia**: a **más dosis, más riesgo de esquizofrenia** después (MIR 26, 60). Lo verás a fondo en el B4.
+
 🎮 **Memo**: el **opiáceo** te deja la pupila como **la cabeza de un alfiler** (*pinpoint*); los **estimulantes** te ponen los ojos de **dibujo animado emocionado**, enormes.
 
 ## 3. Etapas del cambio (Prochaska y DiClemente) ⭐⭐ (MIR 20, 148) 📷 [3]
@@ -59,15 +64,21 @@ Las fases por las que pasa alguien que deja una adicción, en círculo:
 
 ## 5. Metabolismo ⭐⭐ (MIR 22, 27)
 - **Depresor del SNC**: **potencia** benzodiacepinas, barbitúricos y antipsicóticos.
-- En el hígado: **etanol → (ADH) → acetaldehído → (ALDH) → acetato**. 💡 El **disulfiram bloquea la ALDH**: se acumula acetaldehído y el paciente se encuentra fatal si bebe.
+- En el hígado: **etanol → (ADH) → acetaldehído → (ALDH) → acetato**. 💡 El **disulfiram bloquea la ALDH**: se acumula acetaldehído y el paciente se encuentra fatal si bebe (por eso se usa para que **no** beba).
+- El **acetato** sale del hígado y se aprovecha **en otros tejidos** (músculo, corazón), no en el propio hígado. *(dato extra)*
 - Este proceso **sube la relación NADH/NAD+** → **INHIBE LA GLUCONEOGÉNESIS** → **hipoglucemia** en el bebedor que no come. 🎯 Es la respuesta correcta del MIR 2022 #27.
-- También da **lactato alto** (el hígado usa menos lactato).
+- También da **lactato alto** (el hígado usa menos lactato). 💡 Ese lactato **compite con el ácido úrico** para salir por el riñón → **sube el ÚRICO** (gota tras la borrachera). 🎯 El MIR te lo da **al revés**. *(dato extra)*
+- **Marcadores de bebedor crónico**: **GGT** y **VCM** altos, **no** la bilirrubina sola.
 
 ## 6. Intoxicación ⭐⭐ 📷 [4]
 📷 [4] **Cuanto más alcohol, más grave**:
 - **0,3-0,5 g/l**: menos atención y reflejos, **desinhibición**.
 - **> 0,5 g/l** (límite legal): náuseas, vómitos, sudor, **marcha inestable**, **disartria, nistagmo**.
 - **> 3-4 g/l**: **depresión respiratoria, coma y MUERTE** (MIR).
+
+**En 2 fases**: 1️⃣ **euforia**, desinhibición, irritabilidad → 2️⃣ **sedación**: sueño, caídas, **hipotermia, hipoglucemia** (MIR).
+- **Orina mucho**: el alcohol frena la **hormona antidiurética**. ⚠️ El manual también la abrevia «ADH», igual que la enzima.
+- El **tratamiento es sintomático** (MIR): lo ves completo en el **B2**.
 
 Dos cuadros especiales:
 - **Intoxicación idiosincrásica**: conducta **muy alterada con amnesia** tras **poquísimo alcohol**, en gente que casi no bebe. Rara si no hay lesión cerebral previa.
@@ -77,6 +88,7 @@ Dos cuadros especiales:
 - Une **abuso y dependencia** en **un solo «trastorno por uso de alcohol»**.
 - Gravedad según los criterios que cumpla: **leve 2-3**, **moderado 4-5**, **grave ≥ 6**.
 - **Quita** los problemas legales como criterio y **añade el *craving*** (deseo de consumir).
+- Clasificación antigua: **primario** (sin enfermedad psiquiátrica previa) o **secundario** (bebe para «automedicarse», p. ej. la ansiedad).
 
 > 🔎 **Detección rápida**
 > - Pupilas puntiformes + somnolencia → **opiáceos** · midriasis + agitación → **estimulantes**
@@ -129,13 +141,13 @@ Dos cuadros especiales:
 - C) Preparación.
 - D) Recaída.
 
-11) *(propia)* Llega a urgencias un hombre de 28 años muy somnoliento, con frecuencia respiratoria de 7 por minuto y pupilas puntiformes. ¿Qué sustancia es la sospecha principal?
+11) *(propia)* Llega a urgencias un hombre de 28 años muy somnoliento, con frecuencia respiratoria de 7 por minuto (normal 12-20) y pupilas puntiformes. ¿Qué sustancia es la sospecha principal?
 - A) Alcohol.
 - B) Cocaína.
 - C) Opiáceos.
 - D) Cannabis.
 
-12) *(propia)* Mujer de 24 años que casi nunca bebe. En una boda toma una copa de vino y, poco después, rompe varios objetos y agrede a un camarero. Al día siguiente no recuerda nada. La alcoholemia era de 0,2 g/l. ¿Cuál es el diagnóstico más probable?
+12) *(propia)* Mujer de 24 años que casi nunca bebe. En una boda toma una copa de vino y, poco después, rompe varios objetos y agrede a un camarero. Al día siguiente no recuerda nada. La alcoholemia era de 0,2 g/l (límite legal 0,5). ¿Cuál es el diagnóstico más probable?
 - A) Intoxicación alcohólica grave.
 - B) Amnesia lacunar o *black out* en una intoxicación habitual.
 - C) Abstinencia alcohólica.
