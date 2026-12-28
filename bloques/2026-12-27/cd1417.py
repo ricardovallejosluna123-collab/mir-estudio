@@ -1,0 +1,55 @@
+# -*- coding: utf-8 -*-
+import sys,re,os; RAIZ='/home/claude/mir-estudio'; sys.path[:0]=[RAIZ+'/herramientas']
+from lib2 import *
+import lib2
+lib2.AUTO.update({"TVP":"trombosis venosa profunda","TEP":"tromboembolismo pulmonar","HBPM":"heparina de bajo peso molecular (enoxaparina)","INR":"medida del efecto del acenocumarol (objetivo 2-3)","ITB":"índice tobillo-brazo; normal 0,9-1,4","TC":"tomografía computarizada"})
+V="MIR::Cardiologia::(Top 14) T14 Enfermedades de las venas y linfaticos::B01 Venas y linfaticos"
+C="MIR::Cardiologia::(Top 17) T17 Tumores cardiacos::B01 Tumores cardiacos"
+TV="CD_T14 B1";TC="CD_T17 B1";RS=" reserva suspender_claude"
+# ACTIVAS
+case(V,TV+" caso fallo","Caso (MIR 2024 #177, reescrita) · Mujer de 73 años con una TVP de las venas gemelares, sin embolia pulmonar y con la función renal normal. Vas a darla de alta. ¿Qué fármaco es el menos adecuado para empezar, si se da solo?",
+ ["A) Apixabán","B) Enoxaparina","C) Fondaparinux","D) Acenocumarol"],"D) ACENOCUMAROL: solo, los primeros días FAVORECE el trombo.",
+ ["Paso 1: trombosis confirmada → hay que anticoagular desde el PRIMER día","Paso 2: preguntan el MENOS adecuado y «si se da SOLO»","Paso 3: el acenocumarol frena la vitamina K; lo primero que baja es la proteína C, un anticoagulante natural. Se empieza con heparina y se añade después (INR 2-3)","A) fue tu respuesta: es justo el DE ELECCIÓN. «-xabán» frena el factor Xa desde la primera dosis","B) se descarta: «-parina», actúa enseguida","C) se descarta: inyectado, frena solo el Xa, también enseguida"],img=["CD_T14_anticoagulantes.png"],
+ pista="«Menos adecuado», «falso», «excepto» → rodéalo ANTES de leer las opciones.")
+c2(V,TV+" repe","Sospecha de TVP en la pierna: ¿qué prueba pides primero si la probabilidad es BAJA y cuál si es ALTA? ¿Qué se ve en la buena? (MIR 2019 #223 y MIR 2026 #202)","BAJA → DÍMERO D. ALTA → directo a la ECOGRAFÍA DOPPLER.",
+ ["Dímero D normal: < 500 ng/ml. Negativo + probabilidad baja = DESCARTADA","Dímero D positivo: NO diagnostica, obliga a pedir la ecografía","Ecografía: se ve el trombo y la vena NO se aplasta al comprimir","Clínica: pierna hinchada, caliente y dolorosa, de UN SOLO lado; lo más frecuente es el dolor","El signo de Homans (dolor al doblar el pie hacia arriba) no es fiable"],img=["CD_T14_TVP.png"],
+ trampa="«Dímero D positivo confirma la trombosis» → falso: solo sirve para DESCARTAR.")
+case(V,TV+" caso duda","Caso (MIR 2023 #125, reescrita) · Mujer de 40 años, nadadora de competición. Lleva 3 días con el brazo derecho hinchado y pesado, y se le marcan las venas del pecho. ¿Cuál es la primera prueba?",
+ ["A) Ecografía doppler del brazo","B) Flebografía con contraste","C) Radiografía de la muñeca","D) Electromiograma del brazo"],"A) ECOGRAFÍA DOPPLER: es un síndrome de PAGET-SCHROETTER.",
+ ["Paso 1: deporte con los brazos en alto + brazo hinchado de golpe = trombo en la vena SUBCLAVIA","Paso 2: las venas del pecho se dilatan porque la sangre busca otro camino","Por qué ahí: la vena se daña entre la clavícula y la 1.ª costilla","B) se descarta: también ve el trombo, pero es invasiva y está EN DESUSO","C) se descarta: no explica un brazo entero hinchado","D) se descarta: mira nervio y músculo; no hay hormigueo ni debilidad","TC: si hay dudas o para ver el hueso. La causa más frecuente de TVP en el brazo es un CATÉTER"],
+ pista="Nadadora o lanzador + brazo hinchado → PAGET-SCHROETTER.")
+case(V,TV+" caso duda","Caso · Mujer de 68 años con varices antiguas. Úlcera por encima del maléolo interno, poco dolorosa, con la piel de alrededor marrón. Pulsos normales e índice tobillo-brazo 1,1 (normal 0,9-1,4). ¿Qué tratamiento es el fundamental?",
+ ["A) Vendaje compresivo y pierna en alto","B) Angioplastia con stent de la arteria","C) Amputación de los dedos afectados","D) Prostaglandinas intravenosas"],"A) COMPRESIÓN y pierna en alto: es una úlcera VENOSA.",
+ ["VENOSA: maléolo INTERNO, casi indolora, piel OCRE, CON pulsos","ARTERIAL: DEDOS del pie, muy dolorosa, piel fría y pálida, SIN pulsos","Piel ocre: las válvulas rotas suben la presión, salen glóbulos rojos y su hierro (hemosiderina) tiñe la piel","B) se descarta: la arteria está bien (pulsos e índice normales)","C) se descarta: los dedos están sanos","D) se descarta: dilatan los vasos en la isquemia arterial que no se puede operar"],img=["CD_T14_ulceras.png"],
+ pista="Antes de comprimir, mira el índice tobillo-brazo: con una arteria mala (< 0,9), la venda EMPEORA la pierna.")
+case(C,TC+" caso duda azar","Caso (MIR 2025 #98, reescrita) · Chica de 17 años, cansada desde hace un mes. Se desmaya haciendo deporte. Al llegar tiene hemiplejia derecha, dolor abdominal intenso con lactato de 6 mmol/l (normal < 2), y los dos pies fríos y sin pulso. No tiene fiebre y los hemocultivos son negativos. ¿Qué sospechas?",
+ ["A) Rotura de un aneurisma cerebral","B) Disección de la aorta descendente","C) Mixoma de la aurícula izquierda","D) Bloqueo auriculoventricular completo"],"C) MIXOMA de la aurícula izquierda.",
+ ["Paso 1: hemiplejia = arteria del CEREBRO tapada","Paso 2: dolor abdominal + lactato alto = arteria del INTESTINO tapada","Paso 3: pies fríos sin pulso = arterias de las PIERNAS tapadas","Paso 4: varios sitios A LA VEZ → los trozos salen del corazón IZQUIERDO","Paso 5: cansancio de un mes + desmayo con el esfuerzo = síntomas generales + obstrucción. Tríada completa","A) se descarta: solo explica el cerebro","B) se descarta: empieza DESPUÉS de las arterias del cerebro, no da hemiplejia","D) se descarta: da desmayo, pero no suelta émbolos","Endocarditis: también emboliza, pero aquí no hay fiebre y los hemocultivos son negativos"],
+ pista="Embolias en VARIOS sitios + desmayo + SIN infección → MIXOMA.")
+c2(C,TC+" imagen","Ecocardiograma de una mujer de 50 años con disnea que cambia con la postura. ¿Qué se ve, qué es y cómo se trata?","Una BOLA blanca en la AURÍCULA IZQUIERDA, pegada al tabique: MIXOMA. CIRUGÍA.",
+ ["Cómo leerla: la punta del corazón está arriba y las aurículas abajo; la izquierda del paciente queda a la DERECHA de la imagen","La bola está junto a la válvula mitral, colgada del tabique","Tríada: OBSTRUYE (síncope, disnea) + EMBOLIZA + síntomas GENERALES (fiebre, cansancio)","75 % en la aurícula izquierda; mujer de unos 50 años; benigno","Soplo DIASTÓLICO en la punta, como una estenosis mitral, pero cambia con la POSTURA"],fimg=["CD_T17_fig1_mixoma.png"],img=["CD_T17_fig1_mixoma_anotada.png"],
+ mnemo="De Claude: una BOLA DE DEMOLICIÓN colgada del tabique: al balancearse tapa la mitral y suelta trozos.")
+c2(V,TV+" repe","TVP: ¿cuánto tiempo se anticoagula si hubo una CIRUGÍA, si no hay CAUSA y si se REPITE? ¿Y si NO se puede anticoagular?","CIRUGÍA: 3 meses. SIN causa: 6-12 meses. SE REPITE o la causa sigue: valorar DE POR VIDA. NO se puede: FILTRO de vena cava inferior.",
+ ["Causa que sigue: por ejemplo, un cáncer","El filtro también se usa si repite un TEP estando BIEN anticoagulado","De elección, los directos: apixabán o rivaroxabán (frenan el factor Xa)","Fibrinólisis (disolver el trombo): discutida; joven, trombo alto y de menos de 2 semanas","Prevención en cirugía de cadera o rodilla y en cáncer: HBPM o un directo, caminar pronto y medias"],
+ pista="TVP + hemorragia cerebral → FILTRO en la vena cava inferior.")
+# RESERVA
+c2(V,TV+RS,"Los anticoagulantes por su APELLIDO: ¿dónde actúan -XABÁN, -PARINA, FONDAPARINUX y -CUMAROL?","-XABÁN: factor Xa. -PARINA: potencia la antitrombina, sobre todo contra el Xa. FONDAPARINUX: solo el Xa. -CUMAROL: vitamina K.",
+ ["Apixabán y rivaroxabán: pastilla, acción directa","Enoxaparina (HBPM) y fondaparinux: inyectados","Acenocumarol: bajan los factores II, VII, IX y X; tarda días y se controla con el INR (2-3)","El ácido acetilsalicílico NO es anticoagulante: actúa en las PLAQUETAS"],img=["CD_T14_anticoagulantes.png"])
+c2(V,TV+RS+" repe","TVP: ¿dónde EMPIEZA, qué 3 cosas la favorecen y cómo se llaman las formas masivas AZUL y BLANCA? (MIR 2018 #74)","Empieza en la PANTORRILLA (plexos del sóleo). Tríada de VIRCHOW. AZUL: flegmasia CERULEA. BLANCA: flegmasia ALBA.",
+ ["Virchow: sangre QUIETA + pared DAÑADA + sangre ESPESA","Cuanto más ARRIBA, más riesgo de TEP; es su causa más frecuente","La imita la rotura de un quiste de BAKER (detrás de la rodilla)","Venas profundas: llevan el 80 % de la sangre; al taparse dan edema","Venas superficiales (safenas): al inflamarse se ven en la piel, casi sin edema"],img=["CD_T14_fig1_venas_MMII.png"])
+c2(V,TV+RS,"TROMBOFLEBITIS superficial: ¿cómo se reconoce, cómo se trata y qué piensas si es MIGRATORIA?","CORDÓN duro, rojo y doloroso. Pierna en alto, calor y antiinflamatorio. MIGRATORIA: busca un CÁNCER (signo de TROUSSEAU).",
+ ["En el brazo: por medicación en vena. En la pierna: por una variz","No se anticoagula, salvo en la safena mayor CERCA DE LA INGLE","Trousseau: sobre todo páncreas (dato extra)","Ejemplo: fumador de 64 años que ha perdido 8 kg, con flebitis en pierna, brazo y pecho → buscar el tumor"],
+ pista="Flebitis que CAMBIA DE SITIO → CÁNCER.")
+c2(V,TV+RS,"VARICES: ¿por qué salen, cómo se tratan y qué mira cada maniobra (TRENDELENBURG, PERTHES, SCHWARTZ)?","Se rompen las VÁLVULAS y la sangre vuelve atrás. MEDIAS; en las pequeñas, ESCLEROTERAPIA.",
+ ["Válvulas de un solo sentido: están en las safenas y en las perforantes (unen superficiales y profundas)","Medias: sin síntomas o con riesgo quirúrgico","Escleroterapia (inyectar algo que cierra la vena): en varices pequeñas, tan eficaz como operar (MIR)","Complicaciones: varicorragia (sangra) y varicoflebitis (trombo)"],img=["CD_T14_fig2_valvula.png"],
+ mnemo="Del manual: TERNdelenburg → safena inTERNa · Perthes → Permeabilidad del Profundo · Schwartz → Safenas.")
+c2(V,TV+RS,"LINFEDEMA y LINFANGITIS: ¿cómo se reconocen y cuál es su causa típica?","LINFEDEMA: hinchazón DURA, sin fóvea. LINFANGITIS: LÍNEAS ROJAS que suben desde una herida.",
+ ["Sin fóvea: no deja hueco al apretar; piel de naranja","Linfedema de nacimiento: MILROY. En la pubertad: MEIGE","Adquirido: en el mundo, la FILARIASIS; aquí, quitar los ganglios de la AXILA por cáncer de mama","Linfangitis: estreptococo pyogenes → antibiótico"])
+c2(C,TC+RS,"TUMORES DEL CORAZÓN: ¿cuál es el más frecuente, el primario del ADULTO, el del NIÑO y el de la VÁLVULA AÓRTICA?","El más frecuente: METÁSTASIS. ADULTO: MIXOMA. NIÑO: RABDOMIOMA. VÁLVULA AÓRTICA: FIBROELASTOMA.",
+ ["Metástasis: de pulmón y mama; el que MÁS TIENDE a ir al corazón es el MELANOMA","Rabdomioma: varios nódulos en los ventrículos; esclerosis tuberosa (dato extra); puede desaparecer solo → se vigila","Fibroelastoma: pequeño y móvil, como una ANÉMONA de mar; emboliza"],img=["CD_T17_tumores_corazon.png"],
+ trampa="El mixoma es el PRIMARIO más frecuente del adulto, no el tumor más frecuente del corazón.")
+save(RAIZ+'/bloques/2026-12-27/cards_CD_T14T17.json')
+print(len(cards),'activas',len([c for c in cards if 'reserva' not in c[1]+c[2]]))
+for c in cards:
+    for i in re.findall('src="([^"]+)"',c[0]+c[1]):
+        if not os.path.exists(RAIZ+'/media/'+i): print('FALTA',i)

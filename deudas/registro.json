@@ -117,7 +117,8 @@
    "estudiado": "2026-11-22",
    "fecha": "2026-12-27",
    "plazo": "medio",
-   "quien": "Claude"
+   "quien": "Claude",
+   "hechas": "2026-12-28"
   },
   {
    "id": "GC-T30a",
@@ -130,7 +131,8 @@
    "estudiado": "2026-11-23",
    "fecha": "2026-12-27",
    "plazo": "medio",
-   "quien": "Claude"
+   "quien": "Claude",
+   "hechas": "2026-12-28"
   },
   {
    "id": "GC-T30b",
