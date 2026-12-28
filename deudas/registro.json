@@ -355,9 +355,10 @@
    "id": "DM-OR",
    "que": "Dar cupo de nuevas a Dermatología y Otorrino (hoy a 0)",
    "plazo": "medio",
-   "fecha": "2026-12-27",
-   "quien": "Los dos",
-   "estado": "pendiente"
+   "fecha": "2027-01-06",
+   "quien": "Claude",
+   "estado": "pendiente",
+   "nota": "APROBADO por Ricardo el 28 dic: DM 5 + OR 5 al subir a 60 (6 ene, noche). DG 15, GC 13, CD 12, DM 5, OR 5, NM 4, NF 3, PQ 3."
   },
   {
    "id": "RESERVA",
