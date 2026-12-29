@@ -8,3 +8,6 @@ Teóricas: 1 sintomático (hidratar, glucosado, vigilar); agitación → haloper
 ## Tarjetas previstas (~12): intoxicación → haloperidol · Korsakoff (memo Memento) · polineuropatía/demencia tóxica · alucinosis · celotipia · depresión inducida · DT clínica · DT tratamiento (caso 6) · tabla DT vs alucinosis · digestivo (GOT/GPT, 1.ª causa de pancreatitis crónica y cirrosis) · corazón (dilatada, día de fiesta) · sangre/hueso/hormonas.
 
 ## 28 dic: movido desde 2027-01-02 y leído línea a línea con el manual. Lámina corregida (la tabla 3 salía cortada por arriba). Añadido: cuadro de fármacos (todas las opciones), tiamina antes que glucosa y tríada de Wernicke (datos extra), neumonía por aspiración, encefalopatía, reflujo, varices, anticonvulsivantes solo si antecedentes.
+
+## Cobertura de tarjetas (28 dic; 11 = 7 activas + 4 reserva)
+2022 #93 → caso delirium tremens · sintomático (MIR) → caso haloperidol · hipoglucemia (MIR) → B1, niveles · auditivas, insultantes, interpretación delirante, convulsiones (MIR) → alucinosis vs DT · fobia social (MIR) → celotipia · GOT/GPT (MIR) → digestivo · VCM, hipotiroidismo, amenorrea (MIR) → caso 11.
