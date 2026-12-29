@@ -28,6 +28,8 @@ ul{padding-left:20px;margin:10px 0}li{margin:5px 0}
 #an{margin-top:14px}#an img{width:100%;border-radius:8px;background:#fff;display:block}
 table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;padding:6px 8px;border-bottom:1px solid var(--ln)}
 .tira{display:flex;gap:4px;margin:0 0 12px}.tira i{flex:1;height:6px;border-radius:3px;background:var(--ln)}.tira .a{background:var(--ok)}.tira .b{background:var(--wa)}.tira .c{background:var(--no)}.tira .h{background:var(--ac)}
+/* abrir una imagen desde el resumen (28 dic) */
+.ir{width:100%;text-align:left;border:0;background:none;color:var(--ac);text-decoration:underline;text-underline-offset:3px;padding:8px 0}#hoyb{margin-left:auto}td{vertical-align:middle}
 /* repaso y tarjeta (28 dic) */
 .rp{border-top:1px solid var(--ln);margin-top:18px;padding-top:14px}.rp h3{font-size:17px;margin:0 0 8px}.rp .bar{margin-top:0}.rp .bar button{flex:1 1 auto;padding:8px 10px}.rp button[aria-pressed=true]{background:var(--ac);color:var(--act);border-color:var(--ac);font-weight:600}
 .rp input{width:100%;font:inherit;font-size:16px;color:var(--tx);background:var(--bg);border:1px solid #4a5b58;border-radius:8px;padding:10px;min-height:44px;margin-bottom:8px}.rp input::placeholder{color:var(--mu)}.rp input:focus-visible{outline:3px solid var(--ac);outline-offset:1px}.rp p{color:var(--mu);font-size:14px;margin:6px 0 16px}
@@ -37,7 +39,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;p
 .pq textarea{width:100%;min-height:76px;font:inherit;font-size:16px;color:var(--tx);background:var(--bg);border:1px solid #4a5b58;border-radius:8px;padding:10px;resize:vertical}.pq textarea::placeholder{color:var(--mu)}.pq textarea:focus-visible{outline:3px solid var(--ac);outline-offset:1px}
 .pq .hil{display:grid;gap:10px;margin-bottom:12px}.pq .hil:empty{display:none}.pq .yo{font-weight:600}.pq .cl{white-space:pre-wrap;overflow-wrap:anywhere;border-left:3px solid var(--ac);padding-left:12px}.pq .es{min-height:1.4em;color:var(--mu);font-size:14px;margin:6px 0 0}
 </style></head><body><main>
-<header><h1>Pizarra MIR</h1><p id="sub">Reconoce la imagen y señala la lesión</p></header>
+<header><h1>Pizarra MIR</h1><p id="sub">Reconoce la imagen y señala la lesión</p><button id="hoyb" type="button" hidden></button></header>
 <div class="tira" id="tira"></div>
 <div id="g"><div><div class="neg"><div id="ven"><div id="lz"><img id="im" alt="Imagen del caso"><canvas id="cv"></canvas></div></div>
 <div class="bar"><button id="zm">Ampliar</button><button id="mv" aria-pressed="false" hidden>Mover la imagen</button><button id="bo" hidden>Borrar</button></div></div>
@@ -57,7 +59,7 @@ const mez=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+
 const col=()=>db.collection('imagenes');
 const dias=x=>H[x.id]?(T0-Date.parse(H[x.id].dia))/864e5:1e9;
 function prio(x){const h=H[x.id];if(!h)return 1;if(h.vuelve)return h.vuelve<=dia?-1:10;if(h.nota===2)return dias(x)>=(h.racha>=2?30:12)?2:9;return dias(x)>=2?0:8}
-function tanda(){const v=TODOS.filter(x=>x.desde<=dia);let a=mez(v.slice()).sort((x,y)=>prio(x)-prio(y)).slice(0,N);cola=mez(a);k=0;res=[];$('fin').hidden=true;$('fin').replaceChildren();$('g').hidden=false;$('sub').textContent=v.length+' imágenes en el banco · hoy haces una tanda de '+cola.length;pon()}
+function tanda(){const v=TODOS.filter(x=>x.desde<=dia);let a=mez(v.slice()).sort((x,y)=>prio(x)-prio(y)).slice(0,N);cola=mez(a);k=0;res=[];todo=false;boton();$('fin').hidden=true;$('fin').replaceChildren();$('g').hidden=false;$('sub').textContent=v.length+' imágenes en el banco · hoy haces una tanda de '+cola.length;pon()}
 function tira(){$('tira').replaceChildren(...cola.map((x,i)=>{const e=document.createElement('i');e.className=i<res.length?['c','b','a'][res[i].nota]:i===k?'h':'';return e}))}
 function tam(){const cv=$('cv'),r=$('lz').getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);cv.width=Math.max(1,r.width*d);cv.height=Math.max(1,r.height*d);pinta()}
 function ancho(){const v=$('ven').clientWidth,b=Math.min(v,innerHeight*.72*c.w/c.h);$('lz').style.width=Math.round(b*zoom)+'px';$('ven').style.maxHeight=zoom>1?'78vh':'none';$('zm').textContent=zoom>1?'Tamaño normal':'Ampliar';$('mv').hidden=!(zoom>1&&fase===2);tam()}
@@ -85,16 +87,24 @@ function mide(t,Z,w,h){const A=t.map(p=>[p[0]*w,p[1]*h]),xs=A.map(p=>p[0]),ys=A.
   if(!D)D=1;const q=I/Math.min(D,E);if(q>=.5&&D<=E*4.5)m=2;else if(I>0&&(q>=.15||D>E*4.5)||el(cx,cy,1.7))m=Math.max(m,1)}return m}
 window.__mide=mide;
 function corrige(){acaba(null,mide(tr,c.zonas,c.w,c.h))}
-function acaba(sinZona,z){fase=3;const nota=z===null?sinZona:(dx&&z===2?2:dx||z===2?1:0);$('lz').classList.remove('dib');mover=false;$('bo').hidden=true;$('mv').hidden=true;$('ns').hidden=true;
+function acaba(sinZona,z){const nota=z===null?sinZona:(dx&&z===2?2:dx||z===2?1:0),re={c,dx,z,nota,e:c._e,tr};fase=3;res.push(re);tira();guarda(dx,z,nota);pie(re);$('hoyb').hidden=true;
+ $('sg').textContent=k+1<cola.length?'Siguiente imagen':'Finalizar y ver resultado';$('sg').onclick=()=>{k++;if(k<cola.length){pon();scrollTo(0,0)}else final()}}
+function pie({z,nota},rep){$('lz').classList.remove('dib');mover=false;$('bo').hidden=true;$('mv').hidden=true;$('ns').hidden=true;
  [...$('ops').children].forEach((b,j)=>{if(op[j].i===c.ok)b.classList.add('bien');else if(op[j].i===c._e)b.classList.add('mal')});
  const f=[],v=(t,n)=>{const p=document.createElement('p');p.className='ver v'+n;p.textContent=t;f.push(p)};
  v(dx?'Diagnóstico: correcto':'Diagnóstico: era «'+c.ops[c.ok]+'»',dx?1:0);
  if(z!==null)v(z===2?'Zona: la encontraste':z===1?'Zona: cerca. Ajusta más el círculo a la lesión':'Zona: no estaba ahí. Mírala en verde',z===2?1:z===1?2:0);
  const u=document.createElement('ul');c.expl.forEach(t=>{const l=document.createElement('li');l.textContent=t;u.append(l)});f.push(u);$('z').replaceChildren(...f);
- $('ps').textContent='Imagen '+(k+1)+' de '+cola.length+' · Paso 3: así se lee';$('ima').src='img/'+c.id+'_a.jpg';$('an').hidden=false;res.push({c,dx,z,nota});tira();pinta();guarda(dx,z,nota);const cc=c,mz=z;$('z').append(rpCaja(cc,dx,z,nota),pqCaja({id:cc.id,dia,getDb:async()=>db,ctx:()=>[cc.asig+' · '+cc.caso,'Se le pidió: '+cc.pide,'Diagnóstico correcto: '+cc.ops[cc.ok]+'. Otras opciones: '+cc.ops.filter((_,q)=>q!==cc.ok).join(' | '),'Explicación: '+cc.expl.join(' '),cc.zonas.length?'Zona correcta (centro, en % desde la izquierda y desde arriba): '+cc.zonas.map(q=>Math.round(q[0]*100)+' %, '+Math.round(q[1]*100)+' %').join(' | '):'','Ricardo marcó «'+cc.ops[cc._e]+'» y su círculo '+(mz===2?'acertó':mz===1?'quedó cerca':mz===0?'no acertó':'no se pidió')+'.'].filter(Boolean).join('\n'),
+ $('ps').textContent=rep?'Repaso':'Imagen '+(k+1)+' de '+cola.length+' · Paso 3: así se lee';$('ima').src='img/'+c.id+'_a.jpg';$('an').hidden=false;pinta();const cc=c,mz=z;$('z').append(rpCaja(cc,dx,z,nota),pqCaja({id:cc.id,dia,getDb:async()=>db,ctx:()=>[cc.asig+' · '+cc.caso,'Se le pidió: '+cc.pide,'Diagnóstico correcto: '+cc.ops[cc.ok]+'. Otras opciones: '+cc.ops.filter((_,q)=>q!==cc.ok).join(' | '),'Explicación: '+cc.expl.join(' '),cc.zonas.length?'Zona correcta (centro, en % desde la izquierda y desde arriba): '+cc.zonas.map(q=>Math.round(q[0]*100)+' %, '+Math.round(q[1]*100)+' %').join(' | '):'','Ricardo marcó «'+cc.ops[cc._e]+'» y su círculo '+(mz===2?'acertó':mz===1?'quedó cerca':mz===0?'no acertó':'no se pidió')+'.'].filter(Boolean).join('\n'),
   imagenes:async()=>{const b=q=>new Promise((s,n)=>{const g=()=>{const o=document.createElement('canvas'),m=Math.min(1,1500/q.naturalWidth);o.width=q.naturalWidth*m;o.height=q.naturalHeight*m;o.getContext('2d').drawImage(q,0,0,o.width,o.height);o.toBlob(s,'image/jpeg',.9)};if(q.complete&&q.naturalWidth)g();else{q.onload=g;q.onerror=()=>n(0)}});return[await b($('im')),await b($('ima'))]}}));
- $('sg').hidden=false;$('sg').disabled=false;$('sg').textContent=k+1<cola.length?'Siguiente imagen':'Finalizar y ver resultado';$('sg').onclick=()=>{k++;if(k<cola.length){pon();scrollTo(0,0)}else final()}}
-function guarda(d,z,nota){const h=H[c.id]||{veces:0,racha:0,hist:[]},n={dia,veces:h.veces+1,nota,racha:nota===2?h.racha+1:0,hist:h.hist.concat([{dia,dx:d,zona:z,marco:c.ops[c._e]}]).slice(-20),asig:c.asig},lu=(h.luego||[]).filter(d=>d>dia);if(lu.length){n.vuelve=lu[0];if(lu.length>1)n.luego=lu.slice(1)}H[c.id]=n;
+ $('sg').hidden=false;$('sg').disabled=false}
+/* repasar una imagen ya hecha: no cambia la nota */
+function repasa(re){c=re.c;c._e=re.e;dx=re.dx;fase=3;tr=re.tr||[];zoom=1;mover=false;$('fin').hidden=true;$('g').hidden=false;$('hoyb').hidden=true;$('im').src='img/'+c.id+'.jpg';$('ca').textContent=c.caso;op=c.ops.map((t,i)=>({t,i}));
+ $('ops').replaceChildren(...op.map((o,j)=>{const b=document.createElement('button');b.textContent='ABCD'[j]+') '+o.t+(o.i===re.e?'  ← marcaste esta':'');b.disabled=true;return b}));pie(re,true);ancho();$('sg').textContent='Volver al resumen';$('sg').onclick=()=>final();scrollTo(0,0)}
+const deHoy=()=>TODOS.filter(x=>H[x.id]&&H[x.id].dia===dia&&(H[x.id].hist||[]).length).map(x=>{const h=H[x.id],u=h.hist[h.hist.length-1],t=[];for(let i=0;i+1<(h.tr||[]).length;i+=2)t.push([h.tr[i],h.tr[i+1]]);return{c:x,dx:u.dx,z:u.zona,nota:h.nota,e:x.ops.indexOf(u.marco),tr:t}});
+let todo=false;function boton(){const n=deHoy().length;$('hoyb').hidden=!n;$('hoyb').textContent='📖 Repasar lo de hoy ('+n+')'}
+$('hoyb').onclick=()=>{res=deHoy();todo=true;final()};
+function guarda(d,z,nota){const h=H[c.id]||{veces:0,racha:0,hist:[]},n={dia,veces:h.veces+1,nota,racha:nota===2?h.racha+1:0,hist:h.hist.concat([{dia,dx:d,zona:z,marco:c.ops[c._e]}]).slice(-20),asig:c.asig},pa=Math.ceil(tr.length/60)||1,lu=(h.luego||[]).filter(d=>d>dia);if(lu.length){n.vuelve=lu[0];if(lu.length>1)n.luego=lu.slice(1)}if(tr.length)n.tr=tr.filter((_,i)=>i%pa===0).flatMap(q=>[+q[0].toFixed(3),+q[1].toFixed(3)]);H[c.id]=n;
  try{localStorage.setItem('pizarra',JSON.stringify(H))}catch(e){}
  sube('imagenes/'+c.id,n)}
 /* guarda en orden, de una en una */
@@ -110,9 +120,9 @@ function rpCaja(x,dx,z,nota){const el=(t,s)=>{const e=document.createElement(t);
  S.append(el('h3','🔁 ¿Cuándo quieres volver a verla?'),b1,e1,el('h3','📇 Tarjeta de Anki de esta imagen'),no,bt,e2);return S}
 let pend=0,malos=0;function estado(){const t=malos?'⚠️ '+malos+' sin subir a la nube: quedan en este dispositivo. Avísale a Claude.':pend?'Guardando…':'✅ Todo guardado en la nube. Ya puedes cerrar la página.',g=$('gu');$('av').textContent=g||(!malos&&!pend)?'':t;if(g){g.textContent=t;g.style.color=malos?'#ff9d94':'#6fd590'}else if(!malos&&!pend)$('av').textContent='✅ Guardado en la nube'}
 function final(){$('g').hidden=true;const F=$('fin');F.hidden=false;const a=res.filter(r=>r.dx).length,zs=res.filter(r=>r.z!==null),b=zs.filter(r=>r.z===2).length;
- const h=document.createElement('h2');h.style.margin='0 0 6px';h.textContent='Diagnóstico '+a+' de '+res.length+' · Zona '+b+' de '+zs.length;const p=document.createElement('p');p.textContent='Las que no salieron completas vuelven en 2 días. Las acertadas, más adelante. Si elegiste tú la fecha, manda la tuya.';
- const t=document.createElement('table'),fila=(x,e)=>{const r=document.createElement('tr');x.forEach(s=>{const d=document.createElement(e);d.textContent=s;r.append(d)});t.append(r)};fila(['Imagen','Diagnóstico','Zona'],'th');res.forEach(r=>fila([r.c.ops[r.c.ok],r.dx?'Bien':'Fallo',r.z===null?'—':['Fuera','Cerca','Bien'][r.z]],'td'));
- const bt=document.createElement('button');bt.className='pri';bt.style.marginTop='16px';bt.textContent='Otra tanda';bt.onclick=tanda;const gu=document.createElement('p');gu.id='gu';gu.setAttribute('role','status');gu.style.fontWeight='600';F.replaceChildren(h,gu,p,t,bt);estado();tira();scrollTo(0,0)}
+ const h=document.createElement('h2');h.style.margin='0 0 6px';h.textContent=(todo?'Lo de hoy · ':'')+'Diagnóstico '+a+' de '+res.length+' · Zona '+b+' de '+zs.length;const p=document.createElement('p');p.textContent='Toca una imagen para volver a verla con su explicación. Las que no salieron completas vuelven en 2 días. Las acertadas, más adelante. Si elegiste tú la fecha, manda la tuya.';
+ const t=document.createElement('table'),fila=(x,e)=>{const r=document.createElement('tr');x.forEach(s=>{const d=document.createElement(e);d.append(s);r.append(d)});t.append(r)};fila(['Imagen','Diagnóstico','Zona'],'th');res.forEach(r=>{const b=document.createElement('button');b.type='button';b.className='ir';b.textContent=r.c.ops[r.c.ok];b.onclick=()=>repasa(r);fila([b,r.dx?'Bien':'Fallo',r.z===null?'—':['Fuera','Cerca','Bien'][r.z]],'td')});
+ const bt=document.createElement('button');bt.className='pri';bt.style.marginTop='16px';bt.textContent='Otra tanda';bt.onclick=tanda;const gu=document.createElement('p');gu.id='gu';gu.setAttribute('role','status');gu.style.fontWeight='600';F.replaceChildren(h,gu,p,t,bt);estado();if(todo)$('tira').replaceChildren();else tira();if(todo)$('hoyb').hidden=true;else boton();scrollTo(0,0)}
 $('bo').onclick=()=>{tr=[];$('sg').disabled=true;pinta()};$('ns').onclick=()=>{tr=[];acaba(null,0)};
 $('zm').onclick=()=>{zoom=zoom>1?1:2.2;if(zoom===1){mover=false;$('mv').setAttribute('aria-pressed','false')}$('lz').classList.toggle('dib',fase===2&&!mover);ancho()};
 $('mv').onclick=()=>{mover=!mover;$('mv').setAttribute('aria-pressed',mover);$('lz').classList.toggle('dib',!mover)};
