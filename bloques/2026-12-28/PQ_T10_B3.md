@@ -114,14 +114,14 @@
 - D) Clordiacepóxido y disulfiram.
 
 9) *(propia)* Hombre de 45 años que a las 24 horas de dejar de beber hace una crisis convulsiva generalizada, que cede con diazepam intravenoso. El TC (tomografía computarizada) craneal es normal. ¿Qué haces con los antiepilépticos?
-- A) Empezar valproato durante 1 año.
+- A) Empezar valproato oral y mantenerlo durante 1 año.
 - B) Empezar levetiracetam de por vida.
 - C) No necesita antiepiléptico de mantenimiento.
 - D) Empezar fenitoína hasta que deje de beber.
 
 10) *(propia)* Hombre de 50 años en tratamiento con disulfiram que bebe dos cervezas en una boda. Poco después está rojo, con palpitaciones, náuseas y la tensión baja. ¿Qué explica el cuadro?
 - A) Acumulación de acetaldehído por bloqueo de la acetaldehído deshidrogenasa.
-- B) Reacción alérgica grave por hipersensibilidad al propio disulfiram.
+- B) Reacción alérgica grave por hipersensibilidad inmediata al propio disulfiram.
 - C) Un síndrome de abstinencia precipitado.
 - D) Una hipoglucemia por inhibición de la gluconeogénesis.
 
@@ -132,7 +132,7 @@
 - D) Nalmefeno.
 
 12) *(propia)* Para detectar una recaída en un alcohólico que dice no beber, ¿qué marcador es el más útil?
-- A) Volumen corpuscular medio.
+- A) Volumen corpuscular medio (VCM) de los hematíes.
 - B) Gamma-glutamil transpeptidasa (GGT).
 - C) Cociente GOT/GPT.
 - D) Transferrina deficiente en carbohidratos (CDT).
