@@ -12,3 +12,6 @@ Teóricas: 1 hemorragia (la más frecuente), perforación, penetración, obstruc
 ## Imagen [5] explicada: media/DG_T19_MIR2026_23_Rx_anotada.png → enviarla al corregir.
 
 Repasado el 29 dic: la 8 es un caso nuevo (no destripa la 7), siglas, cuadro de valores, sección 3. Caso «neumo» en el Entrenamiento (desde 29 dic); Pizarra «neumoperitoneo» desde el 30. Cuadro resumen del tema: [4] de la lámina.
+
+## Cobertura en tarjetas (cards_DG_T19_B2.json, 7 activas + 3 reserva)
+MIR 26,23 → caso con imagen · 21,156 → antro retenido o gastrinoma · 14,78 → dumping · 16,65 → asa aferente · 15,41 → anterior/posterior (reserva) · edema pilórico (MIR) → penetración u obstrucción · diarrea postvagotomía (MIR) → reserva.
