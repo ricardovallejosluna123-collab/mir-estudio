@@ -41,8 +41,8 @@ Todos tenemos **cojinetes hemorroidales** (ayudan a la continencia fina). Son en
   - **I**: sangra, no sale · **II**: sale al defecar y **vuelve sola** · **III**: hay que **meterla con la mano** · **IV**: **siempre fuera**.
   - Tratamiento: **I** → médico · **II** → médico; si no mejora, **bandas o esclerosis** · **III-IV** → **HEMORROIDECTOMÍA**.
 - **EXTERNAS** (por debajo): **DUELEN** (sobre todo si se trombosan). Agudas. **No tienen grados**.
-  - 💡 (dato extra) Se extirpa pronto porque los primeros 3 días son los de más dolor; después el coágulo se reabsorbe solo y operar ya no compensa.
   - Tratamiento médico, salvo **una** excepción: **trombo evidente de < 72 h** → **cirugía** (sacar el trombo).
+  - 💡 (dato extra) Se extirpa pronto porque los primeros 3 días son los de más dolor; después el coágulo se reabsorbe solo y operar ya no compensa.
 
 **Tratamiento médico** (sirve para toda la patología anal): **evitar el estreñimiento** (agua y **fibra**), **baños de asiento** (relajan el esfínter) y flavonoides.
 
