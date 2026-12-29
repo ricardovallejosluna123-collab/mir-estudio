@@ -67,6 +67,14 @@
 - **Si falla** → con **LEVOFLOXACINO**.
 - 🎯 La **triple terapia de 10 días está en DESUSO**.
 
+💊 **Los fármacos, uno por uno** (dato extra, para que conozcas los nombres):
+- **AmoxiCILINA**: una **penicilina**. Rompe la pared de la bacteria. Por eso no vale en el alérgico.
+- **ClariTROMICINA**: un **macrólido**. Impide que la bacteria fabrique proteínas.
+- **MetroNIDAZOL**: rompe su ADN. Es el mismo de la fístula del Crohn (T50).
+- **TetraCICLINA**: otro grupo; también frena sus proteínas.
+- **LevoFLOXACINO**: una **quinolona**. Impide que copie su ADN.
+- **Bismuto**: un metal que cubre la úlcera y daña a la bacteria. Pone las **heces negras**: no lo confundas con melenas.
+
 **Comprobar SIEMPRE** (MIR 13, 35): **4 semanas** después del antibiótico y **2** después del IBP. Con **aliento**; con ureasa solo si de todas formas toca endoscopia (úlcera gástrica).
 
 🧠 **«4 sin anti, 2 sin prazol»**.
