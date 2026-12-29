@@ -10,3 +10,6 @@ Teóricas: 1 tolerancia (más dosis, mismo efecto), abstinencia (cuadro al retir
 ## Siguiente: B2 (complicaciones y abstinencia del alcohol, 2022 #93 y 2024 #48), B3 el mismo día; T10 B4 el 3 ene.
 
 ## 28 dic: movido desde 2027-01-02 y comparado línea a línea con el manual; añadidos: 2 fases y diuresis, primario/secundario, acetato/úrico/GGT-VCM (opciones de la 8), cannabis-esquizofrenia (9), fenciclidina e inhalantes. El tratamiento de la intoxicación va en el B2. B4 SIN preparar.
+
+## Cobertura de tarjetas (28 dic; 12 = 7 activas + 5 reserva)
+2020 #148 → etapas del cambio · 2022 #27 → proceso NADH · 2026 #60 → caso 9 (+ cannabis en los 3 grupos) · genéticos (MIR) → consumo de riesgo · muerte > 3-4 g/l e hipoglucemia (MIR) → niveles de alcoholemia · black out (MIR) → caso 12 · tratamiento sintomático (MIR) → irá en el B2.

@@ -6,3 +6,5 @@ Teóricas: 1 sintomático (hidratar, glucosado, vigilar); agitación → haloper
 ## Imagen: [1] tabla 3 delirium tremens vs alucinosis.
 ## Libro Gordo: 2022 #93. Marcas: hipoglucemia (MIR) · tratamiento sintomático (MIR) · auditivas (MIR) · insultantes (MIR) · interpretación delirante (MIR) · fobia social (MIR) · convulsiones (MIR) · 22,93 · GOT/GPT (MIR) · VCM (MIR) · hipotiroidismo (MIR) · amenorrea (MIR).
 ## Tarjetas previstas (~12): intoxicación → haloperidol · Korsakoff (memo Memento) · polineuropatía/demencia tóxica · alucinosis · celotipia · depresión inducida · DT clínica · DT tratamiento (caso 6) · tabla DT vs alucinosis · digestivo (GOT/GPT, 1.ª causa de pancreatitis crónica y cirrosis) · corazón (dilatada, día de fiesta) · sangre/hueso/hormonas.
+
+## 28 dic: movido desde 2027-01-02 y leído línea a línea con el manual. Lámina corregida (la tabla 3 salía cortada por arriba). Añadido: cuadro de fármacos (todas las opciones), tiamina antes que glucosa y tríada de Wernicke (datos extra), neumonía por aspiración, encefalopatía, reflujo, varices, anticonvulsivantes solo si antecedentes.
