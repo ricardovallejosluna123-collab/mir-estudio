@@ -5,7 +5,7 @@ from anki.collection import ImportCsvRequest
 import anki.import_export_pb2 as ie
 
 SUSPENDER = ('fusionada_suspender', 'suspender_claude')
-IMG = re.compile(r'<img[^>]+src="([^"]+)"', re.I)
+IMG = re.compile(r'<img[^>]+?src="+([^"]+)"', re.I)   # «"+»: en los archivos con comillas dobladas pone src=""foto.png""
 
 
 def imagenes_de(path):

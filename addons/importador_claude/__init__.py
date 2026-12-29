@@ -4,14 +4,40 @@ pregunta si se importan. Antes de importar comprueba las imágenes: copia las qu
 avisa de cualquier imagen que falte. Notas con la etiqueta fusionada_suspender quedan suspendidas."""
 import os, json
 from aqt import mw, gui_hooks
-from aqt.qt import QAction, QTimer
-from aqt.utils import askUser, showInfo, tooltip
+from aqt.qt import QAction, QTimer, QMessageBox, Qt
+from aqt.utils import tooltip
 from aqt.operations import CollectionOp
 from . import nucleo
 
 _uf = os.path.join(os.path.dirname(__file__), 'user_files'); os.makedirs(_uf, exist_ok=True)
 _pf = os.path.join(_uf, 'procesados.json')
 EXT = ('.txt', '.tsv', '.csv')
+_abiertos = []   # las ventanas abiertas: sin esta lista Python las borraría
+
+
+def _ventana(texto, titulo, si=None, defaultno=False):
+    """Ventana propia de Qt y no modal de Windows. El 29 dic Anki se cerró 2 veces al arrancar en la ventana nativa
+    (0xc0000374 en askUser). Con «si»: Sí/No y llama a si() solo si se pulsa Sí. Sin «si»: solo Aceptar."""
+    b = QMessageBox(mw)
+    b.setOption(QMessageBox.Option.DontUseNativeDialog, True)
+    b.setAttribute(Qt.WidgetAttribute.WA_DeleteOnClose, False)
+    b.setWindowTitle(titulo); b.setTextFormat(Qt.TextFormat.PlainText); b.setText(texto)
+    B = QMessageBox.StandardButton
+    if si:
+        b.setStandardButtons(B.Yes | B.No); b.setDefaultButton(B.No if defaultno else B.Yes)
+    else:
+        b.setStandardButtons(B.Ok)
+
+    def fin(r):
+        if b in _abiertos: _abiertos.remove(b)
+        b.deleteLater()
+        if si and r == B.Yes.value: QTimer.singleShot(0, si)
+    b.finished.connect(fin); _abiertos.append(b); b.open()
+    return b
+
+
+def showInfo(texto, title='Importador de Claude'):
+    _ventana(texto, title)
 
 
 def _carpeta():
@@ -43,7 +69,7 @@ def _pendientes():
 
 
 def revisar(manual=False):
-    if not mw.col: return
+    if not mw.col or _abiertos: return
     pend = _pendientes()
     if not pend:
         if manual: tooltip('No hay archivos nuevos de Claude en Anki2/importar')
@@ -61,9 +87,12 @@ def revisar(manual=False):
         msg += '⚠️ Faltan estas imágenes (no están en Anki ni en importar/media):\n' + '\n'.join('   ' + x for x in faltan_total[:15]) + \
                '\n\nSi importas igual, esas tarjetas saldrán sin imagen hasta que Claude las suba.\n\n'
     msg += '¿Importar ahora? Las tarjetas que ya existen se actualizan y conservan su progreso.'
-    if not askUser(msg, defaultno=bool(faltan_total), title='Importador de Claude'):
-        return
-    resumen = []
+    _ventana(msg, 'Importador de Claude', si=lambda: _importar(pend), defaultno=bool(faltan_total))
+
+
+def _importar(pend):
+    if not mw.col: return
+    d = _carpeta(); media = os.path.join(d, 'media'); resumen = []
 
     def op(col):
         last = None
