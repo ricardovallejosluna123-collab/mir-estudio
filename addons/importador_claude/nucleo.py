@@ -75,3 +75,29 @@ def unificar_mazos(col, raiz='MIR'):
             col.decks.remove([did])
             borrados += 1
     return movidas, borrados
+
+
+MAZO_REPESCA = 'Repesca de fallos'
+
+
+def repesca(col, busca):
+    """Mazo TEMPORAL (filtrado, con «reprogramar») con los fallos que diga la búsqueda. Cada tarjeta vuelve sola a su
+    tema al acertarla. Si ya existía, se vacía y se rellena. Devuelve (id del mazo, nº de tarjetas)."""
+    from anki.scheduler import FilteredDeckForUpdate  # noqa: F401  (solo para comprobar la versión)
+    did = next((d.id for d in col.decks.all_names_and_ids() if d.name == MAZO_REPESCA), 0)
+    if did and not col.decks.is_filtered(did):
+        raise Exception('Ya hay un mazo normal que se llama «%s»' % MAZO_REPESCA)
+    if did:
+        col.sched.empty_filtered_deck(did)
+    n = len(col.find_cards('(%s) -is:suspended -is:buried' % busca))
+    if not n:
+        if did:
+            col.decks.remove([did])
+        return 0, 0
+    fd = col.sched.get_or_create_filtered_deck(did)
+    fd.name = MAZO_REPESCA
+    fd.config.reschedule = True
+    del fd.config.search_terms[:]
+    fd.config.search_terms.add(search='(%s)' % busca, limit=60, order=1)   # 1 = al azar
+    did = col.sched.add_or_update_filtered_deck(fd).id
+    return did, col.db.scalar('select count() from cards where did=?', did)

@@ -127,5 +127,30 @@ def _op_wrap(col, op):
 act2 = QAction('Ordenar mazos de Claude (mazos numerados)', mw)
 act2.triggered.connect(lambda: ordenar_mazos(manual=True))
 mw.form.menuTools.addAction(act2)
+def hacer_repesca():
+    """Herramientas → Repesca de fallos: la búsqueda la deja Claude en importar/repesca.json."""
+    if not mw.col: return
+    try:
+        with open(os.path.join(_carpeta(), 'repesca.json'), encoding='utf-8') as f: r = json.load(f)
+    except Exception:
+        tooltip('No hay ninguna repesca preparada por Claude'); return
+    hay = len(mw.col.find_cards(r['busca']))
+    if hay < r.get('n', 1):
+        showInfo('De «%s» encuentro %d de %d tarjetas.\n\nPrimero importa el archivo de Claude: Herramientas → Importar archivos de Claude.' % (r.get('nombre', 'la repesca'), hay, r['n']), title='Repesca de fallos'); return
+    try:
+        did, n = nucleo.repesca(mw.col, r['busca'])
+    except Exception as e:
+        showInfo('No pude preparar la repesca: %s' % e, title='Repesca de fallos'); return
+    if not n:
+        tooltip('No encuentro las tarjetas de «%s». ¿Ya importaste el archivo de Claude?' % r.get('nombre', 'la repesca'), period=6000)
+        mw.reset(); return
+    mw.col.decks.select(did)
+    mw.moveToState('overview')
+    tooltip('%s: %d tarjetas. Al terminar, cada una vuelve a su tema.' % (r.get('nombre', 'Repesca'), n), period=6000)
+
+
+act3 = QAction('Repesca de fallos', mw)
+act3.triggered.connect(lambda: hacer_repesca())
+mw.form.menuTools.addAction(act3)
 gui_hooks.profile_did_open.append(lambda: QTimer.singleShot(1500, ordenar_mazos))
 gui_hooks.profile_did_open.append(lambda: QTimer.singleShot(4000, revisar))
