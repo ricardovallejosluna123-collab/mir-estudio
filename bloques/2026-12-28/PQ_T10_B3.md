@@ -1,5 +1,5 @@
-# PQ T10 · Bloque 3/4 (Top 06) · Hoy: 3/4
-**Alcohol (III): diagnóstico, abstinencia y fármacos para no recaer** · Manual PQ (Psiquiatría) págs. 63-64 · 1 pregunta del Libro Gordo en este bloque (7 en el tema) + 12 marcas MIR · *Este tramo del manual no tiene figuras: hoy no hay lámina.*
+# PQ T10 · Bloque 3/4 (Top 06) · Hoy: 3/3
+**Alcohol (III): diagnóstico, abstinencia y fármacos para no recaer** · Manual PQ (Psiquiatría) págs. 63-64 · 1 pregunta del Libro Gordo en este bloque (7 en el tema) + 12 marcas MIR · *El manual no trae figuras aquí: la lámina son 2 cuadros de Claude.*
 🔮 **Predictor 2027** · T10: 7 preguntas en 10 años, cayó en 4 de 10 · probabilidad de al menos 1 en 2027 ≈ 58 % (tercio alto)
 
 **Siglas del bloque**
@@ -21,7 +21,7 @@
 - Es **clínico** (criterios). Para cribar: **CAGE, AUDIT**, Múnich.
 - Lo que separa al bebedor moderado del que abusa: **la proporción de calorías de la dieta que vienen del alcohol** (MIR).
 
-**Análisis** ⭐⭐ (el MIR pregunta sensibilidad y especificidad):
+**Análisis** ⭐⭐ 📷 [1] (el MIR pregunta sensibilidad y especificidad):
 - **VCM alto**: **poco sensible, bastante ESPECÍFICO**. El alcohol es su **1.ª causa** (MIR).
 - **GGT alta**: **muy SENSIBLE, poco específica** (MIR).
 - **GOT/GPT > 2**.
@@ -39,7 +39,7 @@
 - Leve → **en casa**.
 - **INGRESO** (MIR) si: **delirium tremens**, otra enfermedad médica o psiquiátrica, **delirium previo** o **sin apoyo** familiar ni social.
 - Fármaco de elección: **BENZODIACEPINAS** (MIR): diazepam, clordiacepóxido o **LORAZEPAM**.
-  - 💡 El **lorazepam no se metaboliza en el hígado** → la alternativa en el **hepatópata** (cirrótico).
+  - 💡 El **lorazepam no se metaboliza en el hígado** (así lo dice el manual; en realidad el hígado solo lo prepara para eliminarlo y apenas se acumula) → la alternativa en el **hepatópata** (cirrótico).
 - **Siempre** con **TIAMINA** y buena dieta (prevenir el Wernicke).
 
 🎯 **Cómo lo pregunta el MIR**: cirrótico con abstinencia → **lorazepam**. Convulsión ya resuelta → **no** antiepilépticos de mantenimiento.
@@ -48,7 +48,7 @@
 - **Larga** (6 meses-1 año), sobre todo **psicosocial**: grupos de autoayuda, seguimiento.
 - El **50 %** consigue más de un año sin beber (MIR).
 
-**Fármacos** — 2 grupos:
+**Fármacos** — 2 grupos 📷 [2]:
 
 **A) AVERSIVOS: disulfiram y cianamida** (MIR 13, 171; MIR 12, 234)
 - **Bloquean la ALDH** → si bebe, se acumula **acetaldehído** → **enrojecimiento, hipotensión, palpitaciones, náuseas**, ansiedad. El paciente sabe que **no puede beber**.
@@ -68,12 +68,11 @@
 
 **Prevención**: detección precoz (entrevista, test **MALT**, GGT, VCM, GOT/GPT) y grupos de autoayuda / UDA.
 
-## ➕ Lo que completa el manual
-- **Abstinencia, el reloj**: empieza a las **4-12 horas**, es máxima a las **48 horas** y mejora al **4.º-5.º día**.
-- **Benzodiacepinas** que se usan (MIR): diazepam, **clordiacepóxido** y, si el hígado está mal, **lorazepam**. Siempre con **tiamina** (vitamina B1).
-- El alcohol es la **primera causa** de que suba el tamaño de los glóbulos rojos (VCM, volumen corpuscular medio) (MIR).
-- **Deshabituación**: larga, de **6 meses a 1 año**, con grupos de autoayuda. Después, el **50 %** sigue sin beber más de un año (MIR).
-- **Disulfiram** y **cianamida**: empezar tras **3 días** sin beber. Prohibidos en **cardiopatía** y **embarazo**; el disulfiram, también en **hepatopatía**.
+## 4. 💊 Otros fármacos que verás en las opciones
+- **Clordiacepóxido**: benzodiacepina de vida **larga**, como el diazepam. Las dos **se acumulan** si el hígado está mal.
+- **Valproato, levetiracetam y fenitoína**: **antiepilépticos** (epilepsia, no abstinencia).
+- **Vareniclina**: para dejar el **TABACO**.
+- **Haloperidol**: antipsicótico; en la abstinencia **no trata la causa** y facilita las convulsiones.
 
 > 🔎 **Detección rápida**
 > - Marcador más sensible y específico → **CDT** · más sensible → **GGT** · más específico → **VCM**
@@ -100,7 +99,7 @@
 
 6) *(propia)* Naltrexona, acamprosato y nalmefeno: ¿cómo actúa cada uno y para qué se usa?
 
-**Casos**
+**Casos** · antes de mirar las opciones, escribe la idea en 2-3 palabras
 
 7) **MIR 2024 #48 (reescrita)** Hombre de 52 años, ya desintoxicado de una dependencia al alcohol, que pide ayuda farmacológica para no recaer y mantenerse abstinente dentro de su programa de tratamiento. ¿Qué fármaco está indicado?
 - A) Vareniclina.
@@ -122,18 +121,18 @@
 
 10) *(propia)* Hombre de 50 años en tratamiento con disulfiram que bebe dos cervezas en una boda. Poco después está rojo, con palpitaciones, náuseas y la tensión baja. ¿Qué explica el cuadro?
 - A) Acumulación de acetaldehído por bloqueo de la acetaldehído deshidrogenasa.
-- B) Una reacción alérgica grave al propio disulfiram, por hipersensibilidad.
+- B) Reacción alérgica grave por hipersensibilidad al propio disulfiram.
 - C) Un síndrome de abstinencia precipitado.
 - D) Una hipoglucemia por inhibición de la gluconeogénesis.
 
-11) *(propia)* Hombre de 47 años, alcohólico, con antecedentes de infarto y cardiopatía isquémica. Quiere un fármaco que le ayude a mantenerse sin beber. Su función hepática es normal. ¿Qué fármaco debes EVITAR?
+11) *(propia)* Hombre de 47 años, alcohólico, con antecedentes de infarto y cardiopatía isquémica. Quiere un fármaco que le ayude a mantenerse sin beber. Su función hepática es normal. ¿Qué fármaco debes EVITAR? ⚠️ **En negativo: pon «sirve» o «no sirve» a cada opción.**
 - A) Naltrexona.
 - B) Acamprosato.
 - C) Disulfiram.
-- D) Ninguno de ellos tiene contraindicaciones.
+- D) Nalmefeno.
 
 12) *(propia)* Para detectar una recaída en un alcohólico que dice no beber, ¿qué marcador es el más útil?
 - A) Volumen corpuscular medio.
-- B) GGT (gamma-glutamil transpeptidasa) sérica elevada.
+- B) Gamma-glutamil transpeptidasa (GGT).
 - C) Cociente GOT/GPT.
 - D) Transferrina deficiente en carbohidratos (CDT).
