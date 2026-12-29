@@ -1,6 +1,6 @@
 {
- "titulo": "Mini simulacro 3 · mié 23 dic (con 5 imágenes)",
- "fecha": "Mié 23 dic",
+ "titulo": "Mini simulacro 3 · mar 29 dic (con 5 imágenes)",
+ "fecha": "Mar 29 dic",
  "orden": 4,
  "minutos": 38,
  "asignaturas": "Cardiología 5 · Nefrología 5 · Neumología 4 · Digestivo 4 · Ginecología 3 · Psiquiatría 2 · Dermatología 1 · Otorrino 1",
@@ -333,40 +333,34 @@
   },
   {
    "tema": "Cardiología · Cardiopatía isquémica",
-   "origen": "imagen del MIR 2024, pregunta propia",
-   "enunciado": "Hombre de 70 años con dolor torácico desde hace 1 hora. Mira el electrocardiograma. ¿Qué dos cosas tiene?",
+   "origen": "propia",
+   "enunciado": "Hombre de 56 años, fumador, que tuvo un dolor torácico hace 2 días y ya no le duele. Mira el electrocardiograma. ¿Qué tiene?",
    "opciones": [
-    "Infarto inferior y fibrilación auricular",
-    "Infarto anterior y ritmo sinusal",
-    "Pericarditis y flúter auricular",
-    "Infarto lateral y bloqueo completo"
+    "Infarto anterior ya evolucionado",
+    "Infarto inferior ya evolucionado",
+    "Pericarditis en su fase aguda",
+    "Miocardiopatía de tipo hipertrófico"
    ],
    "correcta": "A",
-   "explicacion": "1.º el ritmo: distancias DESIGUALES y sin ondas P = FIBRILACIÓN AURICULAR. 2.º el ST: elevado en II, III y aVF = cara INFERIOR (coronaria derecha). ❌ B: el anterior eleva V1-V4. ❌ C: la pericarditis lo eleva en casi todas, y el flúter tendría sierra. ❌ D: el lateral eleva I, aVL, V5-V6.",
+   "explicacion": "1.º ¿dónde? La alteración está en V1-V4 = cara ANTERIOR (descendente anterior). 2.º ¿de cuándo? Onda Q profunda sin R delante en V2-V3 (tejido muerto) y T ya negativa = han pasado horas o días: EVOLUCIONADO. ❌ B: el inferior deja la Q en II, III y aVF. ❌ C: la pericarditis eleva el ST en casi todas las derivaciones y no deja ondas Q. ❌ D: la hipertrófica da voltajes muy altos y T negativas gigantes, no pérdida de la R en V2-V3 tras un dolor.",
    "id": "q18",
-   "img": "img/m3_ecg_inferior24.jpg",
-   "imgA": "img/m3_ecg_inferior24_a.jpg",
+   "img": "img/m3_ecg_antiguo.jpg",
+   "imgA": "img/m3_ecg_antiguo_a.jpg",
    "w": 1500,
-   "h": 988,
-   "pide": "Encierra una derivación con el ST elevado.",
+   "h": 884,
+   "pide": "Encierra una onda Q patológica.",
    "zonas": [
     {
-     "x": 0.175,
-     "y": 0.36,
-     "rx": 0.1,
-     "ry": 0.1
+     "x": 0.62,
+     "y": 0.42,
+     "rx": 0.14,
+     "ry": 0.13
     },
     {
-     "x": 0.175,
-     "y": 0.53,
-     "rx": 0.1,
-     "ry": 0.1
-    },
-    {
-     "x": 0.39,
-     "y": 0.53,
-     "rx": 0.11,
-     "ry": 0.1
+     "x": 0.62,
+     "y": 0.66,
+     "rx": 0.14,
+     "ry": 0.13
     }
    ]
   },
@@ -423,7 +417,7 @@
     "Colonoscopia descompresiva"
    ],
    "correcta": "B",
-   "explicacion": "FA + dolor BRUSCO desproporcionado + abdomen blando + STOP = ÉMBOLO en la mesentérica → FOGARTY (embolectomía) YA, más heparina. Es la otra cara de lo que fallaste hoy. ❌ A: el stent es para la ESTENOSIS crónica (dolor al comer, adelgaza). ❌ C: es para la colitis isquémica leve. ❌ D: es para el vólvulo.",
+   "explicacion": "FA + dolor BRUSCO desproporcionado + abdomen blando + STOP = ÉMBOLO en la mesentérica → FOGARTY (embolectomía) YA, más heparina. ❌ A: el stent es para la ESTENOSIS crónica (dolor al comer, adelgaza). ❌ C: es para la colitis isquémica leve. ❌ D: es para el vólvulo.",
    "id": "q22"
   },
   {
