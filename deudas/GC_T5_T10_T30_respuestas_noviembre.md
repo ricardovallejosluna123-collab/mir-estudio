@@ -18,3 +18,8 @@ Chat bb0ad244… · turnos: T5 B1 texto 1795, respuestas 1797, corrección 1798 
 ## GC T30 B1 (ovario: factores y tipos) · corrección sin leer (turnos siguientes al 1831)
 1) cada ovulación deja una cicatriz · 2) y 3) en blanco · 4) coriocarcinoma ❌ (seroso) · 5) en blanco (PSaMoma) · 6) no sé · 7) teratoma quístico benigno / seno endodérmico ❌ (disgerminoma) · 8) AFP, Schiller-Duval ✅ · 9) Meigs, fibroma ✅ · 10) Krukenberg ✅
 11 b ❌ (A) · 12 b ✅ · 13 c ✅ · 14 b ✅
+
+## GC T30 B2 (turno 1839, 23 nov)
+1) teratoma quístico benigno ❌ (seroso) · 2 ✅ · 3 no sé (células claras) · 4 ✅ · 5 ✅ · 6) CA-125; mucinosos CEA y CA 19.9 (faltó por qué falla antes de la menopausia) · 7) en blanco · 8 ✅ · 9) solo el estadio I · 10) a medias (faltó la cirugía de intervalo) · 11) solo la conservadora · 12) a medias (faltó BRCA/HRd) · 13 d ✅ · 14 c ✅ · 15 a o b ❌ (B)
+## GC T2 B1 (turno 1883, 24 nov)
+1 ✅ · 2) faltó la vitelina · 3 ✅ · 4 ✅ · 5) faltaron la 18 y la 13 · 6) faltó el corte 3,5 mm · 7) faltaron edad y TN · 8 ✅ · 9 ✅ · 10 d ✅ · 11 b ✅ · 12 d ❌ (B; pidió explicación) · 13 b ✅ · 14 a ✅
