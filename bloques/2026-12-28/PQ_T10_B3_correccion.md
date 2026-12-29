@@ -1,0 +1,5 @@
+# PQ T10 · Bloque 3 — respuestas de Ricardo (28 dic, 20:46) y corrección
+## Respuestas (literales, resumidas solo en la puntuación)
+1) la GGT alta es muy sensible y poco especifica, VCM: alto es poco sensible pero bastante especifico, CDT: es el mas sensible y especifico usado para tratar recaidas · 2) empieza a las 4-12 hrs, pico a las 48 hrs, mejora desde el 4 a 5to dia, lo mas grave es el delirium tremens · 3) otra enf medica o psiquiatrica, delirium previo o sin apoyo social familiar · 4) LORAZEPAM, no tiene metabolismo hepatico · 5) bloquea la ALDH, se acumula acetaldehido, aversivo; no si problemas en el corazon, embarazada o problema hepatico · 6) naltrexona: antagonista opiaceo, quita el placer; acamprosato: frena el glutamato, mantener la abstinencia, no si problemas renales; nalmefeno: modulador opiaceo, reduce el consumo
+7) d (d) · 8) b (d) · 9) c (d) · 10) a (s) · 11) a sirve, b sirve («no comenta nada de renal»), c NO sirve por el corazon, d sirve · 12) d (s)
+## Corrección: casos 6/6 · teóricas 6/6. Dudó en 7, 8 y 9 y acertó. Negativas con V/F: 2/2.

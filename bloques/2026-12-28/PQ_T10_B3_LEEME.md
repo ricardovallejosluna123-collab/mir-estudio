@@ -7,3 +7,6 @@ Teóricas: 1 GGT sensible; VCM específico; CDT ambas · 2 4-12 h, pico 48 h, me
 ## Tarjetas previstas (~11): marcadores (memo GGT/VCM/CDT) · calorías · abstinencia tiempos y clínica · convulsión sin antiepiléptico · criterios de ingreso · benzodiacepinas + lorazepam en hepatópata (caso 8) · tiamina siempre · disulfiram mecanismo y efecto (caso 10) · contraindicaciones (caso 11) · naltrexona/acamprosato/nalmefeno (caso 7) · elegir según hígado/corazón.
 
 ## 28 dic: releído con el manual. Ahora CON lámina: [1] cuadro de marcadores, [2] cuadro de fármacos de deshabituación (de Claude). Quitado el apartado repetido; añadidos los fármacos de las opciones. Caso 11: la opción D pasa a «Nalmefeno» (clave igual, C).
+
+## Cobertura de tarjetas (28 dic; 9 = 7 activas + 2 reserva)
+2024 #48 → caso acamprosato · calorías (MIR) → diagnóstico · VCM, GGT (MIR) → marcadores · convulsiones y diazepam sin antiepiléptico (MIR) → caso convulsión · ingreso (MIR) → abstinencia · benzodiacepinas (MIR) → caso lorazepam · 50 % (MIR) → deshabituación · 13,171 y 12,234 → disulfiram · anti-craving (MIR) → anti-craving.
