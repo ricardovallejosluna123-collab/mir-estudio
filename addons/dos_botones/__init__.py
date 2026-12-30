@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 """Freno y 2 botones MIR.
 1) FRENO: la respuesta no se puede ver hasta que pasan unos segundos (6 por defecto), con el botón, el teclado o el mando.
-2) DOS BOTONES: solo «Otra vez» y «Bien». Las teclas 2, 3 y 4 cuentan como «Bien». No cambia los plazos de Anki.
+2) BOTONES: 2 («Otra vez» y «Bien»), 3 (más «Difícil»; desde el 30 dic, pedido por Ricardo) o los 4 de Anki. Con 2, las teclas
+   2, 3 y 4 cuentan como «Bien»; con 3, la 4 cuenta como «Bien». No cambia los plazos de Anki.
 3) Tras girar, la nota espera 1 segundo, para que una pulsación doble no la dé por buena.
 Todo se ajusta o se apaga en Herramientas → Freno y 2 botones."""
 import datetime, json, os, time
@@ -21,7 +22,16 @@ _ahora = time.monotonic
 def _cfg():
     c = mw.addonManager.getConfig(__name__) or {}
     return (max(0.0, min(30.0, float(c.get("freno_segundos", 6)))),
-            max(0.0, min(5.0, float(c.get("espera_nota", 1)))), bool(c.get("dos_botones", True)))
+            max(0.0, min(5.0, float(c.get("espera_nota", 1)))), _cuantos(c))
+
+
+def _cuantos(c):
+    """2, 3 o 4 botones. Si la configuración guardada es la antigua, manda «dos_botones» hasta que se elija en el menú."""
+    try:
+        n = int(c.get("botones", 0))
+    except (TypeError, ValueError):
+        n = 0
+    return n if n in (2, 3, 4) else (2 if c.get("dos_botones", True) else 4)
 
 
 def _guarda_cfg(**k):
@@ -138,7 +148,7 @@ def _antes_de_nota(par, reviewer, card):
     if _ahora() - _st["t1"] < espera:
         _suma(notas_frenadas=1)
         return (False, nota)
-    if dos and nota in (2, 4):
+    if (dos == 2 and nota in (2, 4)) or (dos == 3 and nota == 4):
         nota = 3
     return (sigue, nota)
 
@@ -149,8 +159,9 @@ def _tras_nota(reviewer, card, ease):
 
 
 def _botones(botones, reviewer, card):
-    if _cfg()[2] and len(botones) == 4:
-        return tuple(b for b in botones if b[0] in (1, 3))
+    dejar = {2: (1, 3), 3: (1, 2, 3)}.get(_cfg()[2])
+    if dejar and len(botones) == 4:
+        return tuple(b for b in botones if b[0] in dejar)
     return botones
 
 
@@ -195,11 +206,20 @@ def _menu():
         m.addAction(a)
         marcas[s] = a
     m.addSeparator()
-    b = QAction("Solo 2 botones (Otra vez y Bien)", m)
-    b.setCheckable(True)
-    b.setChecked(dos)
-    b.triggered.connect(lambda v: (_guarda_cfg(dos_botones=bool(v)), tooltip("Se nota desde la siguiente tarjeta")))
-    m.addAction(b)
+    cuantos = {}
+
+    def pon_botones(n):
+        _guarda_cfg(botones=n)
+        for k, a in cuantos.items():
+            a.setChecked(k == n)
+        tooltip("%d botones. Se nota desde la siguiente tarjeta" % n)
+    for n, txt in ((2, "2 botones: Otra vez y Bien"), (3, "3 botones: Otra vez, Difícil y Bien"), (4, "Los 4 botones de Anki")):
+        a = QAction(txt, m)
+        a.setCheckable(True)
+        a.setChecked(n == dos)
+        a.triggered.connect(lambda _=False, n=n: pon_botones(n))
+        m.addAction(a)
+        cuantos[n] = a
     m.addSeparator()
     c = QAction("Ver mis datos", m)
     c.triggered.connect(lambda *_: _ver_datos())

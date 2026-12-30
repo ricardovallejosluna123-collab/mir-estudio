@@ -1,5 +1,6 @@
 {
   "inactividad_seg": 120,
   "aviso_descanso_min": 135,
-  "descanso_min": 10
+  "descanso_min": 10,
+  "aviso_rapido_seg": 6
 }

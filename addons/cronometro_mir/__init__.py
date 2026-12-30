@@ -4,9 +4,12 @@
 - Se pausa al volver al menú, al cambiar de ventana o minimizar, y sigue donde lo dejaste.
 - Pausa por inactividad: si pasan X s sin mostrar/responder tarjetas, se pausa y descuenta ese tiempo.
 - Tiempo por asignatura y por tramo (sesión); aviso de descanso a las 2 h 15 de tramo seguido.
+- Desde el 30 dic (idea de Ricardo): segundos por tarjeta de CADA especialidad, arriba y en grande; el promedio general, aparte y debajo.
+  Aviso suave si las últimas 10 tarjetas de esa especialidad bajan de X s de media.
 - Guarda cada día en user_files/cronometro.json (lo lee Claude en el análisis del domingo).
 Esquina inferior DERECHA (el Temporizador MIR de 25 s está en la izquierda)."""
 import os, json, time, datetime
+import html
 from aqt import mw, gui_hooks
 from aqt.qt import QAction, QTimer
 from aqt.utils import showInfo, tooltip
@@ -17,13 +20,20 @@ os.makedirs(_uf, exist_ok=True)
 _f = os.path.join(_uf, "cronometro.json")
 
 _s = {"last": time.monotonic(), "act": time.monotonic(), "idle": False, "since_act": 0.0,
-      "asig": None, "out": None, "ses": 0.0, "alert": False, "nsave": 0, "data": None, "ses_i": None}
+      "asig": None, "asig_t": 0.0, "ult": {}, "pila": [], "out": None, "ses": 0.0, "alert": False, "nsave": 0, "data": None, "ses_i": None}
 
 
 def _cfg():
     c = mw.addonManager.getConfig(__name__) or {}
     return (int(c.get("inactividad_seg", 120)), int(c.get("aviso_descanso_min", 135)) * 60,
             int(c.get("descanso_min", 10)) * 60)
+
+
+def _rapido():
+    try:
+        return float((mw.addonManager.getConfig(__name__) or {}).get("aviso_rapido_seg", 6))
+    except (TypeError, ValueError):
+        return 6.0
 
 
 def _today():
@@ -55,6 +65,8 @@ def _day():
     d = _load().setdefault(_today(), {})
     d.setdefault("total_s", 0.0)
     d.setdefault("asignaturas", {})
+    # por especialidad: s = tiempo de las tarjetas respondidas aquí, n = cuántas, mal = «Otra vez» (sin lo del iPhone)
+    d.setdefault("por_asig", {})
     d.setdefault("tramos", [])
     d.setdefault("pausas_inactividad", 0)
     d.setdefault("avisos_descanso", 0)
@@ -73,7 +85,8 @@ def _hm(s):
 
 def _asig_de(card):
     try:
-        name = mw.col.decks.name(card.did)
+        # en un mazo temporal (repesca), la especialidad es la de su mazo de origen
+        name = mw.col.decks.name(getattr(card, "odid", 0) or card.did)
     except Exception:
         return "Otro"
     p = name.split("::")
@@ -108,14 +121,33 @@ def _show(txt, mode):
         pass
 
 
+def _media(x):
+    return "%d s/tarjeta" % round(x.get("s", 0) / x["n"]) if x.get("n") else "sin media aún"
+
+
+def _general(d):
+    v = d.get("por_asig", {}).values()
+    return {"s": sum(x.get("s", 0) for x in v), "n": sum(x.get("n", 0) for x in v)}
+
+
 def _display(mode=None):
     d = _day()
     if mode is None:
         mode = "alerta" if _s["alert"] else ("pausa" if _s["idle"] else "ok")
     icon = {"ok": "⏱", "pausa": "⏸", "alerta": "☕"}[mode]
     extra = " · inactivo" if mode == "pausa" else (" · ¡descanso!" if mode == "alerta" else "")
-    txt = "%s Hoy %s%s<br><span style='font-weight:500;opacity:.85'>Tramo %s</span>" % (
-        icon, _hms(d["total_s"]), extra, _hms(_s["ses"]))
+    lin = []
+    if _s["asig"]:
+        x = d["por_asig"].get(_s["asig"], {})
+        lin.append("<span style='font-size:16px'>%s · <b>%s</b></span>" % (html.escape(_s["asig"]), _media(x)))
+        lin.append("<span style='font-weight:500'>%d hecha%s · %s</span>" % (
+            x.get("n", 0), "" if x.get("n", 0) == 1 else "s", _hms(d["asignaturas"].get(_s["asig"], 0))))
+        u = _s["ult"].get(_s["asig"], [])
+        if len(u) >= 10 and sum(u) / len(u) < _rapido():
+            lin.append("<span style='color:#ffc45c'>Vas rápido: %d s en las 10 últimas</span>" % round(sum(u) / len(u)))
+    lin.append("<span style='font-weight:500;font-size:12px;opacity:.8'>%s General %s · hoy %s · tramo %s%s</span>" % (
+        icon, _media(_general(d)), _hms(d["total_s"]), _hms(_s["ses"]), extra))
+    txt = "<br>".join(lin)
     _show(txt, mode)
 
 
@@ -129,13 +161,42 @@ def _activity(*a):
 
 def _on_question(card):
     _s["asig"] = _asig_de(card)
+    _s["asig_t"] = -max(0.0, min(1.0, time.monotonic() - _s["last"]))   # lo que el próximo segundo contaría de antes
     _activity()
 
 
 def _on_answer(reviewer, card, ease):
     d = _day()
     d["tarjetas"] = d.get("tarjetas", 0) + 1
+    k, seg = _asig_de(card), min(_s["asig_t"] + max(0.0, min(1.0, time.monotonic() - _s["last"])), 120.0)
+    x = d["por_asig"].setdefault(k, {"s": 0.0, "n": 0, "mal": 0})
+    x["s"] = round(x["s"] + seg, 1)
+    x["n"] += 1
+    x["mal"] += int(ease == 1)
+    _s["ult"][k] = (_s["ult"].get(k, []) + [seg])[-10:]
+    _s["pila"] = (_s["pila"] + [(_today(), k, seg, int(ease == 1))])[-50:]
+    _s["asig_t"] = 0.0
     _activity()
+
+
+def _al_deshacer(ch=None):
+    """Ctrl+Z tras una nota: esa tarjeta se descuenta de su especialidad."""
+    try:
+        if not _s["pila"] or not getattr(getattr(ch, "changes", None), "study_queues", True):
+            return
+        if mw.state != "review":
+            return
+        dia, k, seg, mal = _s["pila"].pop()
+        d = _load().get(dia, {})
+        x = d.get("por_asig", {}).get(k)
+        if x and x["n"] > 0:
+            x["s"] = round(max(0.0, x["s"] - seg), 1)
+            x["n"] -= 1
+            x["mal"] = max(0, x["mal"] - mal)
+            d["tarjetas"] = max(0, d.get("tarjetas", 0) - 1)
+            _s["ult"][k] = _s["ult"].get(k, [])[:-1]
+    except Exception:
+        pass
 
 
 def _tick():
@@ -174,12 +235,14 @@ def _tick():
                     a = d["asignaturas"]
                     a[_s["asig"]] = max(0.0, a.get(_s["asig"], 0.0) - back)
                 d["pausas_inactividad"] += 1
+                _s["asig_t"] = max(0.0, _s["asig_t"] - back)
                 _s["since_act"] = 0.0
                 _display("pausa")
             return
         d["total_s"] += dt
         _s["ses"] += dt
         _s["since_act"] += dt
+        _s["asig_t"] += dt
         tr["s"] += dt
         tr["fin"] = datetime.datetime.now().strftime("%H:%M")
         if _s["asig"]:
@@ -209,11 +272,24 @@ def _ver():
     L = ["<b>Hoy (%s): %s</b> · %d tarjetas" % (hoy, _hm(d["total_s"]), d.get("tarjetas", 0))]
     if d.get("tarjetas"):
         L[-1] += " · %d s por tarjeta de media" % round(d["total_s"] / d["tarjetas"])
-    if d["asignaturas"]:
+    pa = {k: x for k, x in d["por_asig"].items() if x.get("n")}
+    if pa:
+        sem = sorted(k for k in data if k != hoy)[-7:]
+        L.append("<br><b>Por especialidad</b><table border=1 cellpadding=4 style='border-collapse:collapse'><tr><th>Especialidad</th>"
+                 "<th>Tarjetas</th><th>s/tarjeta</th><th>Últimos 7 días</th><th>«Otra vez»</th></tr>")
+        for k, x in sorted(pa.items(), key=lambda z: z[1]["s"] / z[1]["n"]):
+            y = [data[z].get("por_asig", {}).get(k, {}) for z in sem]
+            n7 = sum(z.get("n", 0) for z in y)
+            L[-1] += "<tr><td>%s</td><td>%d</td><td><b>%d</b></td><td>%s</td><td>%d %%</td></tr>" % (
+                html.escape(k), x["n"], round(x["s"] / x["n"]),
+                "%d" % round(sum(z.get("s", 0) for z in y) / n7) if n7 else "-", round(100 * x.get("mal", 0) / x["n"]))
+        g = _general(d)
+        L[-1] += "<tr><td><i>General</i></td><td>%d</td><td><i>%d</i></td><td></td><td></td></tr></table>" % (g["n"], round(g["s"] / g["n"]))
+    elif d["asignaturas"]:
         L.append("<br><b>Por asignatura</b>")
         for k, v in sorted(d["asignaturas"].items(), key=lambda x: -x[1]):
             if v >= 30:
-                L.append("%s: %s" % (k, _hm(v)))
+                L.append("%s: %s" % (html.escape(k), _hm(v)))
     if d["tramos"]:
         L.append("<br><b>Tramos</b>")
         for t in d["tramos"]:
@@ -240,6 +316,7 @@ gui_hooks.reviewer_did_show_question.append(_on_question)
 gui_hooks.reviewer_did_show_answer.append(_activity)
 gui_hooks.reviewer_did_answer_card.append(_on_answer)
 gui_hooks.state_did_change.append(_on_state)
+gui_hooks.state_did_undo.append(_al_deshacer)
 gui_hooks.profile_will_close.append(_save)
 _act = QAction("Cronómetro MIR: ver tiempos", mw)
 _act.triggered.connect(_ver)
