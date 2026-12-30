@@ -1,7 +1,7 @@
 # 📌 Tablero de deudas
 _Se genera solo con `control/tablero_deudas.py`. Comprobado en Anki. Fecha: 2026-12-30_
 
-**Tarjetas atrasadas: 24 de 36 bloques en Anki · 0 hechos sin importar · 0 vencidos** · Ginecología: 20 de 32
+**Tarjetas atrasadas: 26 de 36 bloques en Anki · 0 hechos sin importar · 0 vencidos** · Ginecología: 22 de 32
 
 ## 🟡 Mediano plazo (tiene fecha en el Plan)
 | Tema | Bloques | Preguntas MIR | Estudiado | Fecha | Estado |
@@ -19,7 +19,7 @@ _Se genera solo con `control/tablero_deudas.py`. Comprobado en Anki. Fecha: 2026
 | GC T2 · Diagnóstico prenatal (Top 08) | B1 | 5 | 24/11 | 28/12 | ✅ En Anki (12; vistas 0 de 7 activas) |
 | GC T2 · Diagnóstico prenatal (Top 08) | B2 | 5 | 25/11 | 29/12 | ✅ En Anki (6; vistas 0 de 4 activas) |
 | GC T12 · Parto pretérmino (Top 09) | B1 | 5 | 25/11 | 29/12 | ✅ En Anki (7; vistas 0 de 5 activas) |
-| GC T12 · Parto pretérmino (Top 09) | B2, B3 | 5 | 25/11 | 30/12 | 🟠 Toca hoy |
+| GC T12 · Parto pretérmino (Top 09) | B2, B3 | 5 | 25/11 | 30/12 | ✅ En Anki (16; vistas 0 de 10 activas) |
 | GC T32 · Climaterio (Top 11) | B1, B2 | 5 | 26/11 | 2/1 | ⏳ Pendiente |
 | GC T22+T24 · express | express | 5 | 27/11 | 3/1 | ⏳ Pendiente |
 | GC T28 · Cérvix (Top 07) | B1 | 4 | 24/11 | 3/1 | ⏳ Pendiente |
@@ -39,4 +39,4 @@ _Se genera solo con `control/tablero_deudas.py`. Comprobado en Anki. Fecha: 2026
 ## 🔵 Largo plazo
 - **Reactivar las tarjetas en reserva, poco a poco y por Top** · 1/6 · lo hace: Claude
 
-En reserva ahora mismo: 428 tarjetas.
+En reserva ahora mismo: 447 tarjetas.
