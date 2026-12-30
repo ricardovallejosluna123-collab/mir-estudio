@@ -34,7 +34,6 @@ _Se genera solo con `control/tablero_deudas.py`. Comprobado en Anki. Fecha: 2026
 ## 🟡 Otras de mediano plazo
 - **Depurar tarjetas antiguas repetidas (4 partes)** · 29/12 · lo hace: Claude. 1/4 tocaba el 26 dic. 🔴 VENCIDA
 - **2 tarjetas de insuficiencia cardiaca con el corte antiguo (nid 1795761729748 y 1796442749551)** · sin fecha · lo hace: Ricardo (dar su OK)
-- **Mini simulacro 3 (25 preguntas, 5 de imagen)** · 29/12 · lo hace: Ricardo. FIJO el mar 29, antes de los bloques; Ricardo pidió que no se mueva más. 🔴 VENCIDA
 - **Dar cupo de nuevas a Dermatología y Otorrino (hoy a 0)** · 6/1 · lo hace: Claude. APROBADO por Ricardo el 28 dic: DM 5 + OR 5 al subir a 60 (6 ene, noche). DG 15, GC 13, CD 12, DM 5, OR 5, NM 4, NF 3, PQ 3.
 
 ## 🔵 Largo plazo
