@@ -6,7 +6,7 @@
 - **SNC**: sistema nervioso central · **TC**: tomografía computarizada · **RM**: resonancia magnética
 - **REC**: cobre intercambiable relativo (prueba nueva en sangre)
 - **CBP / CEP / HAI**: colangitis biliar primaria / colangitis esclerosante primaria / hepatitis autoinmune
-- **ALT**: transaminasa, enzima del hígado
+- **ALT**: transaminasa, enzima del hígado · **INR**: mide la coagulación; sube si el hígado falla
 
 **📏 Valores a mano**
 - **Ceruloplasmina**: normal aproximada 20-40 mg/dl · Wilson **< 20**
