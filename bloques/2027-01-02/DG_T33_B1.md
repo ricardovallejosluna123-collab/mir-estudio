@@ -23,7 +23,7 @@
 
 ## 1. Qué es y por qué ⭐⭐
 - Inflamación **IRREVERSIBLE**: el páncreas se llena de **fibrosis** y pierde los **acinos** (lo que fabrica enzimas).
-- Varones de 40-50 años.
+- Sobre todo varones, entre la 4.ª y la 5.ª década (30-50 años).
 - Causas: **ALCOHOL** (la principal, aunque solo el 5 % de los grandes bebedores la desarrolla) y **TABACO** (factor **independiente** y dosis-dependiente). 🎯 El binomio **alcohol + tabaco** es lo que pregunta el MIR.
 - Otras:
   - **Autoinmune** (apartado 6).
