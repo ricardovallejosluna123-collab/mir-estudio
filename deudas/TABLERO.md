@@ -1,5 +1,5 @@
 # 📌 Tablero de deudas
-_Se genera solo con `control/tablero_deudas.py`. Comprobado en Anki. Fecha: 2027-01-01_
+_Se genera solo con `control/tablero_deudas.py`. Comprobado en Anki. Fecha: 2027-01-02_
 
 **Tarjetas atrasadas: 26 de 36 bloques en Anki · 0 hechos sin importar · 0 vencidos** · Ginecología: 22 de 32
 
@@ -12,15 +12,15 @@ _Se genera solo con `control/tablero_deudas.py`. Comprobado en Anki. Fecha: 2027
 | GC T19 · Amenorreas (Top 03) | B1, B2 | 10 | 26/11 | 22/12 | ✅ En Anki (24; vistas 14 de 14 activas) |
 | NM T6 · Tromboembolismo pulmonar (Top 05) | B1, B2 | 9 | 23/11 | 23/12 | ✅ En Anki (31; vistas 23 de 23 activas) |
 | GC T10 · Hipertensión del embarazo (Top 05) | B1, B2 | 6 | 23/11 | 25/12 | ✅ En Anki (19; vistas 0 de 14 activas) |
-| GC T5 · Hemorragias del 1.er trimestre (Top 04) | B1, B2 | 6 | 22/11 | 26/12 | ✅ En Anki (22; vistas 6 de 14 activas) |
-| GC T5 · Hemorragias del 1.er trimestre (Top 04) | B3 | 6 | 22/11 | 27/12 | ✅ En Anki (9; vistas 1 de 7 activas) |
+| GC T5 · Hemorragias del 1.er trimestre (Top 04) | B1, B2 | 6 | 22/11 | 26/12 | ✅ En Anki (22; vistas 14 de 14 activas) |
+| GC T5 · Hemorragias del 1.er trimestre (Top 04) | B3 | 6 | 22/11 | 27/12 | ✅ En Anki (9; vistas 6 de 7 activas) |
 | GC T30 · Cáncer de ovario (Top 06) | B1 | 5 | 23/11 | 27/12 | ✅ En Anki (11; vistas 0 de 7 activas) |
 | GC T30 · Cáncer de ovario (Top 06) | B2 | 5 | 23/11 | 28/12 | ✅ En Anki (12; vistas 0 de 7 activas) |
 | GC T2 · Diagnóstico prenatal (Top 08) | B1 | 5 | 24/11 | 28/12 | ✅ En Anki (12; vistas 0 de 7 activas) |
 | GC T2 · Diagnóstico prenatal (Top 08) | B2 | 5 | 25/11 | 29/12 | ✅ En Anki (6; vistas 0 de 4 activas) |
 | GC T12 · Parto pretérmino (Top 09) | B1 | 5 | 25/11 | 29/12 | ✅ En Anki (7; vistas 0 de 5 activas) |
 | GC T12 · Parto pretérmino (Top 09) | B2, B3 | 5 | 25/11 | 30/12 | ✅ En Anki (16; vistas 0 de 10 activas) |
-| GC T32 · Climaterio (Top 11) | B1, B2 | 5 | 26/11 | 2/1 | ⏳ Pendiente |
+| GC T32 · Climaterio (Top 11) | B1, B2 | 5 | 26/11 | 2/1 | 🟠 Toca hoy |
 | GC T22+T24 · express | express | 5 | 27/11 | 3/1 | ⏳ Pendiente |
 | GC T28 · Cérvix (Top 07) | B1 | 4 | 24/11 | 3/1 | ⏳ Pendiente |
 | GC T28 · Cérvix (Top 07) | B2, B3 | 4 | 24/11 | 4/1 | ⏳ Pendiente |
