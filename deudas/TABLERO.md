@@ -1,5 +1,5 @@
 # 📌 Tablero de deudas
-_Se genera solo con `control/tablero_deudas.py`. Comprobado en Anki. Fecha: 2026-12-30_
+_Se genera solo con `control/tablero_deudas.py`. Comprobado en Anki. Fecha: 2027-01-01_
 
 **Tarjetas atrasadas: 26 de 36 bloques en Anki · 0 hechos sin importar · 0 vencidos** · Ginecología: 22 de 32
 
@@ -7,12 +7,12 @@ _Se genera solo con `control/tablero_deudas.py`. Comprobado en Anki. Fecha: 2026
 | Tema | Bloques | Preguntas MIR | Estudiado | Fecha | Estado |
 |---|---|---|---|---|---|
 | GC T31 · Patología mamaria (Top 01) | B1, B2, B3, B4, B5 | – | 18/11 | 14/12 | ✅ En Anki (30; vistas 30 de 30 activas) |
-| CD T13 · Cardiopatías congénitas (Top 09) | B1, B2 | – | 30/11 | 17/12 | ✅ En Anki (24; vistas 14 de 24 activas) |
-| GC T29 · Patología uterina (Top 02) | B1, B2, B3 | – | 19/11 | 18/12 | ✅ En Anki (32; vistas 26 de 32 activas) |
-| GC T19 · Amenorreas (Top 03) | B1, B2 | 10 | 26/11 | 22/12 | ✅ En Anki (24; vistas 0 de 14 activas) |
-| NM T6 · Tromboembolismo pulmonar (Top 05) | B1, B2 | 9 | 23/11 | 23/12 | ✅ En Anki (31; vistas 21 de 23 activas) |
+| CD T13 · Cardiopatías congénitas (Top 09) | B1, B2 | – | 30/11 | 17/12 | ✅ En Anki (24; vistas 24 de 24 activas) |
+| GC T29 · Patología uterina (Top 02) | B1, B2, B3 | – | 19/11 | 18/12 | ✅ En Anki (32; vistas 32 de 32 activas) |
+| GC T19 · Amenorreas (Top 03) | B1, B2 | 10 | 26/11 | 22/12 | ✅ En Anki (24; vistas 14 de 14 activas) |
+| NM T6 · Tromboembolismo pulmonar (Top 05) | B1, B2 | 9 | 23/11 | 23/12 | ✅ En Anki (31; vistas 23 de 23 activas) |
 | GC T10 · Hipertensión del embarazo (Top 05) | B1, B2 | 6 | 23/11 | 25/12 | ✅ En Anki (19; vistas 0 de 14 activas) |
-| GC T5 · Hemorragias del 1.er trimestre (Top 04) | B1, B2 | 6 | 22/11 | 26/12 | ✅ En Anki (22; vistas 0 de 14 activas) |
+| GC T5 · Hemorragias del 1.er trimestre (Top 04) | B1, B2 | 6 | 22/11 | 26/12 | ✅ En Anki (22; vistas 6 de 14 activas) |
 | GC T5 · Hemorragias del 1.er trimestre (Top 04) | B3 | 6 | 22/11 | 27/12 | ✅ En Anki (9; vistas 1 de 7 activas) |
 | GC T30 · Cáncer de ovario (Top 06) | B1 | 5 | 23/11 | 27/12 | ✅ En Anki (11; vistas 0 de 7 activas) |
 | GC T30 · Cáncer de ovario (Top 06) | B2 | 5 | 23/11 | 28/12 | ✅ En Anki (12; vistas 0 de 7 activas) |
