@@ -27,6 +27,8 @@ Las que siguen activas se crearon desde el chat del 4 dic y **despiertan ese cha
 - **Sáb 2 ene, 9:40** — Vuelta de la pausa: todas las vencidas primero; hasta 120 nuevas del 2 al 6 ene (si las vencidas pasan de ~5 h, bajar nuevas).
 - **Dom 3 ene, 14:30** — Análisis semanal; preparar la vuelta (jue 7 ene: Digestivo parte 2, T27, T29, T30).
 - **Vie 8 ene, 14:30** — Control semanal + auditoría (empieza Hematología T8 B1-B3 con los express de Digestivo; sáb 9 repaso DG con el Libro Gordo; dom 10 simulacro SM 07 8:00-12:30, corrección el lun 11).
+- **CADA DOMINGO del 10 ene al 28 feb** — Control del atraso (`control/control_atraso.py`): si sale 🔴, recordarle el PLAN B DE ANKI (`control/PLAN_B.md`).
+- **Mié 10, mié 17, mar 23 y vie 26 feb** — 🔔 Recordarle que al día siguiente es COLCHÓN (11, 18, 24 y 27 feb): ¿tiene algo importante?, ¿100 nuevas? Hay además 4 tareas programadas que le avisan a las 14:10.
 - **Dom 31 ene, 14:30** — Control: horas reales de Anki/día y segundos por tarjeta de enero; si Anki + bloques > ~10 h/día, proponer Plan B (4 bloques/día feb-mar); «Días fáciles»: recomendar si activar el domingo en «Reducido».
 
 - 10 dic 2026: «Chat del día MIR» lun-sáb 15:25 (trig_01U31A7svjsPATwftHUwKN5S) y domingo 14:25 (trig_01YLriDzPLp9ThNY3VqVpA1Y) DESACTIVADAS por petición de Ricardo (no borrar).

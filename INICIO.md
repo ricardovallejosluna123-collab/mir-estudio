@@ -2,6 +2,11 @@
 
 Ricardo prepara el MIR (enero 2028) con AMIR. Escribe en español (Perú, hora de Lima). Sus preferencias completas están en su memoria; `metodo.md` es la copia de seguridad.
 
+## 🔴 PLAN B DE ANKI Y COLCHONES (1 ene 2027, obligatorio; pedido por Ricardo: «no te lo olvides»)
+- **Al EMPEZAR cada día y en el análisis del domingo**: `python3 control/control_atraso.py <collection.anki2>`. Decirle el resultado en una línea.
+- Si sale 🔴: recordarle ese mismo día el plan B (`control/PLAN_B.md`) con sus datos y preguntarle si lo aplica. Decide él.
+- Si sale 🔔 (10, 17, 23 y 26 feb): avisarle de que mañana es colchón y preguntarle si tiene algo importante y si sube a 100 nuevas. Nada se cambia sin su OK.
+
 ## 🔴 CONTROL ANTI-DEUDA (22 dic 2026, obligatorio; pedido por Ricardo: «que esto jamás vuelva a ocurrir»)
 1. **AL EMPEZAR y AL CERRAR**: `python3 control/control_deuda.py <collection.anki2> plan/<último>_live.html`. Lista los temas ya estudiados sin ninguna tarjeta. Decirle el resultado en una línea. Lo que salga en rojo y no esté en «Tarjetas que te debo» se apunta ESE día.
 2. **Candado**: no se envía el bloque siguiente hasta que las tarjetas del anterior estén GENERADAS y guardadas en el repo.
